@@ -1,0 +1,2522 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "civic-qld-banana",
+      "sha256": {
+        "alignment": "01238887c4b475ecf55bcfc10f261fa1f4bb859573ba7dfbf5e77dbf25a4942a",
+        "plan": "1d91788abf17aa801941fa6724a6ab7ce50bdde8fa54219481b9b71514201584",
+        "reference": "2fd8cd5b6a9f0b8a394cfae69f7ae7bb64421c9781d0234aa0e402d64bc0d8aa",
+        "pdf": "50b6b004f8f7efab49e156d6ddce55ea4cc6b9380d9a8ecdd43c45560ef03af7"
+      },
+      "units": 35,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "c87a9e3662968221b3353bb8830b60751b481696e027d80176336dada7cbe7dd"
+          },
+          "selectable_matched": 12,
+          "alignment_unresolved": 23,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 17,
+          "unassigned_exact_occurrences": {
+            "p001-r011": [
+              [
+                1171,
+                1285
+              ]
+            ],
+            "p001-r013": [
+              [
+                1398,
+                1524
+              ]
+            ],
+            "p001-r017": [
+              [
+                1286,
+                1296
+              ],
+              [
+                1655,
+                1665
+              ]
+            ],
+            "p001-r023": [
+              [
+                1171,
+                1285
+              ]
+            ],
+            "p001-r033": [
+              [
+                1171,
+                1285
+              ]
+            ],
+            "p001-r035": [
+              [
+                1398,
+                1524
+              ]
+            ]
+          },
+          "required_tokens": 591,
+          "shared_tokens": 582
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa"
+          },
+          "selectable_matched": 15,
+          "alignment_unresolved": 20,
+          "review": [
+            {
+              "id": "p001-r015",
+              "status": "raster_full",
+              "image": "OEBPS/images/img-p1-1.jpg",
+              "image_sha256": "0a3809debf8f71e40a27e31e12f0b0052b653fc69385e42b501af802d678487f"
+            },
+            {
+              "id": "p001-r016",
+              "status": "raster_full",
+              "image": "OEBPS/images/img-p1-4.jpg",
+              "image_sha256": "5a28610130deb7213132d4a5eefaae75aa5defcc8c31276cd743fb5f8a877aa8"
+            },
+            {
+              "id": "p001-r037",
+              "status": "raster_full",
+              "image": "OEBPS/images/img-p1-2.jpg",
+              "image_sha256": "f4bc1f4b2a24ed6d25b969d11417d21f654a62c96204382a35be57ee205b9267"
+            }
+          ],
+          "raster_full": 3,
+          "visible_only_witness": 3,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 14,
+          "unassigned_exact_occurrences": {
+            "p001-r006": [
+              [
+                1244,
+                1256
+              ],
+              [
+                1349,
+                1361
+              ],
+              [
+                1497,
+                1509
+              ],
+              [
+                1593,
+                1605
+              ],
+              [
+                1719,
+                1731
+              ],
+              [
+                1820,
+                1832
+              ],
+              [
+                1885,
+                1897
+              ],
+              [
+                1973,
+                1985
+              ],
+              [
+                2176,
+                2188
+              ],
+              [
+                2268,
+                2280
+              ],
+              [
+                2424,
+                2436
+              ]
+            ],
+            "p001-r018": [
+              [
+                1279,
+                1291
+              ],
+              [
+                1400,
+                1412
+              ],
+              [
+                1529,
+                1541
+              ],
+              [
+                1638,
+                1650
+              ],
+              [
+                1787,
+                1799
+              ],
+              [
+                1921,
+                1933
+              ],
+              [
+                2040,
+                2052
+              ],
+              [
+                2208,
+                2220
+              ],
+              [
+                2317,
+                2329
+              ],
+              [
+                2564,
+                2576
+              ]
+            ],
+            "p001-r028": [
+              [
+                1314,
+                1326
+              ],
+              [
+                1444,
+                1456
+              ],
+              [
+                1561,
+                1573
+              ],
+              [
+                1675,
+                1687
+              ],
+              [
+                1753,
+                1765
+              ],
+              [
+                1855,
+                1867
+              ],
+              [
+                1944,
+                1956
+              ],
+              [
+                2109,
+                2121
+              ],
+              [
+                2237,
+                2249
+              ],
+              [
+                2375,
+                2387
+              ],
+              [
+                2700,
+                2712
+              ]
+            ]
+          },
+          "required_tokens": 591,
+          "shared_tokens": 579
+        }
+      }
+    },
+    {
+      "id": "civic-qld-intensive",
+      "sha256": {
+        "alignment": "d6f597edcaad0b6f0d7573b7b81ab9168b0d710c2f6914f64a3407facaa0e950",
+        "plan": "461091a7ae8afc712c6ed36fb786ddd16e91316ec1c783282dbd2a64cc8ac43f",
+        "reference": "d14909cb1df7474778469f9f0eebde38e11985b2bee0e1b212acf27c8f0f17b8",
+        "pdf": "8c842c4b3988294bf5c7fcd7b83df63a25a20f1ab9d19fe600e7c0c0f6d2165d"
+      },
+      "units": 38,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "a4979e7985d89eda9a8b6936cea8731a8b0e21e5721d012f87328fbc6497ecce"
+          },
+          "selectable_matched": 16,
+          "alignment_unresolved": 22,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 22,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 397,
+          "shared_tokens": 396
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "0b7256e2a37cf17ce24d7d1cf8fabd27bbcf28d568bcdab1f7e433b690795906"
+          },
+          "selectable_matched": 34,
+          "alignment_unresolved": 4,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 4,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 397,
+          "shared_tokens": 396
+        }
+      }
+    },
+    {
+      "id": "hal-licenses-slides-fr",
+      "sha256": {
+        "alignment": "081eb38440b96712f29b2b84a6fc16d7a5daea4f7d84ddfbdf5568df1e99413a",
+        "plan": "e8fbe59e4a663d56c70e952210ceb8bced3205b04f35b19a72c32f32a9221354",
+        "reference": "652e3e49e2234b51c32697e6263a9e0fcb3f68be25825573988b44f7714f0987",
+        "pdf": "851de4b6b1a67ad7fe073a827df38461086ec76c6be0aab93bf60c585f712792"
+      },
+      "units": 27,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "f4cdf8d696e25d45e877b437c4d05ac6094342c244c23f10afbdac4f2262b714"
+          },
+          "selectable_matched": 19,
+          "alignment_unresolved": 8,
+          "review": [
+            {
+              "id": "p001-r001",
+              "image": "index-1_1.png",
+              "image_sha256": "29c3e720c1688c6394338fe4d0bc309637fdbe42ff987d7a8e6e3a47eb27c16d",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r004",
+              "image": "index-1_3.png",
+              "image_sha256": "475ca1ec898ff2bd3cf2634a136ccd085781b7db5eef54df0c4015ebd18c9187",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r010",
+              "image": "index-1_2.png",
+              "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r012",
+              "image": "index-1_2.png",
+              "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+              "status": "raster_partial"
+            },
+            {
+              "id": "p001-r013",
+              "image": "index-1_2.png",
+              "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+              "status": "raster_partial"
+            },
+            {
+              "id": "p001-r014",
+              "image": "index-1_2.png",
+              "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+              "status": "raster_partial"
+            },
+            {
+              "id": "p001-r015",
+              "image": "index-1_2.png",
+              "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+              "status": "raster_partial"
+            },
+            {
+              "id": "p001-r016",
+              "image": "index-1_2.png",
+              "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+              "status": "raster_partial"
+            }
+          ],
+          "raster_full": 3,
+          "visible_only_witness": 2,
+          "raster_partial": 5,
+          "reviewed_absent": 0,
+          "unresolved": 0,
+          "unassigned_exact_occurrences": {
+            "p001-r001": [
+              [
+                1643,
+                1656
+              ]
+            ]
+          },
+          "required_tokens": 373,
+          "shared_tokens": 252
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003"
+          },
+          "selectable_matched": 13,
+          "alignment_unresolved": 14,
+          "review": [
+            {
+              "id": "p001-r001",
+              "image": "OEBPS/images/img-p1-1.png",
+              "image_sha256": "02d5ac42ea9f2120ce42a1be566649eb0f882dceb8de507edadee19c4a2d57da",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r004",
+              "image": "OEBPS/images/img-p1-2.png",
+              "image_sha256": "2b069c725d8d27f37fdeb009a9a771ed0a427bf715fc42d6b4c7d971089dc53b",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r006",
+              "image": "OEBPS/images/float-p1-1.png",
+              "image_sha256": "58995fac7fdadcae39b3f7be5e9490a30b10900a20ec935134f9e9b961de3a36",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r010",
+              "image": "OEBPS/images/img-p1-3.png",
+              "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r012",
+              "image": "OEBPS/images/img-p1-3.png",
+              "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+              "status": "raster_partial"
+            },
+            {
+              "id": "p001-r013",
+              "image": "OEBPS/images/img-p1-3.png",
+              "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+              "status": "raster_partial"
+            },
+            {
+              "id": "p001-r014",
+              "image": "OEBPS/images/img-p1-3.png",
+              "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+              "status": "raster_partial"
+            },
+            {
+              "id": "p001-r015",
+              "image": "OEBPS/images/img-p1-3.png",
+              "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+              "status": "raster_partial"
+            },
+            {
+              "id": "p001-r016",
+              "image": "OEBPS/images/img-p1-3.png",
+              "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+              "status": "raster_partial"
+            },
+            {
+              "id": "p001-r019",
+              "image": "OEBPS/images/float-p1-1.png",
+              "image_sha256": "58995fac7fdadcae39b3f7be5e9490a30b10900a20ec935134f9e9b961de3a36",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r025",
+              "image": "OEBPS/images/float-p1-2.png",
+              "image_sha256": "a051dc9172b90a432ff8ca7eed90e8c6f59cded40dfa88a69dfa58936058191f",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r026",
+              "image": "OEBPS/images/float-p1-2.png",
+              "image_sha256": "a051dc9172b90a432ff8ca7eed90e8c6f59cded40dfa88a69dfa58936058191f",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r027",
+              "image": "OEBPS/images/float-p1-2.png",
+              "image_sha256": "a051dc9172b90a432ff8ca7eed90e8c6f59cded40dfa88a69dfa58936058191f",
+              "status": "raster_full"
+            },
+            {
+              "id": "p001-r028",
+              "image": "OEBPS/images/float-p1-2.png",
+              "image_sha256": "a051dc9172b90a432ff8ca7eed90e8c6f59cded40dfa88a69dfa58936058191f",
+              "status": "raster_full"
+            }
+          ],
+          "raster_full": 9,
+          "visible_only_witness": 9,
+          "raster_partial": 5,
+          "reviewed_absent": 0,
+          "unresolved": 0,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 373,
+          "shared_tokens": 222
+        }
+      }
+    },
+    {
+      "id": "sbc-0087-ar-en",
+      "sha256": {
+        "alignment": "90ea8259afc717cea10f5785694a2703ec84ff15486b458472077da4406fd643",
+        "plan": "fe9ecc540ab6325fdeaecc11c64ed1c723f8d4fcc4a204a0197c11f9f60f3cee",
+        "reference": "d5e7c7350dbb696268644f69ed73609ee4b34f34e170606854d1a698aaf5acfc",
+        "pdf": "904504f2e4d480a2c3c48295f6f84822fa0d14098b584596a2cffe4d35320c32"
+      },
+      "units": 26,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "47e9be24a0f29183d3d8f41ee8eb279ac5c4242f56add4cbb676b053e16d7a23"
+          },
+          "selectable_matched": 13,
+          "alignment_unresolved": 13,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 10,
+          "unassigned_exact_occurrences": {
+            "p001-r003": [
+              [
+                21,
+                36
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                665,
+                680
+              ],
+              [
+                681,
+                696
+              ]
+            ],
+            "p010-r002": [
+              [
+                589,
+                606
+              ],
+              [
+                607,
+                624
+              ],
+              [
+                909,
+                926
+              ]
+            ],
+            "p010-r005": [
+              [
+                21,
+                36
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                665,
+                680
+              ],
+              [
+                681,
+                696
+              ]
+            ]
+          },
+          "required_tokens": 154,
+          "shared_tokens": 126
+        },
+        "candidate": {
+          "artifact": {
+            "status": "refused",
+            "report_sha256": "c22f36d5d60fed24f399be9b18d5d061ae1bf73eca06da9cbee195c5d89fb556",
+            "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395"
+          },
+          "refused_units": 26
+        }
+      }
+    },
+    {
+      "id": "plos-one-0337884",
+      "sha256": {
+        "alignment": "1d3811b5a1ee488da209cee2d22a7c263482423901c7b90142bb6f6c6e56b639",
+        "plan": "172b83056d83dee812a67504529dd429917c6638ffaeeebc97dab0e441e4c49b",
+        "reference": "d9214e47fbb59d74908274b20fc72b4161bc619b6461812408f3af9cca137059",
+        "pdf": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec"
+      },
+      "units": 110,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2"
+          },
+          "selectable_matched": 93,
+          "alignment_unresolved": 17,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 16,
+          "unassigned_exact_occurrences": {
+            "r055": [
+              [
+                10018,
+                10023
+              ],
+              [
+                13454,
+                13459
+              ],
+              [
+                18452,
+                18457
+              ]
+            ]
+          },
+          "required_tokens": 2918,
+          "shared_tokens": 2821
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278"
+          },
+          "selectable_matched": 101,
+          "alignment_unresolved": 9,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 9,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 2918,
+          "shared_tokens": 2853
+        }
+      }
+    },
+    {
+      "id": "sbc-0327-am-en",
+      "sha256": {
+        "alignment": "536ff846b6dd4a751d407f268ea1264a7b717e5ba0022e7efefd7028c9d057db",
+        "plan": "effded1e1e04d999e7a75e02261c1d7c689712bbb322f2fe4f703c60aa4b4e6c",
+        "reference": "4ec1edcc3413aa61524b8d158dbd4e5de99c782c14dc53da03b03f5ce7bb851d",
+        "pdf": "c071384814b769d129fa77d07e55f47d20f93523e8ea933ffdbc55a355d17125"
+      },
+      "units": 32,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "31e0388d6b08c30f24739e1c8b60e63002d5c77477fbb818ec8db5756d493e6c"
+          },
+          "selectable_matched": 29,
+          "alignment_unresolved": 3,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 0,
+          "unassigned_exact_occurrences": {
+            "p001-r02": [
+              [
+                13,
+                29
+              ],
+              [
+                30,
+                46
+              ],
+              [
+                967,
+                983
+              ],
+              [
+                984,
+                1000
+              ]
+            ],
+            "p010-r01": [
+              [
+                898,
+                915
+              ],
+              [
+                916,
+                933
+              ],
+              [
+                1228,
+                1245
+              ]
+            ],
+            "p010-r04": [
+              [
+                13,
+                29
+              ],
+              [
+                30,
+                46
+              ],
+              [
+                967,
+                983
+              ],
+              [
+                984,
+                1000
+              ]
+            ]
+          },
+          "required_tokens": 228,
+          "shared_tokens": 227
+        },
+        "candidate": {
+          "artifact": {
+            "status": "refused",
+            "report_sha256": "aa8a868f8c3697ab35eb8671d8bae9482d3abb04a46af6f69c952d752ec44b4d",
+            "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395"
+          },
+          "refused_units": 32
+        }
+      }
+    },
+    {
+      "id": "sbc-0302-fa-en",
+      "sha256": {
+        "alignment": "cf8057ab2cd74598b1a74fa606a721bd1735af4883cc8623d89e1c55173b3929",
+        "plan": "5805cfaaac0fe08ff999de52b464d96626e6c35ef24c4d50fa367afa84addda0",
+        "reference": "e95efe9aac2b927524338eca7d98211cca2d3c9891105630ca367095fdbcb087",
+        "pdf": "de3b513504c009af95535b11764fc1e4057b2f690d19855121b0ce7d620121eb"
+      },
+      "units": 32,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "3348e979bf45221d1c8136a5e3321eb176690eb574ac335357c829db86636eff"
+          },
+          "selectable_matched": 19,
+          "alignment_unresolved": 13,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 10,
+          "unassigned_exact_occurrences": {
+            "p001-r02": [
+              [
+                6,
+                10
+              ],
+              [
+                11,
+                15
+              ],
+              [
+                185,
+                189
+              ],
+              [
+                220,
+                224
+              ],
+              [
+                260,
+                264
+              ],
+              [
+                305,
+                309
+              ],
+              [
+                392,
+                396
+              ],
+              [
+                517,
+                521
+              ],
+              [
+                522,
+                526
+              ]
+            ],
+            "p010-r01": [
+              [
+                455,
+                472
+              ],
+              [
+                473,
+                490
+              ],
+              [
+                756,
+                773
+              ]
+            ],
+            "p010-r04": [
+              [
+                6,
+                10
+              ],
+              [
+                11,
+                15
+              ],
+              [
+                185,
+                189
+              ],
+              [
+                220,
+                224
+              ],
+              [
+                260,
+                264
+              ],
+              [
+                305,
+                309
+              ],
+              [
+                392,
+                396
+              ],
+              [
+                517,
+                521
+              ],
+              [
+                522,
+                526
+              ]
+            ]
+          },
+          "required_tokens": 126,
+          "shared_tokens": 100
+        },
+        "candidate": {
+          "artifact": {
+            "status": "refused",
+            "report_sha256": "a9d7a4d5722109bc7a95ee6cf2ab064403444e9f3577bc414b5fe6eccd2774ef",
+            "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395"
+          },
+          "refused_units": 32
+        }
+      }
+    },
+    {
+      "id": "sbc-0156-ja-en",
+      "sha256": {
+        "alignment": "7e2a31a1b927217997e3a82be28b8556f35e7766a55650e0d3bae00f750e6676",
+        "plan": "62a684b3c13435ff50cb5357d8565bfe1801bd81a36646bcbb42406714c717db",
+        "reference": "d9f014e79cfa073e29c02cc4a024af23913e5194d1a430f33aa7d1e13007b2cb",
+        "pdf": "7ecde87d38fef1c56134a5a9dfd4b688f73a4c6025b5f3ec0aa2c31879c0240c"
+      },
+      "units": 26,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "f5b628078c99ed90409f168b3293239582f332416a56f7bea7bffbe9918199c7"
+          },
+          "selectable_matched": 21,
+          "alignment_unresolved": 5,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 0,
+          "unassigned_exact_occurrences": {
+            "p001-r01": [
+              [
+                0,
+                7
+              ],
+              [
+                8,
+                15
+              ],
+              [
+                522,
+                529
+              ],
+              [
+                530,
+                537
+              ]
+            ],
+            "p001-r02": [
+              [
+                16,
+                36
+              ],
+              [
+                37,
+                57
+              ],
+              [
+                538,
+                558
+              ],
+              [
+                559,
+                579
+              ]
+            ],
+            "p007-r01": [
+              [
+                466,
+                483
+              ],
+              [
+                484,
+                501
+              ],
+              [
+                773,
+                790
+              ]
+            ],
+            "p007-r03": [
+              [
+                0,
+                7
+              ],
+              [
+                8,
+                15
+              ],
+              [
+                522,
+                529
+              ],
+              [
+                530,
+                537
+              ]
+            ],
+            "p007-r04": [
+              [
+                16,
+                36
+              ],
+              [
+                37,
+                57
+              ],
+              [
+                538,
+                558
+              ],
+              [
+                559,
+                579
+              ]
+            ]
+          },
+          "required_tokens": 119,
+          "shared_tokens": 113
+        },
+        "candidate": {
+          "artifact": {
+            "status": "refused",
+            "report_sha256": "2ad4801686dede30a824cd66a10d7b5668ae463795655a42a2d2600d46b84edc",
+            "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395"
+          },
+          "refused_units": 26
+        }
+      }
+    },
+    {
+      "id": "sbc-0008-so-en",
+      "sha256": {
+        "alignment": "64ac8cda92d33410a93b06c9ec4255e75f05a8205f6e80ed3d106d54d99fa771",
+        "plan": "5532f39665eb34921cecf2dbf273926e41ec988a44e754fb8d2924dabab86d3a",
+        "reference": "ca39a856e769139c7cc231fdc801bc7e0114f823c769a9dfc16162e4a3f0c7ea",
+        "pdf": "59224b60938c2eb5d55c6c127e4de0704e38a72aaeb8f44918ab1ec06b6633cb"
+      },
+      "units": 32,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "c9ddc43481c69edf878e7dc0e3f1854b25d3eba546016ba1bed267b9a31d3f3f"
+          },
+          "selectable_matched": 25,
+          "alignment_unresolved": 7,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 0,
+          "unassigned_exact_occurrences": {
+            "p001-r01": [
+              [
+                0,
+                19
+              ],
+              [
+                20,
+                39
+              ],
+              [
+                423,
+                442
+              ],
+              [
+                523,
+                542
+              ],
+              [
+                543,
+                562
+              ]
+            ],
+            "p001-r02": [
+              [
+                40,
+                59
+              ],
+              [
+                60,
+                79
+              ],
+              [
+                447,
+                466
+              ],
+              [
+                563,
+                582
+              ],
+              [
+                583,
+                602
+              ]
+            ],
+            "p009-r01": [
+              [
+                0,
+                19
+              ],
+              [
+                20,
+                39
+              ],
+              [
+                423,
+                442
+              ],
+              [
+                523,
+                542
+              ],
+              [
+                543,
+                562
+              ]
+            ],
+            "p009-r03": [
+              [
+                40,
+                59
+              ],
+              [
+                60,
+                79
+              ],
+              [
+                447,
+                466
+              ],
+              [
+                563,
+                582
+              ],
+              [
+                583,
+                602
+              ]
+            ],
+            "p010-r01": [
+              [
+                467,
+                484
+              ],
+              [
+                485,
+                502
+              ],
+              [
+                787,
+                804
+              ]
+            ],
+            "p010-r03": [
+              [
+                0,
+                19
+              ],
+              [
+                20,
+                39
+              ],
+              [
+                423,
+                442
+              ],
+              [
+                523,
+                542
+              ],
+              [
+                543,
+                562
+              ]
+            ],
+            "p010-r04": [
+              [
+                40,
+                59
+              ],
+              [
+                60,
+                79
+              ],
+              [
+                447,
+                466
+              ],
+              [
+                563,
+                582
+              ],
+              [
+                583,
+                602
+              ]
+            ]
+          },
+          "required_tokens": 126,
+          "shared_tokens": 125
+        },
+        "candidate": {
+          "artifact": {
+            "status": "refused",
+            "report_sha256": "4948c8757342c656c2bbd92fb34391c234e6b169e0cf3e779fc7ac4670b9db5f",
+            "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395"
+          },
+          "refused_units": 32
+        }
+      }
+    },
+    {
+      "id": "sbc-0111-pl-en",
+      "sha256": {
+        "alignment": "2c88e3d771395d13a444cbabaa1d9d0ea4434a73671199198ced4645c080ccde",
+        "plan": "63e160c665f2e7f9d062d37ef35c4ec0a24eddc3d4e27cef1b7bd5c9b24e9f8b",
+        "reference": "a0e81ca74e6e4a4140d29650f616517f4f9f620242b7a288f296fedd5f768318",
+        "pdf": "e4ebca0a00cb1fc285df728d616c2454596a457970f455a479ea7fedeedaf75e"
+      },
+      "units": 32,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "f4d30af0e938eda9f2ff5860e163bf7b297de6c3f0c08b3a144393195ce5ba54"
+          },
+          "selectable_matched": 27,
+          "alignment_unresolved": 5,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 0,
+          "unassigned_exact_occurrences": {
+            "p001-r01": [
+              [
+                29,
+                64
+              ],
+              [
+                2412,
+                2447
+              ],
+              [
+                2448,
+                2483
+              ]
+            ],
+            "p001-r02": [
+              [
+                72,
+                95
+              ],
+              [
+                96,
+                119
+              ],
+              [
+                2484,
+                2507
+              ],
+              [
+                2508,
+                2531
+              ]
+            ],
+            "p010-r01": [
+              [
+                2356,
+                2373
+              ],
+              [
+                2374,
+                2391
+              ],
+              [
+                2738,
+                2755
+              ]
+            ],
+            "p010-r03": [
+              [
+                29,
+                64
+              ],
+              [
+                2412,
+                2447
+              ],
+              [
+                2448,
+                2483
+              ]
+            ],
+            "p010-r04": [
+              [
+                72,
+                95
+              ],
+              [
+                96,
+                119
+              ],
+              [
+                2484,
+                2507
+              ],
+              [
+                2508,
+                2531
+              ]
+            ]
+          },
+          "required_tokens": 450,
+          "shared_tokens": 449
+        },
+        "candidate": {
+          "artifact": {
+            "status": "refused",
+            "report_sha256": "0db914154e1959708ba970c45dd818f2b0c189704a3a4c97e4ef44fc72d38df3",
+            "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395"
+          },
+          "refused_units": 32
+        }
+      }
+    },
+    {
+      "id": "libreoffice-calc-reference",
+      "sha256": {
+        "alignment": "f664fd7f81d523af6ae6743fb190c57eb9b47cdf41cfb15f9d2174d4c748ff5d",
+        "plan": "b25aee8b9e777262295420a34008bdd10b44ec4f07cb53ea2a3c6d4cedbfa0bd",
+        "reference": "a2c592ab4a4c5625d935f59653291c07637cb2e4f3b05e892167f14d3857ecac",
+        "pdf": "d2aec31f1448a2c6663472602fdcb9c6ed7900b26c3b8fb32ffe6851ffe0138a"
+      },
+      "units": 21,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "19e656f1c11bad8d5bcce91da6e0c68af305597c0ae321653cb3f8a375f55b76"
+          },
+          "selectable_matched": 12,
+          "alignment_unresolved": 9,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 6,
+          "unassigned_exact_occurrences": {
+            "p001-r003": [
+              [
+                166,
+                170
+              ],
+              [
+                1002,
+                1006
+              ],
+              [
+                1082,
+                1086
+              ],
+              [
+                1593,
+                1597
+              ],
+              [
+                1710,
+                1714
+              ],
+              [
+                2425,
+                2429
+              ]
+            ],
+            "p001-r024": [
+              [
+                813,
+                818
+              ],
+              [
+                830,
+                835
+              ],
+              [
+                922,
+                927
+              ],
+              [
+                1357,
+                1362
+              ],
+              [
+                1381,
+                1386
+              ],
+              [
+                1493,
+                1498
+              ]
+            ],
+            "p001-r040": [
+              [
+                813,
+                818
+              ],
+              [
+                830,
+                835
+              ],
+              [
+                922,
+                927
+              ],
+              [
+                1357,
+                1362
+              ],
+              [
+                1381,
+                1386
+              ],
+              [
+                1493,
+                1498
+              ]
+            ]
+          },
+          "required_tokens": 120,
+          "shared_tokens": 91
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "3f34d87ac8e4db631ce44a4a8b1d71ddf22aea34b84a434541e02f49874973c4"
+          },
+          "selectable_matched": 10,
+          "alignment_unresolved": 11,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 10,
+          "unassigned_exact_occurrences": {
+            "p001-r003": [
+              [
+                140,
+                144
+              ],
+              [
+                213,
+                217
+              ],
+              [
+                1031,
+                1035
+              ]
+            ]
+          },
+          "required_tokens": 120,
+          "shared_tokens": 88
+        }
+      }
+    },
+    {
+      "id": "civic-leaflet-fi",
+      "sha256": {
+        "alignment": "8479a125ae971e1720f7ab5fc85dbf510ef888f67cee42db3a071facdba9291e",
+        "plan": "63c8383f5ffb2bf1971b3f4df14c462955c40220f005f42056e71faf71d91fb1",
+        "reference": "415816285cd9316d9d77a3192860fb659d192d68c251baea06c0c0991aef1961",
+        "pdf": "713ecdc6aecd77fd377119432c7d6a1ea88f3aac03fd9d60558f0dd2c4d3f444"
+      },
+      "units": 38,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "b3a378029e7acd65364432afc2233213d5f229aea157690ecc60058f12619d0c"
+          },
+          "selectable_matched": 0,
+          "alignment_unresolved": 38,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 38,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 659,
+          "shared_tokens": 0
+        },
+        "candidate": {
+          "artifact": {
+            "status": "refused",
+            "report_sha256": "8fcaf3f3c63612810f02952af439e657ef08a48dec81451ff4c7277a240a4b82",
+            "log_sha256": "dd64cfe155b3e4108c40654bda89cfd87dbd609bcdb46a51298b1b6fe4027c41"
+          },
+          "refused_units": 38
+        }
+      }
+    },
+    {
+      "id": "civic-qld-consumer",
+      "sha256": {
+        "alignment": "1df4776596a880b1eb48de7d37e4f79854a5c51552aa921d6995676f68e65e70",
+        "plan": "b5d2e30318138ddb04eb2ba5ab27c2b19ca5059dce54526c31e5e6a4ee3864a5",
+        "reference": "ace44667c3c7b30907aeaa6f7023e5a730cfe52503b7a5637b1c45e127abeaf8",
+        "pdf": "7add63ec6499654d9c2c5f8b4f4a5845e469d4f9b427ecb5f49233c4dfd90430"
+      },
+      "units": 41,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "4b2e1ac7a19376650475ddee8858867751df4370bcd7ef29d7e261208e3d7775"
+          },
+          "selectable_matched": 39,
+          "alignment_unresolved": 2,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 2,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 920,
+          "shared_tokens": 910
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "0a7b07c6df8e0f5c631c9676bbe38f98e6858241e8668367eb56ee2c539017ce"
+          },
+          "selectable_matched": 39,
+          "alignment_unresolved": 2,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 2,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 920,
+          "shared_tokens": 911
+        }
+      }
+    },
+    {
+      "id": "civic-qld-fire-arabic",
+      "sha256": {
+        "alignment": "543289b40a5dbe7590698e20a59c7d09bc7ea9fb1c76e40d08d11552e91197eb",
+        "plan": "e11612b0c3802aae8e5717f5a0f6dba81a7a170555da8133c8a1dda6db982fe3",
+        "reference": "400f9c6ad4fc43c7c8b9f3630777243dcdb7e8c1b17c0558fe853696cfa2c1b1",
+        "pdf": "351889f4e35a6e7023540b66a068033a7b75792006f6f41534b0b54100085fcc"
+      },
+      "units": 44,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "93678cb1e81f643a7b1402f97a40bcb2d39061c97632d19ebe9b99b22d715c7a"
+          },
+          "selectable_matched": 30,
+          "alignment_unresolved": 14,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 14,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 735,
+          "shared_tokens": 618
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "798913ac5cc852fe9881ec73c424e490aa66992efea5493aef97c7b365004e7e"
+          },
+          "selectable_matched": 35,
+          "alignment_unresolved": 9,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 9,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 735,
+          "shared_tokens": 694
+        }
+      }
+    },
+    {
+      "id": "civic-qld-gambusia",
+      "sha256": {
+        "alignment": "ce8df86bb51e61c7507a1dc5a2964f01962aebb1211da59dd1263eca6599c2d5",
+        "plan": "e2cd47768eb8330d7adacffe1477b1d9420c71283cfe456d429c130d1797e53a",
+        "reference": "f34b66e6f667ec974666918dc3951129ff47f43aa47a3d253f1f697b78afcc6d",
+        "pdf": "18220fc046edfb63cae83aa2df92b2835d891f221d0f8b202b3726030bc044ca"
+      },
+      "units": 46,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "8450266d58d1c63a8e9d28978ad4a457484b7422471578a311ffbacee6cede93"
+          },
+          "selectable_matched": 27,
+          "alignment_unresolved": 19,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 18,
+          "unassigned_exact_occurrences": {
+            "p001-r001": [
+              [
+                0,
+                8
+              ],
+              [
+                9,
+                17
+              ],
+              [
+                23,
+                31
+              ],
+              [
+                454,
+                462
+              ],
+              [
+                1225,
+                1233
+              ],
+              [
+                1789,
+                1797
+              ],
+              [
+                2032,
+                2040
+              ],
+              [
+                2195,
+                2203
+              ],
+              [
+                2604,
+                2612
+              ],
+              [
+                2939,
+                2947
+              ],
+              [
+                3263,
+                3271
+              ]
+            ]
+          },
+          "required_tokens": 1062,
+          "shared_tokens": 1053
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "c2fb650b1ed53dacd12412daab1866aafa7d0ce55ff9be9b31adecd1ecaadf46"
+          },
+          "selectable_matched": 41,
+          "alignment_unresolved": 5,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 4,
+          "unassigned_exact_occurrences": {
+            "p001-r001": [
+              [
+                0,
+                8
+              ],
+              [
+                431,
+                439
+              ],
+              [
+                1168,
+                1176
+              ],
+              [
+                1732,
+                1740
+              ],
+              [
+                1824,
+                1832
+              ],
+              [
+                1939,
+                1947
+              ],
+              [
+                2115,
+                2123
+              ],
+              [
+                2326,
+                2334
+              ],
+              [
+                2490,
+                2498
+              ]
+            ]
+          },
+          "required_tokens": 1062,
+          "shared_tokens": 1037
+        }
+      }
+    },
+    {
+      "id": "civic-qld-image-consent",
+      "sha256": {
+        "alignment": "997cfb030ced7663fdaeac4e91ea41495ed9541dd6f4b7f1b03fb50428aebe8a",
+        "plan": "336641da39735007289e3488e1ad1a8a5f9234ce13f40e4de1ed97b37702fcbf",
+        "reference": "e064d0edd735c68ed221518bd270c586e70955749996909973e4f09fdad03ba7",
+        "pdf": "5bc9e0f7969d68ebe0d4c35f537470aa0422560968ca6a2a6ed36aee931ca180"
+      },
+      "units": 50,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "a0ad6da7cc57b01fced2a0ef5f48a015185f572b89cf766f250c8a29ebf61e12"
+          },
+          "selectable_matched": 44,
+          "alignment_unresolved": 6,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 2,
+          "unassigned_exact_occurrences": {
+            "p001-r001": [
+              [
+                0,
+                32
+              ],
+              [
+                2086,
+                2118
+              ]
+            ],
+            "p001-r002": [
+              [
+                661,
+                682
+              ],
+              [
+                775,
+                796
+              ],
+              [
+                1240,
+                1261
+              ],
+              [
+                1262,
+                1283
+              ],
+              [
+                4855,
+                4876
+              ]
+            ],
+            "p002-r043": [
+              [
+                4300,
+                4527
+              ]
+            ],
+            "p002-r049": [
+              [
+                4300,
+                4527
+              ]
+            ]
+          },
+          "required_tokens": 823,
+          "shared_tokens": 815
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "0b635bd996a8ff5214c15b686888bec477ec533f6e1504c49d07be913a41b084"
+          },
+          "selectable_matched": 43,
+          "alignment_unresolved": 7,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 5,
+          "unassigned_exact_occurrences": {
+            "p001-r001": [
+              [
+                0,
+                32
+              ],
+              [
+                1901,
+                1933
+              ]
+            ],
+            "p001-r002": [
+              [
+                658,
+                679
+              ],
+              [
+                772,
+                793
+              ],
+              [
+                1168,
+                1189
+              ],
+              [
+                1190,
+                1211
+              ],
+              [
+                4670,
+                4691
+              ]
+            ]
+          },
+          "required_tokens": 823,
+          "shared_tokens": 789
+        }
+      }
+    },
+    {
+      "id": "civic-wuk-flyer",
+      "sha256": {
+        "alignment": "a89d9100e0c437aedd39503ad2c50681dcd731f8168255634925373f99707a90",
+        "plan": "2daaaef1be6d8f0f92f6113bcbbca5243e401f0f7d79d8e7c55c59caec5f6430",
+        "reference": "4d1869af3f5b3f007ec9a0aa61ae86de049b63163383fe1894063b7b0b8273cf",
+        "pdf": "7dd6cc4751ee16b8767b6b0874d50066b72a676b7d5253ce83ae7cf42099a30d"
+      },
+      "units": 32,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "70db5e19c220a810629db0afb1f10340277c2e6a48ce7ecab041e4bfdf41214b"
+          },
+          "selectable_matched": 20,
+          "alignment_unresolved": 12,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 9,
+          "unassigned_exact_occurrences": {
+            "p002-r021": [
+              [
+                117,
+                126
+              ],
+              [
+                128,
+                137
+              ],
+              [
+                225,
+                234
+              ],
+              [
+                327,
+                336
+              ],
+              [
+                411,
+                420
+              ],
+              [
+                499,
+                508
+              ],
+              [
+                660,
+                669
+              ],
+              [
+                781,
+                790
+              ],
+              [
+                1006,
+                1015
+              ],
+              [
+                1037,
+                1046
+              ],
+              [
+                1166,
+                1175
+              ],
+              [
+                1394,
+                1403
+              ],
+              [
+                1529,
+                1538
+              ],
+              [
+                1589,
+                1598
+              ],
+              [
+                1708,
+                1717
+              ],
+              [
+                1743,
+                1752
+              ],
+              [
+                1931,
+                1940
+              ],
+              [
+                1949,
+                1958
+              ],
+              [
+                1975,
+                1984
+              ],
+              [
+                2149,
+                2158
+              ],
+              [
+                2333,
+                2342
+              ],
+              [
+                3865,
+                3874
+              ]
+            ],
+            "p002-r027": [
+              [
+                3180,
+                3190
+              ],
+              [
+                3203,
+                3213
+              ]
+            ],
+            "p002-r029": [
+              [
+                3191,
+                3202
+              ],
+              [
+                3339,
+                3350
+              ],
+              [
+                3599,
+                3610
+              ]
+            ]
+          },
+          "required_tokens": 646,
+          "shared_tokens": 632
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "b597bef9236aa20e8ffa0113096421d241008725e99855c98ede62445d1cd93d"
+          },
+          "selectable_matched": 26,
+          "alignment_unresolved": 6,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 5,
+          "unassigned_exact_occurrences": {
+            "p002-r021": [
+              [
+                20,
+                29
+              ],
+              [
+                85,
+                94
+              ],
+              [
+                275,
+                284
+              ],
+              [
+                503,
+                512
+              ],
+              [
+                697,
+                706
+              ],
+              [
+                834,
+                843
+              ],
+              [
+                845,
+                854
+              ],
+              [
+                922,
+                931
+              ],
+              [
+                1027,
+                1036
+              ],
+              [
+                1188,
+                1197
+              ],
+              [
+                1318,
+                1327
+              ],
+              [
+                1349,
+                1358
+              ],
+              [
+                1389,
+                1398
+              ],
+              [
+                1449,
+                1458
+              ],
+              [
+                1568,
+                1577
+              ],
+              [
+                1603,
+                1612
+              ],
+              [
+                1734,
+                1743
+              ],
+              [
+                1908,
+                1917
+              ],
+              [
+                2092,
+                2101
+              ],
+              [
+                2786,
+                2795
+              ],
+              [
+                2804,
+                2813
+              ],
+              [
+                3668,
+                3677
+              ]
+            ]
+          },
+          "required_tokens": 646,
+          "shared_tokens": 620
+        }
+      }
+    },
+    {
+      "id": "cc-open-culture-brief",
+      "sha256": {
+        "alignment": "9caa58ab5cc3fa36640fa95456260465067f7ececb55a8224add514249897da4",
+        "plan": "3f7703e4d97334cd11a01a7ebbd296b3a9449a1513e2fa9977ab6b11f9d6d6bb",
+        "reference": "daccfc497f5f1923cc1d9916a23b3e215bec4604655447feaa4f1284e89031e7",
+        "pdf": "f45848b60473827bfababf534151f2ca7dfff11f536338daa3a87ae02af3c112"
+      },
+      "units": 50,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "04e7b4992cb49bcdc9d314279d122822cc90da1f3be479b452ffc3a299f07aba"
+          },
+          "selectable_matched": 49,
+          "alignment_unresolved": 1,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 1,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 1008,
+          "shared_tokens": 1006
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "8977dd38fda36720a42b677f8263c5b15edb7e4404e9050c524aaec1c3b92532"
+          },
+          "selectable_matched": 49,
+          "alignment_unresolved": 1,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 1,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 1008,
+          "shared_tokens": 1006
+        }
+      }
+    },
+    {
+      "id": "global-w4312410711",
+      "sha256": {
+        "alignment": "fc01a7f8fc8c6f377688b21b69338a67c6e3dcb556ff850e32dfebf6c96a93d8",
+        "plan": "06e6a77a90b62e1feb15236cf481b2f128b619e1e7a5268d64ce1df8c60726cb",
+        "reference": "f4f2bbd6d606dab0cb54962869211c127f69ea5971dee27d834995f4f9a9c6d9",
+        "pdf": "98b36447cf48eef301cd967f15be2060002398b2dc9fee3a1491100eeae9946b"
+      },
+      "units": 72,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "f2a18bf1370e65cd94ae2263f0b02d4f72510ba1700a7e7a96d59ebec0a8bffe"
+          },
+          "selectable_matched": 64,
+          "alignment_unresolved": 8,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 7,
+          "unassigned_exact_occurrences": {
+            "p02-b01": [
+              [
+                34,
+                78
+              ],
+              [
+                1964,
+                2008
+              ],
+              [
+                5486,
+                5530
+              ],
+              [
+                8557,
+                8601
+              ],
+              [
+                11721,
+                11765
+              ],
+              [
+                14855,
+                14899
+              ],
+              [
+                18025,
+                18069
+              ]
+            ]
+          },
+          "required_tokens": 2455,
+          "shared_tokens": 2440
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "5813b44829f234f0241d5c199585fc8362f41063dae32c934417d1109aea6373"
+          },
+          "selectable_matched": 60,
+          "alignment_unresolved": 12,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 12,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 2455,
+          "shared_tokens": 2395
+        }
+      }
+    },
+    {
+      "id": "loc-emancipation-pamphlet",
+      "sha256": {
+        "alignment": "ffa085d7889819b1d36d0b97888bbc111b52ea38cb4b9696751c230a47e1b91e",
+        "plan": "737b4bb9e2d184516ba30a3f637227efb3e6ac72e9abc899450452a7bcc9c16a",
+        "reference": "10c9ec130b61b773a4c009de7cae1d32938730444bad677a494f07f9528d1d7d",
+        "pdf": "db3ca0d3178432b814de6761bf5fb436210094e8e994996c48b357fd05905eac"
+      },
+      "units": 10,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "87adb8ff310948db5a489f59f800a394e3c44a9c386be4688e93b1353fbb5c2e"
+          },
+          "selectable_matched": 10,
+          "alignment_unresolved": 0,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 0,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 901,
+          "shared_tokens": 893
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "98a32627def435dd5d636c2099acdb13b1d47ff87096377540d3b2e019c4f85a"
+          },
+          "selectable_matched": 10,
+          "alignment_unresolved": 0,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 0,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 901,
+          "shared_tokens": 893
+        }
+      }
+    },
+    {
+      "id": "global-w4407378753",
+      "sha256": {
+        "alignment": "aecd94ea5e8894b524157d8a049d92ef2608590ae435038f8bafecaa1539160c",
+        "plan": "dc0d165cb0debd55ced89d5d626a2fbb5a899fb0f4c54fd9619ec8ceae2b6af8",
+        "reference": "dd2762df20cd9fe1cf389e420c458c2952bab33ba60246a23f607abb41f8f669",
+        "pdf": "b2209982b0bd498f3193cbf91bb63b35597c0838676293751eab63e7ef9cade2"
+      },
+      "units": 32,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "fdac66c2372479e63df97cae7c21b5ff7055830712f48c7017e1be224c35809f"
+          },
+          "selectable_matched": 31,
+          "alignment_unresolved": 1,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 1,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 1058,
+          "shared_tokens": 998
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "d9a4dd1c844480badca1de230a0fa5786bbde4be85bc94e1b84ef8bc5d485b3b"
+          },
+          "selectable_matched": 31,
+          "alignment_unresolved": 1,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 1,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 1058,
+          "shared_tokens": 1052
+        }
+      }
+    },
+    {
+      "id": "global-w4289308559",
+      "sha256": {
+        "alignment": "2a25d8e4ef5d4a4901a990dd562454160d65195033738da874a628b9beb299f6",
+        "plan": "2efbde815cb29ae950ca7b92b4e60a7fe87727828dbf7af74911a3f32923f54e",
+        "reference": "3a7e0d34958147887394ea8212a8e390cd50def252c2ebccde83384bae8687b3",
+        "pdf": "1a313fa395d4568aeb58ffaaf999ae23f72b54c60b947e55a423b41c1baecd6b"
+      },
+      "units": 34,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "81d46cf829cc8dbc35abe2e2da7f28b3075195a925e27632adbdf4b434c0cb73"
+          },
+          "selectable_matched": 6,
+          "alignment_unresolved": 28,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 25,
+          "unassigned_exact_occurrences": {
+            "p01-1": [
+              [
+                0,
+                9
+              ],
+              [
+                3668,
+                3677
+              ],
+              [
+                8930,
+                8939
+              ],
+              [
+                14248,
+                14257
+              ]
+            ],
+            "p01-10": [
+              [
+                2096,
+                2118
+              ],
+              [
+                17598,
+                17620
+              ]
+            ],
+            "p01-9": [
+              [
+                2019,
+                2022
+              ],
+              [
+                17593,
+                17596
+              ]
+            ]
+          },
+          "required_tokens": 2467,
+          "shared_tokens": 2386
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "789083bbf3f0b0366b9a1cd0fca6c9df6d8ffc33be4b2fa06b35924542d8af12"
+          },
+          "selectable_matched": 31,
+          "alignment_unresolved": 3,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 3,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 2467,
+          "shared_tokens": 2463
+        }
+      }
+    },
+    {
+      "id": "global-w7125795141",
+      "sha256": {
+        "alignment": "061b8dec6bec3b7d8b721ac02db88434f37749f52b84bc9951422d6c535b4ad8",
+        "plan": "62b20c8b6e506980916ca0a43388ea230e4dd9575228123d6f57de080e05f33b",
+        "reference": "19d4a2f3e7d2b77f65e761bb834e07975a4afe8a1836ab40676b0f34d7024d79",
+        "pdf": "282120d0b1d8312f0188c4ebe48a9204f39b2c4cc4ef1725397120815aed3d70"
+      },
+      "units": 23,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "bca0c79c58852b22ad6d58c23a9f861074f2aecf4923eb36ffdbe9258406c887"
+          },
+          "selectable_matched": 19,
+          "alignment_unresolved": 4,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 4,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 3299,
+          "shared_tokens": 3272
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "444b4f5a7ec7e8ff2025dfc8e5adfbc9dde6250aaef74df7ce1dfe006280c721"
+          },
+          "selectable_matched": 20,
+          "alignment_unresolved": 3,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 3,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 3299,
+          "shared_tokens": 3272
+        }
+      }
+    },
+    {
+      "id": "agrmet-2400026",
+      "sha256": {
+        "alignment": "6e0118154adde0671a3634d4309c2de3780c174581bb95f4426353a906182b33",
+        "plan": "4d91a1e395260beb9755eccac1a3b31e39974344a62eeab512bc9db9be5da1e1",
+        "reference": "7dfd430f12d18f494241c1254d9dd21587405bc116c3d01ebf0c99a24a2e10b8",
+        "pdf": "6828c2ca9a9e471aa15533bd1d8fb8e93ed6ef157d603505089ef71105a2d0a3"
+      },
+      "units": 99,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "874366d995d1319fea154bdc894faa855917e6647c925395223a2657c7accfee"
+          },
+          "selectable_matched": 22,
+          "alignment_unresolved": 77,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 76,
+          "unassigned_exact_occurrences": {
+            "p01-2": [
+              [
+                24,
+                59
+              ],
+              [
+                60,
+                95
+              ],
+              [
+                5214,
+                5249
+              ],
+              [
+                5250,
+                5285
+              ],
+              [
+                13577,
+                13612
+              ],
+              [
+                13613,
+                13648
+              ],
+              [
+                24012,
+                24047
+              ],
+              [
+                24048,
+                24083
+              ],
+              [
+                27426,
+                27461
+              ]
+            ]
+          },
+          "required_tokens": 4507,
+          "shared_tokens": 4147
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "e97ebd6e8abdf72bf702a1145e2c81206d8d13a91d21bf7aea359fd87fec7f34"
+          },
+          "selectable_matched": 96,
+          "alignment_unresolved": 3,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 3,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 4507,
+          "shared_tokens": 4430
+        }
+      }
+    },
+    {
+      "id": "global-jstage-corpus",
+      "sha256": {
+        "alignment": "71aabaf379ea91546615a5ca173a0ebd9249d6de92d7c03cbe6a28fe10872b2f",
+        "plan": "9527307316b2836ec9cffe150dba5ca9f6797d182059a350a2cb9aa6c382279e",
+        "reference": "39fd2a5673e2994cc3970ea140d773e219fd0a289fe340a0ec65b71c9e848277",
+        "pdf": "241eec48b0cc5e29276822646a931fec83b13450f085dbd1f5ad88fe5a8dff03"
+      },
+      "units": 126,
+      "sides": {
+        "baseline": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "0eef13cd96b4211d281c40f4e0bf434bef5304b2cc3acf71217424d1f4917ae2"
+          },
+          "selectable_matched": 19,
+          "alignment_unresolved": 107,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 107,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 475,
+          "shared_tokens": 258
+        },
+        "candidate": {
+          "artifact": {
+            "status": "returned",
+            "epub_sha256": "aaf7c87872d6687b72a3fc65b64a771fe4821bd924f95d5559e821ae377f5167"
+          },
+          "selectable_matched": 122,
+          "alignment_unresolved": 4,
+          "review": [],
+          "raster_full": 0,
+          "visible_only_witness": 0,
+          "raster_partial": 0,
+          "reviewed_absent": 0,
+          "unresolved": 4,
+          "unassigned_exact_occurrences": {},
+          "required_tokens": 475,
+          "shared_tokens": 290
+        }
+      }
+    }
+  ]
+}

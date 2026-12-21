@@ -51,6 +51,22 @@ Vermicell returned 18 EPUBs and refused seven inputs. VM-001 covers the slides f
 
 The alignment report is a locator for manual review. The Japanese conversation-corpus article has 32.8% anchored character coverage. With whitespace removed from the normalized target strings and EPUB character stream, each of its 89 unresolved units occurs exactly as a substring. That check establishes character presence and leaves occurrence, reading order, table grouping and chart fidelity to separate checks. For the Calc reference, the 76.0% anchored coverage misses raster content in the shortcut grids as well as the split Selection card. For the Indonesian article, incomplete anchors include body passages with recoverable text and a confirmed column-order defect. The German article’s 99.0% anchored coverage coexists with two missing sets of plotted series. The visual checks for the Arabic fire leaflet, Wikimedia UK flyer, clinical report, banana poster, intensive case management poster and HAL licences identify specific presentation or association defects alongside their order flags. Use source and EPUB evidence to classify individual unresolved units and inversions.
 
+## 50-PDF pilot additions
+
+The following checks use Vermicell revision `1053a24` and the additional PDFs in the 50-document pilot.
+
+| ID | Severity | Source and locator | Expected and observed | Regression check |
+| --- | --- | --- | --- | --- |
+| VM-031 | High | `sbc-0141-yue-en` and `sbc-0110-uk-en`, pp. 2–13 | Both EPUBs preserve the bilingual story text blocks but drop the 12 interior scene illustrations per edition. The body contains cover and publisher graphics only. Ukrainian story text inherits English and Cantonese is marked with the broader Chinese language tag. | Require 12 scene illustrations in each EPUB, each adjacent to both corresponding passages. Check equivalent descriptions and edition-appropriate language tags. |
+| VM-032 | High | `irs-w9-blank-form`, p. 1, delivery instruction and form fields | The delivery instruction is split around the URL and main title. A raster with empty alternative text precedes the title and begins mid-form. It contains the tax classifications, address fields and taxpayer identification number labels and boxes. The first-page reflowed text lacks the separate social security and employer identification number field labels. | Require a contiguous delivery instruction followed by coherent form reading order. Verify selectable labels and associations for the classification, address and identification fields. |
+| VM-033 | Medium | `global-w7140114861`, pp. 2–4, §§1.1, 2.1, 3.1 and 4.1 | Four numbered subsection titles are emitted as italic paragraphs and omitted from navigation. Their neighboring numbered subsections appear in navigation. | Check each numbered subsection in the heading structure and navigation against the printed hierarchy. |
+| VM-034 | Medium | `specdiv-sd24-11`, p. 2, Table 1 | The accession-group heading spans both columns, but the two specific accession labels are body cells. In the Yamanashi row, the voucher interrupts the latitude–longitude pair. | Require column header associations for both accession values. Keep the Yamanashi coordinate pair intact and adjacent to its locality. |
+| VM-035 | Scope limitation | `sbc-0001-bn-en` and `sbc-0158-ur-en`, whole books | Both conversions refuse with W-121. The reports identify Bengali vowel-sign order or mapping and Urdu dots or letter parts mapped as letters. | Compare the visible passages with the extracted Unicode, then require a complete EPUB with correct passages and script shaping when these encodings are supported. |
+
+VM-001 also affects `sbc-0004-ja-en`, `sbc-0006-pa-en` and `sbc-0089-ar-en` in the expanded pilot. W-93 classifies each as slides. The exact PDFs contain a story cover followed by paired scene illustrations and bilingual passages.
+
+The Cantonese story has 80.6% anchored character coverage. With Unicode NFKC normalization and whitespace removed, the selectable EPUB stream contains all 12 unresolved Cantonese passages as exact substrings. This diagnostic accounts for compatibility punctuation in the alignment and leaves the missing illustrations in VM-031 as a separate defect. The French article has 100% anchored character coverage despite the missing heading semantics in VM-033.
+
 ## Deferred eight-paper findings
 
 | ID | Severity | Locators and observations | Regression check |
