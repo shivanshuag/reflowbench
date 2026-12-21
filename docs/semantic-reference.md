@@ -16,6 +16,16 @@ python -m reflowbench.semantic_reference seal \
 
 The seal pins the input PDF, reference text, plan, optional evidence, and both independently prepared JSON artifacts by exact file bytes. Preserve `seal.json` and keep the working directory access-controlled during review. The CLI creates each manifest exclusively and checks all hashes on subsequent runs.
 
+### Role briefs
+
+- **Author.** Use the source PDF and pinned editorial pack. Keep the blind inventory and converter output out of this phase. Inspect every page and map the plan elements to graph nodes, including exclusions. Record ambiguous relationships as uncertainties. Use order edges for precedence the source requires and leave valid alternatives unordered. Record every legitimate note placement supported by the source and the reading context. Submit the author graph before adjudication.
+- **Blind reviewer.** Use the source PDF and these format instructions. Keep the pack, author graph, and converter output out of this phase. Review every page for headings, reading order, lists, notes and markers, captions, tables, figures, and meaningful exclusions. Give each discovery a locator such as a region, a nearby heading, and an occurrence number when labels repeat. Link related observations across pages and record ambiguous precedence or placement explicitly. Submit the inventory before seeing the author graph.
+- **Adjudicator.** After sealing, use the source PDF, pinned pack, author graph, and blind inventory. Compare discoveries against the source before signing off. Record mappings and give reasons for rejections, final graph changes, and confirmations of unmapped nodes. Defer any point the source evidence cannot settle and record the affected scope. Verify the completed freeze before making it available for scoring.
+
+The role identities attest who supplied the artifacts. The digests attest which bytes were sealed. Neither establishes what someone accessed before sealing. Run the blind phase in a separate workspace or session with access limited to its permitted materials. Keep source excerpts, reviewer notes, and graph text in the controlled workspace. Use concise local locators and share only approved summaries and pins.
+
+If the source, pack, author graph, or blind inventory needs revision after sealing, record the reason and changed pins in a new review revision. Preserve the earlier seal and freeze. Repeat independent discovery for affected material before issuing the new seal if the revision changes what the blind reviewer had available.
+
 ### Graph and inventory formats
 
 An author or final graph has `version` set to 1, the document `id`, `pdf_sha256`, `reference_sha256`, `language` as a BCP 47 tag, PDF page count as `pages`, `nodes`, `order`, and `uncertainties`. Order is a list of directed `[before, after]` edges. Uncertainties are a list of nonempty strings.
@@ -62,5 +72,7 @@ After sealing, a third person or agent compares the two artifacts against the so
 ```
 
 Each inventory item must map to one or more existing final nodes, including at least one on its page, or be explicitly `rejected` or `deferred` with a reason. An accepted mapping to an exclusion requires an exclusion-related inventory kind or a rationale. Every unmapped final node needs its own `confirmed` or `deferred` decision and reason. Justify each added, removed, or modified node under `node:ID` and each changed graph field (for example, `order`) under its field name. Disposition every indexed uncertainty in each artifact using `author:N`, `blind:N`, or `final:N`, with zero-based indices.
+
+For example, the blind reviewer might record an overlooked marker at the end of the second paragraph under a heading on page 4, with its matching footnote below the rule. The adjudicator checks both locations in the PDF, adds the marker and note if confirmed, and maps the inventory discovery to both final nodes. Record the anchor, any supported offset and placements, the reciprocal binding, and reasons for the two additions. If the PDF shows the marker but its target cannot be established, record the affected item and uncertainty as deferred with the source evidence checked.
 
 Run the same CLI with `freeze` and the three directory arguments. This writes `freeze.json`, which pins the seal, final graphs, and adjudications, and records counts of deferred reviewer items, final nodes, and uncertainties per document. A document with any deferred scope has `resolved: false`. Run `verify` with the same directory arguments to recheck the freeze against current inputs, or call `verify_frozen(root, pdf_root, packs_root)` from Python.

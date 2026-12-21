@@ -245,9 +245,7 @@ def _spans(spine, expected, skip):
     for key, value in expected.items():
         if not value:
             continue
-        pattern = (("" if _unsegmented(value[0]) else r"(?<!\w)") + re.escape(value)
-                   + ("" if _unsegmented(value[-1]) else r"(?!\w)"))
-        hits = re.finditer(pattern, searchable)
+        hits = re.finditer(_phrase_pattern(value), searchable)
         first = next(hits, None)
         if first is not None and next(hits, None) is None:
             spans[key] = source[first.start():first.end()]
@@ -319,6 +317,45 @@ def _placements(spine, marker, note, headings, prose):
     return allowed
 
 
+def _phrase_pattern(value, labels=()):
+    starts = [r"(?<!\w)"]
+    # A flattened numeric note label sometimes touches the first word.
+    starts.extend(r"(?<=(?<!\w)" + re.escape(label) + ")" for label in labels)
+    prefix = "" if _unsegmented(value[0]) else "(?:" + "|".join(starts) + ")"
+    suffix = "" if _unsegmented(value[-1]) else r"(?!\w)"
+    return prefix + re.escape(value) + suffix
+
+
+def _selectable_notes(spine, notes):
+    # Match each physical text occurrence once, even when expected note bodies
+    # repeat or one body's text is contained inside another.
+    text = _label(" ".join(_flat(node, set()) for node, parent in spine.parent.items()
+                           if parent is None))
+    expected = Counter()
+    labels = defaultdict(set)
+    for note in notes.values():
+        value = _label(note["text"])
+        expected[value] += 1
+        label = _marker_label(note["label"])
+        if label.isdecimal():
+            labels[value].add(label)
+    occupied = set()
+    matched = 0
+    for value in sorted(expected, key=lambda value: (-len(value), value)):
+        if not value:
+            continue
+        remaining = expected[value]
+        for hit in re.finditer(_phrase_pattern(value, sorted(labels[value])), text):
+            positions = range(hit.start(), hit.end())
+            if occupied.isdisjoint(positions):
+                occupied.update(positions)
+                matched += 1
+                remaining -= 1
+                if not remaining:
+                    break
+    return _rate(matched, len(notes))
+
+
 def _score_notes(spine, nodes, headings):
     notes = {key: node for key, node in nodes.items() if node["kind"] == "note"}
     references = {key: nodes[note["marker"]] for key, note in notes.items()}
@@ -374,6 +411,7 @@ def _score_notes(spine, nodes, headings):
             counts["body_text"] += 1
     result = {key: _rate(counts[key], len(notes))
               for key in ("body_text", "marker", "forward", "round_trip", "placement", "complete")}
+    result["selectable_text"] = _selectable_notes(spine, notes)
     result["internal_typed_round_trip"] = _rate(internal, len(typed_markers))
     result.update(actual_markers=len(markers), actual_bodies=len(candidates),
                   unanchored_markers=sum(ref["anchor"] not in spans for ref in references.values()))

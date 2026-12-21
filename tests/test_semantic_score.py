@@ -239,6 +239,33 @@ class SemanticScoreTests(unittest.TestCase):
                 result = score_epub(make_epub(self.path, damage=damage), graph())
                 self.assertEqual(result[dimension][metric]["matched"], 1)
 
+    def test_flattened_notes_get_text_only_credit_once_per_occurrence(self):
+        epub = make_epub(self.path)
+        with ZipFile(epub) as archive:
+            members = {name: archive.read(name) for name in archive.namelist()}
+        chapter = "OEBPS/chapter.xhtml"
+        for number, key in zip(NOTES, ("first", "second")):
+            marker = paragraph(key, number, f"notes.xhtml#note{number}")
+            members[chapter] = members[chapter].replace(marker.encode(), paragraph(key).encode())
+        notes_path = "OEBPS/notes.xhtml"
+        opening = members[notes_path].split(b"<body>", 1)[0] + b"<body>"
+        # The same exact body is first expected twice with only one physical
+        # occurrence. Repeat it physically to earn the second text witness.
+        truth = graph()
+        truth["nodes"][-1]["text"] = NOTES["1"]
+        for expected in (1, 2):
+            paragraphs = f"<p>1{NOTES['1']}</p>" * expected
+            members[notes_path] = opening + paragraphs.encode() + b"</body></html>"
+            with ZipFile(epub, "w") as archive:
+                for name, value in members.items():
+                    archive.writestr(name, value)
+            with self.subTest(expected=expected):
+                notes = score_epub(epub, truth)["notes"]
+                self.assertEqual(notes["selectable_text"]["matched"], expected)
+                self.assertEqual(notes["body_text"]["matched"], 0)
+                self.assertEqual(notes["marker"]["matched"], 0)
+                self.assertEqual(notes["complete"]["matched"], 0)
+
     def test_unresolved_and_absent_outputs(self):
         reference = dict(resolved=False, deferred={"uncertainties": 1})
         result = score_epub(None, graph(), reference_state=reference)
