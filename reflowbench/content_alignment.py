@@ -2,6 +2,7 @@
 
 from bisect import bisect_left, bisect_right
 from collections import Counter, defaultdict
+from functools import lru_cache
 import re
 import unicodedata
 
@@ -48,6 +49,36 @@ def _occurrences(phrase, text):
         ):
             yield start, end
         start = text.find(phrase, start + 1)
+
+
+@lru_cache(maxsize=4096)
+def _unsegmented(character):
+    return unicodedata.name(character, "").startswith(
+        ("CJK ", "HIRAGANA ", "KATAKANA ", "THAI ", "LAO ", "MYANMAR ", "KHMER ")
+    )
+
+
+def _compact(text):
+    offsets = [i for i, character in enumerate(text) if not character.isspace()]
+    return "".join(text[i] for i in offsets), offsets
+
+
+def _compact_occurrences(key, text, compact_text, offsets):
+    def boundary(left, right):
+        # Short labels still require conventional word boundaries.
+        return (
+            not (_word_character(left) and _word_character(right))
+            or (len(key) >= 8 and (_unsegmented(left) or _unsegmented(right)))
+        )
+
+    start = compact_text.find(key)
+    while start != -1:
+        a, b = offsets[start], offsets[start + len(key) - 1] + 1
+        if (a == 0 or boundary(text[a - 1], text[a])) and (
+            b == len(text) or boundary(text[b - 1], text[b])
+        ):
+            yield a, b
+        start = compact_text.find(key, start + 1)
 
 
 def _overlap(first, second):
@@ -163,18 +194,33 @@ def align(units, text):
             "id": identifier, "start": start, "end": end, "method": method, "edits": edits,
         }
 
-    for phrase, ids in sorted(groups.items(), key=lambda item: -len(item[0])):
-        spans = [span for span in _occurrences(phrase, text)
-                 if not any(_overlap(span, other) for other in claimed + ambiguous)]
-        if len(spans) == len(ids) and not any(
-            _overlap(first, second) for first, second in zip(spans, spans[1:])
-        ):
-            for identifier, (start, end) in zip(ids, spans):
-                claim(identifier, start, end, "exact", 0)
-        else:
-            ambiguous.extend(spans)
-            if spans:
-                ambiguous_ids.update(ids)
+    compact_text, offsets = _compact(text)
+    compact_groups = defaultdict(list)
+    for phrase, ids in groups.items():
+        key = "".join(phrase.split())
+        if key:
+            compact_groups[key].append((phrase, ids))
+
+    for key, entries in sorted(compact_groups.items(), key=lambda item: -len(item[0])):
+        spans = [
+            span for span in _compact_occurrences(key, text, compact_text, offsets)
+            if not any(_overlap(span, other) for other in claimed + ambiguous)
+            and (len(key) >= 8 or any(text[span[0]:span[1]] == phrase for phrase, _ in entries))
+        ]
+        # A whitespace-normalized collision does not identify individual units.
+        if len(entries) == 1:
+            phrase, ids = entries[0]
+            if len(spans) == len(ids) and not any(
+                _overlap(first, second) for first, second in zip(spans, spans[1:])
+            ):
+                for identifier, (start, end) in zip(ids, spans):
+                    observed = text[start:end]
+                    method = "exact" if observed == phrase else "whitespace"
+                    claim(identifier, start, end, method, Levenshtein.distance(phrase, observed))
+                continue
+        ambiguous.extend(spans)
+        if spans:
+            ambiguous_ids.update(identifier for _, ids in entries for identifier in ids)
 
     blockers = sorted(claimed + ambiguous)
 

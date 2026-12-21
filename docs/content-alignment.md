@@ -6,6 +6,9 @@ the [pinned display and inline math review](five-math.json). This remains an
 exploratory evaluation of model-reviewed reference material. Both converters'
 outputs were available before this diagnostic was designed.
 
+The published five-document report was generated at revision `94664ec`.
+Current runs include the alignment and reading-order refinements below.
+
 ## Reading the report
 
 - The text target uses retained and relocated units in editorial order. Source
@@ -17,8 +20,14 @@ outputs were available before this diagnostic was designed.
 - Matched character error rate divides within-span character edits by reference
   characters in matched units. This measures fidelity where alignment succeeds.
   Unit and character coverage use the entire routed text target. Unresolved
-  units include ambiguous repeats, split or heavily changed passages, and
-  passages with insufficient selectable evidence. Refused units have their own
+  units include ambiguous repeats, discontinuous or heavily changed
+  passages, and passages with insufficient selectable evidence. The aligner
+  can match a contiguous passage across reflowed boundaries when its
+  non-whitespace characters agree. It preserves conventional word edges for
+  space-delimited text and permits internal edges for longer units in scripts
+  such as Japanese and Thai. Whitespace edits still count toward character
+  error rate. Whitespace-equivalent occurrences must agree with expected
+  multiplicity before receiving credit. Refused units have their own
   count and still contribute to the coverage denominator.
 - The intersection repeats the matched character edit calculation on the same
   source units for both converters. It also compares inversions using the same
@@ -35,8 +44,10 @@ outputs were available before this diagnostic was designed.
   Legitimate repetition from excluded material can contribute, and the signal
   can share characters with unassigned and matched text.
 - Reading order compares each pair of anchored units against editorial order.
-  Inversion rates use anchored pairs within documents. Ambiguous instances
-  without anchors contribute no pairs.
+  Inversion rates use anchored pairs within documents. Repeated units can
+  contribute to text coverage when each has a distinct occurrence. Units with
+  the same non-whitespace text contribute no order pairs because positional
+  pairing cannot establish individual identities.
 - Token inventory compares whitespace-token multisets of the whole legacy
   editorial target and EPUB text. It preserves repetitions, case and
   punctuation. The overlap measures inventory only. It does not measure word
@@ -66,7 +77,6 @@ python -m scripts.content_run \
   --math-reviews work/first5/math-reviews.json \
   --out work/content05 \
   --public work/content05-public.json
-cmp work/content05-public.json docs/content-pilot.json
 ```
 
 The runner verifies bundle and output fingerprints against the editorial pilot,

@@ -65,11 +65,19 @@ def inversions(starts):
     return sum(left > right for left, right in combinations(starts, 2))
 
 
+def order_ids(units):
+    keys = {unit["id"]: "".join(unit["text"].split()) for unit in units}
+    counts = Counter(keys.values())
+    return {identifier for identifier, key in keys.items() if counts[key] == 1}
+
+
 def measure(units, output, refused):
     alignment = align(units, output)
     by_id = {unit["id"]: unit["text"] for unit in units}
     matches = {match["id"]: match for match in alignment["matches"]}
-    anchored = [matches[identifier]["start"] for identifier in by_id if identifier in matches]
+    identifiable = order_ids(units)
+    anchored = [matches[identifier]["start"] for identifier in by_id
+                if identifier in matches and identifier in identifiable]
     extra = alignment["extras"]
     # A repeated exact unit can remain ambiguous to the aligner. Report excess
     # occurrences independently of assignment, using whole-span boundaries.
@@ -116,12 +124,14 @@ def intersection(units, results):
     matches = {side: {m["id"]: m for m in results[side]["alignment"]["matches"]} for side in SIDES}
     common = [u for u in units if all(u["id"] in matches[side] for side in SIDES)]
     chars = sum(len(u["text"]) for u in common)
-    pairs = len(common) * (len(common) - 1) // 2
+    identifiable = order_ids(units)
+    ordered = [unit for unit in common if unit["id"] in identifiable]
+    pairs = len(ordered) * (len(ordered) - 1) // 2
     result = {"units": len(common), "chars": chars, "anchored_pairs": pairs}
     for side in SIDES:
         spans = [matches[side][unit["id"]] for unit in common]
         edits = sum(span["edits"] for span in spans)
-        reversed_pairs = inversions(span["start"] for span in spans)
+        reversed_pairs = inversions(matches[side][unit["id"]]["start"] for unit in ordered)
         result[side] = {
             "edits": edits, "cer": rate(edits, chars),
             "inversions": reversed_pairs, "inversion_fraction": rate(reversed_pairs, pairs),

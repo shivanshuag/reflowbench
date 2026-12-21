@@ -74,3 +74,44 @@ class ContentAlignmentTests(unittest.TestCase):
         actual = phrase.replace("79,690", "79,691")
         result = align(units(phrase), actual)
         self.assertEqual([match["edits"] for match in result["matches"]], [1])
+
+    def test_unsegmented_lines_match_inside_reflowed_blocks_in_output_order(self):
+        first = "川の水位を 毎朝確認する"
+        second = "新しい測定器を取り付けた"
+        actual_first = "川の水位を毎朝確認する"
+        actual_second = "新しい測定器を 取り付けた"
+        text = actual_second + actual_first
+        result = align(units(first, second), text)
+        self.assertEqual(result["unresolved"], [])
+        self.assertEqual(result["extras"], [])
+        self.assertEqual(
+            [(m["start"], m["end"], m["edits"]) for m in result["matches"]],
+            [(len(actual_second), len(text), 1), (0, len(actual_second), 1)],
+        )
+
+    def test_multilingual_spacing_edits_retain_original_offsets(self):
+        for phrase, output in (
+            ("أسلوب جديد للدراسة", "أسلوبجد يد للدراسة"),
+            ("Eine gründliche Prüfung", "Einegründliche Prüf ung"),
+        ):
+            text = f"Opening {output} Closing"
+            result = align(units(phrase), text)
+            self.assertEqual(result["matches"], [
+                {"id": "0", "start": 8, "end": 8 + len(output), "method": "whitespace",
+                 "edits": 2},
+            ])
+
+    def test_whitespace_equivalent_surplus_is_ambiguous(self):
+        phrase = "研究成果を来年度公開する"
+        variant = "研究成果を来年度 公開する"
+        self.assertEqual(align(units(phrase), f"{phrase} {variant}")["unresolved"], ["0"])
+        self.assertEqual(align(units(phrase, variant), f"{phrase} {variant}")["unresolved"], ["0", "1"])
+        result = align(units(phrase, phrase), f"{phrase} {variant}")
+        self.assertEqual([match["edits"] for match in result["matches"]], [0, 1])
+
+    def test_damaged_unsegmented_passages_and_short_embedded_labels_stay_unresolved(self):
+        phrase = "研究成果を来年度公開する"
+        for damaged in ("研究成果を今年度公開する", "来年度公開する研究成果を", "研究成果を 目次 来年度公開する"):
+            self.assertEqual(align(units(phrase), damaged)["unresolved"], ["0"])
+        self.assertEqual(align(units("研究成果"), phrase)["unresolved"], ["0"])
+        self.assertEqual(align(units("committee"), "subcommittee")["unresolved"], ["0"])

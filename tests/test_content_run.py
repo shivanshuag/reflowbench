@@ -75,3 +75,17 @@ class ContentRunTests(unittest.TestCase):
             "output_tokens": 5,
             "shared_tokens": 3,
         })
+
+    def test_repeated_units_contribute_content_without_positional_identity(self):
+        repeated = "The same line has repeated."
+        units = [{"id": str(i), "text": text} for i, text in enumerate(
+            (repeated, "Chapter two", repeated, "Chapter three")
+        )]
+        counts, left = measure(units, f"{repeated} Chapter two {repeated} Chapter three", False)
+        _, right = measure(units, f"{repeated} Chapter three {repeated} Chapter two", False)
+        self.assertEqual(counts["matched_units"], 4)
+        self.assertEqual(counts["anchored_pairs"], 1)
+        common = intersection(units, {"baseline": left, "candidate": right})
+        self.assertEqual(common["units"], 4)
+        self.assertEqual(common["anchored_pairs"], 1)
+        self.assertEqual(common["candidate"]["inversions"], 1)
