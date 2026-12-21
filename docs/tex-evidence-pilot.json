@@ -1,0 +1,156 @@
+[
+  {
+    "id": "alco-402",
+    "pdf_sha256": "8110487cf51bfe1c67ad9e787a2f00eac814c33075e9f09403ad4472aacfb76a",
+    "tex_sha256": "3bf1eed3a64ced76855d6778ee8f5c612a54b4e39c81a1150f5d2def23fd1e74",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 5
+  },
+  {
+    "id": "alco-405",
+    "pdf_sha256": "09a425601d574647fcb350b44161f4eec5fae4f788e107e78a5e2b18f1e52f8e",
+    "tex_sha256": "40d616c4dbe745c75a2f2f8620df44240efc5b3ed796d2cd3473fd3d4ce684c7",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 47
+  },
+  {
+    "id": "alco-407",
+    "pdf_sha256": "beb41bdb985a8e02bfd48df65dad87c6f9db50468c580a3a0269172f76bd8df9",
+    "tex_sha256": "21f11988f2285a6cd93b50250ba98a77d2ebb2b2d381943180d1ab2ad760966e",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 66
+  },
+  {
+    "id": "alco-410",
+    "pdf_sha256": "05a758621a6d36906197eed6f87d6f5eb02532e649f6ff7daffcb3652e7c32f3",
+    "tex_sha256": "57f49af3a10a79377d08d5e6fd01b608571a8cecfec76a6d85036e1581348980",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 207
+  },
+  {
+    "id": "alco-411",
+    "pdf_sha256": "6450e9b3626fba2fc58f42d9a937fa445a271dc4ba4463ce53ac59585be9dece",
+    "tex_sha256": "d48abe96f07dc4e387e6ebfc83e319082b4e48cee9bb1b185aa6b1120ec6d990",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 235
+  },
+  {
+    "id": "alco-412",
+    "pdf_sha256": "55e7eae213046fd994279dac51a3bf4f916569b7b91687cf59e1d30500fa85bd",
+    "tex_sha256": "40dd0750f5d26259577f2221ed145fdf83eabae6e28d16ba391aa20ba561282b",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 204
+  },
+  {
+    "id": "alco-414",
+    "pdf_sha256": "719ee840eefe2ac5dd07126b8b639f5ba7d6b3069f584fe048ef5bd653333e93",
+    "tex_sha256": "da2f6067c74374c9b7106e4d564a0a86ec04ceb5d108d21cc5db3fcc30c0966b",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 20
+  },
+  {
+    "id": "alco-417",
+    "pdf_sha256": "a64c3ebb73b570d00ee2d4949e27893bb7d4ff3d0cfd916441a708484c19d352",
+    "tex_sha256": "614e9bb6aa235aeead7ff8b5322e8e9223452022b5aa365c65c0b4f1431b2fda",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 35
+  },
+  {
+    "id": "alco-418",
+    "pdf_sha256": "d88f3832337b949edbd21cadf0836bd0df77bf84bf5c225a1b834d9883ca65a8",
+    "tex_sha256": "500523acebd515d8050534730f684c22d6adce29d92827b31d5f6004f5c26ba0",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 22
+  },
+  {
+    "id": "alco-419",
+    "pdf_sha256": "902ce9cbacf4502c3de283be46b038d1c6ce813dc1f9a8f8b83bb5a40822ee4c",
+    "tex_sha256": "dad4412660c775c902387413ac8445e5d985cca1f8602316624e0fa6bcaddf2b",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 43
+  },
+  {
+    "id": "alco-421",
+    "pdf_sha256": "78a480100f77652b97496a85d4fddf50580a3abda4c81bedb3626ad725d68927",
+    "tex_sha256": "e98b860a746dbf8ce2546591ab5f96654a1de9383f46911a57a1531c5ea4f02b",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 105
+  },
+  {
+    "id": "alco-424",
+    "pdf_sha256": "37f6b097ff430f9ea498ae2aaf70013e105d0b6221d642ac147103babe8768ca",
+    "tex_sha256": "882a7e4bc16d5bc5f10f710a32aef2634c9e25e66de874186388bbed2bf141d7",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 91
+  },
+  {
+    "id": "alco-427",
+    "pdf_sha256": "f6643670e30cd47653fa4eaaf0f33cb2989747ab9cbda9cd2b3bd740c8681a6f",
+    "tex_sha256": "129428ab60f5a045a35a92a17951462ac320fad8edd99a87f8c2b714f7a5ce0f",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 90
+  },
+  {
+    "id": "alco-428",
+    "pdf_sha256": "a28f7e1b4c9546adcd1fc36b45cffeb695b37cacdd79a42077df3b931acfc856",
+    "tex_sha256": "43e8ca3e85047bc73fe8e6d218f7203e470d93ad16a5e0f6aa4dc38815bcc841",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 111
+  },
+  {
+    "id": "alco-429",
+    "pdf_sha256": "d4739356d64c40ea1f4cf20f660d0da8b51c518e28df7daaef83382a7b95ca3a",
+    "tex_sha256": "684e528fe070eafb27bed892c4bce1046bece829e05feb30200d78d2e63d6eb8",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 99
+  },
+  {
+    "id": "alco-431",
+    "pdf_sha256": "e5ebcf89c27bd3dd0d78618820b146c82803b32505c2c276e79582a6c17fdd01",
+    "tex_sha256": "4d8fe61bfb566f95c9b8192c21554ddcc3b2a23f70c4ad623ef421aa487307e8",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 61
+  },
+  {
+    "id": "alco-432",
+    "pdf_sha256": "f88876bd9d7b548930ed7c2e0983e91c9215250ec3bf32f6e1bab464ef637444",
+    "tex_sha256": "d2ae7ec5210c980b626ace26edd9e0950f927b54247e6c25d7ab66bdba2e20d0",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 250
+  },
+  {
+    "id": "alco-434",
+    "pdf_sha256": "9ee994d1920491e019c05f1893b78006408bc06bdab7b1599b92a1683b427d6e",
+    "tex_sha256": "d5bbdc27bb54d43d65cd2c7fea322c8734434fc1a6221ee3657c69774e36c313",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 18
+  },
+  {
+    "id": "alco-435",
+    "pdf_sha256": "8abb78bbfec7b6c4ef45474b8f8ea65b6c1d88789ad3c2fb24d5ec4e3b4b5376",
+    "tex_sha256": "377ce3d4c05a33da1a22db78a39652ed26fe08cd1d80f29c183c37f24ddf1e16",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 98
+  },
+  {
+    "id": "alco-436",
+    "pdf_sha256": "565e3a24ff377f1ae878ad8f305e8346999d7103d1ce02713bf7e6250937cf1e",
+    "tex_sha256": "b4d2cc6335035fa84a46bccd44589e189d7dc8b14695e6abe7022155487e29f9",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 90
+  },
+  {
+    "id": "alco-437",
+    "pdf_sha256": "3003d2c09ba53bc309879a4d955529a909d8392e5fb71c742cb1dd852065a350",
+    "tex_sha256": "1b9233a6d140923d6ac3aece3d4e726dc311737e6e38f2fef989088599124593",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 86
+  },
+  {
+    "id": "alco-438",
+    "pdf_sha256": "fec8b60d06ccb276e0d1eb3e1ed9ab614110cef897880d596c8d61678df38f05",
+    "tex_sha256": "d2bbe9e495a52ca83d0ccef7643da9c505818910bb29733d57c60a3a3d4451a5",
+    "normalized_title_agrees": true,
+    "display_excerpt_count": 17
+  }
+]

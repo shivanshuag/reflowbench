@@ -1,0 +1,85 @@
+{
+  "passages": 8,
+  "exact_matches": 7,
+  "nfc_matches": 8,
+  "checks": [
+    {
+      "candidate_id": "sbc-0087-ar-en",
+      "reference_sha256": "aab10780708a4bb02a7b07e34423042e5d3e50044d4122ffb85d4a9cd20407b6",
+      "publisher_html_sha256": "b0c24f02f5579248095c155d1003edb70bc5583700f46639c68c047b1b372b9a",
+      "passages": [
+        {
+          "pair": 1,
+          "language_role": "original",
+          "exact": false,
+          "nfc": true,
+          "draft_zwnj_count": 0,
+          "publisher_zwnj_count": 0
+        },
+        {
+          "pair": 1,
+          "language_role": "english",
+          "exact": true,
+          "nfc": true,
+          "draft_zwnj_count": 0,
+          "publisher_zwnj_count": 0
+        },
+        {
+          "pair": 2,
+          "language_role": "original",
+          "exact": true,
+          "nfc": true,
+          "draft_zwnj_count": 0,
+          "publisher_zwnj_count": 0
+        },
+        {
+          "pair": 2,
+          "language_role": "english",
+          "exact": true,
+          "nfc": true,
+          "draft_zwnj_count": 0,
+          "publisher_zwnj_count": 0
+        }
+      ]
+    },
+    {
+      "candidate_id": "sbc-0302-fa-en",
+      "reference_sha256": "b63e0c2acc0595a61bba37f38328ff9dc02d61fcb865d1d4a440813293ebf032",
+      "publisher_html_sha256": "bc7c56c841da66d6ddbd229a3af94c9d419d9361585ec2f0dfddbecd1ef60cd8",
+      "passages": [
+        {
+          "pair": 1,
+          "language_role": "original",
+          "exact": true,
+          "nfc": true,
+          "draft_zwnj_count": 0,
+          "publisher_zwnj_count": 0
+        },
+        {
+          "pair": 1,
+          "language_role": "english",
+          "exact": true,
+          "nfc": true,
+          "draft_zwnj_count": 0,
+          "publisher_zwnj_count": 0
+        },
+        {
+          "pair": 2,
+          "language_role": "original",
+          "exact": true,
+          "nfc": true,
+          "draft_zwnj_count": 1,
+          "publisher_zwnj_count": 1
+        },
+        {
+          "pair": 2,
+          "language_role": "english",
+          "exact": true,
+          "nfc": true,
+          "draft_zwnj_count": 0,
+          "publisher_zwnj_count": 0
+        }
+      ]
+    }
+  ]
+}

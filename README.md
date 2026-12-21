@@ -49,7 +49,8 @@ type, tier, and multilingual facets. See the
 ## Public PDF catalogs and controls
 
 The [catalog guide](docs/catalog.md) explains the download metadata, checksums,
-and licence evidence for candidate PDFs. See the source notes for
+and licence evidence for candidate PDFs. The [alternate-source audit](docs/source-audit.md)
+records publisher-source availability and the draft pilot results. See the source notes for
 [books and long-form documents](corpus/books.md),
 [research papers](corpus/papers.md),
 [non-TeX documents](corpus/nontex.md),

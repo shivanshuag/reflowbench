@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-21",
+  "drafts": [
+    {
+      "candidate_id": "plos-one-0315505",
+      "doi": "10.1371/journal.pone.0315505",
+      "pdf_sha256": "83ce2abfaad9aeda4265d69b28fda6f6b5465a86a984320e732b21fc42da86d1",
+      "jats_sha256": "93cdcc31b13538197b1ab608fb4149c7a19e5f57a09a356d640fa90f9822856d",
+      "obligations": {
+        "inline-math": 108,
+        "display-math": 220,
+        "table": 4,
+        "figure": 4
+      },
+      "nested_math_obligations": 0,
+      "unsupported_body_tags": {},
+      "prose_diagnostics": {
+        "insufficient_prose": 40,
+        "found_in_order": 148,
+        "not_found": 50
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0318157",
+      "doi": "10.1371/journal.pone.0318157",
+      "pdf_sha256": "06a3288e04289af24a429d72e1289cbcfcdb94e92bb5e6c6e9ad2d021734e310",
+      "jats_sha256": "265cd652a6907b6fd289293df4c9cae31f9638cba0d3f18ec75b87763c4ef969",
+      "obligations": {
+        "display-math": 80,
+        "inline-math": 348,
+        "table": 1
+      },
+      "nested_math_obligations": 191,
+      "unsupported_body_tags": {},
+      "prose_diagnostics": {
+        "insufficient_prose": 42,
+        "found_in_order": 99,
+        "not_found": 8
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0321154",
+      "doi": "10.1371/journal.pone.0321154",
+      "pdf_sha256": "f35ec359083f4df535302623883fdf318e7ddff3b7fdb9a678baaab23412a5bf",
+      "jats_sha256": "074b9a65726b1aa24ab70f4770b0252e574a9911013a6ef53540d6ddb9efb901",
+      "obligations": {
+        "inline-math": 201,
+        "display-math": 31,
+        "figure": 6,
+        "table": 17
+      },
+      "nested_math_obligations": 26,
+      "unsupported_body_tags": {},
+      "prose_diagnostics": {
+        "insufficient_prose": 27,
+        "found_in_order": 87,
+        "not_found": 4
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0321778",
+      "doi": "10.1371/journal.pone.0321778",
+      "pdf_sha256": "efb4fb9f7d7bd20922ceeda59dcce915abb6966d21bc75f06581fec8b4b4150b",
+      "jats_sha256": "950708ff64b403b7aefb01acf73b44f778cfad58bc1da6977e8e4c440166614a",
+      "obligations": {
+        "inline-math": 200,
+        "display-math": 56,
+        "figure": 6
+      },
+      "nested_math_obligations": 2,
+      "unsupported_body_tags": {},
+      "prose_diagnostics": {
+        "insufficient_prose": 46,
+        "found_in_order": 91,
+        "not_found": 6
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0337884",
+      "doi": "10.1371/journal.pone.0337884",
+      "pdf_sha256": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec",
+      "jats_sha256": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+      "obligations": {
+        "display-math": 23,
+        "inline-math": 218,
+        "figure": 7,
+        "table": 5
+      },
+      "nested_math_obligations": 161,
+      "unsupported_body_tags": {},
+      "prose_diagnostics": {
+        "insufficient_prose": 12,
+        "found_in_order": 62,
+        "not_found": 7
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0346080",
+      "doi": "10.1371/journal.pone.0346080",
+      "pdf_sha256": "c53fa02fd4ed30ea88497a5cf1fece3cd3b9df3ab410c090e436a60fe8019a4b",
+      "jats_sha256": "8f067c841747541ef654825683e8a8ad8ef924349c4bd6a43d02688b7a49d294",
+      "obligations": {
+        "inline-math": 509,
+        "display-math": 157,
+        "table": 13,
+        "figure": 13
+      },
+      "nested_math_obligations": 206,
+      "unsupported_body_tags": {},
+      "prose_diagnostics": {
+        "insufficient_prose": 154,
+        "found_in_order": 294,
+        "not_found": 24
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0347322",
+      "doi": "10.1371/journal.pone.0347322",
+      "pdf_sha256": "97f2022cf662fe7a5825caf1866daaeba91fb7fb04f49b23d95ef77af38e5f2e",
+      "jats_sha256": "f79b44bda484ed4c87e3583bd16119dfaa39d4f585fe0ed92cfc0e0c6be99216",
+      "obligations": {
+        "inline-math": 122,
+        "display-math": 105,
+        "figure": 7,
+        "table": 1
+      },
+      "nested_math_obligations": 8,
+      "unsupported_body_tags": {},
+      "prose_diagnostics": {
+        "insufficient_prose": 58,
+        "not_found": 5,
+        "found_in_order": 100
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0354246",
+      "doi": "10.1371/journal.pone.0354246",
+      "pdf_sha256": "75e256d0ebd2a2832995f55181fe89448bd4e2f41f5d860206ec27cc1cf103ed",
+      "jats_sha256": "a7425e047e0591b4f38372667438635848e8227ace6efb7b37d5abf9f978cf46",
+      "obligations": {
+        "display-math": 68,
+        "inline-math": 215,
+        "table": 4,
+        "figure": 8
+      },
+      "nested_math_obligations": 0,
+      "unsupported_body_tags": {},
+      "prose_diagnostics": {
+        "insufficient_prose": 28,
+        "found_in_order": 94,
+        "not_found": 11
+      },
+      "status": "unreviewed"
+    }
+  ]
+}
