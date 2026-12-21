@@ -1,0 +1,962 @@
+{
+  "base_layer_freeze_sha256": "7004d1575fe53b4a000b98809c7c3d3f5a4fab24b83adce8d5c5e0aaf0f220ca",
+  "documents": {
+    "civic-qld-banana": {
+      "content_scopes": {
+        "normalized content only": 44
+      },
+      "correction_counts": {},
+      "counts": {
+        "text": {
+          "confirmed": 44
+        },
+        "visual": {
+          "accepted": 11,
+          "revised": 3
+        }
+      },
+      "inherited_blocked_categories": [
+        "accessibility",
+        "figures"
+      ],
+      "inherited_semantic_deferrals": {},
+      "inherited_semantic_deferred_counts": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "node_count": 58,
+      "orthography": {
+        "NFC with whitespace folding": 39,
+        "normalized only": 5
+      },
+      "prior_blind_mapping": {
+        "accessibility": {
+          "author_only_nodes": 58,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "unresolved",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "crossrefs": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 13,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "figures": {
+          "author_only_nodes": 25,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "unresolved",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "headings": {
+          "author_only_nodes": 0,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 6
+        },
+        "language": {
+          "author_only_nodes": 56,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "lists": {
+          "author_only_nodes": 12,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 4
+        },
+        "math": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "metadata": {
+          "author_only_nodes": 0,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "navigation": {
+          "author_only_nodes": 0,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 5
+        },
+        "notes": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "not_applicable",
+          "reviewer_items": 0,
+          "shared_nodes": 0
+        },
+        "order": {
+          "author_only_nodes": 53,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 5
+        },
+        "reflow": {
+          "author_only_nodes": 52,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 6
+        },
+        "repetition": {
+          "author_only_nodes": 19,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 1,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 5
+        },
+        "special": {
+          "author_only_nodes": 52,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 6
+        },
+        "tables": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "text": {
+          "author_only_nodes": 55,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "typography": {
+          "author_only_nodes": 52,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 6
+        },
+        "visibility": {
+          "author_only_nodes": 52,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 6
+        }
+      },
+      "scope_decisions": {
+        "accessibility": "resolved",
+        "figures": "resolved"
+      },
+      "scope_limit_counts": {
+        "accessibility": 1,
+        "figures": 1
+      },
+      "source_placement": {
+        "bounded": 7,
+        "declared region": 37
+      },
+      "unresolved_nodes": [],
+      "whole_page_nonmath_nodes_before": 0,
+      "whole_page_nonmath_nodes_remaining": []
+    },
+    "civic-wmde-cc-guide": {
+      "content_scopes": {
+        "normalized content only": 130
+      },
+      "correction_counts": {
+        "text_bounds": 3
+      },
+      "counts": {
+        "text": {
+          "confirmed": 127,
+          "corrected": 3
+        },
+        "visual": {
+          "accepted": 1
+        }
+      },
+      "inherited_blocked_categories": [],
+      "inherited_semantic_deferrals": {},
+      "inherited_semantic_deferred_counts": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "node_count": 131,
+      "orthography": {
+        "NFC with whitespace folding": 20,
+        "normalized only": 107,
+        "not established": 3
+      },
+      "prior_blind_mapping": {
+        "accessibility": {
+          "author_only_nodes": 116,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "crossrefs": {
+          "author_only_nodes": 16,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 1,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "figures": {
+          "author_only_nodes": 0,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 1
+        },
+        "headings": {
+          "author_only_nodes": 9,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "language": {
+          "author_only_nodes": 117,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "lists": {
+          "author_only_nodes": 4,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 1,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 6
+        },
+        "math": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "not_applicable",
+          "reviewer_items": 0,
+          "shared_nodes": 0
+        },
+        "metadata": {
+          "author_only_nodes": 2,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "navigation": {
+          "author_only_nodes": 13,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "notes": {
+          "author_only_nodes": 12,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 4
+        },
+        "order": {
+          "author_only_nodes": 116,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "reflow": {
+          "author_only_nodes": 116,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "repetition": {
+          "author_only_nodes": 1,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 3,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "special": {
+          "author_only_nodes": 116,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "tables": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "not_applicable",
+          "reviewer_items": 0,
+          "shared_nodes": 0
+        },
+        "text": {
+          "author_only_nodes": 113,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 6
+        },
+        "typography": {
+          "author_only_nodes": 116,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "visibility": {
+          "author_only_nodes": 127,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 4
+        }
+      },
+      "scope_decisions": {},
+      "scope_limit_counts": {},
+      "source_placement": {
+        "bounded glyph span": 3,
+        "declared region": 127
+      },
+      "unresolved_nodes": [],
+      "whole_page_nonmath_nodes_before": 0,
+      "whole_page_nonmath_nodes_remaining": []
+    },
+    "hal-licenses-slides-fr": {
+      "content_scopes": {
+        "normalized content only": 25,
+        "table structure and cell content": 1
+      },
+      "correction_counts": {},
+      "counts": {
+        "text": {
+          "confirmed": 26
+        },
+        "visual": {
+          "revised": 1
+        }
+      },
+      "inherited_blocked_categories": [
+        "metadata"
+      ],
+      "inherited_semantic_deferrals": {},
+      "inherited_semantic_deferred_counts": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "node_count": 27,
+      "orthography": {
+        "NFC with whitespace folding": 6,
+        "normalized only": 19,
+        "not established": 1
+      },
+      "prior_blind_mapping": {
+        "accessibility": {
+          "author_only_nodes": 25,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "unresolved",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "crossrefs": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 4,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "figures": {
+          "author_only_nodes": 0,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 1,
+          "blind_status": "unresolved",
+          "reviewer_items": 1,
+          "shared_nodes": 1
+        },
+        "headings": {
+          "author_only_nodes": 3,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 4
+        },
+        "language": {
+          "author_only_nodes": 25,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "lists": {
+          "author_only_nodes": 0,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 7
+        },
+        "math": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "not_applicable",
+          "reviewer_items": 0,
+          "shared_nodes": 0
+        },
+        "metadata": {
+          "author_only_nodes": 5,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "unresolved",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "navigation": {
+          "author_only_nodes": 8,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "notes": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "not_applicable",
+          "reviewer_items": 0,
+          "shared_nodes": 0
+        },
+        "order": {
+          "author_only_nodes": 23,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 4
+        },
+        "reflow": {
+          "author_only_nodes": 23,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 4
+        },
+        "repetition": {
+          "author_only_nodes": 1,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 3,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "special": {
+          "author_only_nodes": 24,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "tables": {
+          "author_only_nodes": 1,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "not_applicable",
+          "reviewer_items": 0,
+          "shared_nodes": 0
+        },
+        "text": {
+          "author_only_nodes": 24,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "typography": {
+          "author_only_nodes": 23,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 4
+        },
+        "visibility": {
+          "author_only_nodes": 24,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        }
+      },
+      "scope_decisions": {
+        "metadata": "resolved"
+      },
+      "scope_limit_counts": {
+        "metadata": 1
+      },
+      "source_placement": {
+        "bounded": 4,
+        "declared region": 22
+      },
+      "unresolved_nodes": [],
+      "whole_page_nonmath_nodes_before": 0,
+      "whole_page_nonmath_nodes_remaining": []
+    },
+    "plos-one-0337884": {
+      "content_scopes": {
+        "normalized content only": 123,
+        "table structure and cell content": 5
+      },
+      "correction_counts": {
+        "changed_non_table_offsets": 16,
+        "table_local_offsets": 136
+      },
+      "counts": {
+        "math": {
+          "accepted": 177,
+          "revised": 64
+        },
+        "text": {
+          "confirmed": 128
+        },
+        "visual": {
+          "accepted": 5,
+          "revised": 2
+        }
+      },
+      "inherited_blocked_categories": [
+        "accessibility",
+        "math"
+      ],
+      "inherited_semantic_deferrals": {
+        "author:0": "resolved_by_source_math_locations",
+        "author:1": "resolved_by_source_math_locations",
+        "final:0": "resolved_by_source_math_locations",
+        "final:1": "resolved_in_effective_overlay"
+      },
+      "inherited_semantic_deferred_counts": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 4
+      },
+      "node_count": 376,
+      "orthography": {
+        "NFC with whitespace folding": 51,
+        "normalized only": 59,
+        "not established": 18
+      },
+      "prior_blind_mapping": {
+        "accessibility": {
+          "author_only_nodes": 364,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "unresolved",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "crossrefs": {
+          "author_only_nodes": 82,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "figures": {
+          "author_only_nodes": 17,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "headings": {
+          "author_only_nodes": 9,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 1
+        },
+        "language": {
+          "author_only_nodes": 362,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "lists": {
+          "author_only_nodes": 17,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "math": {
+          "author_only_nodes": 241,
+          "author_status": "unresolved",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "metadata": {
+          "author_only_nodes": 11,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "navigation": {
+          "author_only_nodes": 19,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "notes": {
+          "author_only_nodes": 0,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "order": {
+          "author_only_nodes": 360,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 4
+        },
+        "reflow": {
+          "author_only_nodes": 362,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "repetition": {
+          "author_only_nodes": 227,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 2,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "special": {
+          "author_only_nodes": 361,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "tables": {
+          "author_only_nodes": 3,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "text": {
+          "author_only_nodes": 362,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "typography": {
+          "author_only_nodes": 362,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "visibility": {
+          "author_only_nodes": 373,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        }
+      },
+      "scope_decisions": {
+        "accessibility": "resolved",
+        "math": "resolved"
+      },
+      "scope_limit_counts": {
+        "accessibility": 1
+      },
+      "source_placement": {
+        "DOI identified on original page": 5,
+        "bounded": 3,
+        "bounded on two pages": 1,
+        "declared page": 87,
+        "declared region": 13,
+        "unchecked": 19
+      },
+      "unresolved_nodes": [],
+      "whole_page_nonmath_nodes_before": 115,
+      "whole_page_nonmath_nodes_remaining": []
+    },
+    "sbc-0087-ar-en": {
+      "content_scopes": {
+        "normalized content only": 42
+      },
+      "correction_counts": {},
+      "counts": {
+        "text": {
+          "confirmed": 42
+        },
+        "visual": {
+          "accepted": 12
+        }
+      },
+      "inherited_blocked_categories": [],
+      "inherited_semantic_deferrals": {},
+      "inherited_semantic_deferred_counts": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "node_count": 54,
+      "orthography": {
+        "NFC with whitespace folding": 38,
+        "normalized only": 4
+      },
+      "prior_blind_mapping": {
+        "accessibility": {
+          "author_only_nodes": 35,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "crossrefs": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 4,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "figures": {
+          "author_only_nodes": 11,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 1
+        },
+        "headings": {
+          "author_only_nodes": 0,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "language": {
+          "author_only_nodes": 36,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "lists": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "not_applicable",
+          "reviewer_items": 0,
+          "shared_nodes": 0
+        },
+        "math": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "not_applicable",
+          "reviewer_items": 0,
+          "shared_nodes": 0
+        },
+        "metadata": {
+          "author_only_nodes": 7,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "navigation": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 3,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 0
+        },
+        "notes": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "not_applicable",
+          "reviewer_items": 0,
+          "shared_nodes": 0
+        },
+        "order": {
+          "author_only_nodes": 35,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "reflow": {
+          "author_only_nodes": 35,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 3
+        },
+        "repetition": {
+          "author_only_nodes": 20,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 1,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "special": {
+          "author_only_nodes": 36,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "tables": {
+          "author_only_nodes": 0,
+          "author_status": "not_applicable",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "not_applicable",
+          "reviewer_items": 0,
+          "shared_nodes": 0
+        },
+        "text": {
+          "author_only_nodes": 36,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        },
+        "typography": {
+          "author_only_nodes": 37,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 1,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 1
+        },
+        "visibility": {
+          "author_only_nodes": 52,
+          "author_status": "verified",
+          "blind_only_accepted_nodes": 0,
+          "blind_status": "verified",
+          "reviewer_items": 1,
+          "shared_nodes": 2
+        }
+      },
+      "scope_decisions": {},
+      "scope_limit_counts": {},
+      "source_placement": {
+        "bounded": 3,
+        "declared region": 21,
+        "publisher spread index": 18
+      },
+      "unresolved_nodes": [],
+      "whole_page_nonmath_nodes_before": 0,
+      "whole_page_nonmath_nodes_remaining": []
+    }
+  },
+  "scope": "Element observations and adjudicated corrections. Reading order, relations, and general graph completeness are outside this assessment.",
+  "version": 1
+}
