@@ -34,7 +34,13 @@ The optional inline [truth object](../reflowbench/schemas/truth.schema.json)
 holds ordered annotations for headings, navigation labels, captions,
 superscripts and subscripts. Expressions and passages are literal probes
 in selectable body text. Tables are arrays of rows, with cells represented
-as text strings. Omit an annotation key when it has no ground truth.
+as text strings. A `nested_tables` entry has `parent` (the outer table's
+rows and cell text, excluding nested tables), zero-based `row` and `column`
+indices for the containing cell, and `rows` (the inner table's ordered rows
+and cells). Count physical cells in the markup without expanding row or
+column spans. Use `math_superscripts` for ordered MathML superscript probes with separate
+`base` and `exponent` text labels. Omit an annotation key when
+it has no ground truth.
 An empty array asserts that the corresponding annotation contains no items.
 
 ```sh

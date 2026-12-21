@@ -46,9 +46,9 @@ def _hidden(node):
     return "hidden" in node.attrib or _tag(node) in _SKIP
 
 
-def _text(node):
+def _text(node, *, skip_tables=False):
     """Keep inline text contiguous, including tails of ignored children."""
-    if _hidden(node):
+    if _hidden(node) or (skip_tables and _tag(node) == "table"):
         return
     block = _tag(node) in _BLOCK
     if block:
@@ -56,7 +56,7 @@ def _text(node):
     if node.text:
         yield node.text
     for child in node:
-        yield from _text(child)
+        yield from _text(child, skip_tables=skip_tables)
         if child.tail:
             yield child.tail
     if block:
@@ -75,17 +75,42 @@ def _value(node):
     return _label("".join(_text(node)))
 
 
-def _rows(table):
+def _row_cells(table):
     for element in table:
+        if _hidden(element):
+            continue
         if _tag(element) in {"thead", "tbody", "tfoot"}:
-            yield from _rows(element)
-        elif _tag(element) == "tr" and not _hidden(element):
-            yield [_value(c) for c in element if _tag(c) in {"td", "th"} and not _hidden(c)]
+            yield from _row_cells(element)
+        elif _tag(element) == "tr":
+            yield [c for c in element if _tag(c) in {"td", "th"} and not _hidden(c)]
+
+
+def _cell_tables(node):
+    for child in node:
+        if _hidden(child):
+            continue
+        if _tag(child) == "table":
+            yield child
+        else:
+            yield from _cell_tables(child)
+
+
+def _nested_tables(cells):
+    parent = [[_label("".join(_text(cell, skip_tables=True))) for cell in row] for row in cells]
+    for row_index, row in enumerate(cells):
+        for column_index, cell in enumerate(row):
+            for table in _cell_tables(cell):
+                yield {
+                    "parent": parent,
+                    "row": row_index,
+                    "column": column_index,
+                    "rows": [[_value(cell) for cell in row] for row in _row_cells(table)],
+                }
 
 
 def read_epub(path: Path) -> dict:
     """Read chapters in OPF order. Count navigation separately from body text."""
-    book = {key: [] for key in (*_LISTS, "tables")}
+    book = {key: [] for key in (*_LISTS, "tables", "nested_tables", "math_superscripts")}
     counts = Counter(dict.fromkeys("""
         headings nav nav_matched broken_nav tables rows cells figures images
         images_with_alt links broken_links external_links superscripts subscripts
@@ -128,10 +153,14 @@ def read_epub(path: Path) -> dict:
                     if n.get("id"):
                         heads[chapter, n.get("id")] = label
                 elif tag == "table":
-                    rows = list(_rows(n))
+                    cells = list(_row_cells(n))
+                    rows = [[_value(cell) for cell in row] for row in cells]
+                    book["nested_tables"].extend(_nested_tables(cells))
                     book["tables"].append(rows)
                     counts["rows"] += len(rows)
                     counts["cells"] += sum(map(len, rows))
+                elif n.tag == "{http://www.w3.org/1998/Math/MathML}msup" and len(n) == 2:
+                    book["math_superscripts"].append({"base": _value(n[0]), "exponent": _value(n[1])})
                 elif tag == "img":
                     counts["images"] += 1
                     counts["images_with_alt"] += bool(n.get("alt", "").strip())
@@ -156,7 +185,7 @@ def read_epub(path: Path) -> dict:
         name, fragment = target
         return name not in members or bool(fragment and target not in ids)
 
-    counts.update({k: len(book[k]) for k in (*_LISTS, "tables") if k != "expressions"})
+    counts.update({k: len(book[k]) for k in (*_LISTS, "tables", "nested_tables", "math_superscripts") if k != "expressions"})
     counts["math"] = len(book["expressions"])
     counts["links"] = len(links)
     counts["external_links"] = links.count(None)
@@ -222,4 +251,22 @@ def score_structure(book: dict, truth: dict) -> dict[str, int]:
             if key != "cells":
                 left = [x for group in left for x in group]
                 right = [x for group in right for x in group]
+    if "math_superscripts" in truth:
+        def attachments(records):
+            return [(_label(record["base"]), _label(record["exponent"])) for record in records]
+
+        compare("math_superscripts", attachments(truth["math_superscripts"]),
+                attachments(book.get("math_superscripts", [])))
+
+    if "nested_tables" in truth:
+        def matrix(rows):
+            return tuple(tuple(_label(cell) for cell in row) for row in rows)
+
+        def nested(records):
+            return [
+                (matrix(record["parent"]), record["row"], record["column"], matrix(record["rows"]))
+                for record in records
+            ]
+
+        compare("nested_tables", nested(truth["nested_tables"]), nested(book.get("nested_tables", [])))
     return scores

@@ -3,7 +3,16 @@
   "title": "ReflowBench structural truth",
   "type": "object",
   "additionalProperties": false,
+  "dependentRequired": {
+    "alternate_reading_orders": ["passages"]
+  },
   "properties": {
+    "alternate_reading_orders": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/labels", "minItems": 1}
+    },
     "headings": {"$ref": "#/$defs/labels"},
     "nav": {"$ref": "#/$defs/labels"},
     "captions": {"$ref": "#/$defs/labels"},
@@ -11,20 +20,44 @@
     "subscripts": {"$ref": "#/$defs/labels"},
     "expressions": {"$ref": "#/$defs/labels"},
     "passages": {"$ref": "#/$defs/labels"},
-    "tables": {
+    "tables": {"type": "array", "items": {"$ref": "#/$defs/table"}},
+    "nested_tables": {
       "type": "array",
       "items": {
-        "type": "array",
-        "minItems": 1,
-        "items": {
-          "type": "array",
-          "minItems": 1,
-          "items": {"type": "string"}
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["parent", "row", "column", "rows"],
+        "properties": {
+          "parent": {"$ref": "#/$defs/table"},
+          "row": {"type": "integer", "minimum": 0},
+          "column": {"type": "integer", "minimum": 0},
+          "rows": {"$ref": "#/$defs/table"}
+        }
+      }
+    },
+    "math_superscripts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["base", "exponent"],
+        "properties": {
+          "base": {"type": "string", "pattern": "\\S"},
+          "exponent": {"type": "string", "pattern": "\\S"}
         }
       }
     }
   },
   "$defs": {
-    "labels": {"type": "array", "items": {"type": "string", "pattern": "\\S"}}
+    "labels": {"type": "array", "items": {"type": "string", "pattern": "\\S"}},
+    "table": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "array",
+        "minItems": 1,
+        "items": {"type": "string"}
+      }
+    }
   }
 }

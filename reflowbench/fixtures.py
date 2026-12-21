@@ -32,6 +32,20 @@ _COLUMNS = (
     "Finally, close the valve. Compare the two labels before filing the log.",
 )
 
+_NESTED_TABLE = (
+    (("North bay", "Readings"), ("South bay", "Offline")),
+    0, 1, (("Depth", "12"), ("Width", "18")), 1,
+)
+_SPANNED_TABLE = (
+    (("Reservoir", "Calibration"), ("Backup",), ("Control", "Ready")),
+    0, 1, (("Probe", "Offset"), ("Delta", "3"), ("Kappa", "7")), 2,
+)
+_MATRIX_CELLS = (("a", "i", "j"), ("b", "i", "k"), ("c", "p", "j"), ("d", "p", "k"))
+_MATRIX_TEXT = "Record (aij bik cpj dpk)T beside the reversed index pair Bki and the normalizer Zpq."
+_MATRIX_BASE = "(aij bik cpj dpk)"
+_TRANSPOSE = "T"
+
+
 # Blocks contain authored content in reading order. The reference text, typeset
 # PDF, and EPUB each encode those blocks separately.
 _CASES = (
@@ -87,6 +101,20 @@ _CASES = (
         ("title", "Paired Samples"),
         ("columns", _COLUMNS),
     )),
+    ("nested-bay-table", "report", ("en",), ("Latn",), "ltr", ("nested-table",), (
+        ("title", "Bay Inspection"),
+        ("nested-table", _NESTED_TABLE),
+    )),
+    ("nested-spanned-table", "report", ("en",), ("Latn",), "ltr", ("nested-table", "row-span"), (
+        ("title", "Reservoir Calibration"),
+        ("nested-table", _SPANNED_TABLE),
+    )),
+    ("inline-matrix-transpose", "technical", ("en",), ("Latn",), "ltr", (
+        "inline-math", "matrix", "superscripts", "subscripts",
+    ), (
+        ("title", "Index Transformation"),
+        ("matrix", _MATRIX_TEXT),
+    )),
 )
 
 
@@ -95,6 +123,13 @@ def _reference(blocks):
     for kind, value in blocks:
         if kind == "table":
             parts.extend("\t".join(row) for row in value)
+        elif kind == "nested-table":
+            parent, row_index, column_index, rows, _ = value
+            for index, row in enumerate(parent):
+                for column, cell in enumerate(row):
+                    parts.append(cell)
+                    if (index, column) == (row_index, column_index):
+                        parts.extend("\t".join(inner) for inner in rows)
         elif kind == "columns":
             parts.extend(value)
         elif kind == "bidi":
@@ -117,6 +152,12 @@ def _truth(blocks):
             result["captions"] = [value]
         elif kind == "table":
             result["tables"] = [value]
+        elif kind == "nested-table":
+            parent, row, column, rows, _ = value
+            result["nested_tables"] = [{"parent": parent, "row": row, "column": column, "rows": rows}]
+        elif kind == "matrix":
+            result["expressions"] = [_MATRIX_BASE + _TRANSPOSE]
+            result["math_superscripts"] = [{"base": _MATRIX_BASE, "exponent": _TRANSPOSE}]
         elif kind == "columns":
             result["passages"] = value
     return result
@@ -124,6 +165,29 @@ def _truth(blocks):
 
 def _typst_text(value):
     return "#text(" + json.dumps(value, ensure_ascii=False) + ")"
+
+
+def _typst_nested_table(value):
+    parent, row_index, column_index, rows, rowspan = value
+    inner_cells = ", ".join(f"[{_typst_text(cell)}]" for row in rows for cell in row)
+    inner = f"#table(columns: (1fr, 1fr), inset: 3pt, {inner_cells})"
+    cells = []
+    for index, row in enumerate(parent):
+        for column, cell in enumerate(row):
+            label = _typst_text(cell)
+            if (index, column) == (row_index, column_index):
+                cells.append(f"table.cell(rowspan: {rowspan})[{label} #v(3pt) {inner}]")
+            else:
+                cells.append(f"[{label}]")
+    return "#table(columns: (1fr, 2fr), " + ", ".join(cells) + ")"
+
+
+def _typst_matrix():
+    a, b, c, d = (f"{symbol}_({index}_{inner})" for symbol, index, inner in _MATRIX_CELLS)
+    return (
+        f"Record $mat({a}, {b}; {c}, {d})^upright(T)$ beside the reversed "
+        "index pair $B_(k_i)$ and the normalizer $Z_(p_q)$."
+    )
 
 
 def _pdf_source(case):
@@ -167,6 +231,10 @@ def _pdf_source(case):
             cells = ", ".join(f"[{_typst_text(cell)}]" for cell in header)
             body = ", ".join(f"[{_typst_text(cell)}]" for row in rows for cell in row)
             lines.append(f"#table(columns: (1fr, 1fr, 1.4fr), table.header({cells}), {body})")
+        elif kind == "nested-table":
+            lines.append(_typst_nested_table(value))
+        elif kind == "matrix":
+            lines.append(_typst_matrix())
         elif kind == "columns":
             left = "\n\n".join(_typst_text(paragraph) for paragraph in value[:2])
             right = "\n\n".join(_typst_text(paragraph) for paragraph in value[2:])
@@ -205,7 +273,55 @@ def _mutate(identifier, blocks):
         content[1] = ("sup", (first, cubed, middle, squared, last))
     elif identifier == "two-column":
         content[1] = ("columns", (_COLUMNS[0], _COLUMNS[2], _COLUMNS[1], _COLUMNS[3]))
+    elif identifier in {"nested-bay-table", "nested-spanned-table", "inline-matrix-transpose"}:
+        kind, value = content[1]
+        content[1] = (f"flat-{kind}", value)
     return content
+
+
+def _epub_nested_table(value, flat):
+    parent, row_index, column_index, rows, rowspan = value
+    if flat:
+        grid = "<div>" + "".join(
+            "<div>" + "".join(f"<div>{escape(cell)}</div>" for cell in row) + "</div>"
+            for row in rows
+        ) + "</div>"
+    else:
+        grid = "<table>" + "".join(
+            "<tr>" + "".join(f"<td>{escape(cell)}</td>" for cell in row) + "</tr>"
+            for row in rows
+        ) + "</table>"
+    outer = ["<table>"]
+    for index, row in enumerate(parent):
+        outer.append("<tr>")
+        for column, cell in enumerate(row):
+            if (index, column) == (row_index, column_index):
+                outer.append(f'<td rowspan="{rowspan}">{escape(cell)}{grid}</td>')
+            else:
+                outer.append(f"<td>{escape(cell)}</td>")
+        outer.append("</tr>")
+    outer.append("</table>")
+    return "".join(outer)
+
+
+def _epub_matrix(flat):
+    def indexed(symbol, index, inner):
+        return f"<msub><mi>{symbol}</mi><msub><mi>{index}</mi><mi>{inner}</mi></msub></msub>"
+
+    a, b, c, d = (indexed(*entry) for entry in _MATRIX_CELLS)
+    matrix = (
+        '<mrow><mo>(</mo><mtable>'
+        f'<mtr><mtd>{a}</mtd> <mtd>{b}</mtd></mtr> '
+        f'<mtr><mtd>{c}</mtd> <mtd>{d}</mtd></mtr>'
+        '</mtable><mo>)</mo></mrow>'
+    )
+    tag = "mrow" if flat else "msup"
+    return (
+        '<p>Record <math xmlns="http://www.w3.org/1998/Math/MathML">'
+        f'<{tag}>{matrix}<mi mathvariant="normal">T</mi></{tag}></math> beside the reversed index pair '
+        f'<math xmlns="http://www.w3.org/1998/Math/MathML">{indexed("B", "k", "i")}</math>'
+        f' and the normalizer <math xmlns="http://www.w3.org/1998/Math/MathML">{indexed("Z", "p", "q")}</math>.</p>'
+    )
 
 
 def _epub_body(blocks):
@@ -238,6 +354,10 @@ def _epub_body(blocks):
                 cells = "".join(f"<td>{escape(cell)}</td>" for cell in row)
                 parts.append(f"<tr>{cells}</tr>")
             parts.append("</tbody></table>")
+        elif kind in {"nested-table", "flat-nested-table"}:
+            parts.append(_epub_nested_table(value, flat=kind == "flat-nested-table"))
+        elif kind in {"matrix", "flat-matrix"}:
+            parts.append(_epub_matrix(flat=kind == "flat-matrix"))
         elif kind == "columns":
             parts.extend(f"<p>{escape(paragraph)}</p>" for paragraph in value)
         else:
@@ -252,7 +372,7 @@ def _write_epub(path, case, mutated=False):
     language = languages[0]
     direction = "rtl" if direction == "mixed" else direction
     label = "mutated" if mutated else "reference"
-    properties = ' properties="mathml"' if any(k == "math" for k, _ in blocks) else ""
+    properties = ' properties="mathml"' if any(k in {"math", "matrix"} for k, _ in blocks) else ""
     package_languages = "".join(f"<dc:language>{lang}</dc:language>" for lang in languages)
     content = _mutate(identifier, blocks) if mutated else blocks
     files = {

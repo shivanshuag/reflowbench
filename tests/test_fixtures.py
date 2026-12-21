@@ -21,7 +21,7 @@ class FixtureTests(unittest.TestCase):
             repeat = Path(directory) / "second"
             rows = [json.loads(line) for line in generate(out).read_text(encoding="utf-8").splitlines()]
             generate(repeat)
-            self.assertEqual(len(rows), 10)
+            self.assertEqual(len(rows), 13)
             for path in out.rglob("*"):
                 if path.is_file():
                     self.assertEqual(path.read_bytes(), (repeat / path.relative_to(out)).read_bytes())
@@ -32,6 +32,9 @@ class FixtureTests(unittest.TestCase):
                 "two-column": "passages_ordered",
                 "heading-structure": "headings_matched",
                 "raised-units": "superscripts_ordered",
+                "nested-bay-table": "nested_tables_ordered",
+                "nested-spanned-table": "nested_tables_ordered",
+                "inline-matrix-transpose": "math_superscripts_ordered",
             }
             for row in rows:
                 identifier = row["id"]
@@ -59,7 +62,10 @@ class FixtureTests(unittest.TestCase):
                     for key, count in good_probes.items():
                         if key.endswith(("_matched", "_ordered")):
                             self.assertEqual(count, good_probes[key.rsplit("_", 1)[0] + "_expected"])
-                    if identifier == "heading-structure":
+                    if identifier in {
+                        "heading-structure", "nested-bay-table", "nested-spanned-table",
+                        "inline-matrix-transpose",
+                    }:
                         self.assertEqual(good["text"], bad["text"])
                     else:
                         self.assertNotEqual(good["text"], bad["text"])

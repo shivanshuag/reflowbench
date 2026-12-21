@@ -10,6 +10,8 @@ from pathlib import Path
 import subprocess
 import sys
 
+from jsonschema import Draft202012Validator
+
 from .epub import read_epub, score_structure
 from .metrics import score
 
@@ -26,27 +28,14 @@ LOWER = {
 }
 
 
+_TRUTH_VALIDATOR = Draft202012Validator(json.loads(
+    (Path(__file__).resolve().parent / "schemas" / "truth.schema.json").read_text(encoding="utf-8")
+))
+
+
 def valid_truth(truth):
-    """Reject typos or strings where lists are expected, even on unscored rows."""
-    if not isinstance(truth, dict):
-        return False
-
-    def strings(value):
-        return isinstance(value, list) and all(isinstance(x, str) for x in value)
-
-    for name, value in truth.items():
-        if name == "tables":
-            if not isinstance(value, list) or not all(
-                isinstance(table, list) and all(strings(row) for row in table)
-                for table in value
-            ):
-                return False
-        elif name not in {
-            "nav", "headings", "expressions", "passages", "captions",
-            "superscripts", "subscripts",
-        } or not strings(value):
-            return False
-    return True
+    """Reject malformed structural annotations, even on unscored rows."""
+    return _TRUTH_VALIDATOR.is_valid(truth)
 
 
 def nonempty_string(value):
@@ -124,9 +113,40 @@ def evaluate(reference, path, truth, usable, exact, samples, limit):
         book = {"text": "", "headings": [], "tables": [], "counts": {}}
     else:
         book = read_epub(path)
-    options = {"samples": samples, "limit": limit} if limit else {}
-    result.update(score(reference, book["text"], exact=exact, **options))
-    result.update(score_structure(book, truth))
+    orders = [(reference, truth)]
+    if alternatives := truth.get("alternate_reading_orders"):
+        passages = truth["passages"]
+        # Keep every part of the canonical reference, changing only the approved
+        # passage positions. Distinct, unambiguous spans prevent partial matches.
+        separators = []
+        cursor = 0
+        for passage in passages:
+            start = reference.find(passage, cursor)
+            if start < 0 or reference.find(passage) != start or reference.find(passage, start + 1) >= 0:
+                raise ValueError("Reading-order passages must occur exactly once, in canonical order")
+            separators.append(reference[cursor:start])
+            cursor = start + len(passage)
+        for alternate in alternatives:
+            if Counter(alternate) != Counter(passages):
+                raise ValueError("Alternate reading orders must permute all canonical passages")
+            reordered = "".join(prefix + passage for prefix, passage in zip(separators, alternate, strict=True))
+            orders.append((reordered + reference[cursor:], {**truth, "passages": alternate}))
+    best = None
+    for text, structure in orders:
+        notes = []
+        options = {"samples": notes, "limit": limit} if limit else {}
+        metrics = score(text, book["text"], exact=exact, **options)
+        probes = score_structure(book, structure)
+        distance = metrics["edits"] / max(1, metrics["ref_chars"])
+        ordered = probes.get("passages_ordered", 0) / max(1, probes.get("passages_expected", 0))
+        rank = (distance, -ordered)
+        if best is None or rank < best[0]:
+            best = rank, metrics, probes, notes
+    _, metrics, probes, notes = best
+    if samples is not None:
+        samples.extend(notes)
+    result.update(metrics)
+    result.update(probes)
     result.update({"book_" + k: v for k, v in book["counts"].items()})
     return result
 

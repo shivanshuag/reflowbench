@@ -1,9 +1,10 @@
 # Synthetic fixtures
 
-The ReflowBench 0.1 generator produces ten short original documents, logical-order
-UTF-8 transcriptions, and paired EPUB 3 controls. The transcriptions and EPUBs
-are encoded from the authored content independently of the PDF renderer and
-its text layer. The PDFs include selectable text.
+The standard fixture generator and the [layout fixture generator](layouts.md)
+produce thirteen short original documents with logical-order UTF-8
+transcriptions and paired EPUB 3 controls. The generators encode the
+transcriptions and EPUBs from the authored content independently of the PDF
+renderer and its text layer. The PDFs include selectable text.
 
 On Ubuntu 24.04, install the fonts and the optional Python dependency, then
 generate a corpus in a directory of your choice.
@@ -26,6 +27,9 @@ candidate to exercise the benchmark independently of any PDF-to-EPUB converter.
 | `persian-numerals` | Right-to-left Persian prose and Persian digits | Transposes digits in a time |
 | `devanagari-notice` | Hindi combining marks and conjuncts | Drops marks and changes a conjunct in a word |
 | `cjk-notice` | Narrow Chinese text with continuous line wrapping | Removes a character from a Chinese number |
+| `nested-bay-table` | A 2 × 2 readings table inside the first row of a 2 × 2 bay table | Replaces the inner grid with text blocks in the same order |
+| `nested-spanned-table` | A 3 × 2 calibration table inside an outer cell spanning two rows | Replaces the inner grid with text blocks in the same order |
+| `inline-matrix-transpose` | A 2 × 2 matrix with nested indices and a raised transpose marker | Places the transpose marker on the baseline |
 | `force-equation` | Display equation | Substitutes the multiplication operator |
 | `station-table` | Captioned table with units and decimal values | Swaps measurements between two labeled rows |
 | `two-column` | Two physical columns with four ordered passages | Interleaves passages from the two columns |

@@ -42,6 +42,39 @@ Review the overall and paired results alongside language, script, direction,
 type, tier, and multilingual facets. See the
 [metric definitions](docs/metrics.md) and [corpus format](docs/corpus.md).
 
+## Public PDF catalogs and controls
+
+The [catalog guide](docs/catalog.md) explains the download metadata, checksums,
+and licence evidence for candidate PDFs. See the source notes for
+[books and long-form documents](corpus/books.md),
+[research papers](corpus/papers.md),
+[non-TeX documents](corpus/nontex.md), and
+[additional document types](corpus/variety.md).
+
+```sh
+python -m reflowbench catalog validate corpus/catalog/*.jsonl
+python -m reflowbench catalog fetch corpus/catalog/*.jsonl \
+  --id sbc-0087-ar-en --out work/candidates
+```
+
+To use a candidate in scoring, follow the [local review workflow](docs/annotations.md)
+to prepare a checked reference and register the PDF and annotations in a
+[corpus manifest](docs/corpus.md).
+
+Generate [text and structure controls](docs/fixtures.md) to check the scorer,
+[layout controls](docs/layouts.md) to test geometry and reading order, and
+[glyph challenges](docs/glyphs.md) to test a converter's text recovery.
+
+```sh
+python -m reflowbench fixtures --out work/fixtures
+python -m reflowbench layouts --out work/layouts
+python -m reflowbench glyphs --out work/glyphs
+```
+
+The fixture and layout generators include reference and deliberately mutated
+EPUBs for paired scoring. The glyph generator provides source PDFs and
+reference text for use with a converter.
+
 ## Project scope
 
 Future work tracks native EPUB conversion, extraction through a shared EPUB

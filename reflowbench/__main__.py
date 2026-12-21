@@ -7,7 +7,11 @@ import sys
 
 COMMANDS = {
     "fixtures": "fixtures",
+    "glyphs": "glyphs",
+    "layouts": "layouts",
     "registry": "registry",
+    "catalog": "catalog",
+    "annotations": "annotations",
     "compare": "compare",
     "run": "runner",
 }

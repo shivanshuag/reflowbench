@@ -12,8 +12,8 @@ jobs:
   test:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Install fixture fonts
@@ -25,9 +25,11 @@ jobs:
           python -m pip wheel --no-deps --wheel-dir dist .
           wheels=(dist/reflowbench-*.whl)
           test "${#wheels[@]}" -eq 1
-          python -m pip install "${wheels[0]}[fixtures]"
+          python -m pip install "${wheels[0]}[fixtures,review]"
       - name: Run tests
         run: python -m unittest discover -s tests
+      - name: Validate candidate catalogs offline
+        run: reflowbench catalog validate corpus/catalog/*.jsonl
       - name: Exercise installed CLI outside the checkout
         working-directory: ${{ runner.temp }}
         shell: bash
@@ -66,6 +68,9 @@ jobs:
               "heading-structure": "fewer_headings_ordered",
               "raised-units": "fewer_superscripts_ordered",
               "station-table": "fewer_tables_ordered",
+              "nested-bay-table": "fewer_nested_tables_ordered",
+              "nested-spanned-table": "fewer_nested_tables_ordered",
+              "inline-matrix-transpose": "fewer_math_superscripts_ordered",
               "two-column": "fewer_passages_ordered",
           }
           for doc_id, reason in structural_reasons.items():

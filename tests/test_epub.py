@@ -83,6 +83,25 @@ class SpineTest(unittest.TestCase):
         self.assertEqual(scores["cells_matched"], 3)
         self.assertEqual(scores["cells_ordered"], 2)
 
+    def test_nested_table_needs_inner_rows_in_the_annotated_parent_cell(self):
+        expected_rows = [["A", "1"], ["B", "2"]]
+        truth = {"nested_tables": [{
+            "parent": [["Readings", "Notes"]], "row": 0, "column": 0,
+            "rows": expected_rows,
+        }]}
+        first = "<tr><td>A</td><td>1</td></tr>"
+        second = "<tr><td>B</td><td>2</td></tr>"
+        grid = f"<table>{first}{second}</table>"
+        for reading, notes, matched in (
+            (grid, "", 1),
+            ("", grid, 0),
+            (f"<table>{second}{first}</table>", "", 0),
+            ("<div>A 1 B 2</div>", "", 0),
+        ):
+            with self.subTest(reading=reading, notes=notes):
+                book = self.read(f"<table><tr><td>Readings{reading}</td><td>Notes{notes}</td></tr></table>")
+                self.assertEqual(score_structure(book, truth)["nested_tables_ordered"], matched)
+
     def test_scripts_and_math(self):
         book = self.read("""
             <p>x<sub>j</sub><sup>2</sup> =
