@@ -103,3 +103,38 @@ text, metadata, assets, and published reports. Never reconstruct masked
 content, copy hidden text beneath redactions, or record sensitive strings or
 guessable value hashes in a public sidecar. Keep authorized originals and
 their review records within the restricted evidence environment.
+
+## Draft packs from existing page annotations
+
+From the checkout with the `review` extra installed, assemble local drafts with
+
+```sh
+python -m scripts.build_editorial_drafts --input path/to/source-packs --output work/drafts
+```
+
+Each input pack is a directory named for its document ID with a one-record
+`candidate.jsonl`, `source.pdf`, and `pages/<number>.json` and
+`pages/<number>.png` files for every PDF page. The builder checks PDF and
+render digests, reconstructs the transcription in page and region order,
+and validates the plan against the PDF. Supply `--ledger pilot-ledger.json`
+to also check the prior transcription and annotation hashes for listed
+documents. The builder records absence from a supplied ledger in the evidence.
+
+To propose editorial decisions, pass `--profiles profiles.json` with a
+mapping keyed by document ID. Each profile may contain an `elements` map
+keyed by region ID. For example, an `elements` entry for `p002-r005` can
+specify `{"disposition": "exclude", "reason": "Print folio"}`. Region IDs
+use one-based page and region numbers in the existing pack. Disposition fields
+follow the v1 schema. An optional `visual_obligation` string records a
+source-anchored obligation in the evidence. An unresolved page requires an
+explicit `needs-review` decision. Profiles can also provide `rationales`,
+`limitations`, and additional `visual_obligations` with page, box and
+obligation fields.
+
+Each output directory contains `reference.txt`, `plan.json` and
+`evidence.json`. The original PDF stays with the input pack. The builder
+retains existing text by default and flags figures and tables for visual
+review. Textless visual regions appear in the evidence. The output tier is
+`model-draft`, with no approval. Review the actual source, transcription,
+reading order, rights and accessibility before treating the pack as ground
+truth or publishing any derivative.

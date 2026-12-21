@@ -1,0 +1,44 @@
+{
+  "review_type": "independent visual spot check",
+  "model_identity": "GPT-6.1 Terra",
+  "scope": "Four rendered pages: pages 2 and 3 of each bilingual excerpt; compared images with matched page JSON.",
+  "limitations": "Model review, not human review; fine vowel marks and invisible characters remain uncertain.",
+  "pages": [
+    {
+      "case": "sbc-0087-ar-en",
+      "page": 2,
+      "image_sha256": "a1ea9938f3c0c2a48087b173938e1e480c9ef2a07a4e1e33a6d7104195eb8590",
+      "annotation_sha256": "4ed45d939f4767fe6949d08adf4b31a78193c8b1b088ef8cd2c8a07a047c1687",
+      "pdf_sha256": "904504f2e4d480a2c3c48295f6f84822fa0d14098b584596a2cffe4d35320c32",
+      "findings": "Illustration on left; RTL body above English on right; three-dot separator and bottom-right folio. Body transcription appears consistent with image. Preserve diacritics; exclude separator and folio from reading flow.",
+      "uncertainty": "Fine diacritic placement needs closer confirmation."
+    },
+    {
+      "case": "sbc-0087-ar-en",
+      "page": 3,
+      "image_sha256": "7db9278ad4581e62c145cb9c5074629ba41d99a1718c338851b573c3e77400ec",
+      "annotation_sha256": "90e132325e16408d7d23c750ac350d3d273cdd8bc2f275c8b8ea7af5377519e5",
+      "pdf_sha256": "904504f2e4d480a2c3c48295f6f84822fa0d14098b584596a2cffe4d35320c32",
+      "findings": "Illustration on left; RTL body above English on right; three-dot separator and bottom-right folio. Body transcription appears consistent with image. Preserve diacritics; exclude separator and folio from reading flow.",
+      "uncertainty": "Fine diacritic placement needs closer confirmation."
+    },
+    {
+      "case": "sbc-0302-fa-en",
+      "page": 2,
+      "image_sha256": "2444eb0f5a950f44b2da04259513360ca452f99c6b2c146f49ca399d275b7f7a",
+      "annotation_sha256": "e2d288531033a13f7922ca2dd0c76346b5402c1b61af2682480bd60f0c92e057",
+      "pdf_sha256": "de3b513504c009af95535b11764fc1e4057b2f690d19855121b0ce7d620121eb",
+      "findings": "Illustration on left; RTL body above English on right; three-dot separator and bottom-right folio. Body transcription appears consistent with image. Preserve diacritics; exclude separator and folio from reading flow.",
+      "uncertainty": "Fine diacritic placement needs closer confirmation."
+    },
+    {
+      "case": "sbc-0302-fa-en",
+      "page": 3,
+      "image_sha256": "724beb94f3097f0307e6e7324da30a90bb9ff370fd5b4ee86e91456c9f67e254",
+      "annotation_sha256": "3b27d4378492813818a539b961a320a29445bfd72ecee73311e1f7e79ca1fa45",
+      "pdf_sha256": "de3b513504c009af95535b11764fc1e4057b2f690d19855121b0ce7d620121eb",
+      "findings": "Illustration on left; RTL body above English on right; three-dot separator and bottom-right folio. Body transcription appears consistent with image. Preserve diacritics; exclude separator and folio from reading flow.",
+      "uncertainty": "Fine diacritic placement needs closer confirmation. The Persian zero-width non-joiner is not visually verifiable."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "p002-r001",
+    "page": 2,
+    "bbox": [
+      0.05662,
+      0.07327,
+      0.47068,
+      0.60912
+    ],
+    "obligation": "Retain the meaningful illustration and provide an appropriate accessible alternative; assess it visually."
+  },
+  {
+    "id": "p003-r001",
+    "page": 3,
+    "bbox": [
+      0.05662,
+      0.07327,
+      0.47068,
+      0.60912
+    ],
+    "obligation": "Retain the meaningful illustration and provide an appropriate accessible alternative; assess it visually."
+  }
+]

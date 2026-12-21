@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "tier": "model-draft",
+  "source_sha256": "b63e0c2acc0595a61bba37f38328ff9dc02d61fcb865d1d4a440813293ebf032",
+  "pdf_sha256": "de3b513504c009af95535b11764fc1e4057b2f690d19855121b0ce7d620121eb",
+  "elements": [
+    {
+      "id": "p002-r002",
+      "start": 0,
+      "end": 17,
+      "page": 2,
+      "bbox": [
+        0.77711,
+        0.07427,
+        0.9255,
+        0.14265
+      ],
+      "disposition": "retain"
+    },
+    {
+      "id": "p002-r003",
+      "start": 17,
+      "end": 21,
+      "page": 2,
+      "bbox": [
+        0.70002,
+        0.16475,
+        0.71747,
+        0.1921
+      ],
+      "disposition": "exclude",
+      "reason": "Decorative three-dot separator."
+    },
+    {
+      "id": "p002-r004",
+      "start": 21,
+      "end": 33,
+      "page": 2,
+      "bbox": [
+        0.49105,
+        0.21357,
+        0.63803,
+        0.26825
+      ],
+      "disposition": "retain"
+    },
+    {
+      "id": "p002-r005",
+      "start": 33,
+      "end": 35,
+      "page": 2,
+      "bbox": [
+        0.92644,
+        0.93119,
+        0.93756,
+        0.96707
+      ],
+      "disposition": "exclude",
+      "reason": "Page number is page furniture."
+    },
+    {
+      "id": "p003-r002",
+      "start": 35,
+      "end": 52,
+      "page": 3,
+      "bbox": [
+        0.75286,
+        0.07427,
+        0.92607,
+        0.14265
+      ],
+      "disposition": "retain"
+    },
+    {
+      "id": "p003-r003",
+      "start": 52,
+      "end": 56,
+      "page": 3,
+      "bbox": [
+        0.70002,
+        0.16475,
+        0.71747,
+        0.1921
+      ],
+      "disposition": "exclude",
+      "reason": "Decorative three-dot separator."
+    },
+    {
+      "id": "p003-r004",
+      "start": 56,
+      "end": 68,
+      "page": 3,
+      "bbox": [
+        0.49105,
+        0.21357,
+        0.64692,
+        0.26825
+      ],
+      "disposition": "retain"
+    },
+    {
+      "id": "p003-r005",
+      "start": 68,
+      "end": 70,
+      "page": 3,
+      "bbox": [
+        0.92644,
+        0.93119,
+        0.93756,
+        0.96707
+      ],
+      "disposition": "exclude",
+      "reason": "Page number is page furniture."
+    }
+  ]
+}
