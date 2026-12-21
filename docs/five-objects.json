@@ -1,0 +1,1822 @@
+{
+  "all": {
+    "calibre": {
+      "categories": {
+        "figure": {
+          "dimensions": {
+            "accessible_equivalent": {
+              "fail": 37,
+              "not_applicable": 0,
+              "pass": 2,
+              "unassessed": 0
+            },
+            "association": {
+              "fail": 20,
+              "not_applicable": 0,
+              "pass": 19,
+              "unassessed": 0
+            },
+            "coverage": {
+              "fail": 11,
+              "not_applicable": 0,
+              "pass": 28,
+              "unassessed": 0
+            },
+            "visual_fidelity": {
+              "fail": 11,
+              "not_applicable": 0,
+              "pass": 28,
+              "unassessed": 0
+            }
+          },
+          "obligations": 39,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 39
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 39,
+            "refused": 0
+          }
+        },
+        "other": {
+          "dimensions": {
+            "coverage": {
+              "fail": 2,
+              "not_applicable": 0,
+              "pass": 3,
+              "unassessed": 0
+            },
+            "visual_fidelity": {
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 5
+            }
+          },
+          "obligations": 5,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 5
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 5,
+            "refused": 0
+          }
+        },
+        "table": {
+          "dimensions": {
+            "accessibility": {
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "cell_content": {
+              "fail": 5,
+              "not_applicable": 0,
+              "pass": 1,
+              "unassessed": 0
+            },
+            "coverage": {
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 6,
+              "unassessed": 0
+            },
+            "native_markup": {
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "relationships": {
+              "fail": 5,
+              "not_applicable": 0,
+              "pass": 1,
+              "unassessed": 0
+            },
+            "visual_legibility": {
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            }
+          },
+          "obligations": 6,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 6
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 6,
+            "refused": 0
+          }
+        }
+      },
+      "evidence_packs": 5,
+      "version": 1
+    },
+    "vermicell": {
+      "categories": {
+        "figure": {
+          "dimensions": {
+            "accessible_equivalent": {
+              "fail": 26,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 13
+            },
+            "association": {
+              "fail": 13,
+              "not_applicable": 0,
+              "pass": 13,
+              "unassessed": 13
+            },
+            "coverage": {
+              "fail": 11,
+              "not_applicable": 0,
+              "pass": 15,
+              "unassessed": 13
+            },
+            "visual_fidelity": {
+              "fail": 11,
+              "not_applicable": 0,
+              "pass": 15,
+              "unassessed": 13
+            }
+          },
+          "obligations": 39,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 26
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 26,
+            "refused": 13
+          }
+        },
+        "other": {
+          "dimensions": {
+            "coverage": {
+              "fail": 1,
+              "not_applicable": 0,
+              "pass": 1,
+              "unassessed": 3
+            },
+            "visual_fidelity": {
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 5
+            }
+          },
+          "obligations": 5,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 2
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 2,
+            "refused": 3
+          }
+        },
+        "table": {
+          "dimensions": {
+            "accessibility": {
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "cell_content": {
+              "fail": 1,
+              "not_applicable": 0,
+              "pass": 5,
+              "unassessed": 0
+            },
+            "coverage": {
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 6,
+              "unassessed": 0
+            },
+            "native_markup": {
+              "fail": 3,
+              "not_applicable": 0,
+              "pass": 3,
+              "unassessed": 0
+            },
+            "relationships": {
+              "fail": 4,
+              "not_applicable": 0,
+              "pass": 2,
+              "unassessed": 0
+            },
+            "visual_legibility": {
+              "fail": 1,
+              "not_applicable": 0,
+              "pass": 5,
+              "unassessed": 0
+            }
+          },
+          "obligations": 6,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 6
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 6,
+            "refused": 0
+          }
+        }
+      },
+      "evidence_packs": 5,
+      "version": 1
+    }
+  },
+  "documents": {
+    "civic-qld-banana": {
+      "calibre": {
+        "artifact": {
+          "epub_sha256": "c87a9e3662968221b3353bb8830b60751b481696e027d80176336dada7cbe7dd",
+          "status": "returned"
+        },
+        "categories": {
+          "figure": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "fail": 14,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "association": {
+                "fail": 14,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 6,
+                "not_applicable": 0,
+                "pass": 8,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 6,
+                "not_applicable": 0,
+                "pass": 8,
+                "unassessed": 0
+              }
+            },
+            "obligations": 14,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 14
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 14,
+              "refused": 0
+            }
+          },
+          "other": {
+            "dimensions": {
+              "coverage": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              }
+            },
+            "obligations": 1,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 1
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 1,
+              "refused": 0
+            }
+          },
+          "table": {
+            "dimensions": {
+              "accessibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "native_markup": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_legibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 0,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 0
+            }
+          }
+        },
+        "epub_sha256": "c87a9e3662968221b3353bb8830b60751b481696e027d80176336dada7cbe7dd",
+        "evidence_sha256": "8778a5fb8677d5eff811e565d23cb661b2f758e29588d67774e71be909f58247",
+        "pdf_sha256": "50b6b004f8f7efab49e156d6ddce55ea4cc6b9380d9a8ecdd43c45560ef03af7",
+        "review_sha256": "cb1e900088bc9f64cdab049f5802109c494a1a904fca1ed86d322e04c2da9f3e",
+        "reviewer_type": "model",
+        "version": 1
+      },
+      "vermicell": {
+        "artifact": {
+          "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+          "status": "returned"
+        },
+        "categories": {
+          "figure": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "fail": 14,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "association": {
+                "fail": 9,
+                "not_applicable": 0,
+                "pass": 5,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 9,
+                "not_applicable": 0,
+                "pass": 5,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 9,
+                "not_applicable": 0,
+                "pass": 5,
+                "unassessed": 0
+              }
+            },
+            "obligations": 14,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 14
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 14,
+              "refused": 0
+            }
+          },
+          "other": {
+            "dimensions": {
+              "coverage": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              }
+            },
+            "obligations": 1,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 1
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 1,
+              "refused": 0
+            }
+          },
+          "table": {
+            "dimensions": {
+              "accessibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "native_markup": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_legibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 0,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 0
+            }
+          }
+        },
+        "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+        "evidence_sha256": "8778a5fb8677d5eff811e565d23cb661b2f758e29588d67774e71be909f58247",
+        "pdf_sha256": "50b6b004f8f7efab49e156d6ddce55ea4cc6b9380d9a8ecdd43c45560ef03af7",
+        "review_sha256": "437ea031e2b6f033a5d3b68e6a5c8c585c99a8d48cc270aac388b0779ce5d538",
+        "reviewer_type": "model",
+        "version": 1
+      }
+    },
+    "civic-qld-intensive": {
+      "calibre": {
+        "artifact": {
+          "epub_sha256": "a4979e7985d89eda9a8b6936cea8731a8b0e21e5721d012f87328fbc6497ecce",
+          "status": "returned"
+        },
+        "categories": {
+          "figure": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "fail": 4,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "association": {
+                "fail": 4,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 4,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 4,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 4,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 4
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 4,
+              "refused": 0
+            }
+          },
+          "other": {
+            "dimensions": {
+              "coverage": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              }
+            },
+            "obligations": 1,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 1
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 1,
+              "refused": 0
+            }
+          },
+          "table": {
+            "dimensions": {
+              "accessibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "native_markup": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_legibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 0,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 0
+            }
+          }
+        },
+        "epub_sha256": "a4979e7985d89eda9a8b6936cea8731a8b0e21e5721d012f87328fbc6497ecce",
+        "evidence_sha256": "f89a56b36149add842e72971c39783a89985b35a71d0aaee95f5f9d7cc097e35",
+        "pdf_sha256": "8c842c4b3988294bf5c7fcd7b83df63a25a20f1ab9d19fe600e7c0c0f6d2165d",
+        "review_sha256": "db7459a1bee8ec6218f775d6f5ad8eaad6673d57245dbe64861d08de2317d7ad",
+        "reviewer_type": "model",
+        "version": 1
+      },
+      "vermicell": {
+        "artifact": {
+          "epub_sha256": "0b7256e2a37cf17ce24d7d1cf8fabd27bbcf28d568bcdab1f7e433b690795906",
+          "status": "returned"
+        },
+        "categories": {
+          "figure": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "fail": 4,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "association": {
+                "fail": 2,
+                "not_applicable": 0,
+                "pass": 2,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 2,
+                "not_applicable": 0,
+                "pass": 2,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 2,
+                "not_applicable": 0,
+                "pass": 2,
+                "unassessed": 0
+              }
+            },
+            "obligations": 4,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 4
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 4,
+              "refused": 0
+            }
+          },
+          "other": {
+            "dimensions": {
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              }
+            },
+            "obligations": 1,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 1
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 1,
+              "refused": 0
+            }
+          },
+          "table": {
+            "dimensions": {
+              "accessibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "native_markup": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_legibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 0,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 0
+            }
+          }
+        },
+        "epub_sha256": "0b7256e2a37cf17ce24d7d1cf8fabd27bbcf28d568bcdab1f7e433b690795906",
+        "evidence_sha256": "f89a56b36149add842e72971c39783a89985b35a71d0aaee95f5f9d7cc097e35",
+        "pdf_sha256": "8c842c4b3988294bf5c7fcd7b83df63a25a20f1ab9d19fe600e7c0c0f6d2165d",
+        "review_sha256": "223e0896cfe261e7148ebc8bf668b068ddd2eefaa266635f6edc97b4715b7ba9",
+        "reviewer_type": "model",
+        "version": 1
+      }
+    },
+    "hal-licenses-slides-fr": {
+      "calibre": {
+        "artifact": {
+          "epub_sha256": "f4cdf8d696e25d45e877b437c4d05ac6094342c244c23f10afbdac4f2262b714",
+          "status": "returned"
+        },
+        "categories": {
+          "figure": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "association": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              }
+            },
+            "obligations": 1,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 1
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 1,
+              "refused": 0
+            }
+          },
+          "other": {
+            "dimensions": {
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 0,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 0
+            }
+          },
+          "table": {
+            "dimensions": {
+              "accessibility": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "native_markup": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "visual_legibility": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 1,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 1
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 1,
+              "refused": 0
+            }
+          }
+        },
+        "epub_sha256": "f4cdf8d696e25d45e877b437c4d05ac6094342c244c23f10afbdac4f2262b714",
+        "evidence_sha256": "26d76daf46d630a9479ba9001df4f2d6abc67f54011331c98f29e18f07cd3b91",
+        "pdf_sha256": "851de4b6b1a67ad7fe073a827df38461086ec76c6be0aab93bf60c585f712792",
+        "review_sha256": "17acc799d2bcdcfaf78a10e1f48c3e23d3460c78ff1283e48b14b6b7b25174c7",
+        "reviewer_type": "model",
+        "version": 1
+      },
+      "vermicell": {
+        "artifact": {
+          "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+          "status": "returned"
+        },
+        "categories": {
+          "figure": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "association": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              }
+            },
+            "obligations": 1,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 1
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 1,
+              "refused": 0
+            }
+          },
+          "other": {
+            "dimensions": {
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 0,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 0
+            }
+          },
+          "table": {
+            "dimensions": {
+              "accessibility": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "native_markup": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "visual_legibility": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 1,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 1
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 1,
+              "refused": 0
+            }
+          }
+        },
+        "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+        "evidence_sha256": "26d76daf46d630a9479ba9001df4f2d6abc67f54011331c98f29e18f07cd3b91",
+        "pdf_sha256": "851de4b6b1a67ad7fe073a827df38461086ec76c6be0aab93bf60c585f712792",
+        "review_sha256": "3aad8c5f3cc02a3ab4fe30b85efbe0ae6ac6b44e148939ddd1d6aa1ac56a9992",
+        "reviewer_type": "model",
+        "version": 1
+      }
+    },
+    "plos-one-0337884": {
+      "calibre": {
+        "artifact": {
+          "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2",
+          "status": "returned"
+        },
+        "categories": {
+          "figure": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "fail": 7,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "association": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 7,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 7,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 7,
+                "unassessed": 0
+              }
+            },
+            "obligations": 7,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 7
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 7,
+              "refused": 0
+            }
+          },
+          "other": {
+            "dimensions": {
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 0,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 0
+            }
+          },
+          "table": {
+            "dimensions": {
+              "accessibility": {
+                "fail": 5,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "fail": 5,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 5,
+                "unassessed": 0
+              },
+              "native_markup": {
+                "fail": 5,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "fail": 5,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_legibility": {
+                "fail": 5,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 5,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 5
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 5,
+              "refused": 0
+            }
+          }
+        },
+        "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2",
+        "evidence_sha256": "ceae4ba7a60cb32a0c4624ff4ef90ec093ae76bcb52463891609a00d550569f3",
+        "pdf_sha256": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec",
+        "review_sha256": "c427c71fac3cd06c9bc24fe7552fc6374dcbf40e738300922b4bac43797c3a03",
+        "reviewer_type": "model",
+        "version": 1
+      },
+      "vermicell": {
+        "artifact": {
+          "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+          "status": "returned"
+        },
+        "categories": {
+          "figure": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "fail": 7,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "association": {
+                "fail": 2,
+                "not_applicable": 0,
+                "pass": 5,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 7,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 7,
+                "unassessed": 0
+              }
+            },
+            "obligations": 7,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 7
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 7,
+              "refused": 0
+            }
+          },
+          "other": {
+            "dimensions": {
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 0,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 0
+            }
+          },
+          "table": {
+            "dimensions": {
+              "accessibility": {
+                "fail": 5,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 4,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 5,
+                "unassessed": 0
+              },
+              "native_markup": {
+                "fail": 2,
+                "not_applicable": 0,
+                "pass": 3,
+                "unassessed": 0
+              },
+              "relationships": {
+                "fail": 4,
+                "not_applicable": 0,
+                "pass": 1,
+                "unassessed": 0
+              },
+              "visual_legibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 5,
+                "unassessed": 0
+              }
+            },
+            "obligations": 5,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 5
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 5,
+              "refused": 0
+            }
+          }
+        },
+        "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+        "evidence_sha256": "ceae4ba7a60cb32a0c4624ff4ef90ec093ae76bcb52463891609a00d550569f3",
+        "pdf_sha256": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec",
+        "review_sha256": "12ecf4a59c540ed9d772c038d420ff9c1b6010f62a607b31bc8fd3567526b888",
+        "reviewer_type": "model",
+        "version": 1
+      }
+    },
+    "sbc-0087-ar-en": {
+      "calibre": {
+        "artifact": {
+          "epub_sha256": "47e9be24a0f29183d3d8f41ee8eb279ac5c4242f56add4cbb676b053e16d7a23",
+          "status": "returned"
+        },
+        "categories": {
+          "figure": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "fail": 11,
+                "not_applicable": 0,
+                "pass": 2,
+                "unassessed": 0
+              },
+              "association": {
+                "fail": 2,
+                "not_applicable": 0,
+                "pass": 11,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 12,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 12,
+                "unassessed": 0
+              }
+            },
+            "obligations": 13,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 13
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 13,
+              "refused": 0
+            }
+          },
+          "other": {
+            "dimensions": {
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 3,
+                "unassessed": 0
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 3
+              }
+            },
+            "obligations": 3,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 3
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 3,
+              "refused": 0
+            }
+          },
+          "table": {
+            "dimensions": {
+              "accessibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "native_markup": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_legibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 0,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 0
+            }
+          }
+        },
+        "epub_sha256": "47e9be24a0f29183d3d8f41ee8eb279ac5c4242f56add4cbb676b053e16d7a23",
+        "evidence_sha256": "983a223d89255b7cedd9d2fa074643bf9f21ab5a8f7d0047921289a933631b71",
+        "pdf_sha256": "904504f2e4d480a2c3c48295f6f84822fa0d14098b584596a2cffe4d35320c32",
+        "review_sha256": "f752fd6c1d262587f8b590a06fdaba2b03b5e55b513d69c1f5848148b4702ad1",
+        "reviewer_type": "model",
+        "version": 1
+      },
+      "vermicell": {
+        "artifact": {
+          "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+          "report_sha256": "c22f36d5d60fed24f399be9b18d5d061ae1bf73eca06da9cbee195c5d89fb556",
+          "status": "refused"
+        },
+        "categories": {
+          "figure": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 13
+              },
+              "association": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 13
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 13
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 13
+              }
+            },
+            "obligations": 13,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 13
+            }
+          },
+          "other": {
+            "dimensions": {
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 3
+              },
+              "visual_fidelity": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 3
+              }
+            },
+            "obligations": 3,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 3
+            }
+          },
+          "table": {
+            "dimensions": {
+              "accessibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "coverage": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "native_markup": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "visual_legibility": {
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "obligations": 0,
+            "review_modes": {
+              "non_rendered": 0,
+              "rendered": 0
+            },
+            "reviews": {
+              "human": 0,
+              "missing": 0,
+              "model": 0,
+              "refused": 0
+            }
+          }
+        },
+        "epub_sha256": null,
+        "evidence_sha256": "983a223d89255b7cedd9d2fa074643bf9f21ab5a8f7d0047921289a933631b71",
+        "pdf_sha256": "904504f2e4d480a2c3c48295f6f84822fa0d14098b584596a2cffe4d35320c32",
+        "review_sha256": "a5f8b6b40d1fbfd727717677754b684cee0fc9f2063df99913877a7cf4d63795",
+        "reviewer_type": "model",
+        "version": 1
+      }
+    }
+  },
+  "paired": {
+    "calibre": {
+      "categories": {
+        "figure": {
+          "dimensions": {
+            "accessible_equivalent": {
+              "fail": 26,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "association": {
+              "fail": 18,
+              "not_applicable": 0,
+              "pass": 8,
+              "unassessed": 0
+            },
+            "coverage": {
+              "fail": 10,
+              "not_applicable": 0,
+              "pass": 16,
+              "unassessed": 0
+            },
+            "visual_fidelity": {
+              "fail": 10,
+              "not_applicable": 0,
+              "pass": 16,
+              "unassessed": 0
+            }
+          },
+          "obligations": 26,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 26
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 26,
+            "refused": 0
+          }
+        },
+        "other": {
+          "dimensions": {
+            "coverage": {
+              "fail": 2,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "visual_fidelity": {
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 2
+            }
+          },
+          "obligations": 2,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 2
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 2,
+            "refused": 0
+          }
+        },
+        "table": {
+          "dimensions": {
+            "accessibility": {
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "cell_content": {
+              "fail": 5,
+              "not_applicable": 0,
+              "pass": 1,
+              "unassessed": 0
+            },
+            "coverage": {
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 6,
+              "unassessed": 0
+            },
+            "native_markup": {
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "relationships": {
+              "fail": 5,
+              "not_applicable": 0,
+              "pass": 1,
+              "unassessed": 0
+            },
+            "visual_legibility": {
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            }
+          },
+          "obligations": 6,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 6
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 6,
+            "refused": 0
+          }
+        }
+      },
+      "evidence_packs": 4,
+      "version": 1
+    },
+    "vermicell": {
+      "categories": {
+        "figure": {
+          "dimensions": {
+            "accessible_equivalent": {
+              "fail": 26,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "association": {
+              "fail": 13,
+              "not_applicable": 0,
+              "pass": 13,
+              "unassessed": 0
+            },
+            "coverage": {
+              "fail": 11,
+              "not_applicable": 0,
+              "pass": 15,
+              "unassessed": 0
+            },
+            "visual_fidelity": {
+              "fail": 11,
+              "not_applicable": 0,
+              "pass": 15,
+              "unassessed": 0
+            }
+          },
+          "obligations": 26,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 26
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 26,
+            "refused": 0
+          }
+        },
+        "other": {
+          "dimensions": {
+            "coverage": {
+              "fail": 1,
+              "not_applicable": 0,
+              "pass": 1,
+              "unassessed": 0
+            },
+            "visual_fidelity": {
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 2
+            }
+          },
+          "obligations": 2,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 2
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 2,
+            "refused": 0
+          }
+        },
+        "table": {
+          "dimensions": {
+            "accessibility": {
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "cell_content": {
+              "fail": 1,
+              "not_applicable": 0,
+              "pass": 5,
+              "unassessed": 0
+            },
+            "coverage": {
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 6,
+              "unassessed": 0
+            },
+            "native_markup": {
+              "fail": 3,
+              "not_applicable": 0,
+              "pass": 3,
+              "unassessed": 0
+            },
+            "relationships": {
+              "fail": 4,
+              "not_applicable": 0,
+              "pass": 2,
+              "unassessed": 0
+            },
+            "visual_legibility": {
+              "fail": 1,
+              "not_applicable": 0,
+              "pass": 5,
+              "unassessed": 0
+            }
+          },
+          "obligations": 6,
+          "review_modes": {
+            "non_rendered": 0,
+            "rendered": 6
+          },
+          "reviews": {
+            "human": 0,
+            "missing": 0,
+            "model": 6,
+            "refused": 0
+          }
+        }
+      },
+      "evidence_packs": 4,
+      "version": 1
+    }
+  },
+  "version": 1
+}
