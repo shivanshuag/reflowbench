@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install fixture fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes fonts-noto-core fonts-droid-fallback
+      - name: Build and install wheel
+        run: |
+          python -m pip wheel --no-deps --wheel-dir dist .
+          wheels=(dist/reflowbench-*.whl)
+          test "${#wheels[@]}" -eq 1
+          python -m pip install "${wheels[0]}[fixtures]"
+      - name: Run tests
+        run: python -m unittest discover -s tests
+      - name: Exercise installed CLI outside the checkout
+        working-directory: ${{ runner.temp }}
+        shell: bash
+        run: |
+          smoke_dir=$(mktemp -d)
+          cd "$smoke_dir"
+          reflowbench fixtures --out corpus
+          reflowbench registry validate corpus/manifest.jsonl
+          reflowbench registry pair corpus/manifest.jsonl corpus/reference-epubs corpus/reference-epubs --out clean.jsonl
+          reflowbench compare clean.jsonl --out clean-report --exact --fail-on-regression
+          reflowbench registry pair corpus/manifest.jsonl corpus/reference-epubs corpus/mutated-epubs --out mutated.jsonl
+          code=0
+          reflowbench compare mutated.jsonl --out mutation-report --exact --fail-on-regression || code=$?
+          test "$code" -eq 2
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          def read_json(path):
+              return json.loads(Path(path).read_text(encoding="utf-8"))
+
+          manifest = Path("corpus/manifest.jsonl").read_text(encoding="utf-8")
+          ids = {json.loads(line)["id"] for line in manifest.splitlines()}
+          clean_summary = read_json("clean-report/summary.json")
+          assert clean_summary["exact"]
+          assert clean_summary["overall"]["paired"]["documents"] == len(ids)
+          for side in ("before", "after"):
+              scores = clean_summary["overall"]["paired"][side]
+              assert scores["edits"] == 0, scores
+          assert read_json("clean-report/regressions.json") == {}
+
+          regressions = read_json("mutation-report/regressions.json")
+          assert regressions.keys() == ids, regressions
+          structural_reasons = {
+              "force-equation": "fewer_expressions_ordered",
+              "heading-structure": "fewer_headings_ordered",
+              "raised-units": "fewer_superscripts_ordered",
+              "station-table": "fewer_tables_ordered",
+              "two-column": "fewer_passages_ordered",
+          }
+          for doc_id, reason in structural_reasons.items():
+              assert regressions[doc_id].get(reason, 0) > 0, regressions[doc_id]
+          for doc_id in ids - structural_reasons.keys():
+              assert regressions[doc_id].get("more_edits", 0) > 0, regressions[doc_id]
+          PY

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReflowBench structural truth",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "headings": {"$ref": "#/$defs/labels"},
+    "nav": {"$ref": "#/$defs/labels"},
+    "captions": {"$ref": "#/$defs/labels"},
+    "superscripts": {"$ref": "#/$defs/labels"},
+    "subscripts": {"$ref": "#/$defs/labels"},
+    "expressions": {"$ref": "#/$defs/labels"},
+    "passages": {"$ref": "#/$defs/labels"},
+    "tables": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "labels": {"type": "array", "items": {"type": "string", "pattern": "\\S"}}
+  }
+}

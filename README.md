@@ -1,0 +1,60 @@
+# ReflowBench
+
+ReflowBench compares the selectable text and annotated structure of
+reflowable EPUBs against shared references. The initial v0.1 scope covers
+paired scoring, a corpus registry, a converter runner, and synthetic
+controls. The synthetic cases check that the scorer detects deliberate
+damage. They provide no ranking of converters.
+
+## Quickstart
+
+Use Python 3.12 or newer. Fixture generation requires the fonts listed in
+the [fixture guide](docs/fixtures.md). On Ubuntu 24.04, install
+`fonts-noto-core` and `fonts-droid-fallback`.
+
+From a fresh checkout, generate the corpus and pair the reference EPUBs
+with their deliberately mutated counterparts.
+
+```sh
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install '.[fixtures]'
+
+python -m reflowbench fixtures --out work/corpus
+python -m reflowbench registry validate work/corpus/manifest.jsonl
+python -m reflowbench registry pair work/corpus/manifest.jsonl \
+  work/corpus/reference-epubs work/corpus/mutated-epubs \
+  --out work/pairs.jsonl
+python -m reflowbench compare work/pairs.jsonl \
+  --out work/mutation-report --fail-on-regression
+```
+
+The last command should exit **2** because the controls intentionally
+regress. The comparison exits **0** on a completed run with no gate
+failure, or **1** on a scoring or output error. Invalid CLI arguments also
+exit **2**, with a usage error. A completed regression gate writes
+`summary.md`, `summary.json`, `results.jsonl`, and `regressions.json` in the
+report directory. Use a fresh report directory for each comparison.
+
+To compare converter runs, follow the [runner contract](docs/runner.md), pair
+their outcomes with the same corpus, and score the resulting manifest.
+Review the overall and paired results alongside language, script, direction,
+type, tier, and multilingual facets. See the
+[metric definitions](docs/metrics.md) and [corpus format](docs/corpus.md).
+
+## Project scope
+
+Future work tracks native EPUB conversion, extraction through a shared EPUB
+writer, and OCR or model-based extraction separately. The
+[methodology](METHODOLOGY.md) describes the measurement and disclosure
+protocol. The [roadmap](ROADMAP.md) covers independently verified
+annotations, visual and equation evaluation, and broader language and script
+coverage, including multiple languages in a single document.
+
+ReflowBench and Vermicell share a maintainer. Independent reruns and review of
+references, adapters, and results are welcome. See
+[contribution guidelines](CONTRIBUTING.md).
+
+Code and documentation are licensed under [Apache 2.0](LICENSE).
+See [NOTICE](NOTICE) for attribution. Corpus items carry their own declared
+terms.

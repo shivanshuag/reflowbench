@@ -1,0 +1,9 @@
+ReflowBench
+
+The scoring engine, its original tests, and the metrics documentation
+are adapted from the fidelity benchmark in Vermicell EPUB converters
+(commit ecf5b61).
+Copyright 2026 Vermicell
+
+The adapted material is distributed under the Apache License, Version 2.0.
+See LICENSE.

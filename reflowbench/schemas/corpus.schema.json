@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReflowBench corpus manifest row",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "languages", "scripts", "direction", "multilingual", "publisher", "licence", "source", "sha256", "reference", "tier", "features"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]*$"},
+    "type": {"$ref": "#/$defs/text"},
+    "group": {"$ref": "#/$defs/text"},
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$"}
+    },
+    "scripts": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[A-Z][a-z]{3}$"}
+    },
+    "direction": {"enum": ["ltr", "rtl", "mixed", "vertical"]},
+    "multilingual": {"type": "boolean"},
+    "publisher": {"$ref": "#/$defs/text"},
+    "licence": {"$ref": "#/$defs/text"},
+    "provenance": {"type": "string", "pattern": "^https?://[^/\\s]+(/[^\\s]*)?$"},
+    "source": {"$ref": "#/$defs/text"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "reference": {"$ref": "#/$defs/text"},
+    "tier": {"$ref": "#/$defs/text"},
+    "truth": {"$ref": "truth.schema.json"},
+    "features": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}}
+  },
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"}
+  }
+}
