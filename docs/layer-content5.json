@@ -1,0 +1,928 @@
+{
+  "documents": {
+    "civic-qld-banana": {
+      "blocked_categories": [],
+      "graph_sha256": "0c7bea0cb2aa771c42bffa457d1502b496998ab3c7d67534cf0d2d41612f3f9b",
+      "overlay_sha256": "36919a67c0626dd4e461bb2fa601f810e24188815882ad8ab0dce25fbe5c1618",
+      "pdf_sha256": "50b6b004f8f7efab49e156d6ddce55ea4cc6b9380d9a8ecdd43c45560ef03af7",
+      "semantic_deferred": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "c87a9e3662968221b3353bb8830b60751b481696e027d80176336dada7cbe7dd",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 44,
+                  "matched": 24,
+                  "missing": 20,
+                  "surplus_candidates": 2
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 44,
+                  "matched": 20,
+                  "missing": 24,
+                  "surplus_candidates": 4
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "067b0fbd93f0f76b0863ab904560357164f7e5044c55fde10f9466887acdf3a5",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 44,
+                  "matched": 36,
+                  "missing": 8,
+                  "surplus_candidates": 2
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 44,
+                  "matched": 20,
+                  "missing": 24,
+                  "surplus_candidates": 4
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 44,
+                  "matched": 29,
+                  "missing": 15,
+                  "surplus_candidates": 30
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 44,
+                  "matched": 25,
+                  "missing": 19,
+                  "surplus_candidates": 33
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "civic-wmde-cc-guide": {
+      "blocked_categories": [],
+      "graph_sha256": "881438882a90654375be6a46029aed48ca01d9dd5ffa52668413a9bd9330b4e4",
+      "overlay_sha256": "3850c6ae0f579018c9d143b4061d5e31ba22d63c0f3ae7f42ad80fb96831fd5a",
+      "pdf_sha256": "94bba2647ca2af4c91f598b862ac18c8a2d69a050bb31bab2bc33d2c8263241e",
+      "semantic_deferred": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "7f206119e956355f4b98f4f92666a528a93c565bf9ea4b3731370bf12bd2884d",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 65,
+                  "missing": 45,
+                  "surplus_candidates": 0
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 62,
+                  "missing": 48,
+                  "surplus_candidates": 0
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "eb50ba214eb2b7649f99a28a473b7b1cd5de4ace98f6290160d5e19390eeb0f0",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 57,
+                  "missing": 53,
+                  "surplus_candidates": 0
+                },
+                "minor": {
+                  "excluded_candidates": 19,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 19,
+                  "missing": 91,
+                  "surplus_candidates": 1
+                },
+                "minor": {
+                  "excluded_candidates": 19,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "d24ce5e64823f9b36705d3c1c9aa82ee6d4064ff1663c198c1ad87d852d62353",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 78,
+                  "missing": 32,
+                  "surplus_candidates": 0
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 75,
+                  "missing": 35,
+                  "surplus_candidates": 0
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "hal-licenses-slides-fr": {
+      "blocked_categories": [],
+      "graph_sha256": "c6fd52721e185614f3a49962a2e6c6b837dff4a056135e7b4751d0bc46832abb",
+      "overlay_sha256": "32217715e519de86d3724b6c51e0815d2c0d9be844f5640434a5045d1b145ea7",
+      "pdf_sha256": "851de4b6b1a67ad7fe073a827df38461086ec76c6be0aab93bf60c585f712792",
+      "semantic_deferred": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "f4cdf8d696e25d45e877b437c4d05ac6094342c244c23f10afbdac4f2262b714",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 25,
+                  "matched": 21,
+                  "missing": 4,
+                  "surplus_candidates": 0
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 25,
+                  "matched": 14,
+                  "missing": 11,
+                  "surplus_candidates": 1
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "2d2e538f777c7b93808105e62726e5c139dfde4e26835d3e01a3d0150a21251b",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 25,
+                  "matched": 17,
+                  "missing": 8,
+                  "surplus_candidates": 1
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 25,
+                  "matched": 13,
+                  "missing": 12,
+                  "surplus_candidates": 2
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 25,
+                  "matched": 13,
+                  "missing": 12,
+                  "surplus_candidates": 0
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 25,
+                  "matched": 12,
+                  "missing": 13,
+                  "surplus_candidates": 0
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "plos-one-0337884": {
+      "blocked_categories": [],
+      "graph_sha256": "58faec61345999aad74733d803d7772d6a9e97c2b50fbafd5a17c956bedbf2c7",
+      "overlay_sha256": "478b31284c04581ce3e1b8bd0a12fe0942408079719beea9617b12666907b708",
+      "pdf_sha256": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec",
+      "semantic_deferred": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 4
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2",
+            "status": "returned"
+          },
+          "provisional": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 37,
+                  "missing": 73,
+                  "surplus_candidates": 3
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 26,
+                  "missing": 84,
+                  "surplus_candidates": 3
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          },
+          "score_status": "provisional",
+          "verified": {}
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "457be7862fdc73720de89db9255e01cecf0d2005f0915de5f2297af125e3562a",
+            "status": "returned"
+          },
+          "provisional": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 65,
+                  "missing": 45,
+                  "surplus_candidates": 1
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 17,
+                  "missing": 93,
+                  "surplus_candidates": 2
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          },
+          "score_status": "provisional",
+          "verified": {}
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+            "status": "returned"
+          },
+          "provisional": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 58,
+                  "missing": 52,
+                  "surplus_candidates": 1
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 110,
+                  "matched": 54,
+                  "missing": 56,
+                  "surplus_candidates": 1
+                },
+                "minor": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          },
+          "score_status": "provisional",
+          "verified": {}
+        }
+      },
+      "unavailable": {}
+    },
+    "sbc-0087-ar-en": {
+      "blocked_categories": [],
+      "graph_sha256": "2153d20eb6beb651f48fb851e92c45a9ef848465d00c25df0c8d717fa926bb04",
+      "overlay_sha256": "7ba0b2c42c4c3e5c18559d569a131c1b963763bf8c6322f850f70932ed60b41f",
+      "pdf_sha256": "904504f2e4d480a2c3c48295f6f84822fa0d14098b584596a2cffe4d35320c32",
+      "semantic_deferred": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "47e9be24a0f29183d3d8f41ee8eb279ac5c4242f56add4cbb676b053e16d7a23",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 26,
+                  "matched": 15,
+                  "missing": 11,
+                  "surplus_candidates": 3
+                },
+                "minor": {
+                  "excluded_candidates": 8,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 26,
+                  "matched": 9,
+                  "missing": 17,
+                  "surplus_candidates": 4
+                },
+                "minor": {
+                  "excluded_candidates": 8,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "72ea0e5b9435bec7792f63908c4c9c3ff62c3071de01360931057f26b316889d",
+            "status": "returned"
+          },
+          "provisional": {},
+          "score_status": "verified",
+          "verified": {
+            "licensed": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 26,
+                  "matched": 16,
+                  "missing": 10,
+                  "surplus_candidates": 0
+                },
+                "minor": {
+                  "excluded_candidates": 16,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            },
+            "strict": {
+              "by_severity": {
+                "critical": {
+                  "excluded_candidates": 0,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                },
+                "major": {
+                  "excluded_candidates": 0,
+                  "expected": 26,
+                  "matched": 9,
+                  "missing": 17,
+                  "surplus_candidates": 2
+                },
+                "minor": {
+                  "excluded_candidates": 16,
+                  "expected": 0,
+                  "matched": 0,
+                  "missing": 0,
+                  "surplus_candidates": 0
+                }
+              }
+            }
+          }
+        },
+        "vermicell": {
+          "artifact": {
+            "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+            "report_sha256": "c22f36d5d60fed24f399be9b18d5d061ae1bf73eca06da9cbee195c5d89fb556",
+            "status": "refused"
+          },
+          "provisional": {},
+          "score_status": "refused",
+          "verified": {}
+        }
+      },
+      "unavailable": {}
+    }
+  },
+  "freeze_sha256": "7004d1575fe53b4a000b98809c7c3d3f5a4fab24b83adce8d5c5e0aaf0f220ca",
+  "matrix_sha256": "6f6a6461a12ac57c17996e38e7d1fc3312fc9d7da87669af43a40bd69103460e",
+  "official": false,
+  "version": 1
+}
