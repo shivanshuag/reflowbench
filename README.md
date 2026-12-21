@@ -120,6 +120,8 @@ See the [ideal EPUB specification](docs/ideal-epub.md) and
 [ground-truth architecture and experimental editorial evaluator](docs/ground-truth.md).
 The [semantic pilot](docs/semantic-pilot.md) measures notes, headings, navigation,
 and reading order on five model-reviewed documents.
+The [five-document source recheck](docs/recheck5.md) verifies scoped evidence
+and records source-backed reference corrections.
 Run the [synthetic editorial controls](docs/editorial-controls.md) to exercise the PDF-bound gate.
 
 Run `reflowbench equations EPUB MATH_EVIDENCE` or
