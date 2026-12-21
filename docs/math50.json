@@ -1,0 +1,1196 @@
+{
+  "cohort_size": 5,
+  "documents": [
+    {
+      "formulas": 428,
+      "id": "plos-one-0318157",
+      "jats_sha256": "265cd652a6907b6fd289293df4c9cae31f9638cba0d3f18ec75b87763c4ef969",
+      "tools": {
+        "calibre": {
+          "by_role": {
+            "disp-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 80
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 80
+                },
+                "selectable_text": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 80
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 80
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 80
+                }
+              },
+              "formulas": 80,
+              "location": {
+                "display_unresolved": 80
+              },
+              "representation": {
+                "unresolved": 80
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "unsupported": 80
+              }
+            },
+            "inline-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 348
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 348
+                },
+                "selectable_text": {
+                  "fail": 1,
+                  "pass": 0,
+                  "unresolved": 347
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 348
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 348
+                }
+              },
+              "formulas": 348,
+              "location": {
+                "ambiguous_anchors": 22,
+                "ambiguous_source_anchors": 18,
+                "anchors_not_found": 49,
+                "anchors_out_of_range": 6,
+                "insufficient_prose": 60,
+                "located": 2,
+                "outside_prose": 191
+              },
+              "representation": {
+                "text": 2,
+                "unresolved": 346
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 39,
+                "unsupported": 309
+              }
+            }
+          },
+          "epub_sha256": "dc9a58487dc674d3a9674bdb8452f63c9c95b8f1549d9ae57777426454cdd98c"
+        },
+        "vermicell": {
+          "by_role": {
+            "disp-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 80
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 80
+                },
+                "selectable_text": {
+                  "fail": 4,
+                  "pass": 0,
+                  "unresolved": 76
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 80
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 80
+                }
+              },
+              "formulas": 80,
+              "location": {
+                "display_bracket": 8,
+                "display_unresolved": 72
+              },
+              "representation": {
+                "image": 4,
+                "mixed": 4,
+                "unresolved": 72
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "unsupported": 80
+              }
+            },
+            "inline-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 2,
+                  "unresolved": 346
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 348
+                },
+                "selectable_text": {
+                  "fail": 1,
+                  "pass": 2,
+                  "unresolved": 345
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 2,
+                  "unresolved": 346
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 348
+                }
+              },
+              "formulas": 348,
+              "location": {
+                "ambiguous_anchors": 26,
+                "ambiguous_source_anchors": 18,
+                "anchors_not_found": 38,
+                "anchors_out_of_range": 3,
+                "insufficient_prose": 60,
+                "located": 12,
+                "outside_prose": 191
+              },
+              "representation": {
+                "text": 12,
+                "unresolved": 336
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 39,
+                "unsupported": 309
+              }
+            }
+          },
+          "epub_sha256": "bdbc344e6c65b1e4f09e54cc803b5fb2b0c0f7ad43b724bd30bba8dbe4c5b5c0"
+        }
+      }
+    },
+    {
+      "formulas": 232,
+      "id": "plos-one-0321154",
+      "jats_sha256": "074b9a65726b1aa24ab70f4770b0252e574a9911013a6ef53540d6ddb9efb901",
+      "tools": {
+        "calibre": {
+          "by_role": {
+            "disp-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 31
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 31
+                },
+                "selectable_text": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 31
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 31
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 31
+                }
+              },
+              "formulas": 31,
+              "location": {
+                "display_unresolved": 31
+              },
+              "representation": {
+                "unresolved": 31
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 16,
+                "unsupported": 15
+              }
+            },
+            "inline-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 15,
+                  "unresolved": 186
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 201
+                },
+                "selectable_text": {
+                  "fail": 19,
+                  "pass": 15,
+                  "unresolved": 167
+                },
+                "structure": {
+                  "fail": 10,
+                  "pass": 5,
+                  "unresolved": 186
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 201
+                }
+              },
+              "formulas": 201,
+              "location": {
+                "ambiguous_anchors": 19,
+                "ambiguous_source_anchors": 4,
+                "anchors_not_found": 48,
+                "anchors_out_of_range": 9,
+                "insufficient_prose": 60,
+                "located": 35,
+                "outside_prose": 26
+              },
+              "representation": {
+                "empty_gap": 1,
+                "text": 34,
+                "unresolved": 166
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 176,
+                "unsupported": 25
+              }
+            }
+          },
+          "epub_sha256": "ea1f7df8ed071647fa590b8c749afe5371a6502d3a7c9b89071a433b2053c50d"
+        },
+        "vermicell": {
+          "by_role": {
+            "disp-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 31
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 31
+                },
+                "selectable_text": {
+                  "fail": 4,
+                  "pass": 0,
+                  "unresolved": 27
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 31
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 31
+                }
+              },
+              "formulas": 31,
+              "location": {
+                "display_bracket": 5,
+                "display_unresolved": 26
+              },
+              "representation": {
+                "image": 3,
+                "mixed": 1,
+                "text": 1,
+                "unresolved": 26
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 16,
+                "unsupported": 15
+              }
+            },
+            "inline-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 48,
+                  "unresolved": 153
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 201
+                },
+                "selectable_text": {
+                  "fail": 20,
+                  "pass": 48,
+                  "unresolved": 133
+                },
+                "structure": {
+                  "fail": 16,
+                  "pass": 32,
+                  "unresolved": 153
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 201
+                }
+              },
+              "formulas": 201,
+              "location": {
+                "ambiguous_anchors": 33,
+                "ambiguous_source_anchors": 4,
+                "anchors_out_of_range": 3,
+                "insufficient_prose": 60,
+                "located": 75,
+                "outside_prose": 26
+              },
+              "representation": {
+                "text": 75,
+                "unresolved": 126
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 176,
+                "unsupported": 25
+              }
+            }
+          },
+          "epub_sha256": "6c02b8c7dd6e7a944749bf996ac74b1403aa7c40a0ca88160b0449efb4b828ae"
+        }
+      }
+    },
+    {
+      "formulas": 256,
+      "id": "plos-one-0321778",
+      "jats_sha256": "950708ff64b403b7aefb01acf73b44f778cfad58bc1da6977e8e4c440166614a",
+      "tools": {
+        "calibre": {
+          "by_role": {
+            "disp-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 56
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 56
+                },
+                "selectable_text": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 56
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 56
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 56
+                }
+              },
+              "formulas": 56,
+              "location": {
+                "display_unresolved": 56
+              },
+              "representation": {
+                "unresolved": 56
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 29,
+                "unsupported": 27
+              }
+            },
+            "inline-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 200
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 200
+                },
+                "selectable_text": {
+                  "fail": 12,
+                  "pass": 0,
+                  "unresolved": 188
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 200
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 200
+                }
+              },
+              "formulas": 200,
+              "location": {
+                "ambiguous_anchors": 2,
+                "anchors_not_found": 32,
+                "anchors_out_of_range": 4,
+                "insufficient_prose": 148,
+                "located": 12,
+                "outside_prose": 2
+              },
+              "representation": {
+                "text": 12,
+                "unresolved": 188
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 137,
+                "unsupported": 63
+              }
+            }
+          },
+          "epub_sha256": "e0e66c6b4f5be632d6d81f1dfd80f2c9a4e6e5f93d37c5cb8854a1fe389ef951"
+        },
+        "vermicell": {
+          "by_role": {
+            "disp-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 56
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 56
+                },
+                "selectable_text": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 56
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 56
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 56
+                }
+              },
+              "formulas": 56,
+              "location": {
+                "display_bracket": 2,
+                "display_unresolved": 54
+              },
+              "representation": {
+                "mixed": 2,
+                "unresolved": 54
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 29,
+                "unsupported": 27
+              }
+            },
+            "inline-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 26,
+                  "unresolved": 174
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 200
+                },
+                "selectable_text": {
+                  "fail": 13,
+                  "pass": 26,
+                  "unresolved": 161
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 26,
+                  "unresolved": 174
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 200
+                }
+              },
+              "formulas": 200,
+              "location": {
+                "ambiguous_anchors": 3,
+                "anchors_not_found": 2,
+                "anchors_out_of_range": 3,
+                "insufficient_prose": 148,
+                "located": 42,
+                "outside_prose": 2
+              },
+              "representation": {
+                "text": 42,
+                "unresolved": 158
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 137,
+                "unsupported": 63
+              }
+            }
+          },
+          "epub_sha256": "1e37bdd61b65661745144d8b3b3f76290b8bb44f9c1c7d02892cb15a71774baf"
+        }
+      }
+    },
+    {
+      "formulas": 241,
+      "id": "plos-one-0337884",
+      "jats_sha256": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+      "tools": {
+        "calibre": {
+          "by_role": {
+            "disp-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 22,
+                  "pass": 1,
+                  "unresolved": 0
+                },
+                "meaning": {
+                  "fail": 1,
+                  "pass": 0,
+                  "unresolved": 22
+                },
+                "selectable_text": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 23
+                },
+                "structure": {
+                  "fail": 23,
+                  "pass": 0,
+                  "unresolved": 0
+                },
+                "visual": {
+                  "fail": 23,
+                  "pass": 0,
+                  "unresolved": 0
+                }
+              },
+              "formulas": 23,
+              "location": {
+                "display_unresolved": 23
+              },
+              "representation": {
+                "text": 23
+              },
+              "reviewed_formulas": 23,
+              "source_support": {
+                "bounded": 2,
+                "unsupported": 21
+              }
+            },
+            "inline-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 10,
+                  "unresolved": 208
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 2,
+                  "unresolved": 216
+                },
+                "selectable_text": {
+                  "fail": 7,
+                  "pass": 10,
+                  "unresolved": 201
+                },
+                "structure": {
+                  "fail": 1,
+                  "pass": 10,
+                  "unresolved": 207
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 2,
+                  "unresolved": 216
+                }
+              },
+              "formulas": 218,
+              "location": {
+                "ambiguous_anchors": 4,
+                "ambiguous_source_anchors": 6,
+                "anchors_not_found": 11,
+                "insufficient_prose": 19,
+                "located": 17,
+                "outside_prose": 161
+              },
+              "representation": {
+                "text": 18,
+                "unresolved": 200
+              },
+              "reviewed_formulas": 2,
+              "source_support": {
+                "bounded": 155,
+                "unsupported": 63
+              }
+            }
+          },
+          "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2"
+        },
+        "vermicell": {
+          "by_role": {
+            "disp-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 3,
+                  "pass": 20,
+                  "unresolved": 0
+                },
+                "meaning": {
+                  "fail": 3,
+                  "pass": 20,
+                  "unresolved": 0
+                },
+                "selectable_text": {
+                  "fail": 18,
+                  "pass": 0,
+                  "unresolved": 5
+                },
+                "structure": {
+                  "fail": 5,
+                  "pass": 18,
+                  "unresolved": 0
+                },
+                "visual": {
+                  "fail": 5,
+                  "pass": 18,
+                  "unresolved": 0
+                }
+              },
+              "formulas": 23,
+              "location": {
+                "display_unresolved": 23
+              },
+              "representation": {
+                "image": 18,
+                "mixed": 2,
+                "text": 3
+              },
+              "reviewed_formulas": 23,
+              "source_support": {
+                "bounded": 2,
+                "unsupported": 21
+              }
+            },
+            "inline-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 20,
+                  "unresolved": 198
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 2,
+                  "unresolved": 216
+                },
+                "selectable_text": {
+                  "fail": 2,
+                  "pass": 20,
+                  "unresolved": 196
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 21,
+                  "unresolved": 197
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 2,
+                  "unresolved": 216
+                }
+              },
+              "formulas": 218,
+              "location": {
+                "ambiguous_anchors": 8,
+                "ambiguous_source_anchors": 6,
+                "anchors_out_of_range": 1,
+                "insufficient_prose": 19,
+                "located": 23,
+                "outside_prose": 161
+              },
+              "representation": {
+                "text": 23,
+                "unresolved": 195
+              },
+              "reviewed_formulas": 2,
+              "source_support": {
+                "bounded": 155,
+                "unsupported": 63
+              }
+            }
+          },
+          "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278"
+        }
+      }
+    },
+    {
+      "formulas": 227,
+      "id": "plos-one-0347322",
+      "jats_sha256": "f79b44bda484ed4c87e3583bd16119dfaa39d4f585fe0ed92cfc0e0c6be99216",
+      "tools": {
+        "calibre": {
+          "by_role": {
+            "disp-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 105
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 105
+                },
+                "selectable_text": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 105
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 105
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 105
+                }
+              },
+              "formulas": 105,
+              "location": {
+                "display_unresolved": 105
+              },
+              "representation": {
+                "unresolved": 105
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 11,
+                "unsupported": 94
+              }
+            },
+            "inline-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 5,
+                  "unresolved": 117
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 122
+                },
+                "selectable_text": {
+                  "fail": 5,
+                  "pass": 5,
+                  "unresolved": 112
+                },
+                "structure": {
+                  "fail": 2,
+                  "pass": 3,
+                  "unresolved": 117
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 122
+                }
+              },
+              "formulas": 122,
+              "location": {
+                "ambiguous_anchors": 7,
+                "ambiguous_source_anchors": 2,
+                "anchors_not_found": 14,
+                "anchors_out_of_range": 2,
+                "insufficient_prose": 74,
+                "located": 15,
+                "outside_prose": 8
+              },
+              "representation": {
+                "text": 15,
+                "unresolved": 107
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 75,
+                "unsupported": 47
+              }
+            }
+          },
+          "epub_sha256": "0be0137b2ada26eb1d41e8dd4ef3cbc95347697248fe266502fe0f65849b527c"
+        },
+        "vermicell": {
+          "by_role": {
+            "disp-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 105
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 105
+                },
+                "selectable_text": {
+                  "fail": 15,
+                  "pass": 0,
+                  "unresolved": 90
+                },
+                "structure": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 105
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 105
+                }
+              },
+              "formulas": 105,
+              "location": {
+                "display_bracket": 24,
+                "display_unresolved": 81
+              },
+              "representation": {
+                "image": 15,
+                "mixed": 8,
+                "text": 1,
+                "unresolved": 81
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 11,
+                "unsupported": 94
+              }
+            },
+            "inline-formula": {
+              "axes": {
+                "coverage": {
+                  "fail": 0,
+                  "pass": 10,
+                  "unresolved": 112
+                },
+                "meaning": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 122
+                },
+                "selectable_text": {
+                  "fail": 8,
+                  "pass": 10,
+                  "unresolved": 104
+                },
+                "structure": {
+                  "fail": 1,
+                  "pass": 9,
+                  "unresolved": 112
+                },
+                "visual": {
+                  "fail": 0,
+                  "pass": 0,
+                  "unresolved": 122
+                }
+              },
+              "formulas": 122,
+              "location": {
+                "ambiguous_anchors": 10,
+                "ambiguous_source_anchors": 2,
+                "anchors_out_of_range": 1,
+                "insufficient_prose": 74,
+                "located": 27,
+                "outside_prose": 8
+              },
+              "representation": {
+                "text": 27,
+                "unresolved": 95
+              },
+              "reviewed_formulas": 0,
+              "source_support": {
+                "bounded": 75,
+                "unsupported": 47
+              }
+            }
+          },
+          "epub_sha256": "9b3ecf57ced01935eab8ff4ffa6d8cc9c6228abe78e35a16f9be505feb3b8a10"
+        }
+      }
+    }
+  ],
+  "formulas": 1384,
+  "frozen_manifest_sha256": "739a5e3c47a893773be93c95142a9560b954cc44f4aa0d0ab173f80735aec238",
+  "math_reviews_sha256": "561c11ba04b0eef10bcfcf0c7be059af61c3c21f00d843b0e6883d90d709038e",
+  "method": "objective_display_and_inline_with_pinned_reviews",
+  "reviewed_converter_versions": {
+    "calibre": "9.18.0",
+    "vermicell": "1053a24"
+  },
+  "reviewed_document_id": "plos-one-0337884",
+  "tools": {
+    "calibre": {
+      "by_role": {
+        "disp-formula": {
+          "axes": {
+            "coverage": {
+              "fail": 22,
+              "pass": 1,
+              "unresolved": 272
+            },
+            "meaning": {
+              "fail": 1,
+              "pass": 0,
+              "unresolved": 294
+            },
+            "selectable_text": {
+              "fail": 0,
+              "pass": 0,
+              "unresolved": 295
+            },
+            "structure": {
+              "fail": 23,
+              "pass": 0,
+              "unresolved": 272
+            },
+            "visual": {
+              "fail": 23,
+              "pass": 0,
+              "unresolved": 272
+            }
+          },
+          "formulas": 295,
+          "location": {
+            "display_unresolved": 295
+          },
+          "representation": {
+            "text": 23,
+            "unresolved": 272
+          },
+          "reviewed_formulas": 23,
+          "source_support": {
+            "bounded": 58,
+            "unsupported": 237
+          }
+        },
+        "inline-formula": {
+          "axes": {
+            "coverage": {
+              "fail": 0,
+              "pass": 30,
+              "unresolved": 1059
+            },
+            "meaning": {
+              "fail": 0,
+              "pass": 2,
+              "unresolved": 1087
+            },
+            "selectable_text": {
+              "fail": 44,
+              "pass": 30,
+              "unresolved": 1015
+            },
+            "structure": {
+              "fail": 13,
+              "pass": 18,
+              "unresolved": 1058
+            },
+            "visual": {
+              "fail": 0,
+              "pass": 2,
+              "unresolved": 1087
+            }
+          },
+          "formulas": 1089,
+          "location": {
+            "ambiguous_anchors": 54,
+            "ambiguous_source_anchors": 30,
+            "anchors_not_found": 154,
+            "anchors_out_of_range": 21,
+            "insufficient_prose": 361,
+            "located": 81,
+            "outside_prose": 388
+          },
+          "representation": {
+            "empty_gap": 1,
+            "text": 81,
+            "unresolved": 1007
+          },
+          "reviewed_formulas": 2,
+          "source_support": {
+            "bounded": 582,
+            "unsupported": 507
+          }
+        }
+      },
+      "ledger_sha256": "dae61089925abe7e23a8c64aff44365f656f87df6888dfef3fd4a0fcd1e057b1",
+      "version": "9.18.0"
+    },
+    "vermicell": {
+      "by_role": {
+        "disp-formula": {
+          "axes": {
+            "coverage": {
+              "fail": 3,
+              "pass": 20,
+              "unresolved": 272
+            },
+            "meaning": {
+              "fail": 3,
+              "pass": 20,
+              "unresolved": 272
+            },
+            "selectable_text": {
+              "fail": 41,
+              "pass": 0,
+              "unresolved": 254
+            },
+            "structure": {
+              "fail": 5,
+              "pass": 18,
+              "unresolved": 272
+            },
+            "visual": {
+              "fail": 5,
+              "pass": 18,
+              "unresolved": 272
+            }
+          },
+          "formulas": 295,
+          "location": {
+            "display_bracket": 39,
+            "display_unresolved": 256
+          },
+          "representation": {
+            "image": 40,
+            "mixed": 17,
+            "text": 5,
+            "unresolved": 233
+          },
+          "reviewed_formulas": 23,
+          "source_support": {
+            "bounded": 58,
+            "unsupported": 237
+          }
+        },
+        "inline-formula": {
+          "axes": {
+            "coverage": {
+              "fail": 0,
+              "pass": 106,
+              "unresolved": 983
+            },
+            "meaning": {
+              "fail": 0,
+              "pass": 2,
+              "unresolved": 1087
+            },
+            "selectable_text": {
+              "fail": 44,
+              "pass": 106,
+              "unresolved": 939
+            },
+            "structure": {
+              "fail": 17,
+              "pass": 90,
+              "unresolved": 982
+            },
+            "visual": {
+              "fail": 0,
+              "pass": 2,
+              "unresolved": 1087
+            }
+          },
+          "formulas": 1089,
+          "location": {
+            "ambiguous_anchors": 80,
+            "ambiguous_source_anchors": 30,
+            "anchors_not_found": 40,
+            "anchors_out_of_range": 11,
+            "insufficient_prose": 361,
+            "located": 179,
+            "outside_prose": 388
+          },
+          "representation": {
+            "text": 179,
+            "unresolved": 910
+          },
+          "reviewed_formulas": 2,
+          "source_support": {
+            "bounded": 582,
+            "unsupported": 507
+          }
+        }
+      },
+      "ledger_sha256": "ea4ab1e053e04c1b73d005daaf1ee1ea8f63d404c96f55a7f063def50663227e",
+      "version": "1053a24"
+    }
+  },
+  "version": 1
+}

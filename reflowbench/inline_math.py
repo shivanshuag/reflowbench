@@ -140,7 +140,7 @@ def _compact(stream):
     return result
 
 
-def _epub_blocks(path, *, identify=False):
+def _epub_bodies(path):
     with ZipFile(path) as archive:
         container = ET.fromstring(archive.read("META-INF/container.xml"))
         opf = container.find(".//{*}rootfile").attrib["full-path"]
@@ -158,7 +158,12 @@ def _epub_blocks(path, *, identify=False):
             chapter, _ = target
             body = ET.fromstring(archive.read(chapter)).find("{*}body")
             if body is not None:
-                yield from _blocks(body, chapter, identify=identify)
+                yield chapter, body
+
+
+def _epub_blocks(path, *, identify=False):
+    for chapter, body in _epub_bodies(path):
+        yield from _blocks(body, chapter, identify=identify)
 
 
 def _blocks(node, chapter, *, identify=False):

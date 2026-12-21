@@ -19,14 +19,16 @@ class MathQualityTest(unittest.TestCase):
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
 
-    def epub(self, name, formula):
+    def epub(self, name, formula, *, body=None):
         path = self.root / name
         with ZipFile(path, "w") as book:
             book.writestr("META-INF/container.xml", '<container><rootfile full-path="main.opf"/></container>')
             book.writestr("main.opf", '<package><manifest><item id="item" href="page.xhtml" '
                           'media-type="application/xhtml+xml"/></manifest>'
                           '<spine><itemref idref="item"/></spine></package>')
-            book.writestr("page.xhtml", f"<html><body><p>{LEFT} {formula} {RIGHT}</p></body></html>")
+            if body is None:
+                body = f"<p>{LEFT} {formula} {RIGHT}</p>"
+            book.writestr("page.xhtml", f"<html><body>{body}</body></html>")
         return path
 
     def setup_pair(self, baseline, candidate, math=SIMPLE):
@@ -93,3 +95,43 @@ class MathQualityTest(unittest.TestCase):
         self.assertTrue(result["candidate"]["dom_text_present"])
         self.assertFalse(result["candidate"]["axes"]["selectable_text"])
         self.assertIsNone(result["candidate"]["axes"]["meaning"])
+
+
+    def test_objective_display_bracket_image_and_misattached_script(self):
+        source = self.root / "source.xml"
+        source.write_text(f"<article><body><p>{LEFT}</p><disp-formula>{SIMPLE}"
+                          f"<label>(7)</label></disp-formula><p>{RIGHT}</p></body></article>")
+        before, after = f"<p>{LEFT}</p>", f"<p>{RIGHT}</p>"
+        baseline = self.epub("baseline.epub", "", body=f'{before}<p><img alt="x2"/> (7)</p>{after}')
+        candidate = self.epub("candidate.epub", "", body=f"{before}<p>x<sub>2</sub> (7)</p>{after}")
+        row = compare(source, baseline, candidate, objective=True)["formulas"][0]
+        self.assertEqual(row["baseline"]["location"], "display_bracket")
+        self.assertEqual(row["baseline"]["representation"], "image")
+        self.assertFalse(row["baseline"]["axes"]["selectable_text"])
+        self.assertIsNone(row["baseline"]["axes"]["visual"])
+        self.assertTrue(row["candidate"]["axes"]["selectable_text"])
+        self.assertFalse(row["candidate"]["axes"]["structure"])
+        self.assertIsNone(row["candidate"]["axes"]["meaning"])
+
+    def test_objective_rejects_two_display_blocks_and_hidden_duplicate(self):
+        source = self.root / "source.xml"
+        source.write_text(f'<article><body><p>{LEFT}</p><disp-formula id="eq">{SIMPLE}'
+                          f'</disp-formula><p>{RIGHT}</p></body></article>')
+        before, after = f"<p>{LEFT}</p>", f"<p>{RIGHT}</p>"
+        baseline = self.epub("baseline.epub", "", body=f"{before}<p>y</p><p>x²</p>{after}")
+        candidate = self.epub("candidate.epub", "", body='<div hidden="hidden"><p id="eq">x²</p></div>')
+        row = compare(source, baseline, candidate, objective=True)["formulas"][0]
+        for side in ("baseline", "candidate"):
+            self.assertEqual(row[side]["location"], "display_unresolved")
+            self.assertIsNone(row[side]["axes"]["selectable_text"])
+
+    def test_objective_rejects_reuse_of_one_inline_gap(self):
+        source = self.root / "source.xml"
+        source.write_text(f"<article><body><p>{LEFT}<inline-formula>{SIMPLE}"
+                          f"</inline-formula>{RIGHT}</p>"
+                          f"<p>In {LEFT}<inline-formula>{SIMPLE}</inline-formula>{RIGHT}</p>"
+                          "</body></article>")
+        epub = self.epub("epub.epub", "", body=f"<p>In {LEFT} x² {RIGHT}</p>")
+        rows = compare(source, epub, epub, objective=True)["formulas"]
+        self.assertEqual([row["candidate"]["location"] for row in rows], ["shared_epub_span"] * 2)
+        self.assertTrue(all(row["candidate"]["axes"]["selectable_text"] is None for row in rows))
