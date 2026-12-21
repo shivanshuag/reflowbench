@@ -1,0 +1,709 @@
+{
+  "checks": [
+    {
+      "evidence": "synthetic",
+      "expected": [
+        1,
+        0
+      ],
+      "name": "relocated note and broken backlink",
+      "observed": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        1,
+        0
+      ],
+      "name": "book-end note and missing body",
+      "observed": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        2,
+        1
+      ],
+      "name": "flexible order and true inversion",
+      "observed": [
+        2,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        1,
+        0
+      ],
+      "name": "heading demotion",
+      "observed": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "name": "genuine repeats and extra copy",
+      "observed": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "name": "genuine repeats and omitted copy",
+      "observed": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "name": "bilingual normalization and accent loss",
+      "observed": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          "pass"
+        ],
+        [
+          "fail"
+        ]
+      ],
+      "name": "figure and caption association",
+      "observed": [
+        [
+          "pass"
+        ],
+        [
+          "fail"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "name": "intact callout to the wrong figure",
+      "observed": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          "pass",
+          "pass"
+        ],
+        [
+          "fail",
+          "fail"
+        ]
+      ],
+      "name": "table cell order",
+      "observed": [
+        [
+          "pass",
+          "pass"
+        ],
+        [
+          "fail",
+          "fail"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false
+        ]
+      ],
+      "name": "equivalent math and operator loss",
+      "observed": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          false
+        ]
+      ],
+      "name": "native math and shifted index",
+      "observed": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          false
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "name": "correct offset and identical formula elsewhere",
+      "observed": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false
+        ]
+      ],
+      "name": "inline markup and word wrap",
+      "observed": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "synthetic",
+      "expected": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          null,
+          null,
+          false
+        ]
+      ],
+      "name": "JATS math semantics and operator loss",
+      "observed": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          null,
+          null,
+          false
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "name": "civic-qld-banana corrected prose coverage",
+      "observed": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "name": "civic-wmde-cc-guide corrected prose coverage",
+      "observed": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "name": "corrected German relocated full note and lost clause",
+      "observed": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "name": "hal-licenses-slides-fr corrected prose coverage",
+      "observed": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "name": "plos-one-0337884 corrected prose coverage",
+      "observed": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "name": "corrected PLOS single glyph at prose offset",
+      "observed": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          true,
+          null
+        ],
+        [
+          false,
+          null
+        ]
+      ],
+      "name": "corrected PLOS offset against legacy offset",
+      "observed": [
+        [
+          true,
+          null
+        ],
+        [
+          false,
+          null
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "name": "corrected PLOS repeated glyphs at exact table cell",
+      "observed": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false
+        ]
+      ],
+      "name": "corrected PLOS math in swapped cells",
+      "observed": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "name": "corrected PLOS unlabelled distinct table and ambiguous duplicates",
+      "observed": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "name": "sbc-0087-ar-en corrected prose coverage",
+      "observed": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "evidence": "corrected",
+      "expected": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "name": "corrected bilingual vowel loss",
+      "observed": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "version": 1
+}
