@@ -48,8 +48,11 @@ The [catalog guide](docs/catalog.md) explains the download metadata, checksums,
 and licence evidence for candidate PDFs. See the source notes for
 [books and long-form documents](corpus/books.md),
 [research papers](corpus/papers.md),
-[non-TeX documents](corpus/nontex.md), and
-[additional document types](corpus/variety.md).
+[non-TeX documents](corpus/nontex.md),
+[additional document types](corpus/variety.md),
+[international publications](corpus/global.md),
+[government and nonprofit publications](corpus/civic.md), and
+[digitized heritage](corpus/heritage.md).
 
 ```sh
 python -m reflowbench catalog validate corpus/catalog/*.jsonl
