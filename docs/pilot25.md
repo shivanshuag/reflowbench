@@ -49,7 +49,7 @@ converter passed any table accessibility obligation.
 
 | Object dimension | All Calibre | All Vermicell | Paired Calibre | Paired Vermicell |
 | --- | ---: | ---: | ---: | ---: |
-| Table coverage | 13 / 1 / 0 | 14 / 0 / 0 | 13 / 1 / 0 | 14 / 0 / 0 |
+| Table coverage | 13 / 1 / 0 | 13 / 1 / 0 | 13 / 1 / 0 | 13 / 1 / 0 |
 | Table visual legibility | 0 / 14 / 0 | 11 / 3 / 0 | 0 / 14 / 0 | 11 / 3 / 0 |
 | Table cell content | 4 / 10 / 0 | 10 / 4 / 0 | 4 / 10 / 0 | 10 / 4 / 0 |
 | Table relationships | 1 / 13 / 0 | 4 / 10 / 0 | 1 / 13 / 0 | 4 / 10 / 0 |

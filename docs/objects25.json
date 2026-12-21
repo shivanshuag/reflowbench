@@ -206,9 +206,9 @@
               "unassessed": 0
             },
             "coverage": {
-              "fail": 0,
+              "fail": 1,
               "not_applicable": 0,
-              "pass": 14,
+              "pass": 13,
               "unassessed": 0
             },
             "native_markup": {
@@ -467,9 +467,9 @@
                 "unassessed": 0
               },
               "coverage": {
-                "fail": 0,
+                "fail": 1,
                 "not_applicable": 0,
-                "pass": 4,
+                "pass": 3,
                 "unassessed": 0
               },
               "native_markup": {
@@ -507,7 +507,7 @@
         "epub_sha256": "e97ebd6e8abdf72bf702a1145e2c81206d8d13a91d21bf7aea359fd87fec7f34",
         "evidence_sha256": "14af4656e0de16f0646340333057098bb0003a03a77f63ebfe173c151d0b08d7",
         "pdf_sha256": "6828c2ca9a9e471aa15533bd1d8fb8e93ed6ef157d603505089ef71105a2d0a3",
-        "review_sha256": "faebf07237af0fae996e4f21f2d8bb323d21e18a3b73afd7d249bc343662b8e5",
+        "review_sha256": "b0b709ada50354ed49fdc0072a974ad0f409057a2a8a9e8435e1903f7c89e649",
         "reviewer_type": "model",
         "version": 1
       }
@@ -7063,9 +7063,9 @@
               "unassessed": 0
             },
             "coverage": {
-              "fail": 0,
+              "fail": 1,
               "not_applicable": 0,
-              "pass": 14,
+              "pass": 13,
               "unassessed": 0
             },
             "native_markup": {
