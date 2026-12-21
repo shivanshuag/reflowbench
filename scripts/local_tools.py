@@ -15,8 +15,9 @@ ENGINES = ("poppler", "pymupdf", "pdfminer", "pypdf", "pdfium", "pdfbox", "pdfjs
 INVALID_XML = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ud800-\udfff\ufffe\uffff]")
 
 
-def _command(args, **kwargs):
-    return subprocess.run(args, check=True, stdout=subprocess.PIPE, **kwargs).stdout.decode("utf-8")
+def _command(args, *, errors="strict"):
+    output = subprocess.run(args, check=True, stdout=subprocess.PIPE).stdout
+    return output.decode("utf-8", errors=errors)
 
 
 def extract(engine, source):
@@ -57,7 +58,7 @@ def extract(engine, source):
     if engine == "pdfjs":
         return _command(["node", Path(__file__).with_suffix(".mjs"), os.environ["RB_PDFJS_MODULE"], source])
     if engine == "cam-pdf":
-        return _command(["perl", os.environ["RB_CAM_PDF_SCRIPT"], source])
+        return _command(["perl", os.environ["RB_CAM_PDF_SCRIPT"], source], errors="replace")
     raise ValueError(f"unknown engine {engine}")
 
 

@@ -20,7 +20,7 @@ cannot encode. Empty extraction produces a readable EPUB with no body text.
 | PDFium | pypdfium2 5.16.0, PDFium 161.0.8216.0 | `PdfTextPage.get_text_bounded` |
 | Apache PDFBox | 2.0.29 | `org.apache.pdfbox.tools.ExtractText` |
 | PDF.js | 6.5.438 | `getTextContent`, using its end-of-line markers |
-| CAM::PDF | 1.60 | `getpdftext`, including its built-in transliteration |
+| CAM::PDF | 1.60 | `getpdftext`, including its built-in transliteration, with invalid UTF-8 sequences decoded as U+FFFD |
 
 The adapter takes an engine slug, a PDF path and an EPUB path. For example,
 using the standard conversion runner from a reflowbench checkout:
