@@ -127,3 +127,7 @@ Run `reflowbench equations EPUB MATH_EVIDENCE` or
 The [offline paper pilot](docs/check-papers.md) runs both checks on existing EPUBs.
 The [inline math diagnostic](docs/inline-math.md) compares supported JATS MathML
 against selectable text between prose anchors in the EPUB spine.
+
+The [five-document layer pilot](docs/layers5.md) compares text policies, objects,
+semantic structure and browser observations against pinned references and matrix
+artifacts. It reports which scopes remain blocked and which outputs were refused.
