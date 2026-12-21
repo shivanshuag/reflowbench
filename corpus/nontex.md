@@ -27,10 +27,10 @@ in HTML.
 | `f1000-edu` | Higher education | — | `iText 4.2.0 by 1T3XT` | [Licence](https://f1000research.com/articles/13-22/v2) |
 | `f1000-law` | Empirical legal studies | — | `iText 4.2.0 by 1T3XT` | [Licence](https://f1000research.com/articles/12-144/v2) |
 | `geousp-238228` | Human geography | `Adobe InDesign 21.2 (Windows)` | `Adobe PDF Library 18.0` | [Licence](https://new.scielo.br/j/geo/a/Hw7KdkhLsRPqs4CnPFhXzZb/?format=pdf&ilang=en&lang=pt#page=1) |
-| `hozen-2324` | Conservation ecology | `Adobe InDesign CS5_J (7.0.4)` | `Adobe PDF Library 9.9` | [Licence](https://www.jstage.jst.go.jp/article/hozen/29/2/29_2324/_pdf#page=1) |
+| `hozen-2324` | Conservation ecology | `Adobe InDesign CS5_J (7.0.4)` | `Adobe PDF Library 9.9` | [Licence](https://www.jstage.jst.go.jp/article/hozen/29/2/29_2324/_pdf/-char/ja#page=1) |
 | `hssc-01139` | Music and cultural evolution | `Springer` | `iText® 5.3.5 ©2000-2012 1T3XT BVBA (SPRINGER SBM; licensed version)` | [Licence](https://www.nature.com/articles/s41599-022-01139-y) |
 | `javeriana-6592728005` | Rural education | — | `Apache FOP Version 2.0` | [Licence](https://revistas.javeriana.edu.co/files-articulos/UH/93%282024%29/6592728005/6592728005.pdf#page=17) |
-| `rsp-58-17` | Public health | `Adobe InDesign 19.3 (Windows)` | `Adobe PDF Library 17.0` | [Licence](https://new.scielo.br/j/rsp/a/RYLFqGjRpFk7PJGb7Cfbxrm/?format=pdf&lang=pt#page=1) |
+| `rsp-58-17` | Public health | `Adobe InDesign 19.3 (Windows)` | `Adobe PDF Library 17.0` | [Licence](https://www.scielo.br/j/rsp/a/RYLFqGjRpFk7PJGb7Cfbxrm/?format=pdf&lang=pt#page=1) |
 | `sb-5537375` | Environmental sociology | `Microsoft® Word Microsoft 365 için` | `Microsoft® Word Microsoft 365 için` | [Licence](https://dergipark.org.tr/en/download/article-file/5537375#page=1) |
 | `specdiv-sd24-11` | Systematic zoology | `Adobe InDesign 17.4 (Windows)` | `Adobe PDF Library 16.0.7` | [Licence](https://www.jstage.jst.go.jp/article/specdiv/29/2/29_SD24-11/_pdf#page=1) |
 | `te-3758889` | School architecture | `Microsoft® Word Microsoft 365 için` | `Microsoft® Word Microsoft 365 için` | [Licence](https://dergipark.org.tr/en/download/article-file/3758889#page=1) |
