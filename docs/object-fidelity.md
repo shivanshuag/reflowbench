@@ -31,6 +31,12 @@ The top-level `pdf_sha256`, `evidence_sha256` and `epub_sha256` fields pin the e
 - Figures (`figure` or `fig`) have independent ratings for `coverage`, `visual_fidelity` (rendered content and its source relationships), `association` (caption and reading-context linkage), and `accessible_equivalent` (an associated alternative that conveys the source information the evidence requires).
 - Remaining kinds have `coverage` and `visual_fidelity`.
 
+Coverage passes when the obligation’s complete corresponding object inventory is present,
+including required panels or constituent objects. A partial inventory fails coverage.
+Judge legibility, substantive visual fidelity, and placement or association on their
+respective dimensions. Use an unassessed rating when the available evidence cannot
+establish an outcome.
+
 Only set `rendered_review` when the reviewer checked both the source visual and the rendered output for the obligation. A boolean rating for visual legibility or visual fidelity requires this flag. Package or markup inspection can inform structural and accessibility ratings. The presence of an image, caption, native table, or alt attribute alone does not establish visual fidelity or a sufficient accessible equivalent.
 
 ## Paired pilot

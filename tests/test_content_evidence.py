@@ -57,6 +57,29 @@ class ContentEvidenceTests(unittest.TestCase):
         assert evidence_axes(None, None)["visual"]["obligations"] == 0
 
 
+    def test_explicit_table_rows_are_routed_and_captions_remain(self):
+        table = {"kind": "table-wrap", "row_span_ids": ["row"], "expected_rows": [["value"]]}
+        evidence = {
+            "visual_obligations": [table, {"kind": "table", "expected_rows": [["other"]]}],
+            "editorial": {
+                "target_order": ["caption", "row", "unclaimed"],
+                "anchors": [
+                    {"id": "caption", "kind": "caption"},
+                    {"id": "row", "kind": "table row"},
+                    {"id": "unclaimed", "kind": "table row"},
+                ],
+            },
+        }
+        result = evidence_axes(evidence, None)
+        self.assertEqual(result["excluded_ids"], ["row"])
+        self.assertEqual(result["tables"]["axes"]["cell_values"], {"unresolved": 2})
+        for bad in (["caption"], ["absent"], ["row", "row"], "row", [True]):
+            with self.subTest(bad=bad):
+                table["row_span_ids"] = bad
+                with self.assertRaisesRegex(ValueError, "row_span_ids"):
+                    evidence_axes(evidence, None)
+
+
     def test_native_table_checks_header_scope_and_preserves_exponents(self):
         source = {"rows": [[
             {"text": "c_{1}", "role": "td", "target_role": "th", "target_scope": "row", "rowspan": 1, "colspan": 1},

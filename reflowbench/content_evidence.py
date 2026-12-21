@@ -178,6 +178,28 @@ def _visual(binding, members):
     return {}
 
 
+def _explicit_table_rows(tables, editorial):
+    targets = set(editorial.get("target_order", []))
+    anchors = Counter(anchor["id"] for anchor in editorial.get("anchors", []))
+    row_ids = {
+        anchor["id"] for anchor in editorial.get("anchors", [])
+        if anchor.get("kind") == "table row"
+    }
+    routed = set()
+    for table in tables:
+        spans = table.get("row_span_ids", [])
+        if not isinstance(spans, list):
+            raise ValueError("Expected a list of table row_span_ids")
+        for span in spans:
+            if (not isinstance(span, str) or not span or span not in targets
+                    or anchors[span] != 1 or span not in row_ids):
+                raise ValueError("Table row_span_ids must identify unique editorial table-row targets")
+            if span in routed:
+                raise ValueError("Duplicate table row_span_ids claim")
+            routed.add(span)
+    return routed
+
+
 def evidence_axes(evidence, epub, math_result=None, side="candidate"):
     """Score source-routed content with a previously verified evidence object."""
     if side not in {"baseline", "candidate"}:
@@ -194,6 +216,7 @@ def evidence_axes(evidence, epub, math_result=None, side="candidate"):
         anchor["id"] for anchor in editorial.get("anchors", [])
         if anchor.get("kind") == "table row" and anchor.get("jats", "").startswith(tuple(table_paths))
     }
+    routed.update(_explicit_table_rows(tables, editorial))
     excluded = [target for target in editorial.get("target_order", []) if target in routed]
     math_rows, representations = _math_rows(display, evidence, epub, math_result, side)
     bindings, members, has_native_table = {}, set(), None

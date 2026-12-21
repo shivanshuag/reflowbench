@@ -1,9 +1,29 @@
 import unittest
+from types import SimpleNamespace
+from unittest.mock import Mock, patch
 
-from scripts.content_run import intersection, inventory, measure
+from scripts.content_run import intersection, inventory, measure, run
 
 
 class ContentRunTests(unittest.TestCase):
+    @patch("scripts.content_run.frozen_inputs")
+    @patch("scripts.content_run.read_json")
+    def test_frozen_document_count_uses_legacy_pin(self, read_json, frozen_inputs):
+        records = [{"id": f"doc-{index}"} for index in range(25)]
+        frozen_inputs.return_value = ([(record, {}, None) for record in records], [()] * 25)
+        legacy = {"freeze_sha256": "digest", "documents": records,
+                  "bins": {"all": {"documents": 25}}, "tools": {}}
+        pin = {"converters": {}, "document_id": "absent"}
+        args = SimpleNamespace(pilot=Mock(), math_pin=Mock())
+        read_json.side_effect = [legacy, pin]
+        with self.assertRaisesRegex(ValueError, "Pinned math document is absent"):
+            run(args)
+
+        legacy["bins"]["all"]["documents"] = 5
+        read_json.side_effect = [legacy, pin]
+        with self.assertRaisesRegex(ValueError, "document count differs"):
+            run(args)
+
     def test_edits_and_order_are_independent(self):
         first = "The source describes different seasonal approaches to sustainable farming."
         second = "Separate findings describe improvements made to inpatient recovery."

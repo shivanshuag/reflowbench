@@ -1,4 +1,4 @@
-"""Compare content alignment on the pinned five-document editorial pilot."""
+"""Compare content alignment on the pinned editorial pilot."""
 
 import argparse
 from collections import Counter
@@ -178,8 +178,8 @@ def run(args):
     pin = read_json(args.math_pin.read_bytes())
     args.freeze_sha256 = legacy["freeze_sha256"]
     bundles, outputs = frozen_inputs(args)
-    require(len(bundles) == 5 and len(legacy["documents"]) == 5,
-            "Expected five frozen pilot documents")
+    require(len(bundles) == len(legacy["documents"]) == legacy["bins"]["all"]["documents"],
+            "Frozen pilot document count differs from legacy pin")
     require(legacy["tools"] == {side: f"{tool['tool']} {tool['version']}"
                                 for side, tool in pin["converters"].items()},
             "Converter versions differ between pins")

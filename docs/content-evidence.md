@@ -3,18 +3,22 @@
 The frozen comparison verifies the evidence and verification digests before
 passing the parsed evidence to `evidence_axes`. Routing uses reviewed editorial
 target IDs. Display equations use `reference_span` and tables with structured
-rows use the editorial row anchors nested under their JATS path. Table captions
-remain in ordinary text. The same target
-IDs are routed for both converters, including refusals. Inline mathematics
+rows use the editorial row anchors nested under their JATS path. A table or
+`table-wrap` obligation can also list explicit `row_span_ids`. Each ID must
+identify a unique `table row` editorial anchor in the target order and can be
+claimed by only one explicit table annotation. Table captions remain in
+ordinary text. The same target IDs are routed for both converters, including refusals. Inline mathematics
 remains in ordinary text. A free-form source obligation does not establish a
-text exclusion.
+text exclusion. An `expected_rows` field can inform reviewed object fidelity.
+It supplies neither span IDs nor structured DOM comparison data.
 
 The display math axes count coverage, visual fidelity, meaning, structure and
 selectable text separately. The adapter checks the result against the EPUB and
 JATS digests, display inventory and review pins. The calling comparison also
 checks the result artifact digest. In the PLOS pilot the 18 reviewed equation
 images pass visual fidelity, meaning and structure and fail selectable text.
-These counts describe different properties of the same displays.
+These counts describe different properties of the same displays. The existing
+pilot math review covers only the PLOS JATS source.
 
 Native tables are associated by exact source ID or publisher table DOI in an
 object container. The adapter checks the ordered rows and cells, header roles,

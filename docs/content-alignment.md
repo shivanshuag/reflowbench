@@ -9,7 +9,9 @@ outputs were available before this diagnostic was designed.
 ## Reading the report
 
 - The text target uses retained and relocated units in editorial order. Source
-  evidence routes display formulas and structured tables to separate axes. Text
+  evidence routes display formulas and structured table rows to separate axes.
+  Explicitly annotated table row spans use the same routing. Captions stay in
+  the text target. Text
   uses NFC and collapsed whitespace, preserving case, punctuation, scripts and
   glyph distinctions. Unit boundaries come from the frozen plans.
 - Matched character error rate divides within-span character edits by reference
@@ -70,8 +72,11 @@ cmp work/content05-public.json docs/content-pilot.json
 The runner verifies bundle and output fingerprints against the editorial pilot,
 including the refusal artifacts. It reruns the legacy metrics and recomputes the
 JATS math diagnostic with the reviewed decisions applied. It verifies the
-formula counts and axis totals against the pinned report. No converters or
-browsers are run.
+formula counts and axis totals against the pinned report. Math scoring is
+limited to the PLOS JATS document covered by that pin. The runner also accepts
+a different frozen bundle count when the manifest, the legacy comparison
+passed with `--pilot`, and its all-input document total agree. No converters
+or browsers are run.
 
 The output directory contains a copy of the public summary in `summary.json`.
 Each document's `alignment.json` also contains reference units, normalized EPUB
