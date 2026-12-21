@@ -1,0 +1,619 @@
+{
+  "common_returned": {
+    "document_ids": [
+      "civic-qld-banana",
+      "civic-wmde-cc-guide",
+      "hal-licenses-slides-fr",
+      "plos-one-0337884"
+    ],
+    "tools": {
+      "calibre": {
+        "flow": {
+          "expected": 149,
+          "failed": 33,
+          "passed": 73,
+          "unknown": 43
+        },
+        "reader_checks": {
+          "expected": 16,
+          "failed": 10,
+          "passed": 6,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 16,
+          "failed": 7,
+          "passed": 9,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 289,
+          "failed": 18,
+          "passed": 183,
+          "unknown": 88
+        }
+      },
+      "pymupdf": {
+        "flow": {
+          "expected": 149,
+          "failed": 122,
+          "passed": 19,
+          "unknown": 8
+        },
+        "reader_checks": {
+          "expected": 16,
+          "failed": 12,
+          "passed": 4,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 16,
+          "failed": 3,
+          "passed": 13,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 289,
+          "failed": 4,
+          "passed": 233,
+          "unknown": 52
+        }
+      },
+      "vermicell": {
+        "flow": {
+          "expected": 149,
+          "failed": 1,
+          "passed": 107,
+          "unknown": 41
+        },
+        "reader_checks": {
+          "expected": 16,
+          "failed": 7,
+          "passed": 9,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 16,
+          "failed": 3,
+          "passed": 13,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 289,
+          "failed": 18,
+          "passed": 202,
+          "unknown": 69
+        }
+      }
+    }
+  },
+  "documents": {
+    "civic-qld-banana": {
+      "calibre": {
+        "artifact": {
+          "epub_sha256": "2560e602ad74dc3a322b6c83aabaaf479f4d954aff0ad81229346df2858c6ac9",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 9,
+          "failed": 5,
+          "inversions": 0,
+          "merges": 1,
+          "passed": 1,
+          "splits": 3,
+          "unknown": 3
+        },
+        "reader_checks": {
+          "expected": 2,
+          "failed": 2,
+          "passed": 0,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 2,
+          "passed": 2,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 44,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 23,
+          "surplus_candidates": 5,
+          "unknown": 21
+        }
+      },
+      "pymupdf": {
+        "artifact": {
+          "epub_sha256": "067b0fbd93f0f76b0863ab904560357164f7e5044c55fde10f9466887acdf3a5",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 9,
+          "failed": 7,
+          "inversions": 1,
+          "merges": 0,
+          "passed": 2,
+          "splits": 6,
+          "unknown": 0
+        },
+        "reader_checks": {
+          "expected": 2,
+          "failed": 2,
+          "passed": 0,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 44,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 36,
+          "surplus_candidates": 2,
+          "unknown": 8
+        }
+      },
+      "vermicell": {
+        "artifact": {
+          "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 9,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 0,
+          "splits": 0,
+          "unknown": 9
+        },
+        "reader_checks": {
+          "expected": 2,
+          "failed": 1,
+          "passed": 1,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 44,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 29,
+          "surplus_candidates": 30,
+          "unknown": 15
+        }
+      }
+    },
+    "civic-wmde-cc-guide": {
+      "calibre": {
+        "artifact": {
+          "epub_sha256": "9741d20264bcb0b0efc757b6df68012d5250f9e3faa82c0e0d9b753ea70278c0",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 78,
+          "failed": 2,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 52,
+          "splits": 2,
+          "unknown": 24
+        },
+        "reader_checks": {
+          "expected": 2,
+          "failed": 1,
+          "passed": 1,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 110,
+          "failed": 14,
+          "furniture_candidates": 0,
+          "passed": 84,
+          "surplus_candidates": 0,
+          "unknown": 12
+        }
+      },
+      "pymupdf": {
+        "artifact": {
+          "epub_sha256": "eb50ba214eb2b7649f99a28a473b7b1cd5de4ace98f6290160d5e19390eeb0f0",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 78,
+          "failed": 73,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 73,
+          "unknown": 0
+        },
+        "reader_checks": {
+          "expected": 2,
+          "failed": 1,
+          "passed": 1,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 110,
+          "failed": 0,
+          "furniture_candidates": 19,
+          "passed": 109,
+          "surplus_candidates": 0,
+          "unknown": 1
+        }
+      },
+      "vermicell": {
+        "artifact": {
+          "epub_sha256": "d24ce5e64823f9b36705d3c1c9aa82ee6d4064ff1663c198c1ad87d852d62353",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 78,
+          "failed": 1,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 58,
+          "splits": 1,
+          "unknown": 19
+        },
+        "reader_checks": {
+          "expected": 2,
+          "failed": 1,
+          "passed": 1,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 110,
+          "failed": 9,
+          "furniture_candidates": 0,
+          "passed": 83,
+          "surplus_candidates": 0,
+          "unknown": 18
+        }
+      }
+    },
+    "hal-licenses-slides-fr": {
+      "calibre": {
+        "artifact": {
+          "epub_sha256": "fb09fa5a66cc0744961ae39dcc71d3292d3edab4b85f07b211ca040249ccc802",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 7,
+          "failed": 5,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 2,
+          "splits": 5,
+          "unknown": 0
+        },
+        "reader_checks": {
+          "expected": 3,
+          "failed": 0,
+          "passed": 3,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 2,
+          "passed": 2,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 25,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 20,
+          "surplus_candidates": 0,
+          "unknown": 5
+        }
+      },
+      "pymupdf": {
+        "artifact": {
+          "epub_sha256": "2d2e538f777c7b93808105e62726e5c139dfde4e26835d3e01a3d0150a21251b",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 7,
+          "failed": 6,
+          "inversions": 2,
+          "merges": 0,
+          "passed": 1,
+          "splits": 4,
+          "unknown": 0
+        },
+        "reader_checks": {
+          "expected": 3,
+          "failed": 2,
+          "passed": 1,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 0,
+          "passed": 4,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 25,
+          "failed": 1,
+          "furniture_candidates": 0,
+          "passed": 17,
+          "surplus_candidates": 1,
+          "unknown": 7
+        }
+      },
+      "vermicell": {
+        "artifact": {
+          "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 7,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 6,
+          "splits": 0,
+          "unknown": 1
+        },
+        "reader_checks": {
+          "expected": 3,
+          "failed": 1,
+          "passed": 2,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 0,
+          "passed": 4,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 25,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 13,
+          "surplus_candidates": 0,
+          "unknown": 12
+        }
+      }
+    },
+    "plos-one-0337884": {
+      "calibre": {
+        "artifact": {
+          "epub_sha256": "b78641334c1a94da30381fba3ffe45040a5be9e04af2d75b324ee46a394c9ec3",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 55,
+          "failed": 21,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 18,
+          "splits": 21,
+          "unknown": 16
+        },
+        "reader_checks": {
+          "expected": 9,
+          "failed": 7,
+          "passed": 2,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 2,
+          "passed": 2,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 110,
+          "failed": 4,
+          "furniture_candidates": 0,
+          "passed": 56,
+          "surplus_candidates": 3,
+          "unknown": 50
+        }
+      },
+      "pymupdf": {
+        "artifact": {
+          "epub_sha256": "457be7862fdc73720de89db9255e01cecf0d2005f0915de5f2297af125e3562a",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 55,
+          "failed": 36,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 11,
+          "splits": 36,
+          "unknown": 8
+        },
+        "reader_checks": {
+          "expected": 9,
+          "failed": 7,
+          "passed": 2,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 110,
+          "failed": 3,
+          "furniture_candidates": 0,
+          "passed": 71,
+          "surplus_candidates": 2,
+          "unknown": 36
+        }
+      },
+      "vermicell": {
+        "artifact": {
+          "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 55,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 43,
+          "splits": 0,
+          "unknown": 12
+        },
+        "reader_checks": {
+          "expected": 9,
+          "failed": 4,
+          "passed": 5,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 110,
+          "failed": 9,
+          "furniture_candidates": 0,
+          "passed": 77,
+          "surplus_candidates": 1,
+          "unknown": 24
+        }
+      }
+    },
+    "sbc-0087-ar-en": {
+      "calibre": {
+        "artifact": {
+          "epub_sha256": "d785bf7a566012ddcab0072d397525fbc0b0683289952fa467763c576742fc58",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 16,
+          "failed": 3,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 3,
+          "unknown": 8
+        },
+        "reader_checks": {
+          "expected": 2,
+          "failed": 1,
+          "passed": 1,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 0,
+          "passed": 4,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 26,
+          "failed": 0,
+          "furniture_candidates": 8,
+          "passed": 15,
+          "surplus_candidates": 4,
+          "unknown": 11
+        }
+      },
+      "pymupdf": {
+        "artifact": {
+          "epub_sha256": "72ea0e5b9435bec7792f63908c4c9c3ff62c3071de01360931057f26b316889d",
+          "status": "returned"
+        },
+        "flow": {
+          "expected": 16,
+          "failed": 3,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 3,
+          "unknown": 8
+        },
+        "reader_checks": {
+          "expected": 2,
+          "failed": 2,
+          "passed": 0,
+          "unknown": 0
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 0,
+          "passed": 4,
+          "unknown": 0
+        },
+        "text": {
+          "expected": 26,
+          "failed": 0,
+          "furniture_candidates": 16,
+          "passed": 16,
+          "surplus_candidates": 0,
+          "unknown": 10
+        }
+      },
+      "vermicell": {
+        "artifact": {
+          "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+          "report_sha256": "08f5b4ede7121f4f6fcd0124e51e199757afb1a1a5b0b855e4d41818274e3edb",
+          "status": "refused"
+        }
+      }
+    }
+  },
+  "element_lock_sha256": "e5bb8fece788fd9feebd8ef0b37474da0e07f8495f3b7a7a214f2dfac6e8485f",
+  "flow_break_review": {
+    "document_counts": {
+      "civic-wmde-cc-guide": 2
+    },
+    "sha256": "c8d3f10518f02d057a412a990bdda5c038557a18bd3f56391fb78a07d4d1853a"
+  },
+  "fresh_matrix_sha256": "1220789b24282bcd85e05596aa942a0cf5d3bdd504da864490df7b88cf6dace8",
+  "fresh_render_sha256": "a2873b1fa564c4c35c72c66d7355cdeca0443af0cf0f26cb1294e06fcb703d58",
+  "official": false,
+  "reader_lock_sha256": "bba183b4a68921d7012a4cb85c5d75a5af9d43d337bd8f25246e1e35d6022ede",
+  "refusals": {
+    "calibre": [],
+    "pymupdf": [],
+    "vermicell": [
+      "sbc-0087-ar-en"
+    ]
+  },
+  "screen_fit_scope": "Four pinned whole-book Chromium spine settings at 360 and 800 CSS pixels, each at 100% and 200% text scale. A setting passes when rendered content is present, measured text scaling is applied, and the probe finds no page overflow, clipping or broken images. Local scrolling is permitted. This checks measured geometry and image loads in one browser, with no claim about image legibility, image zoom, or reading-system behavior.",
+  "version": 1
+}

@@ -6,6 +6,9 @@ paired scoring, a corpus registry, a converter runner, and synthetic
 controls. The synthetic cases check that the scorer detects deliberate
 damage. They provide no ranking of converters.
 
+The [five-document reading pilot](docs/reading5.md) compares selectable text,
+prose flow, screen fit, and task-level checks on the same conversions.
+
 ## Quickstart
 
 Use Python 3.12 or newer. Fixture generation requires the fonts listed in
