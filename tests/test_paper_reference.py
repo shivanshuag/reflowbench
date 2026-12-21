@@ -18,3 +18,22 @@ class PaperReferenceTests(unittest.TestCase):
         """)
         self.assertEqual(text(paragraph), "Given x_{0}, then (x^{2})/(y) follows.")
         self.assertEqual(indexed_paths(paragraph)[paragraph.find("sub")], "/p/sub[1]")
+
+    def test_math_variant_is_inherited_and_can_be_overridden(self):
+        paragraph = ET.fromstring("""
+          <p><inline-formula><math>
+            <mstyle mathvariant="script">
+              <mi>B</mi><mo>+</mo><mi mathvariant="normal">x</mi>
+              <mi mathvariant="double-struck">R</mi>
+            </mstyle>
+          </math></inline-formula></p>
+        """)
+        self.assertEqual(text(paragraph), "ℬ+xℝ")
+
+    def test_unknown_math_variant_fails_explicitly(self):
+        node = ET.fromstring(
+            '<p><inline-formula><math><mi mathvariant="made-up">B</mi>'
+            '</math></inline-formula></p>'
+        )
+        with self.assertRaisesRegex(ValueError, "Unsupported MathML variant"):
+            text(node)

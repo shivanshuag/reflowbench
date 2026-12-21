@@ -1,19 +1,38 @@
 """Helpers for local publisher-backed paper reference drafts."""
 
+import unicodedata
 from xml.etree import ElementTree as ET
+
+
+from reflowbench.inline_math import VARIANTS
+
+SUPPORTED_VARIANTS = {"normal", *(variant for variant, _ in VARIANTS)}
 
 
 def local_name(element):
     return element.tag.rsplit("}", 1)[-1]
 
 
-def linear_math(element):
+def linear_math(element, variant="normal"):
     """Render the MathML subset using explicit grouping and script markers."""
     tag = local_name(element)
-    children = [linear_math(child) for child in element]
+    variant = element.get("mathvariant", variant)
+    if variant not in SUPPORTED_VARIANTS:
+        raise ValueError(f"Unsupported MathML variant {variant!r}")
+    children = [linear_math(child, variant) for child in element]
     match tag:
         case "mi" | "mo" | "mn" | "mtext":
-            return element.text or ""
+            value = element.text or ""
+            if variant == "normal":
+                return value
+            try:
+                return "".join(
+                    VARIANTS[variant, unicodedata.normalize("NFKC", char)]
+                    if char.isalnum() else char
+                    for char in value
+                )
+            except KeyError as error:
+                raise ValueError(f"No Unicode glyph for MathML variant {variant!r}: {error}") from error
         case "mspace":
             return " "
         case "math" | "mrow" | "mtd" | "mstyle":
@@ -51,15 +70,17 @@ def formula(element):
     return math, " ".join(linear_math(math).split())
 
 
-def text(element):
+def text(element, *, inline_overrides=None):
     """Preserve mixed content and inline mathematics in JATS reading order."""
     if element is None:
         return ""
 
+    inline_overrides = inline_overrides or {}
+
     def mixed(node):
         tag = local_name(node)
         if tag == "inline-formula":
-            return formula(node)[1]
+            return inline_overrides[node.get("id")] if node.get("id") in inline_overrides else formula(node)[1]
         content = (node.text or "") + "".join(
             mixed(child) + (child.tail or "") for child in node
         )
