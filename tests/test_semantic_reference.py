@@ -47,6 +47,57 @@ class SemanticReferenceTests(unittest.TestCase):
         with self.assertRaisesRegex(ReferenceError, "noteref target"):
             self.validate(artifact)
 
+    def test_noteref_offset(self):
+        artifact = graph()
+        marker = node("mark", "noteref", anchor="text", target="note",
+                      offset=len(artifact["nodes"][0]["text"]))
+        artifact["nodes"] += [
+            marker, node("note", "note", marker="mark", placements=["inline"], label="1"),
+        ]
+        self.validate(artifact)
+        for offset in (-1, True, 1.5, marker["offset"] + 1):
+            with self.subTest(offset=offset):
+                marker["offset"] = offset
+                with self.assertRaisesRegex(ReferenceError, "noteref offset"):
+                    self.validate(artifact)
+
+    def test_continuation_binding(self):
+        artifact = graph()
+        continuation = node("suffix", continuation_of="text", join_with=" ")
+        artifact["nodes"].append(continuation)
+        self.validate(artifact)
+        continuation["join_with"] = 1
+        with self.assertRaisesRegex(ReferenceError, "continuation join_with"):
+            self.validate(artifact)
+        continuation.update(join_with="", continuation_of="typo")
+        with self.assertRaisesRegex(ReferenceError, "continuation target"):
+            self.validate(artifact)
+        continuation["continuation_of"] = "text"
+        artifact["nodes"][0].update(continuation_of="suffix", join_with=" ")
+        with self.assertRaisesRegex(ReferenceError, "cyclic continuations"):
+            self.validate(artifact)
+
+    def test_section_and_translation_bindings(self):
+        artifact = graph()
+        original = artifact["nodes"][0]
+        original.update(section=None, translation_of=None, language="ar")
+        translation = node("translation", language="en", translation_of="text", section="heading")
+        artifact["nodes"] += [
+            translation, node("heading", "heading", level=1, parent=None, toc=True),
+        ]
+        self.validate(artifact)
+        translation["section"] = "text"
+        with self.assertRaisesRegex(ReferenceError, "section"):
+            self.validate(artifact)
+        translation["section"] = None
+        translation["translation_of"] = "typo"
+        with self.assertRaisesRegex(ReferenceError, "translation target"):
+            self.validate(artifact)
+        translation["translation_of"] = "text"
+        original["translation_of"] = "translation"
+        with self.assertRaisesRegex(ReferenceError, "cyclic translations"):
+            self.validate(artifact)
+
     def test_review_coverage(self):
         artifact = graph()
         nodes = self.validate(artifact)

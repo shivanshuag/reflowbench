@@ -169,6 +169,57 @@ class SemanticScoreTests(unittest.TestCase):
                 notes = score_epub(epub, truth)["notes"]
                 self.assertEqual(notes["marker"]["matched"], expected)
 
+    def test_marker_offset_in_same_paragraph(self):
+        truth = graph()
+        truth["nodes"][5]["offset"] = len("Hier steht der erste")
+        epub = make_epub(self.path)
+        with ZipFile(epub) as archive:
+            members = {name: archive.read(name) for name in archive.namelist()}
+        chapter = "OEBPS/chapter.xhtml"
+        first = paragraph("first", "1", "notes.xhtml#note1")
+        marker = first[first.index("<a "):first.index("</p>")]
+        for cut, expected in [(truth["nodes"][5]["offset"], 2), (len(PROSE["first"]), 1)]:
+            with self.subTest(cut=cut):
+                text = f"<p>{PROSE['first'][:cut]}{marker}{PROSE['first'][cut:]}</p>"
+                with ZipFile(epub, "w") as archive:
+                    for name, value in members.items():
+                        if name == chapter:
+                            value = value.replace(first.encode(), text.encode())
+                        archive.writestr(name, value)
+                notes = score_epub(epub, truth)["notes"]
+                self.assertEqual(notes["complete"]["matched"], expected)
+
+    def test_order_allows_independent_heads_but_checks_transitive_precedence(self):
+        truth = graph()
+        truth["nodes"].append(dict(id="h3", kind="heading", text="Weiteres", level=1,
+                                   parent=None, toc=True))
+        truth["order"] += [["h1", "first"], ["third", "h2"]]
+        epub = make_epub(self.path)
+        with ZipFile(epub) as archive:
+            members = {name: archive.read(name) for name in archive.namelist()}
+        cases = [("h3", "h1", "h2"), ("h1", "h2", "h3"), ("h2", "h3", "h1")]
+        labels = {"h1": "Einleitung", "h2": "Schluss", "h3": "Weiteres"}
+        for index, order in enumerate(cases):
+            with self.subTest(order=order):
+                tag = "<h1 id='{key}'>{label}</h1>"
+                headings = "".join(tag.format(key=key, label=labels[key]) for key in order)
+                entries = "".join(f'<li><a href="chapter.xhtml#{key}">{labels[key]}</a></li>'
+                                  for key in order)
+                with ZipFile(epub, "w") as archive:
+                    for name, value in members.items():
+                        if name.endswith("/chapter.xhtml"):
+                            value = value[:value.index(b"<body>") + 6] + headings.encode() + b"</body></html>"
+                        elif name.endswith("/nav.xhtml"):
+                            value = (value[:value.index(b"<ol>")] + b"<ol>" + entries.encode()
+                                     + b"</ol></nav></body></html>")
+                        archive.writestr(name, value)
+                result = score_epub(epub, truth)
+                for dimension in ("headings", "toc"):
+                    self.assertEqual(result[dimension]["labels"]["matched"], 3)
+                    metric = result[dimension]["order"]
+                    self.assertEqual((metric["matched"], metric["expected"], metric["eligible"]),
+                                     (int(index < 2), 1, 1))
+
     def test_disallowed_placement_preserves_round_trip(self):
         notes = score_epub(make_epub(self.path), graph(("inline",)))["notes"]
         self.assertEqual(notes["round_trip"]["matched"], 2)

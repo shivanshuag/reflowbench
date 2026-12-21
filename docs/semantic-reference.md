@@ -24,9 +24,14 @@ Every node has an `id`, `kind`, one-based `page`, normalized `bbox` in `[x0, y0,
 
 - A heading adds `level`, `parent` as a heading ID or JSON null, and Boolean `toc`.
 - A note adds `label`, `marker` as a noteref ID, and one or more `placements` from `inline`, `after-paragraph`, `section-end`, and `book-end`.
-- A noteref uses `text` for the marker, `anchor` for the content node, and `target` for the note. The note and noteref must point to each other.
+- A noteref uses `text` for the marker, `anchor` for the content node, and `target` for the note. The note and noteref must point to each other. An optional `offset` is a zero-based Unicode code point position in the anchor text. The end-of-text position is allowed.
 - An exclusion uses kind `exclude` and adds a `reason`.
 - Other nodes may use `anchor` for a related content node and `captions` for a list of caption node IDs.
+- A continuation uses `continuation_of` for the preceding node and `join_with` for the string to insert between the text fragments. The string may be empty and the chain must be acyclic.
+- A translation uses `translation_of` for the original node of the same kind or JSON null for an original without a translation target. A non-null reference must point across language tags and translation links must be acyclic.
+- Where present, `section` is a heading node ID or JSON null for material without an assigned section.
+
+These checks validate graph structure and references. The adjudicator verifies that a marker is placed at the intended offset, a join reconstructs the text, a translation corresponds to the original, and a node belongs to its assigned section. The gate does not validate inline math offsets, external link destinations, or relationships encoded in other extension fields.
 
 The inventory contains `version`, `id`, `pdf_sha256`, `reviewer` set to `blind`, `pages`, `items`, and `uncertainties`. Each page entry contains a one-based `page` and a nonempty `observations` list. Each item has a locally unique `id`, a `kind`, a one-based `page`, and a `label`.
 

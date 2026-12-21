@@ -123,6 +123,8 @@ def validate_graph(graph, doc, pdf, reference, pages, plan):
     headings = {}
     ordering = {node: set() for node in nodes}
     anchors = {node: [] for node in nodes}
+    continuations = {node: [] for node in nodes}
+    translations = {node: [] for node in nodes}
 
     def target(value, field, kind=None):
         require(isinstance(value, str) and value in nodes, field)
@@ -155,6 +157,22 @@ def validate_graph(graph, doc, pdf, reference, pages, plan):
             anchor = target(node["anchor"], "anchor")
             require(anchor is not node and anchor["kind"] != "exclude", "anchor")
             anchors[node_id].append(node["anchor"])
+        if node.get("section") is not None:
+            require(target(node["section"], "section", "heading") is not node, "section")
+        if "continuation_of" in node:
+            previous = target(node["continuation_of"], "continuation target")
+            require(previous["kind"] != "exclude" and kind != "exclude", "continuation kind")
+            require(isinstance(node.get("join_with"), str), "continuation join_with")
+            continuations[node_id].append(node["continuation_of"])
+        else:
+            require("join_with" not in node, "continuation join_with")
+        if node.get("translation_of") is not None:
+            original = target(node["translation_of"], "translation target")
+            require(original["kind"] == kind and kind != "exclude", "translation kind")
+            require(node.get("language", graph["language"]).lower()
+                    != original.get("language", graph["language"]).lower(),
+                    "translation language")
+            translations[node_id].append(node["translation_of"])
         if "captions" in node:
             captions = array(node["captions"], "captions")
             for caption in captions:
@@ -180,6 +198,9 @@ def validate_graph(graph, doc, pdf, reference, pages, plan):
         if kind == "noteref":
             require("anchor" in node and anchor["kind"] not in ("noteref", "note")
                     and nonblank(node["text"]), "noteref anchor/text")
+            if "offset" in node:
+                offset = node["offset"]
+                require(integer(offset) and 0 <= offset <= len(anchor["text"]), "noteref offset")
             note = target(node.get("target"), "noteref target", "note")
             require(note.get("marker") == node_id, "note reciprocal binding")
     require(used == set(plan), "source plan coverage")
@@ -193,6 +214,8 @@ def validate_graph(graph, doc, pdf, reference, pages, plan):
     acyclic(ordering, "cyclic order")
     acyclic(headings, "cyclic heading hierarchy")
     acyclic(anchors, "cyclic anchors")
+    acyclic(continuations, "cyclic continuations")
+    acyclic(translations, "cyclic translations")
     return nodes
 
 

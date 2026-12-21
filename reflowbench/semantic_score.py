@@ -1,6 +1,7 @@
 """Score supported semantic relations in an EPUB against a reviewed graph."""
 
 import argparse
+from bisect import bisect_left
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 import json
@@ -10,7 +11,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from zipfile import BadZipFile, ZipFile
 
-from .epub import _BLOCK, _EPUB_TYPE, _hidden, _label, _ordered, _tag, _target, _value
+from .epub import _BLOCK, _EPUB_TYPE, _hidden, _label, _tag, _target, _value
 from .semantic_reference import read, verify_frozen
 
 
@@ -226,7 +227,19 @@ def _spans(spine, expected, skip):
     for token in tokens:
         value = _label(token[0])
         stream.append(value)
-        source.extend([positions[token.start()]] * len(value) + [positions[token.end() - 1]])
+        original = positions[token.start():token.end()]
+        if value == token[0]:
+            source.extend(original)
+        else:
+            mapped = []
+            for offset, position in enumerate(original, start=1):
+                normalized_length = len(unicodedata.normalize("NFC", token[0][:offset]))
+                # Combining characters can leave the normalized length unchanged.
+                if normalized_length < len(mapped):
+                    del mapped[normalized_length:]
+                mapped.extend([position] * (normalized_length - len(mapped)))
+            source.extend(mapped)
+        source.append(positions[token.end() - 1])
     searchable = " ".join(stream)
     spans = {}
     for key, value in expected.items():
@@ -237,7 +250,7 @@ def _spans(spine, expected, skip):
         hits = re.finditer(pattern, searchable)
         first = next(hits, None)
         if first is not None and next(hits, None) is None:
-            spans[key] = source[first.start()], source[first.end() - 1]
+            spans[key] = source[first.start():first.end()]
     return spans
 
 
@@ -246,11 +259,31 @@ def _block(spine, node):
                 if _tag(parent) in _BLOCK or _tag(parent) == "body")
 
 
-def _context(spine, marker, anchor, spans, skip):
+def _context(spine, marker, anchor, offset, spans, skip):
     if anchor["id"] not in spans:
         return False
-    first, last = spans[anchor["id"]]
+    span = spans[anchor["id"]]
+    first, last = span[0], span[-1]
     position = spine.start[marker]
+    if offset is not None:
+        text = anchor["text"]
+        if type(offset) is not int or not 0 <= offset <= len(text):
+            return False
+        left, right = _label(text[:offset]), _label(text[offset:])
+        whole = _label(text)
+        if left + right == whole:
+            start = end = len(left)
+        elif left + " " + right == whole:
+            start, end = len(left), len(left) + 1
+        else:
+            return False
+        if position < first or position > last:
+            block = _block(spine, marker)
+            if not spine.start[block] <= first <= last < spine.end[block]:
+                return False
+            if _label(_flat(block, skip)) != whole:
+                return False
+        return start <= bisect_left(span, position) <= end
     if first <= position <= last:
         return True
     block = _block(spine, marker)
@@ -320,7 +353,7 @@ def _score_notes(spine, nodes, headings):
                   if key in candidate.matches and candidate.container not in used_bodies]
         found = [marker for marker in markers - used_markers
                  if _marker_label(_value(marker)) == label
-                 and _context(spine, marker, anchor, spans, skip)]
+                 and _context(spine, marker, anchor, ref.get("offset"), spans, skip)]
         if len(found) == 1:
             marker = found[0]
             used_markers.add(marker)
@@ -347,7 +380,30 @@ def _score_notes(spine, nodes, headings):
     return result, skip
 
 
-def _score_headings(spine, headings, expected, skip):
+def _precedence(edges, selected):
+    outgoing = defaultdict(set)
+    for before, after in edges:
+        outgoing[before].add(after)
+    for key in selected:
+        pending = list(outgoing.get(key, ()))
+        seen = set()
+        while pending:
+            after = pending.pop()
+            if after in seen:
+                continue
+            seen.add(after)
+            pending.extend(outgoing.get(after, ()))
+        yield from ((key, after) for after in seen.intersection(selected))
+
+
+def _score_precedence(edges, selected, positions):
+    pairs = list(_precedence(edges, selected))
+    comparable = [(a, b) for a, b in pairs if a in positions and b in positions]
+    return dict(_rate(sum(positions[a] < positions[b] for a, b in comparable), len(comparable)),
+                eligible=len(pairs))
+
+
+def _score_headings(spine, headings, expected, skip, edges):
     expected_labels = {key: _label(node["text"]) for key, node in expected.items()}
     actual_labels = {node: _label(_flat(node, skip)) for node in headings}
     left = Counter(expected_labels.values())
@@ -374,8 +430,8 @@ def _score_headings(spine, headings, expected, skip):
         "labels": _rate((left & right).total(), len(expected), len(headings)),
         "levels": _rate((left_levels & right_levels).total(), len(expected), len(headings)),
         "hierarchy": _rate(hierarchy, len(expected)),
-        "order": _rate(_ordered(list(expected_labels.values()), list(actual_labels.values())),
-                       len(expected)),
+        "order": _score_precedence(edges, expected.keys(),
+                                   {key: spine.start[node] for key, node in matched.items()}),
         "unresolved_identities": sum(left[label] > 1 or right[label] > 1
                                      for label in expected_labels.values()),
     }
@@ -399,7 +455,7 @@ def _heading_target(spine, address, headings, skip):
     return None
 
 
-def _score_toc(spine, navigation, headings, expected, matched, skip):
+def _score_toc(spine, navigation, headings, expected, matched, skip, edges):
     visible = {key: node for key, node in expected.items() if node["toc"]}
     labels = {key: _label(node["text"]) for key, node in visible.items()}
     destinations = {node: key for key, node in matched.items() if key in visible}
@@ -436,7 +492,9 @@ def _score_toc(spine, navigation, headings, expected, matched, skip):
         "targets": _rate(len(set(target_ids)), total, actual),
         "pairs": _rate(len(set(paired)), total, actual),
         "hierarchy": _rate(hierarchy, total),
-        "order": _rate(_ordered(list(visible), paired), total),
+        "order": _score_precedence(edges, visible.keys(),
+                                   {key: indices[0] for key, indices in correct.items()
+                                    if len(indices) == 1}),
     }
 
 
@@ -454,7 +512,7 @@ def _score_order(spine, nodes, edges, skip):
     eligible = {key: _label(node["text"]) for key, node in nodes.items()
                 if node["kind"] not in {"note", "noteref", "exclude"}
                 and _long_span(node["text"])}
-    spans = _spans(spine, eligible, skip)
+    spans = {key: (span[0], span[-1]) for key, span in _spans(spine, eligible, skip).items()}
     eligible_edges = [(a, b) for a, b in edges if a in eligible and b in eligible]
     comparable = [(spans[a], spans[b]) for a, b in eligible_edges if a in spans and b in spans
                   and (spans[a][1] < spans[b][0] or spans[b][1] < spans[a][0])]
@@ -489,11 +547,12 @@ def score_epub(epub_path, graph, *, reference_state=None, status=None, explorato
     notes, skip = _score_notes(spine, nodes, raw_headings)
     headings = [node for node in raw_headings if not any(spine.inside(node, item) for item in skip)]
     expected = {key: node for key, node in nodes.items() if node["kind"] == "heading"}
-    heading_scores, matched = _score_headings(spine, headings, expected, skip)
+    edges = graph["order"]
+    heading_scores, matched = _score_headings(spine, headings, expected, skip, edges)
     return dict(result, status="exploratory" if pending else "scored",
                 notes=notes, headings=heading_scores,
-                toc=_score_toc(spine, navigation, headings, expected, matched, skip),
-                main_order=_score_order(spine, nodes, graph["order"], skip))
+                toc=_score_toc(spine, navigation, headings, expected, matched, skip, edges),
+                main_order=_score_order(spine, nodes, edges, skip))
 
 
 def main(argv=None):
