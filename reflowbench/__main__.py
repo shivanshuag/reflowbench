@@ -14,6 +14,8 @@ COMMANDS = {
     "annotations": "annotations",
     "compare": "compare",
     "editorial": "editorial",
+    "equations": "equations",
+    "structure-check": "structure_check",
     "run": "runner",
 }
 

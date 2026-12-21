@@ -105,3 +105,7 @@ terms.
 See the [ideal EPUB specification](docs/ideal-epub.md) and
 [ground-truth architecture and experimental editorial evaluator](docs/ground-truth.md).
 Run the [synthetic editorial controls](docs/editorial-controls.md) to exercise the PDF-bound gate.
+
+Run `reflowbench equations EPUB MATH_EVIDENCE` or
+`reflowbench structure-check EPUB STRUCTURE_EVIDENCE` for source-evidence diagnostics.
+The [offline paper pilot](docs/check-papers.md) runs both checks on existing EPUBs.
