@@ -76,6 +76,8 @@ The [content-aware results](docs/content-results.md) report matched text fidelit
 coverage, reading order, and separate math and table evidence on the same inputs.
 The [25-document pilot](docs/pilot25.md) extends the comparison with
 independently model-reviewed references and rendered table and figure results.
+The [50-document pilot](docs/pilot50.md) adds a separate extraction-only track
+and documents the replay of the alignment scorer on the original 25 PDFs.
 
 Generate [text and structure controls](docs/fixtures.md) to check the scorer,
 [layout controls](docs/layouts.md) to test geometry and reading order, and
