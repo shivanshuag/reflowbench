@@ -1,8 +1,10 @@
 """Prepare and verify local review packs for public PDF candidates."""
 
 import argparse
+from base64 import b64encode
 from collections import defaultdict
 from hashlib import sha256
+from html import escape
 import json
 from pathlib import Path
 import tempfile
@@ -229,16 +231,16 @@ def validate(pack: Path) -> int:
     return len(_reviewed(pack)[2])
 
 
-def promote(pack: Path, out: Path) -> Path:
-    """Build a registry corpus containing the approved PDF and reference."""
-    candidate, data, pages = _reviewed(pack)
+def _export_document(
+    stage: Path, candidate: dict, data: bytes, pages: list[dict], tier: str
+) -> tuple[dict, str]:
     identifier = candidate["id"]
     source = f"pdfs/{identifier}.pdf"
     reference = f"references/{identifier}.txt"
     fields = ("id", "type", "languages", "scripts", "direction", "multilingual",
               "publisher", "licence", "sha256", "provenance", "features")
     row = {field: candidate[field] for field in fields}
-    row.update(source=source, reference=reference, tier="reviewed")
+    row.update(source=source, reference=reference, tier=tier)
     truth = defaultdict(list)
     for page in pages:
         for region in page["regions"]:
@@ -246,19 +248,144 @@ def promote(pack: Path, out: Path) -> Path:
                 truth[region["kind"] + "s"].append(region["text"])
     if truth:
         row["truth"] = dict(truth)
+    (stage / source).write_bytes(data)
+    text = "\n\n".join(
+        page["transcription"].strip() for page in pages if page["status"] == "text"
+    ) + "\n"
+    reference_bytes = text.encode("utf-8")
+    (stage / reference).write_bytes(reference_bytes)
+    return row, _hash(reference_bytes)
+
+
+def _corpus_dirs(stage: Path) -> None:
+    (stage / "pdfs").mkdir()
+    (stage / "references").mkdir()
+
+
+def promote(pack: Path, out: Path) -> Path:
+    """Build a registry corpus containing the approved PDF and reference."""
+    candidate, data, pages = _reviewed(pack)
     with _target(out) as temp:
         stage = Path(temp)
-        (stage / "pdfs").mkdir()
-        (stage / "references").mkdir()
-        (stage / source).write_bytes(data)
-        text = "\n\n".join(
-            page["transcription"].strip() for page in pages if page["status"] == "text"
-        ) + "\n"
-        (stage / reference).write_bytes(text.encode("utf-8"))
+        _corpus_dirs(stage)
+        row, _ = _export_document(stage, candidate, data, pages, "reviewed")
         _write(stage / "manifest.jsonl", row)
         load_manifest(stage / "manifest.jsonl")
         stage.rename(out)
     return out / "manifest.jsonl"
+
+
+def pilot(packs: list[Path], out: Path, model: str) -> Path:
+    """Export completed model drafts and record the inputs used for scoring."""
+    if not model.strip() or not model.isprintable():
+        raise ValueError("model must be a nonblank model identifier")
+    if not packs:
+        raise ValueError("at least one annotation pack is required")
+    ids = set()
+    sources = set()
+    rows = []
+    documents = []
+    with _target(out) as temp:
+        stage = Path(temp)
+        _corpus_dirs(stage)
+        for pack in packs:
+            candidate = _candidate(pack)
+            identifier, source_digest = candidate["id"], candidate["sha256"]
+            if identifier in ids or source_digest in sources:
+                raise ValueError(f"duplicate candidate ID or source PDF: {identifier}")
+            ids.add(identifier)
+            sources.add(source_digest)
+            if any((pack / "approvals").glob("*.json")):
+                raise ValueError(f"{identifier}: pilot packs must have no human approvals")
+            try:
+                data = _source(pack, candidate)
+                with _pdf(data) as doc:
+                    validated = [_annotation(pack, page, candidate) for page in doc]
+                pages = [annotation for annotation, _ in validated]
+                if all(page["status"] == "no-text" for page in pages):
+                    raise ValueError("document has no scorable transcription")
+            except (OSError, ValueError, RuntimeError) as error:
+                raise ValueError(f"{identifier}: {error}") from error
+            row, reference_digest = _export_document(stage, candidate, data, pages, "model-draft")
+            rows.append(row)
+            documents.append({
+                "id": identifier,
+                "source_sha256": source_digest,
+                "reference_sha256": reference_digest,
+                "pages": [
+                    {
+                        "page": annotation["page"],
+                        "status": annotation["status"],
+                        "image_sha256": annotation["image_sha256"],
+                        "annotation_sha256": page_digest,
+                    }
+                    for annotation, page_digest in validated
+                ],
+            })
+        manifest = stage / "manifest.jsonl"
+        manifest.write_bytes(b"".join(_json(row) + b"\n" for row in rows))
+        load_manifest(manifest)
+        _write(stage / "pilot-ledger.json", {
+            "version": 1,
+            "tier": "model-draft",
+            "model": model.strip(),
+            "manifest_sha256": _hash(manifest.read_bytes()),
+            "documents": documents,
+        })
+        stage.rename(out)
+    return out / "manifest.jsonl"
+
+
+def preview(pack: Path, out: Path) -> Path:
+    """Write a standalone review sheet for the current annotations."""
+    candidate = _candidate(pack)
+    data = _source(pack, candidate)
+    title = escape(candidate["id"])
+    with _pdf(data) as doc, _target(out) as temp:
+        sheet = Path(temp) / "review.html"
+        with sheet.open("w", encoding="utf-8") as stream:
+            stream.write(f"""<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review {title}</title>
+<style>
+body {{font: 1rem/1.5 system-ui, sans-serif; margin: 2rem; color: #1b1b1b}}
+section {{border-top: 1px solid #aaa; margin-block: 2rem}}
+.columns {{display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem}}
+img {{width: 100%; border: 1px solid #aaa}}
+pre {{white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; unicode-bidi: plaintext}}
+@media (max-width: 650px) {{.columns {{grid-template-columns: 1fr}}}}
+</style>
+<h1>Review {title}</h1>
+""")
+            for page in doc:
+                number = page.number + 1
+                annotation = _read(pack / "pages" / f"{number}.json")
+                if not isinstance(annotation, dict):
+                    raise ValueError(f"page {number}: invalid annotation fields")
+                image = b64encode(_png(page)).decode("ascii")
+                transcription = escape(str(annotation.get("transcription") or ""))
+                reason = escape(str(annotation.get("reason") or ""))
+                status = escape(str(annotation.get("status") or "Unspecified"))
+                regions = escape(json.dumps(annotation.get("regions", []), ensure_ascii=False, indent=2))
+                unresolved = escape(json.dumps(annotation.get("unresolved", []), ensure_ascii=False, indent=2))
+                stream.write(f"""<section id="page-{number}">
+<h2>Page {number}</h2>
+<div class="columns">
+<img alt="Source PDF page {number}" src="data:image/png;base64,{image}">
+<div>
+<p>Page status <span dir="auto">{status}</span></p>
+<p dir="auto">{reason}</p>
+<h3>Transcription</h3>
+<pre dir="auto">{transcription}</pre>
+<h3>Unresolved items</h3>
+<pre dir="auto">{unresolved}</pre>
+<details><summary>Regions</summary><pre dir="auto">{regions}</pre></details>
+</div></div></section>
+""")
+        out.hardlink_to(sheet)
+    return out
 
 
 def main() -> None:
@@ -279,6 +406,13 @@ def main() -> None:
             command.add_argument("--digest", required=True)
         if name == "promote":
             command.add_argument("--out", type=Path, required=True)
+    draft = commands.add_parser("pilot", help="export completed model drafts for pilot scoring")
+    draft.add_argument("packs", type=Path, nargs="+")
+    draft.add_argument("--out", type=Path, required=True)
+    draft.add_argument("--model", required=True)
+    sheet = commands.add_parser("preview", help="write a local HTML review sheet")
+    sheet.add_argument("pack", type=Path)
+    sheet.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     try:
         if args.command == "prepare":
@@ -289,6 +423,10 @@ def main() -> None:
             result = approve(args.pack, args.page, args.reviewer, args.digest)
         elif args.command == "promote":
             result = promote(args.pack, args.out)
+        elif args.command == "preview":
+            result = preview(args.pack, args.out)
+        elif args.command == "pilot":
+            result = pilot(args.packs, args.out, args.model)
         else:
             result = validate(args.pack)
     except (OSError, ValueError, RuntimeError) as error:

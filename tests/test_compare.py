@@ -51,6 +51,8 @@ class ComparisonTests(unittest.TestCase):
         compare.run(self.file, self.out, 2, "pdftotext", exact=True)
         summary = json.loads((self.out / "summary.json").read_text())
         self.assertTrue(summary["exact"])
+        self.assertNotIn("labels", summary)
+        self.assertNotIn("Per-document character error rate", (self.out / "summary.md").read_text())
         paired = summary["overall"]["paired"]
         self.assertEqual(paired["documents"], 1)
         self.assertEqual(paired["before"]["deletions"], 1)
@@ -71,6 +73,28 @@ class ComparisonTests(unittest.TestCase):
             self.assertNotIn(r"\u03b2eta", output.read_text())
         with self.assertRaises(ValueError):
             compare.run(self.file, self.out, 1, "pdftotext")
+
+    def test_labeled_cli_report_escapes_text_and_shows_document_outcomes(self):
+        self.inputs(dict(self.pair, id="z | <img>", after=None), self.pair)
+        command = [
+            sys.executable, "-m", "reflowbench", "compare", str(self.file), "--out", str(self.out),
+            "--before-label", "Current [build]", "--after-label", "Candidate | beta",
+        ]
+        result = subprocess.run(command[:-2], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 2)
+        self.assertIn("must be supplied together", result.stderr)
+        self.assertFalse(self.out.exists())
+        result = subprocess.run(command, capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        report = (self.out / "summary.md").read_text()
+        self.assertIn("**Before** Current &#91;build&#93;", report)
+        self.assertIn("**After** Candidate &#124; beta", report)
+        self.assertIn("| example | 25.00000% (1 / 4) | 0.00000% (0 / 4) |", report)
+        self.assertIn("| z &#124; &#60;img&#62; | 25.00000% (1 / 4) | 100.00000% (4 / 4) · Refusal |", report)
+        self.assertNotIn("<img>", report)
+        self.assertNotIn(str(self.root), report)
+        summary = json.loads((self.out / "summary.json").read_text())
+        self.assertEqual(summary["labels"], {"before": "Current [build]", "after": "Candidate | beta"})
 
     def test_metadata_facets_include_each_tag_once(self):
         self.inputs(

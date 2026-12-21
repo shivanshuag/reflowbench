@@ -73,3 +73,42 @@ It joins transcriptions in physical page order and promotes labeled headings
 and captions into the registry truth. The other regions stay in the review
 pack for inspection. Keep the pack with the resulting registry corpus as its
 review record.
+
+## Model-draft pilot scoring
+
+For exploratory scoring, complete the annotations in each model-transcribed
+pack and export them to a fresh directory. Supply the identifier of the model
+that transcribed the packs.
+
+```sh
+python -m reflowbench annotations pilot work/draft-a work/draft-b \
+  --model MODEL_IDENTIFIER --out work/pilot
+python -m reflowbench registry validate work/pilot/manifest.jsonl
+```
+
+The export verifies the source PDF, rendered page images and annotations.
+Every page needs a completed transcription or a documented `no-text` status,
+with no unresolved items and at least one scorable page per document. Use
+distinct candidate IDs and source PDFs. Pilot packs must have no human approval
+records. All manifest rows and their downstream comparison facets use the
+`model-draft` tier. Interpret pilot scores as agreement with model-generated
+references. For reviewed ground truth, follow the human approval workflow above.
+
+Keep the input packs with `pilot-ledger.json`. The ledger records the model
+identifier supplied on the command line and SHA-256 digests of the manifest,
+each source PDF and exported reference, and each page image and annotation.
+An annotation digest is the value printed by `annotations digest`.
+
+## Local review sheet
+
+Generate a standalone HTML file to inspect source pages and the current
+transcriptions side by side, including incomplete drafts.
+
+```sh
+python -m reflowbench annotations preview work/draft-a --out work/draft-a.html
+```
+
+Open the file locally in a browser. Each page shows its status and unresolved
+items, with an expandable list of regions. The file embeds the source page
+images and requires no network access. Use the approval commands separately
+after independently reviewing the current page digest.

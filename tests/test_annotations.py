@@ -4,8 +4,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from reflowbench.annotations import approve, digest, prepare, promote, validate
-from reflowbench.registry import load_manifest
+from reflowbench.annotations import approve, digest, pilot, prepare, preview, promote, validate
+from reflowbench.compare import run
+from reflowbench.registry import load_manifest, write_pairs
 
 try:
     import pymupdf
@@ -136,3 +137,86 @@ class AnnotationTest(unittest.TestCase):
         mismatch.write_bytes(self.pdf.read_bytes() + b"garbage")
         with self.assertRaisesRegex(ValueError, "SHA-256"):
             prepare(self.catalog, "test-document", mismatch, self.root / "unused")
+
+    def test_pilot_ledger_and_scoring_tier(self):
+        self.annotate(1, "First heading")
+        self.annotate(2, "Second heading")
+        first = self.pack
+        second_pdf = self.root / "second.pdf"
+        with pymupdf.open() as pdf:
+            pdf.new_page().insert_text((50, 50), "Another heading")
+            pdf.save(second_pdf)
+        candidate = json.loads(self.catalog.read_text(encoding="utf-8"))
+        candidate.update(id="second-document", sha256=sha256(second_pdf.read_bytes()).hexdigest())
+        self.catalog.write_text(json.dumps(candidate), encoding="utf-8")
+        self.pack = self.root / "second-pack"
+        prepare(self.catalog, "second-document", second_pdf, self.pack)
+        self.annotate(1, "Another heading")
+        out = self.root / "pilot"
+        manifest = pilot([first, self.pack], out, "example-model")
+        rows = load_manifest(manifest)
+        self.assertEqual([row["tier"] for row in rows], ["model-draft", "model-draft"])
+        ledger = json.loads((out / "pilot-ledger.json").read_text(encoding="utf-8"))
+        self.assertEqual(ledger["model"], "example-model")
+        self.assertEqual(ledger["manifest_sha256"], sha256(manifest.read_bytes()).hexdigest())
+        for row, document, pack in zip(rows, ledger["documents"], (first, self.pack)):
+            self.assertEqual(document["source_sha256"], row["sha256"])
+            self.assertEqual(
+                document["reference_sha256"], sha256((out / row["reference"]).read_bytes()).hexdigest()
+            )
+            for page in document["pages"]:
+                self.assertEqual(page["annotation_sha256"], digest(pack, page["page"]))
+        before = self.root / "before"
+        before.mkdir()
+        for row in rows:
+            (before / f'{row["id"]}.refusal.json').write_text('{"code": "unsupported"}')
+        pairs = self.root / "pairs.jsonl"
+        write_pairs(manifest, before, before, pairs)
+        scores = self.root / "scores"
+        run(pairs, scores, 1, "pdftotext")
+        summary = json.loads((scores / "summary.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(summary["facets"]["tier"]), {"model-draft"})
+        report = (scores / "summary.md").read_text(encoding="utf-8")
+        self.assertIn("**Model-draft references.**", report.splitlines()[2])
+        draft_pair, other_pair = [json.loads(line) for line in pairs.read_text().splitlines()]
+        other_pair["tier"] = "synthetic"
+        pairs.write_text(json.dumps(draft_pair) + "\n" + json.dumps(other_pair) + "\n")
+        mixed = self.root / "mixed-scores"
+        run(pairs, mixed, 1, "pdftotext")
+        self.assertIn("**Mixed reference tiers.**", (mixed / "summary.md").read_text())
+        with self.assertRaisesRegex(ValueError, "output already exists"):
+            pilot([first], out, "example-model")
+
+    def test_pilot_rejects_incomplete_duplicate_and_approved_packs(self):
+        self.annotate(1, "First heading")
+        out = self.root / "pilot"
+        with self.assertRaisesRegex(ValueError, "page 2: transcription"):
+            pilot([self.pack], out, "example-model")
+        self.annotate(2, "Second heading", unresolved=["verify punctuation"])
+        with self.assertRaisesRegex(ValueError, "unresolved"):
+            pilot([self.pack], out, "example-model")
+        self.annotate(2, "Second heading", unresolved=[])
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            pilot([self.pack, self.pack], out, "example-model")
+        with self.assertRaisesRegex(ValueError, "model"):
+            pilot([self.pack], out, " ")
+        self.sign(1)
+        with self.assertRaisesRegex(ValueError, "human approvals"):
+            pilot([self.pack], out, "example-model")
+        self.assertFalse(out.exists())
+
+    def test_preview_includes_incomplete_pages_and_escapes_annotation(self):
+        self.annotate(1, "عنوان <script>alert(1)</script>", unresolved=["check <caption>"])
+        out = self.root / "review.html"
+        self.assertEqual(preview(self.pack, out), out)
+        html = out.read_text(encoding="utf-8")
+        self.assertEqual(html.count("data:image/png;base64,"), 2)
+        self.assertIn("Page 2", html)
+        self.assertIn('dir="auto"', html)
+        self.assertIn("<summary>Regions</summary>", html)
+        self.assertIn("عنوان &lt;script&gt;alert(1)&lt;/script&gt;", html)
+        self.assertIn("check &lt;caption&gt;", html)
+        self.assertNotIn("<script>", html)
+        self.assertEqual(list((self.pack / "approvals").iterdir()), [])
+        with self.assertRaisesRegex(ValueError, "output already exists"):
+            preview(self.pack, out)

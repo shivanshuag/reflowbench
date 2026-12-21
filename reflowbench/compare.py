@@ -7,6 +7,7 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from filecmp import cmp
 import json
 from pathlib import Path
+from string import punctuation
 import subprocess
 import sys
 
@@ -228,9 +229,49 @@ def rate(values, prefix=""):
     return f'{100 * values[prefix + "edits"] / n:.5f}%' if n else "—"
 
 
-def markdown(summary):
-    lines = [
-        "# Content fidelity", "",
+def markdown_text(value):
+    # Entities keep user-supplied punctuation out of Markdown and HTML syntax.
+    text = " ".join(value.split())
+    return "".join(
+        f"&#{ord(char)};" if char in punctuation else char for char in text if char.isprintable()
+    )
+
+
+def document_score(values):
+    if values["scored"]:
+        cell = f"{rate(values)} ({values['edits']:,} / {values['ref_chars']:,})"
+        if values["bounded"]:
+            cell += " upper bound"
+    else:
+        cell = "Unscored"
+    if values["refused"]:
+        cell += " · Refusal"
+    return cell
+
+
+def markdown(summary, documents=()):
+    lines = ["# Content fidelity", ""]
+    tiers = summary["facets"].get("tier", {})
+    if "model-draft" in tiers:
+        lines.extend([
+            "**Model-draft references.** Scores for this tier measure agreement with model transcriptions.",
+            "",
+        ])
+        if len(tiers) > 1 or tiers["model-draft"]["all"]["documents"] < summary["overall"]["all"]["documents"]:
+            lines.extend([
+                "**Mixed reference tiers.** Overall scores combine model-draft documents with other documents. "
+                "See the Tier rows for separate scores.",
+                "",
+            ])
+    labels = summary.get("labels")
+    if labels:
+        lines.extend([
+            f"**Before** {markdown_text(labels['before'])}",
+            "",
+            f"**After** {markdown_text(labels['after'])}",
+            "",
+        ])
+    lines.extend([
         "Character error rates divide total edits by reference characters. Lower is better.",
         "All includes refusals as empty output. Paired requires two EPUBs.",
         "Blank references are excluded from both rates. Documents with bounded alignments "
@@ -239,7 +280,7 @@ def markdown(summary):
         "| Scope | Value | Set | Scored | EPUBs before → after | Literal error before → after | Character error before → after | "
         "Reflow error before → after | Fewer / more edits | Bounded before → after¹ |",
         "|---|---|---|---:|---:|---:|---:|---:|---:|---:|",
-    ]
+    ])
     sections = [("Overall", "—", summary["overall"])]
     sections.extend(("Group", label, group) for label, group in sorted(summary["groups"].items()))
     for facet, groups in summary["facets"].items():
@@ -267,6 +308,17 @@ def markdown(summary):
                      f"| {d['higher']} / {d['lower']} |")
     lines += ["", f"Documents flagged for review: {summary['regressed_documents']}. "
               "See regressions.json for per-document deltas."]
+    if labels:
+        before, after = (markdown_text(labels[side]) for side in SIDES)
+        lines.extend([
+            "", "## Per-document character error rate", "",
+            "Each percentage is followed by edits / reference characters.",
+            "",
+            f"| Document | {before} (before) | {after} (after) |",
+            "|---|---:|---:|",
+        ])
+        for identifier, before_cell, after_cell in sorted(documents):
+            lines.append(f"| {markdown_text(identifier)} | {before_cell} | {after_cell} |")
     return "\n".join(lines) + "\n"
 
 
@@ -288,7 +340,14 @@ def regression_reasons(row):
     return changes
 
 
-def run(path, out, jobs, pdftotext, exact=False, limit=0):
+def run(path, out, jobs, pdftotext, exact=False, limit=0, *, before_label=None, after_label=None):
+    labels = None
+    if before_label is not None or after_label is not None:
+        values = (before_label, after_label)
+        if not all(isinstance(label, str) and label.strip() and label.isprintable() for label in values):
+            raise ValueError("supply both --before-label and --after-label as nonblank, printable names")
+        labels = {side: label.strip() for side, label in zip(SIDES, values)}
+
     if limit < 0:
         raise ValueError("samples must be nonnegative")
     items = manifest(path)
@@ -301,6 +360,9 @@ def run(path, out, jobs, pdftotext, exact=False, limit=0):
         "groups": {},
         "facets": {facet: {} for facet in FACETS},
     }
+    documents = []
+    if labels:
+        summary["labels"] = labels
     regressions = {}
     with (out / "results.jsonl").open("x", encoding="utf-8") as stream:
         with ProcessPoolExecutor(max_workers=jobs) as pool:
@@ -316,6 +378,8 @@ def run(path, out, jobs, pdftotext, exact=False, limit=0):
                         f"{tasks[future]} failed ({type(exc).__name__}).{hint}"
                     ) from None
                 update(summary, row)
+                if labels:
+                    documents.append((row["id"], document_score(row["before"]), document_score(row["after"])))
                 reasons = regression_reasons(row)
                 if reasons:
                     regressions[row["id"]] = reasons
@@ -326,7 +390,7 @@ def run(path, out, jobs, pdftotext, exact=False, limit=0):
     (out / "regressions.json").write_text(
         json.dumps(regressions, sort_keys=True, indent=2) + "\n", encoding="utf-8"
     )
-    (out / "summary.md").write_text(markdown(summary), encoding="utf-8")
+    (out / "summary.md").write_text(markdown(summary, documents), encoding="utf-8")
     tmp = out / "summary.json.tmp"
     tmp.write_text(json.dumps(summary, sort_keys=True, indent=2) + "\n", encoding="utf-8")
     tmp.replace(out / "summary.json")
@@ -345,9 +409,16 @@ if __name__ == "__main__":
                         help="include up to N code point edits per side in each result")
     parser.add_argument("--fail-on-regression", action="store_true",
                         help="exit 2 after reporting any document-level regression")
+    parser.add_argument("--before-label", help="display name for the before run")
+    parser.add_argument("--after-label", help="display name for the after run")
     args = parser.parse_args()
+    if (args.before_label is None) != (args.after_label is None):
+        parser.error("--before-label and --after-label must be supplied together")
     try:
-        count = run(args.manifest, args.out, args.jobs, args.pdftotext, args.exact, args.samples)
+        count = run(
+            args.manifest, args.out, args.jobs, args.pdftotext, args.exact, args.samples,
+            before_label=args.before_label, after_label=args.after_label,
+        )
         if count and args.fail_on_regression:
             parser.exit(2, f"{count} regressed documents. See regressions.json.\n")
     except (ValueError, RuntimeError, OSError) as error:

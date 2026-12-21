@@ -37,7 +37,11 @@ exit **2**, with a usage error. A completed regression gate writes
 report directory. Use a fresh report directory for each comparison.
 
 To compare converter runs, follow the [runner contract](docs/runner.md), pair
-their outcomes with the same corpus, and score the resulting manifest.
+their outcomes with the same corpus, and score the resulting manifest. Pass both
+`--before-label "Current build"` and `--after-label "Candidate build"` to record
+the run names in the summaries and include a per-document character error rate
+table in `summary.md`. Each row includes edits and reference characters, and
+marks refusals explicitly.
 Review the overall and paired results alongside language, script, direction,
 type, tier, and multilingual facets. See the
 [metric definitions](docs/metrics.md) and [corpus format](docs/corpus.md).
@@ -62,7 +66,8 @@ python -m reflowbench catalog fetch corpus/catalog/*.jsonl \
 
 To use a candidate in scoring, follow the [local review workflow](docs/annotations.md)
 to prepare a checked reference and register the PDF and annotations in a
-[corpus manifest](docs/corpus.md).
+[corpus manifest](docs/corpus.md). For exploratory scoring against a model
+transcription, use the [model-draft pilot workflow](docs/annotations.md#model-draft-pilot-scoring).
 
 Generate [text and structure controls](docs/fixtures.md) to check the scorer,
 [layout controls](docs/layouts.md) to test geometry and reading order, and
