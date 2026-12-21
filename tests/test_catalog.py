@@ -1,8 +1,10 @@
 import contextlib
 from hashlib import sha256
+import http.client
 import io
 import json
 from pathlib import Path
+import socket
 import tempfile
 import unittest
 from unittest.mock import Mock, patch
@@ -43,14 +45,21 @@ class CatalogTests(unittest.TestCase):
         first = self.catalog("first.jsonl")
         second = self.catalog(
             "second.jsonl", id="another-candidate", publisher="Other Press",
-            languages=["AR"], multilingual=False,
+            languages=["AR", "ar-EG"], scripts=["Arab"], multilingual=False,
             sha256="f" * 64, url="https://example.org/other.pdf",
             provenance="https://example.org/paper#page=10",
         )
         summary = coverage(load_catalog([first, second]))
-        self.assertEqual(summary["all"]["languages"], {"en": 1, "ar": 2})
+        self.assertEqual(summary["all"]["languages"], {"en": 1, "ar": 2, "ar-eg": 1})
+        self.assertEqual(summary["all"]["primary_languages"], {"en": 1, "ar": 2})
         self.assertEqual(summary["all"]["publishers"], {"Example Press": 1, "Other Press": 1})
         self.assertEqual(summary["multilingual"]["candidates"], 1)
+        self.assertEqual(summary["multilingual"]["languages"], {"en": 1, "ar": 1})
+        self.assertEqual(summary["multilingual"]["scripts"], {"Arab": 1, "Latn": 1})
+        self.assertEqual(summary["single_language"]["candidates"], 1)
+        self.assertEqual(summary["single_language"]["languages"], {"ar": 1, "ar-eg": 1})
+        self.assertEqual(summary["single_language"]["primary_languages"], {"ar": 1})
+        self.assertEqual(summary["single_language"]["scripts"], {"Arab": 1})
         output = io.StringIO()
         with contextlib.redirect_stdout(output):
             self.assertEqual(main(["validate", str(first), str(second)]), 0)
@@ -93,6 +102,28 @@ class CatalogTests(unittest.TestCase):
         with patch("reflowbench.catalog._open_pdf") as remote:
             self.assertEqual(fetch_pdf(ROW, self.directory, max_bytes=100, timeout=1), result)
             remote.assert_not_called()
+
+    def test_fetch_handles_connection_closed_after_final_content_length_byte(self):
+        @contextlib.contextmanager
+        def open_pdf(url, deadline):
+            client, server = socket.socketpair()
+            with client, server:
+                headers = (
+                    "HTTP/1.1 200 OK\r\n"
+                    "Connection: close\r\n"
+                    f"Content-Length: {len(PDF)}\r\n\r\n"
+                )
+                server.sendall(headers.encode("ascii") + PDF)
+                with http.client.HTTPResponse(client) as response:
+                    response.begin()
+                    # HTTPSConnection gives the response file ownership in this case.
+                    client.close()
+                    yield response, client
+                    self.assertEqual(client.fileno(), -1)
+
+        with patch("reflowbench.catalog._open_pdf", open_pdf):
+            result = fetch_pdf(ROW, self.directory, max_bytes=100, timeout=1)
+        self.assertEqual(result.read_bytes(), PDF)
 
     def test_bad_download_leaves_no_file(self):
         for data, limit, message in (

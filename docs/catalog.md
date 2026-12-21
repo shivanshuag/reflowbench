@@ -8,7 +8,7 @@ The JSON Lines files in `corpus/catalog/` record public source PDFs and licence 
 reflowbench catalog validate corpus/catalog/*.jsonl
 ```
 
-Validation runs offline. It checks the row format and rejects duplicate IDs, checksums, and download URLs across all supplied files. The JSON summary counts candidates by language, script, direction, document type, licence, publisher, and feature. It includes a separate count for the multilingual subset. A candidate can contribute to several language, script, and feature counts.
+Validation runs offline. It checks the row format and rejects duplicate IDs, checksums, and download URLs across all supplied files. The JSON summary counts candidates by language tag, primary language subtag, script, direction, document type, licence, publisher, and feature. It reports the same breakdown for all candidates, the `multilingual` subset, and the `single_language` subset. Each candidate contributes at most once per primary language subtag, so a document tagged `pt-BR` and `pt-PT` counts once under `pt` in `primary_languages`.
 
 Each row has the following fields.
 

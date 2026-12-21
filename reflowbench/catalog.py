@@ -121,6 +121,11 @@ def coverage(rows: list[dict]) -> dict:
                 value.lower() if key == "languages" else value
                 for row in subset for value in row[key]
             ))
+        result["primary_languages"] = dict(Counter(
+            language
+            for row in subset
+            for language in {tag.lower().split("-", 1)[0] for tag in row["languages"]}
+        ))
         for key in ("direction", "type", "licence", "publisher"):
             result[f"{key}s"] = dict(Counter(row[key] for row in subset))
         return result
@@ -128,6 +133,7 @@ def coverage(rows: list[dict]) -> dict:
     return {
         "all": counts(rows),
         "multilingual": counts([row for row in rows if row["multilingual"]]),
+        "single_language": counts([row for row in rows if not row["multilingual"]]),
     }
 
 
@@ -238,11 +244,14 @@ def fetch_pdf(row: dict, directory: Path, *, max_bytes: int, timeout: int) -> Pa
             raise ValueError(f"invalid Content-Length or PDF exceeds {max_bytes} bytes")
         if response.getheader("Content-Encoding", "identity").lower() != "identity":
             raise ValueError("unexpected Content-Encoding for PDF")
+
+        def set_read_timeout():
+            # HTTPResponse can release the socket as soon as it reads the last byte.
+            if sock.fileno() != -1:
+                sock.settimeout(_remaining(deadline))
+
         with tempfile.NamedTemporaryFile(dir=directory) as temporary:
-            digest = _copy_pdf(
-                response, temporary, max_bytes,
-                before_read=lambda: sock.settimeout(_remaining(deadline)),
-            )
+            digest = _copy_pdf(response, temporary, max_bytes, before_read=set_read_timeout)
             if digest != row["sha256"]:
                 raise ValueError("SHA-256 mismatch for downloaded PDF")
             temporary.flush()
