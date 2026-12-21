@@ -15,6 +15,7 @@ COMMANDS = {
     "compare": "compare",
     "editorial": "editorial",
     "equations": "equations",
+    "inline-math": "inline_math",
     "structure-check": "structure_check",
     "run": "runner",
     "visual-match": "visual_match",

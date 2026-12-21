@@ -1,0 +1,400 @@
+{
+  "diagnostic_version": 1,
+  "runs": [
+    {
+      "articles": [
+        {
+          "candidate_id": "plos-one-0315505",
+          "counts": {
+            "compared": 4,
+            "eligible": 10,
+            "source_total": 108,
+            "statuses": {
+              "ambiguous_source_anchors": 1,
+              "anchors_not_found": 6,
+              "difference": 4,
+              "insufficient_prose": 69,
+              "unsupported_source_math": 28
+            },
+            "unresolved_eligible": 6
+          },
+          "epub_sha256": "99670d00e9134c5dae5bded125b0ad71081db4e152ea126275954b59a54445eb",
+          "jats_sha256": "93cdcc31b13538197b1ab608fb4149c7a19e5f57a09a356d640fa90f9822856d",
+          "pdf_sha256": "83ce2abfaad9aeda4265d69b28fda6f6b5465a86a984320e732b21fc42da86d1"
+        },
+        {
+          "candidate_id": "plos-one-0318157",
+          "counts": {
+            "compared": 1,
+            "eligible": 27,
+            "source_total": 348,
+            "statuses": {
+              "ambiguous_anchors": 9,
+              "ambiguous_source_anchors": 12,
+              "anchors_not_found": 14,
+              "anchors_out_of_range": 3,
+              "difference": 1,
+              "insufficient_prose": 25,
+              "outside_prose": 191,
+              "unsupported_source_math": 93
+            },
+            "unresolved_eligible": 26
+          },
+          "epub_sha256": "552b1dd86d39696865268c488481cfc1e1ceac4170b4165ce2266487f123cd7b",
+          "jats_sha256": "265cd652a6907b6fd289293df4c9cae31f9638cba0d3f18ec75b87763c4ef969",
+          "pdf_sha256": "06a3288e04289af24a429d72e1289cbcfcdb94e92bb5e6c6e9ad2d021734e310"
+        },
+        {
+          "candidate_id": "plos-one-0321154",
+          "counts": {
+            "compared": 34,
+            "eligible": 101,
+            "source_total": 201,
+            "statuses": {
+              "ambiguous_anchors": 18,
+              "ambiguous_source_anchors": 4,
+              "anchors_not_found": 43,
+              "anchors_out_of_range": 6,
+              "difference": 29,
+              "insufficient_prose": 47,
+              "match": 5,
+              "outside_prose": 26,
+              "unsupported_source_math": 23
+            },
+            "unresolved_eligible": 67
+          },
+          "epub_sha256": "6bb9923006101fc0c2536318e812e799c34742fe5d3e963abe22bb3f968394e0",
+          "jats_sha256": "074b9a65726b1aa24ab70f4770b0252e574a9911013a6ef53540d6ddb9efb901",
+          "pdf_sha256": "f35ec359083f4df535302623883fdf318e7ddff3b7fdb9a678baaab23412a5bf"
+        },
+        {
+          "candidate_id": "plos-one-0321778",
+          "counts": {
+            "compared": 12,
+            "eligible": 46,
+            "source_total": 200,
+            "statuses": {
+              "ambiguous_anchors": 2,
+              "anchors_not_found": 30,
+              "anchors_out_of_range": 2,
+              "difference": 12,
+              "insufficient_prose": 90,
+              "outside_prose": 2,
+              "unsupported_source_math": 62
+            },
+            "unresolved_eligible": 34
+          },
+          "epub_sha256": "54823d73b122c357b787ed14797af20aef34ec52a88a19b032be22804e93de0c",
+          "jats_sha256": "950708ff64b403b7aefb01acf73b44f778cfad58bc1da6977e8e4c440166614a",
+          "pdf_sha256": "efb4fb9f7d7bd20922ceeda59dcce915abb6966d21bc75f06581fec8b4b4150b"
+        },
+        {
+          "candidate_id": "plos-one-0337884",
+          "counts": {
+            "compared": 17,
+            "eligible": 30,
+            "source_total": 218,
+            "statuses": {
+              "ambiguous_anchors": 4,
+              "ambiguous_source_anchors": 6,
+              "anchors_not_found": 9,
+              "difference": 8,
+              "insufficient_prose": 18,
+              "match": 9,
+              "outside_prose": 161,
+              "unsupported_source_math": 3
+            },
+            "unresolved_eligible": 13
+          },
+          "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2",
+          "jats_sha256": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+          "pdf_sha256": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec"
+        },
+        {
+          "candidate_id": "plos-one-0346080",
+          "counts": {
+            "compared": 70,
+            "eligible": 133,
+            "source_total": 509,
+            "statuses": {
+              "ambiguous_anchors": 33,
+              "ambiguous_source_anchors": 4,
+              "anchors_not_found": 28,
+              "anchors_out_of_range": 2,
+              "difference": 69,
+              "insufficient_prose": 114,
+              "match": 1,
+              "outside_prose": 206,
+              "unsupported_source_math": 52
+            },
+            "unresolved_eligible": 63
+          },
+          "epub_sha256": "9417408120bcdc73b5f1e07a7ffaf5b8ee2aa9c7693af7eb2fe979a359295f82",
+          "jats_sha256": "8f067c841747541ef654825683e8a8ad8ef924349c4bd6a43d02688b7a49d294",
+          "pdf_sha256": "c53fa02fd4ed30ea88497a5cf1fece3cd3b9df3ab410c090e436a60fe8019a4b"
+        },
+        {
+          "candidate_id": "plos-one-0347322",
+          "counts": {
+            "compared": 10,
+            "eligible": 28,
+            "source_total": 122,
+            "statuses": {
+              "ambiguous_anchors": 5,
+              "ambiguous_source_anchors": 2,
+              "anchors_not_found": 11,
+              "anchors_out_of_range": 2,
+              "difference": 7,
+              "insufficient_prose": 46,
+              "match": 3,
+              "outside_prose": 8,
+              "unsupported_source_math": 38
+            },
+            "unresolved_eligible": 18
+          },
+          "epub_sha256": "6aec43397106bebc115ff1a4213035920b3c25a448e3828a216d1c99319e42a6",
+          "jats_sha256": "f79b44bda484ed4c87e3583bd16119dfaa39d4f585fe0ed92cfc0e0c6be99216",
+          "pdf_sha256": "97f2022cf662fe7a5825caf1866daaeba91fb7fb04f49b23d95ef77af38e5f2e"
+        },
+        {
+          "candidate_id": "plos-one-0354246",
+          "counts": {
+            "compared": 23,
+            "eligible": 80,
+            "source_total": 215,
+            "statuses": {
+              "ambiguous_anchors": 9,
+              "ambiguous_source_anchors": 2,
+              "anchors_not_found": 42,
+              "anchors_out_of_range": 6,
+              "difference": 23,
+              "insufficient_prose": 109,
+              "unsupported_source_math": 24
+            },
+            "unresolved_eligible": 57
+          },
+          "epub_sha256": "4b421e9a8f87110e39336caafaa6b51c954cfe822f2b5d6a4c5bafd1c07f4937",
+          "jats_sha256": "a7425e047e0591b4f38372667438635848e8227ace6efb7b37d5abf9f978cf46",
+          "pdf_sha256": "75e256d0ebd2a2832995f55181fe89448bd4e2f41f5d860206ec27cc1cf103ed"
+        }
+      ],
+      "converter_version": "9.18.0",
+      "counts": {
+        "compared": 171,
+        "eligible": 455,
+        "source_total": 1921,
+        "statuses": {
+          "ambiguous_anchors": 80,
+          "ambiguous_source_anchors": 31,
+          "anchors_not_found": 183,
+          "anchors_out_of_range": 21,
+          "difference": 153,
+          "insufficient_prose": 518,
+          "match": 18,
+          "outside_prose": 594,
+          "unsupported_source_math": 323
+        },
+        "unresolved_eligible": 284
+      },
+      "run": 1
+    },
+    {
+      "articles": [
+        {
+          "candidate_id": "plos-one-0315505",
+          "counts": {
+            "compared": 9,
+            "eligible": 10,
+            "source_total": 108,
+            "statuses": {
+              "ambiguous_source_anchors": 1,
+              "anchors_out_of_range": 1,
+              "difference": 9,
+              "insufficient_prose": 69,
+              "unsupported_source_math": 28
+            },
+            "unresolved_eligible": 1
+          },
+          "epub_sha256": "bdbf2eb0edde0cc5d19b5653a7bd4d573a195f41ac7e95da982a2e79557683ec",
+          "jats_sha256": "93cdcc31b13538197b1ab608fb4149c7a19e5f57a09a356d640fa90f9822856d",
+          "pdf_sha256": "83ce2abfaad9aeda4265d69b28fda6f6b5465a86a984320e732b21fc42da86d1"
+        },
+        {
+          "candidate_id": "plos-one-0318157",
+          "counts": {
+            "compared": 6,
+            "eligible": 27,
+            "source_total": 348,
+            "statuses": {
+              "ambiguous_anchors": 10,
+              "ambiguous_source_anchors": 12,
+              "anchors_not_found": 10,
+              "anchors_out_of_range": 1,
+              "difference": 3,
+              "insufficient_prose": 25,
+              "match": 3,
+              "outside_prose": 191,
+              "unsupported_source_math": 93
+            },
+            "unresolved_eligible": 21
+          },
+          "epub_sha256": "bdbc344e6c65b1e4f09e54cc803b5fb2b0c0f7ad43b724bd30bba8dbe4c5b5c0",
+          "jats_sha256": "265cd652a6907b6fd289293df4c9cae31f9638cba0d3f18ec75b87763c4ef969",
+          "pdf_sha256": "06a3288e04289af24a429d72e1289cbcfcdb94e92bb5e6c6e9ad2d021734e310"
+        },
+        {
+          "candidate_id": "plos-one-0321154",
+          "counts": {
+            "compared": 68,
+            "eligible": 101,
+            "source_total": 201,
+            "statuses": {
+              "ambiguous_anchors": 32,
+              "ambiguous_source_anchors": 4,
+              "anchors_out_of_range": 1,
+              "difference": 36,
+              "insufficient_prose": 47,
+              "match": 32,
+              "outside_prose": 26,
+              "unsupported_source_math": 23
+            },
+            "unresolved_eligible": 33
+          },
+          "epub_sha256": "6c02b8c7dd6e7a944749bf996ac74b1403aa7c40a0ca88160b0449efb4b828ae",
+          "jats_sha256": "074b9a65726b1aa24ab70f4770b0252e574a9911013a6ef53540d6ddb9efb901",
+          "pdf_sha256": "f35ec359083f4df535302623883fdf318e7ddff3b7fdb9a678baaab23412a5bf"
+        },
+        {
+          "candidate_id": "plos-one-0321778",
+          "counts": {
+            "compared": 39,
+            "eligible": 46,
+            "source_total": 200,
+            "statuses": {
+              "ambiguous_anchors": 3,
+              "anchors_not_found": 2,
+              "anchors_out_of_range": 2,
+              "difference": 13,
+              "insufficient_prose": 90,
+              "match": 26,
+              "outside_prose": 2,
+              "unsupported_source_math": 62
+            },
+            "unresolved_eligible": 7
+          },
+          "epub_sha256": "1e37bdd61b65661745144d8b3b3f76290b8bb44f9c1c7d02892cb15a71774baf",
+          "jats_sha256": "950708ff64b403b7aefb01acf73b44f778cfad58bc1da6977e8e4c440166614a",
+          "pdf_sha256": "efb4fb9f7d7bd20922ceeda59dcce915abb6966d21bc75f06581fec8b4b4150b"
+        },
+        {
+          "candidate_id": "plos-one-0337884",
+          "counts": {
+            "compared": 22,
+            "eligible": 30,
+            "source_total": 218,
+            "statuses": {
+              "ambiguous_anchors": 8,
+              "ambiguous_source_anchors": 6,
+              "difference": 2,
+              "insufficient_prose": 18,
+              "match": 20,
+              "outside_prose": 161,
+              "unsupported_source_math": 3
+            },
+            "unresolved_eligible": 8
+          },
+          "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+          "jats_sha256": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+          "pdf_sha256": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec"
+        },
+        {
+          "candidate_id": "plos-one-0346080",
+          "counts": {
+            "compared": 98,
+            "eligible": 133,
+            "source_total": 509,
+            "statuses": {
+              "ambiguous_anchors": 31,
+              "ambiguous_source_anchors": 4,
+              "anchors_not_found": 3,
+              "anchors_out_of_range": 1,
+              "difference": 40,
+              "insufficient_prose": 114,
+              "match": 58,
+              "outside_prose": 206,
+              "unsupported_source_math": 52
+            },
+            "unresolved_eligible": 35
+          },
+          "epub_sha256": "a5fadc86d8db4c81af8df3c088ad34517bff481618e74465a33a445364dd432d",
+          "jats_sha256": "8f067c841747541ef654825683e8a8ad8ef924349c4bd6a43d02688b7a49d294",
+          "pdf_sha256": "c53fa02fd4ed30ea88497a5cf1fece3cd3b9df3ab410c090e436a60fe8019a4b"
+        },
+        {
+          "candidate_id": "plos-one-0347322",
+          "counts": {
+            "compared": 19,
+            "eligible": 28,
+            "source_total": 122,
+            "statuses": {
+              "ambiguous_anchors": 8,
+              "ambiguous_source_anchors": 2,
+              "anchors_out_of_range": 1,
+              "difference": 10,
+              "insufficient_prose": 46,
+              "match": 9,
+              "outside_prose": 8,
+              "unsupported_source_math": 38
+            },
+            "unresolved_eligible": 9
+          },
+          "epub_sha256": "9b3ecf57ced01935eab8ff4ffa6d8cc9c6228abe78e35a16f9be505feb3b8a10",
+          "jats_sha256": "f79b44bda484ed4c87e3583bd16119dfaa39d4f585fe0ed92cfc0e0c6be99216",
+          "pdf_sha256": "97f2022cf662fe7a5825caf1866daaeba91fb7fb04f49b23d95ef77af38e5f2e"
+        },
+        {
+          "candidate_id": "plos-one-0354246",
+          "counts": {
+            "compared": 55,
+            "eligible": 80,
+            "source_total": 215,
+            "statuses": {
+              "ambiguous_anchors": 22,
+              "ambiguous_source_anchors": 2,
+              "anchors_not_found": 1,
+              "anchors_out_of_range": 2,
+              "difference": 39,
+              "insufficient_prose": 109,
+              "match": 16,
+              "unsupported_source_math": 24
+            },
+            "unresolved_eligible": 25
+          },
+          "epub_sha256": "5da061cb41c32b2173d1935c12170f5cf8b5c79c4663df64e3b0b479539737b6",
+          "jats_sha256": "a7425e047e0591b4f38372667438635848e8227ace6efb7b37d5abf9f978cf46",
+          "pdf_sha256": "75e256d0ebd2a2832995f55181fe89448bd4e2f41f5d860206ec27cc1cf103ed"
+        }
+      ],
+      "converter_version": "2124cae",
+      "counts": {
+        "compared": 316,
+        "eligible": 455,
+        "source_total": 1921,
+        "statuses": {
+          "ambiguous_anchors": 114,
+          "ambiguous_source_anchors": 31,
+          "anchors_not_found": 16,
+          "anchors_out_of_range": 9,
+          "difference": 152,
+          "insufficient_prose": 518,
+          "match": 164,
+          "outside_prose": 594,
+          "unsupported_source_math": 323
+        },
+        "unresolved_eligible": 139
+      },
+      "run": 2
+    }
+  ],
+  "source_manifest_sha256": "a7b310a0bea3c3f69665e460f0c63b8041bc09735e97ea132433e9c869bd0a89"
+}

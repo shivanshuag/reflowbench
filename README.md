@@ -115,3 +115,5 @@ Run the [synthetic editorial controls](docs/editorial-controls.md) to exercise t
 Run `reflowbench equations EPUB MATH_EVIDENCE` or
 `reflowbench structure-check EPUB STRUCTURE_EVIDENCE` for source-evidence diagnostics.
 The [offline paper pilot](docs/check-papers.md) runs both checks on existing EPUBs.
+The [inline math diagnostic](docs/inline-math.md) compares supported JATS MathML
+against selectable text between prose anchors in the EPUB spine.
