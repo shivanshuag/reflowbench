@@ -68,6 +68,16 @@ VM-001 also affects `sbc-0004-ja-en`, `sbc-0006-pa-en` and `sbc-0089-ar-en` in t
 
 The Cantonese story has 80.6% anchored character coverage. With Unicode NFKC normalization and whitespace removed, the selectable EPUB stream contains all 12 unresolved Cantonese passages as exact substrings. This diagnostic accounts for compatibility punctuation in the alignment and leaves the missing illustrations in VM-031 as a separate defect. The French article has 100% anchored character coverage despite the missing heading semantics in VM-033.
 
+## Narrow-view browser findings
+
+The five-document render pilot used the same pinned Vermicell artifacts as the 50-PDF matrix. Chromium 159 rendered the EPUB spine with packaged styles at 360 and 800 CSS px and with 100% and 200% computed text sizes. An instrumented replay confirmed positive horizontal scroll positions in every overflow chapter and found selectable text extending past the available width. The probe recorded no text or image clipping in these rows. These are sideways-scroll failures under the tested font-size override. EPUB reading systems can alter line breaking, fonts and scrolling behavior. [Render method and replay command](render-probe.md)
+
+| ID | Severity | Source and locator | Expected and observed | Regression check |
+| --- | --- | --- | --- | --- |
+| VM-037 | Medium | `civic-wmde-cc-guide`, `OEBPS/ch002.xhtml`–`ch007.xhtml` | At 360 CSS px and 200% text size, six chapters require sideways scrolling. In `ch002.xhtml` (spine item 3), the title, body and a list item extend beyond the 345 CSS px content viewport. The scrollable width is 449 px. In `ch003.xhtml`, a heading extends to 573 px. | Render at 360 CSS px with both text sizes. Check headings, prose, lists and links across all six chapters for wrapping within the viewport while preserving their text and targets. |
+| VM-038 | Medium | `civic-qld-banana`, `OEBPS/ch004.xhtml` | At 360 CSS px and 200% text size, the displayed URL in a paragraph extends the scrollable width from 345 to 659 px. A heading also extends beyond the viewport. | Check that the URL and heading wrap within the viewport at enlarged text size while preserving the URL characters. |
+| VM-039 | Medium | `plos-one-0337884`, `OEBPS/ch001.xhtml`–`ch005.xhtml` | At 360 CSS px and 200% text size, five chapters require sideways scrolling. The browser found out-of-viewport text in links, headings and a paragraph. A fitted table also extends past the viewport in `ch002.xhtml`. In `ch005.xhtml`, visible text in a link extends the scrollable width from 345 to 657 px. | Check links and prose wrap at 200% and the fitted table retains its cells and headers without widening the entire chapter. If the table needs two-dimensional scrolling, keep scrolling local to the table. |
+
 ## Deferred eight-paper findings
 
 | ID | Severity | Locators and observations | Regression check |
