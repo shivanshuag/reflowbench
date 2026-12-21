@@ -14,7 +14,8 @@ Supply the expected manifest digest from the review freeze. The runner validates
 the manifest bytes and checks each reconstructed reviewed bundle against its
 manifest record. The PDF digest must match the tool's ledger entry and each
 emitted EPUB must match the ledger's output digest. Native refusals bind their
-report and log digests. A generic refusal binds the marker's structured contents
+report and log digests, including when the ledger records the converter's exit
+status as refusal metadata. A generic refusal binds the marker's structured contents
 to the ledger and verifies its digest when one is declared. Error and timeout
 rows bind the PDF and absence of an EPUB through the ledger. Diagnostic logs are
 hashed when present and compared with the ledger when it declares their hashes.
@@ -28,8 +29,8 @@ normalization. Table rows and display formulas routed by source evidence are
 excluded from the selectable reference units. The separate editorial ordered CER
 uses the full editorial target and measures whole-text order and completeness.
 Ordered CER includes a distance to empty text for refusals, failures, and empty
-outputs, with separate status counts for each. Its bounded-document count
-identifies runs where long-text alignment used the bounded algorithm.
+outputs, with separate status counts for each. It uses exact Levenshtein distance
+after collapsing whitespace. The bounded-document count is zero.
 
 The selectable-text scores use the matching rules from
 [Content alignment](content-alignment.md). Coverage measures reference units and

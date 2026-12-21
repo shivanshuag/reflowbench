@@ -4,7 +4,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from scripts.content_run import measure
-from scripts.matrix_run import artifact, extra_exact_metrics, frozen_records, ledger
+from scripts.matrix_run import artifact, editorial_ordered, extra_exact_metrics, frozen_records, ledger
 from scripts.reviewed_comparison import SCOPE, digest
 
 
@@ -67,6 +67,12 @@ class MatrixTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "EPUB SHA-256"):
                 artifact(folder, "sample", entries["sample"])
 
+    def test_editorial_ordered_is_exact_on_normalized_text(self):
+        self.assertEqual(editorial_ordered("  Café\n  next", "Café nest"),
+                         {"edits": 1, "ref_chars": 10, "bounded": False})
+        self.assertEqual(editorial_ordered("a" * 10_000, "b" * 10_000),
+                         {"edits": 10_000, "ref_chars": 10_000, "bounded": False})
+
     def test_invalid_native_refusal_hash_and_unexpected_failed_output(self):
         with TemporaryDirectory() as tmp:
             folder = Path(tmp)
@@ -75,8 +81,16 @@ class MatrixTests(unittest.TestCase):
             log = folder / "sample.log"
             log.write_text("gave up: no-text — No text\n")
             row = {"status": "refused", "output_sha256": None,
-                   "report_sha256": digest(report.read_bytes()), "log_sha256": digest(log.read_bytes())}
+                   "report_sha256": digest(report.read_bytes()), "log_sha256": digest(log.read_bytes()),
+                   "refusal": {"code": "converter-refused", "reason": "Converter exited with code 2."}}
             self.assertEqual(artifact(folder, "sample", row)[0]["status"], "refused")
+            (folder / "sample.refusal.json").write_text(json.dumps(row["refusal"]))
+            with self.assertRaisesRegex(ValueError, "Conflicting or incomplete"):
+                artifact(folder, "sample", row)
+            (folder / "sample.refusal.json").unlink()
+            with self.assertRaisesRegex(ValueError, "Conflicting or incomplete"):
+                artifact(folder, "sample", {key: value for key, value in row.items()
+                                            if key != "report_sha256"})
             log.write_text("gave up: no-text — Changed\n")
             with self.assertRaisesRegex(ValueError, "Refusal artifact SHA-256"):
                 artifact(folder, "sample", row)

@@ -7,11 +7,12 @@ from itertools import combinations
 from pathlib import Path
 import re
 
+from rapidfuzz.distance import Levenshtein
+
 from reflowbench.content_alignment import _occurrences
 from reflowbench.content_evidence import evidence_axes
 from reflowbench.editorial import load_plan
 from reflowbench.epub import _label, read_epub
-from reflowbench.metrics import score
 from scripts.content_run import intersection, inversions, measure, order_ids, rate, rates
 from scripts.reviewed_comparison import (
     SCOPE, digest, load_bundle, nonblank, output, read_json, require, write_new,
@@ -85,7 +86,15 @@ def artifact(folder, identifier, row):
     require(row["output_sha256"] is None and not epub.exists() and not epub.is_symlink(),
             f"Unexpected output for {status}/{identifier}")
     if status == "refused":
-        if "refusal" in row:
+        if "report_sha256" in row or "log_sha256" in row:
+            require(all(nonblank(row.get(key)) for key in ("report_sha256", "log_sha256"))
+                    and "refusal_sha256" not in row
+                    and not refusal.exists() and not refusal.is_symlink(),
+                    f"Conflicting or incomplete native refusal binding for {identifier}")
+            _, bound = output(folder, identifier)
+            require(all(bound[key] == row[key] for key in ("report_sha256", "log_sha256")),
+                    f"Refusal artifact SHA-256 differs for {identifier}")
+        elif "refusal" in row:
             data = refusal.read_bytes()
             marker = read_json(data)
             require(marker == row["refusal"] and nonblank(marker.get("code"))
@@ -95,9 +104,7 @@ def artifact(folder, identifier, row):
             require(row.get("refusal_sha256", bound["refusal_sha256"]) == bound["refusal_sha256"],
                     f"Refusal marker SHA-256 differs for {identifier}")
         else:
-            _, bound = output(folder, identifier)
-            require(all(row.get(key) == value for key, value in bound.items() if key != "status"),
-                    f"Refusal artifact SHA-256 differs for {identifier}")
+            raise ValueError(f"Missing refusal binding for {identifier}")
     else:
         require(status in {"error", "timeout"} and nonblank(row.get("error"))
                 and not any(path.exists() or path.is_symlink() for path in (refusal, report)),
@@ -187,6 +194,13 @@ def aggregate_intersections(names, intersections):
     return counts
 
 
+def editorial_ordered(target, text):
+    reference = " ".join(target.split())
+    actual = " ".join(text.split())
+    return {"edits": Levenshtein.distance(reference, actual), "ref_chars": len(reference),
+            "bounded": False}
+
+
 def measure_document(args, record, ledgers):
     identifier = record["id"]
     actual, data, plan = load_bundle(args, identifier)
@@ -205,7 +219,7 @@ def measure_document(args, record, ledgers):
         counts.update(extra_exact_metrics(units, retained, excluded, text, details["alignment"]))
         counts["failed_units"] = len(units) if binding["status"] in {"error", "timeout"} else 0
         counts["unresolved_units"] -= counts["failed_units"]
-        ordered = score(target, text)
+        ordered = editorial_ordered(target, text)
         measured[name] = {"artifact": binding, "selectable": counts,
                           "editorial_ordered": {key: ordered[key]
                                                 for key in ("edits", "ref_chars", "bounded")}}
