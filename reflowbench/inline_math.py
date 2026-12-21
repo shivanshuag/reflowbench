@@ -46,20 +46,20 @@ class UnsupportedMath(ValueError):
     """A representation the diagnostic cannot compare conservatively."""
 
 
-def _glyphs(text, roles=()):
+def _glyphs(text, roles=(), *, strict=False):
     for char in ud.normalize("NFC", text):
         if char in SUP:
             yield SUP[char], (*roles, "sup")
         elif char in SUB:
             yield SUB[char], (*roles, "sub")
-        elif char in FRACTIONS:
+        elif not strict and char in FRACTIONS:
             yield from ((glyph, roles) for glyph in FRACTIONS[char])
         elif not char.isspace():
             # Hyphen-minus substitutes for minus in linear mathematics.
-            yield {"-": "−", "⁄": "/", "∕": "/"}.get(char, char), roles
+            yield (char if strict else {"-": "−", "⁄": "/", "∕": "/"}.get(char, char)), roles
 
 
-def _math(node, variant="normal"):
+def _math(node, variant="normal", *, strict=False):
     if not node.tag.startswith(MATHML):
         raise UnsupportedMath
     tag = _tag(node)
@@ -71,22 +71,22 @@ def _math(node, variant="normal"):
                 value = "".join(VARIANTS[variant, ch] if ch.isalnum() else ch for ch in value)
             except KeyError as exc:
                 raise UnsupportedMath from exc
-        return list(_glyphs(value))
+        return list(_glyphs(value, strict=strict))
     if tag == "mspace" and not len(node):
         return []
     if tag == "semantics" and len(node) and all(
         _tag(child) in {"annotation", "annotation-xml"} for child in list(node)[1:]
     ):
-        return _math(node[0], variant)
+        return _math(node[0], variant, strict=strict)
     if tag not in {"math", "mrow", "mstyle", "msub", "msup", "msubsup", "mfrac"}:
         raise UnsupportedMath
     if (node.text or "").strip() or any((child.tail or "").strip() for child in node):
         raise UnsupportedMath
-    parts = [_math(child, variant) for child in node]
+    parts = [_math(child, variant, strict=strict) for child in node]
     if tag in {"math", "mrow", "mstyle"}:
         return [glyph for part in parts for glyph in part]
     if tag == "mfrac":
-        if ("linethickness" in node.attrib
+        if (strict or "linethickness" in node.attrib
             or len(parts) != 2
             or any(len(part) != 1 or part[0][1] or not part[0][0].isalnum() for part in parts)):
             raise UnsupportedMath
@@ -100,7 +100,14 @@ def _math(node, variant="normal"):
                        for char, _ in part]
 
 
-def _stream(node, *, source=False, root=True, roles=()):
+class _Opaque(str):
+    def __new__(cls, node):
+        gap = super().__new__(cls, BARRIER)
+        gap.node = node
+        return gap
+
+
+def _stream(node, *, source=False, root=True, roles=(), identify=False):
     """Yield characters with script roles, opaque gaps or JATS formula nodes."""
     tag = _tag(node)
     if source and tag == "inline-formula":
@@ -109,14 +116,15 @@ def _stream(node, *, source=False, root=True, roles=()):
     if ((source and tag in SOURCE_SKIP)
         or (not source and (tag in EPUB_REPLACEMENTS or _hidden(node)))
         or (not root and tag in _BLOCK)):
-        yield BARRIER, ()
+        yield (_Opaque(node) if identify and tag in EPUB_REPLACEMENTS
+               and "hidden" not in node.attrib else BARRIER), ()
         return
     if tag in SCRIPT_TAGS:
         roles = (*roles, tag)
     for char in ud.normalize("NFC", node.text or ""):
         yield char, roles
     for child in node:
-        yield from _stream(child, source=source, root=False, roles=roles)
+        yield from _stream(child, source=source, root=False, roles=roles, identify=identify)
         for char in ud.normalize("NFC", child.tail or ""):
             yield char, roles
 
@@ -132,7 +140,7 @@ def _compact(stream):
     return result
 
 
-def _epub_blocks(path):
+def _epub_blocks(path, *, identify=False):
     with ZipFile(path) as archive:
         container = ET.fromstring(archive.read("META-INF/container.xml"))
         opf = container.find(".//{*}rootfile").attrib["full-path"]
@@ -150,18 +158,18 @@ def _epub_blocks(path):
             chapter, _ = target
             body = ET.fromstring(archive.read(chapter)).find("{*}body")
             if body is not None:
-                yield from _blocks(body, chapter)
+                yield from _blocks(body, chapter, identify=identify)
 
 
-def _blocks(node, chapter):
+def _blocks(node, chapter, *, identify=False):
     if _hidden(node) or _tag(node) in EPUB_REPLACEMENTS:
         return
     if _tag(node) in _BLOCK:
-        tokens = _compact(_stream(node))
+        tokens = _compact(_stream(node, identify=identify))
         if any(char not in {BARRIER, " "} for char, _ in tokens):
             yield chapter, tokens, "".join(char for char, _ in tokens)
     for child in node:
-        yield from _blocks(child, chapter)
+        yield from _blocks(child, chapter, identify=identify)
 
 
 def _anchor(tokens, *, left):
@@ -202,22 +210,31 @@ def _notation(glyphs):
     return "".join(result) + "}" * len(previous)
 
 
-def _compare(row, left, right, expected, blocks):
+def _locate(row, left, right, blocks, limit):
     if not left or not right:
-        return "insufficient_prose"
-    row.update(left=left, right=right, expected=_notation(expected))
+        return "insufficient_prose", None
+    row.update(left=left, right=right)
     before = _hits(left, blocks)
     after = _hits(right, blocks)
     if not before or not after:
-        return "anchors_not_found"
+        return "anchors_not_found", None
     if len(before) != 1 or len(after) != 1:
-        return "ambiguous_anchors"
+        return "ambiguous_anchors", None
     (index, _, start), (end_index, end, _) = before[0], after[0]
-    if index != end_index or end < start or end - start > max(40, len(expected) * 4 + 16):
-        return "anchors_out_of_range"
+    if index != end_index or end < start or end - start > limit:
+        return "anchors_out_of_range", None
     chapter, tokens, _ = blocks[index]
     gap = tokens[start:end]
     row["chapter"] = chapter
+    return "located", gap
+
+
+def _compare(row, left, right, expected, blocks):
+    if left and right:
+        row["expected"] = _notation(expected)
+    status, gap = _locate(row, left, right, blocks, max(40, len(expected) * 4 + 16))
+    if gap is None:
+        return status
     if any(char == BARRIER for char, _ in gap):
         return "opaque_epub_gap"
     # Case and punctuation in the prose anchors are exact. Only formula
@@ -227,11 +244,7 @@ def _compare(row, left, right, expected, blocks):
     return "match" if observed == expected else "difference"
 
 
-def diagnose(jats, epub):
-    body = ET.parse(jats).getroot().find("./{*}body")
-    if body is None:
-        raise ValueError("No JATS article body")
-    blocks = list(_epub_blocks(epub))
+def _prose_contexts(body):
     contexts = {}
 
     def visit(node):
@@ -248,6 +261,15 @@ def diagnose(jats, epub):
             visit(child)
 
     visit(body)
+    return contexts
+
+
+def diagnose(jats, epub):
+    body = ET.parse(jats).getroot().find("./{*}body")
+    if body is None:
+        raise ValueError("No JATS article body")
+    blocks = list(_epub_blocks(epub))
+    contexts = _prose_contexts(body)
     repetitions = Counter(contexts.values())
     rows = []
     for number, formula in enumerate(body.iterfind(".//{*}inline-formula"), 1):
