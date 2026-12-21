@@ -35,6 +35,9 @@ both sides. Retain stable IDs for unchanged semantic elements and document
 new IDs for splits or merges. Maintain results against the old revision for
 traceability. An approval must name hashes for the profile and evidence it covers.
 
+The [five-document semantic pilot](semantic-pilot.md) applies this process to
+source-anchored notes, headings, navigation, and reading order.
+
 ## Text-only v1 interface
 
 ```sh

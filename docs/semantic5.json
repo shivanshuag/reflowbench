@@ -1,0 +1,2737 @@
+{
+  "all": {
+    "calibre": {
+      "metrics": {
+        "headings": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "labels": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "levels": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "unresolved_identities": 0
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 48,
+          "coverage": 0.47058823529411764,
+          "eligible": 102,
+          "matched": 48,
+          "reference_edges": 200
+        },
+        "notes": {
+          "actual_bodies": 0,
+          "actual_markers": 0,
+          "body_text": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "complete": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "forward": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "internal_typed_round_trip": {
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "marker": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "placement": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "round_trip": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "selectable_text": {
+            "expected": 8,
+            "matched": 8,
+            "recall": 1.0
+          },
+          "unanchored_markers": 8
+        },
+        "toc": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "labels": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "pairs": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "targets": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        }
+      },
+      "score_statuses": {
+        "exploratory": 1,
+        "scored": 4
+      },
+      "scored_documents": 4,
+      "statuses": {
+        "empty": 0,
+        "refused": 0,
+        "returned": 5
+      }
+    },
+    "pymupdf": {
+      "metrics": {
+        "headings": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "labels": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "levels": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "unresolved_identities": 0
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 81,
+          "coverage": 0.7941176470588235,
+          "eligible": 102,
+          "matched": 81,
+          "reference_edges": 200
+        },
+        "notes": {
+          "actual_bodies": 0,
+          "actual_markers": 0,
+          "body_text": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "complete": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "forward": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "internal_typed_round_trip": {
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "marker": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "placement": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "round_trip": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "selectable_text": {
+            "expected": 8,
+            "matched": 8,
+            "recall": 1.0
+          },
+          "unanchored_markers": 0
+        },
+        "toc": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "labels": {
+            "actual": 4,
+            "expected": 21,
+            "matched": 0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "pairs": {
+            "actual": 4,
+            "expected": 21,
+            "matched": 0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "targets": {
+            "actual": 4,
+            "expected": 21,
+            "matched": 0,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        }
+      },
+      "score_statuses": {
+        "exploratory": 1,
+        "scored": 4
+      },
+      "scored_documents": 4,
+      "statuses": {
+        "empty": 0,
+        "refused": 0,
+        "returned": 5
+      }
+    },
+    "vermicell": {
+      "metrics": {
+        "headings": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 2,
+            "recall": 0.09523809523809523
+          },
+          "labels": {
+            "actual": 33,
+            "expected": 21,
+            "matched": 5,
+            "precision": 0.15151515151515152,
+            "recall": 0.23809523809523808
+          },
+          "levels": {
+            "actual": 33,
+            "expected": 21,
+            "matched": 2,
+            "precision": 0.06060606060606061,
+            "recall": 0.09523809523809523
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 10,
+            "matched": 10,
+            "recall": 1.0
+          },
+          "unresolved_identities": 0
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 54,
+          "coverage": 0.5346534653465347,
+          "eligible": 101,
+          "matched": 54,
+          "reference_edges": 172
+        },
+        "notes": {
+          "actual_bodies": 7,
+          "actual_markers": 7,
+          "body_text": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "complete": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "forward": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "internal_typed_round_trip": {
+            "expected": 7,
+            "matched": 7,
+            "recall": 1.0
+          },
+          "marker": {
+            "expected": 8,
+            "matched": 5,
+            "recall": 0.625
+          },
+          "placement": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "round_trip": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "selectable_text": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "unanchored_markers": 2
+        },
+        "toc": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 2,
+            "recall": 0.09523809523809523
+          },
+          "labels": {
+            "actual": 34,
+            "expected": 21,
+            "matched": 5,
+            "precision": 0.14705882352941177,
+            "recall": 0.23809523809523808
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 10,
+            "matched": 10,
+            "recall": 1.0
+          },
+          "pairs": {
+            "actual": 34,
+            "expected": 21,
+            "matched": 5,
+            "precision": 0.14705882352941177,
+            "recall": 0.23809523809523808
+          },
+          "targets": {
+            "actual": 34,
+            "expected": 21,
+            "matched": 5,
+            "precision": 0.14705882352941177,
+            "recall": 0.23809523809523808
+          }
+        }
+      },
+      "score_statuses": {
+        "exploratory": 1,
+        "refused": 1,
+        "scored": 3
+      },
+      "scored_documents": 3,
+      "statuses": {
+        "empty": 0,
+        "refused": 1,
+        "returned": 4
+      }
+    }
+  },
+  "common_scored": {
+    "calibre": {
+      "metrics": {
+        "headings": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "labels": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "levels": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "unresolved_identities": 0
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 48,
+          "coverage": 0.4752475247524752,
+          "eligible": 101,
+          "matched": 48,
+          "reference_edges": 172
+        },
+        "notes": {
+          "actual_bodies": 0,
+          "actual_markers": 0,
+          "body_text": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "complete": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "forward": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "internal_typed_round_trip": {
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "marker": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "placement": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "round_trip": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "selectable_text": {
+            "expected": 8,
+            "matched": 8,
+            "recall": 1.0
+          },
+          "unanchored_markers": 8
+        },
+        "toc": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "labels": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "pairs": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "targets": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        }
+      },
+      "score_statuses": {
+        "scored": 3
+      },
+      "scored_documents": 3,
+      "statuses": {
+        "empty": 0,
+        "refused": 0,
+        "returned": 3
+      }
+    },
+    "pymupdf": {
+      "metrics": {
+        "headings": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "labels": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "levels": {
+            "actual": 0,
+            "expected": 21,
+            "matched": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "unresolved_identities": 0
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 80,
+          "coverage": 0.7920792079207921,
+          "eligible": 101,
+          "matched": 80,
+          "reference_edges": 172
+        },
+        "notes": {
+          "actual_bodies": 0,
+          "actual_markers": 0,
+          "body_text": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "complete": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "forward": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "internal_typed_round_trip": {
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "marker": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "placement": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "round_trip": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "selectable_text": {
+            "expected": 8,
+            "matched": 8,
+            "recall": 1.0
+          },
+          "unanchored_markers": 0
+        },
+        "toc": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "labels": {
+            "actual": 3,
+            "expected": 21,
+            "matched": 0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 0,
+            "matched": 0,
+            "recall": null
+          },
+          "pairs": {
+            "actual": 3,
+            "expected": 21,
+            "matched": 0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "targets": {
+            "actual": 3,
+            "expected": 21,
+            "matched": 0,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        }
+      },
+      "score_statuses": {
+        "scored": 3
+      },
+      "scored_documents": 3,
+      "statuses": {
+        "empty": 0,
+        "refused": 0,
+        "returned": 3
+      }
+    },
+    "vermicell": {
+      "metrics": {
+        "headings": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 2,
+            "recall": 0.09523809523809523
+          },
+          "labels": {
+            "actual": 33,
+            "expected": 21,
+            "matched": 5,
+            "precision": 0.15151515151515152,
+            "recall": 0.23809523809523808
+          },
+          "levels": {
+            "actual": 33,
+            "expected": 21,
+            "matched": 2,
+            "precision": 0.06060606060606061,
+            "recall": 0.09523809523809523
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 10,
+            "matched": 10,
+            "recall": 1.0
+          },
+          "unresolved_identities": 0
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 54,
+          "coverage": 0.5346534653465347,
+          "eligible": 101,
+          "matched": 54,
+          "reference_edges": 172
+        },
+        "notes": {
+          "actual_bodies": 7,
+          "actual_markers": 7,
+          "body_text": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "complete": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "forward": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "internal_typed_round_trip": {
+            "expected": 7,
+            "matched": 7,
+            "recall": 1.0
+          },
+          "marker": {
+            "expected": 8,
+            "matched": 5,
+            "recall": 0.625
+          },
+          "placement": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "round_trip": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "selectable_text": {
+            "expected": 8,
+            "matched": 0,
+            "recall": 0.0
+          },
+          "unanchored_markers": 2
+        },
+        "toc": {
+          "hierarchy": {
+            "expected": 21,
+            "matched": 2,
+            "recall": 0.09523809523809523
+          },
+          "labels": {
+            "actual": 34,
+            "expected": 21,
+            "matched": 5,
+            "precision": 0.14705882352941177,
+            "recall": 0.23809523809523808
+          },
+          "order": {
+            "eligible": 64,
+            "expected": 10,
+            "matched": 10,
+            "recall": 1.0
+          },
+          "pairs": {
+            "actual": 34,
+            "expected": 21,
+            "matched": 5,
+            "precision": 0.14705882352941177,
+            "recall": 0.23809523809523808
+          },
+          "targets": {
+            "actual": 34,
+            "expected": 21,
+            "matched": 5,
+            "precision": 0.14705882352941177,
+            "recall": 0.23809523809523808
+          }
+        }
+      },
+      "score_statuses": {
+        "scored": 3
+      },
+      "scored_documents": 3,
+      "statuses": {
+        "empty": 0,
+        "refused": 0,
+        "returned": 3
+      }
+    }
+  },
+  "document_count": 5,
+  "documents": [
+    {
+      "id": "civic-qld-banana",
+      "reference": {
+        "author_sha256": "a20df47f4458630e6ede18e0642a79abe15f656007f494b4eeb6b70318a24d11",
+        "blind_sha256": "faee4c5250bdddb04b17fd8464d4ae4d0d60d7f55f6f838ebeeaaa1c5e2fad44",
+        "decisions_sha256": "39482c4ba2615dababf1fd38872085ba4ebb17afba5c1173a002393b9e0a8c8b",
+        "deferred": {
+          "final_nodes": 0,
+          "reviewer_items": 0,
+          "uncertainties": 0
+        },
+        "evidence_sha256": "8778a5fb8677d5eff811e565d23cb661b2f758e29588d67774e71be909f58247",
+        "final_sha256": "0c7bea0cb2aa771c42bffa457d1502b496998ab3c7d67534cf0d2d41612f3f9b",
+        "pages": 1,
+        "pdf_sha256": "50b6b004f8f7efab49e156d6ddce55ea4cc6b9380d9a8ecdd43c45560ef03af7",
+        "plan_sha256": "1d91788abf17aa801941fa6724a6ab7ce50bdde8fa54219481b9b71514201584",
+        "reference_sha256": "2fd8cd5b6a9f0b8a394cfae69f7ae7bb64421c9781d0234aa0e402d64bc0d8aa",
+        "resolved": true
+      },
+      "review": {
+        "author_only": {
+          "confirmed": 4,
+          "deferred": 0
+        },
+        "changes": 1,
+        "items": {
+          "accepted": 45,
+          "deferred": 0,
+          "rejected": 0
+        },
+        "uncertainties": {
+          "deferred": 0,
+          "resolved": 1
+        }
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "c87a9e3662968221b3353bb8830b60751b481696e027d80176336dada7cbe7dd",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 5,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 5,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "levels": {
+                "actual": 0,
+                "expected": 5,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 10,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 3,
+              "coverage": 0.25,
+              "eligible": 12,
+              "matched": 3,
+              "reference_edges": 45
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "complete": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "placement": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "selectable_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unanchored_markers": 0
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 5,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 5,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 10,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 0,
+                "expected": 5,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "targets": {
+                "actual": 0,
+                "expected": 5,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              }
+            }
+          },
+          "score_status": "scored"
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "067b0fbd93f0f76b0863ab904560357164f7e5044c55fde10f9466887acdf3a5",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 5,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 5,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "levels": {
+                "actual": 0,
+                "expected": 5,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 10,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": null,
+              "comparable": 0,
+              "coverage": 0.0,
+              "eligible": 12,
+              "matched": 0,
+              "reference_edges": 45
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "complete": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "placement": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "selectable_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unanchored_markers": 0
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 5,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 1,
+                "expected": 5,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 10,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 1,
+                "expected": 5,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "targets": {
+                "actual": 1,
+                "expected": 5,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          },
+          "score_status": "scored"
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 5,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 24,
+                "expected": 5,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "levels": {
+                "actual": 24,
+                "expected": 5,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 10,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": null,
+              "comparable": 0,
+              "coverage": 0.0,
+              "eligible": 12,
+              "matched": 0,
+              "reference_edges": 45
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "complete": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "placement": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "selectable_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unanchored_markers": 0
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 5,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 24,
+                "expected": 5,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 10,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 24,
+                "expected": 5,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "targets": {
+                "actual": 24,
+                "expected": 5,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          },
+          "score_status": "scored"
+        }
+      }
+    },
+    {
+      "id": "civic-wmde-cc-guide",
+      "reference": {
+        "author_sha256": "4181910ee5e938eac88f2f1f40ed2b5272e29d4b39741914282c7f09308a2f01",
+        "blind_sha256": "3a7358c79a5b753d7401411c0e246ea71b416db93287733ac6c5418e3604eec8",
+        "decisions_sha256": "39533a2800957a44766d6498a7395c041e7ce2419505e4723608576f8fcec7ca",
+        "deferred": {
+          "final_nodes": 0,
+          "reviewer_items": 0,
+          "uncertainties": 0
+        },
+        "evidence_sha256": "822d73b453e358fc43ee40aedbcb9431e83422e0912f7ae140b3c961225d4e3e",
+        "final_sha256": "881438882a90654375be6a46029aed48ca01d9dd5ffa52668413a9bd9330b4e4",
+        "pages": 12,
+        "pdf_sha256": "94bba2647ca2af4c91f598b862ac18c8a2d69a050bb31bab2bc33d2c8263241e",
+        "plan_sha256": "cf2db4a96c42bec13c36df3a63415900639e1418dc8f16150288e6e9947a584c",
+        "reference_sha256": "6e0b0fcc0d66c859b1f096f0a534c4dce089549821307fbfa7e97d1139fd27ed",
+        "resolved": true
+      },
+      "review": {
+        "author_only": {
+          "confirmed": 69,
+          "deferred": 0
+        },
+        "changes": 36,
+        "items": {
+          "accepted": 71,
+          "deferred": 0,
+          "rejected": 0
+        },
+        "uncertainties": {
+          "deferred": 0,
+          "resolved": 2
+        }
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "7f206119e956355f4b98f4f92666a528a93c565bf9ea4b3731370bf12bd2884d",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 10,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 10,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "levels": {
+                "actual": 0,
+                "expected": 10,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 45,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 39,
+              "coverage": 0.4875,
+              "eligible": 80,
+              "matched": 39,
+              "reference_edges": 100
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "complete": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "forward": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "placement": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "round_trip": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "selectable_text": {
+                "expected": 8,
+                "matched": 8,
+                "recall": 1.0
+              },
+              "unanchored_markers": 8
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 10,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 10,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 45,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 0,
+                "expected": 10,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "targets": {
+                "actual": 0,
+                "expected": 10,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              }
+            }
+          },
+          "score_status": "scored"
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "eb50ba214eb2b7649f99a28a473b7b1cd5de4ace98f6290160d5e19390eeb0f0",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 10,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 10,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "levels": {
+                "actual": 0,
+                "expected": 10,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 45,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 78,
+              "coverage": 0.975,
+              "eligible": 80,
+              "matched": 78,
+              "reference_edges": 100
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "complete": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "forward": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "placement": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "round_trip": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "selectable_text": {
+                "expected": 8,
+                "matched": 8,
+                "recall": 1.0
+              },
+              "unanchored_markers": 0
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 10,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 1,
+                "expected": 10,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 45,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 1,
+                "expected": 10,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "targets": {
+                "actual": 1,
+                "expected": 10,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          },
+          "score_status": "scored"
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "d24ce5e64823f9b36705d3c1c9aa82ee6d4064ff1663c198c1ad87d852d62353",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 10,
+                "matched": 2,
+                "recall": 0.2
+              },
+              "labels": {
+                "actual": 9,
+                "expected": 10,
+                "matched": 5,
+                "precision": 0.5555555555555556,
+                "recall": 0.5
+              },
+              "levels": {
+                "actual": 9,
+                "expected": 10,
+                "matched": 2,
+                "precision": 0.2222222222222222,
+                "recall": 0.2
+              },
+              "order": {
+                "eligible": 45,
+                "expected": 10,
+                "matched": 10,
+                "recall": 1.0
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 47,
+              "coverage": 0.5875,
+              "eligible": 80,
+              "matched": 47,
+              "reference_edges": 100
+            },
+            "notes": {
+              "actual_bodies": 7,
+              "actual_markers": 7,
+              "body_text": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "complete": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "forward": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "internal_typed_round_trip": {
+                "expected": 7,
+                "matched": 7,
+                "recall": 1.0
+              },
+              "marker": {
+                "expected": 8,
+                "matched": 5,
+                "recall": 0.625
+              },
+              "placement": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "round_trip": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "selectable_text": {
+                "expected": 8,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "unanchored_markers": 2
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 10,
+                "matched": 2,
+                "recall": 0.2
+              },
+              "labels": {
+                "actual": 9,
+                "expected": 10,
+                "matched": 5,
+                "precision": 0.5555555555555556,
+                "recall": 0.5
+              },
+              "order": {
+                "eligible": 45,
+                "expected": 10,
+                "matched": 10,
+                "recall": 1.0
+              },
+              "pairs": {
+                "actual": 9,
+                "expected": 10,
+                "matched": 5,
+                "precision": 0.5555555555555556,
+                "recall": 0.5
+              },
+              "targets": {
+                "actual": 9,
+                "expected": 10,
+                "matched": 5,
+                "precision": 0.5555555555555556,
+                "recall": 0.5
+              }
+            }
+          },
+          "score_status": "scored"
+        }
+      }
+    },
+    {
+      "id": "hal-licenses-slides-fr",
+      "reference": {
+        "author_sha256": "285b6b813ed2feca700c663c99d1b87875382c5d3d37cff272a134dcfdbc0090",
+        "blind_sha256": "a07970c9865518e8e5cffbebc4fe3a2ddc1500be76d78a0e7791adb82f8f68e8",
+        "decisions_sha256": "8e5b44bbd85c46b4abcc80df39ca4647962bff6c916f9013734136bde2490a7a",
+        "deferred": {
+          "final_nodes": 0,
+          "reviewer_items": 0,
+          "uncertainties": 0
+        },
+        "evidence_sha256": "26d76daf46d630a9479ba9001df4f2d6abc67f54011331c98f29e18f07cd3b91",
+        "final_sha256": "c6fd52721e185614f3a49962a2e6c6b837dff4a056135e7b4751d0bc46832abb",
+        "pages": 1,
+        "pdf_sha256": "851de4b6b1a67ad7fe073a827df38461086ec76c6be0aab93bf60c585f712792",
+        "plan_sha256": "e8fbe59e4a663d56c70e952210ceb8bced3205b04f35b19a72c32f32a9221354",
+        "reference_sha256": "652e3e49e2234b51c32697e6263a9e0fcb3f68be25825573988b44f7714f0987",
+        "resolved": true
+      },
+      "review": {
+        "author_only": {
+          "confirmed": 6,
+          "deferred": 0
+        },
+        "changes": 1,
+        "items": {
+          "accepted": 17,
+          "deferred": 0,
+          "rejected": 0
+        },
+        "uncertainties": {
+          "deferred": 0,
+          "resolved": 1
+        }
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "f4cdf8d696e25d45e877b437c4d05ac6094342c244c23f10afbdac4f2262b714",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 6,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "levels": {
+                "actual": 0,
+                "expected": 6,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 9,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 6,
+              "coverage": 0.6666666666666666,
+              "eligible": 9,
+              "matched": 6,
+              "reference_edges": 27
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "complete": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "placement": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "selectable_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unanchored_markers": 0
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 6,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 9,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 0,
+                "expected": 6,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "targets": {
+                "actual": 0,
+                "expected": 6,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              }
+            }
+          },
+          "score_status": "scored"
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "2d2e538f777c7b93808105e62726e5c139dfde4e26835d3e01a3d0150a21251b",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 6,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "levels": {
+                "actual": 0,
+                "expected": 6,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 9,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 2,
+              "coverage": 0.2222222222222222,
+              "eligible": 9,
+              "matched": 2,
+              "reference_edges": 27
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "complete": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "placement": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "selectable_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unanchored_markers": 0
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 1,
+                "expected": 6,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 9,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 1,
+                "expected": 6,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "targets": {
+                "actual": 1,
+                "expected": 6,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          },
+          "score_status": "scored"
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 6,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "levels": {
+                "actual": 0,
+                "expected": 6,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 9,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 7,
+              "coverage": 0.7777777777777778,
+              "eligible": 9,
+              "matched": 7,
+              "reference_edges": 27
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "complete": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "placement": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "selectable_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unanchored_markers": 0
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 1,
+                "expected": 6,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 9,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 1,
+                "expected": 6,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "targets": {
+                "actual": 1,
+                "expected": 6,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          },
+          "score_status": "scored"
+        }
+      }
+    },
+    {
+      "id": "plos-one-0337884",
+      "reference": {
+        "author_sha256": "debd9b6bb1303b652a04fb9fe98a0622f495e51ae15545beb4e46c2030927976",
+        "blind_sha256": "ad78fda786b0475898308c7de718df63eccf2be1abba7168b69026fcab642ed9",
+        "decisions_sha256": "7f099e30ebd6ebc3b7a97b49b8cf8adc98d973af3e5d8b255bdc5e1c05f2c1e4",
+        "deferred": {
+          "final_nodes": 0,
+          "reviewer_items": 0,
+          "uncertainties": 4
+        },
+        "evidence_sha256": "ceae4ba7a60cb32a0c4624ff4ef90ec093ae76bcb52463891609a00d550569f3",
+        "final_sha256": "58faec61345999aad74733d803d7772d6a9e97c2b50fbafd5a17c956bedbf2c7",
+        "pages": 12,
+        "pdf_sha256": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec",
+        "plan_sha256": "172b83056d83dee812a67504529dd429917c6638ffaeeebc97dab0e441e4c49b",
+        "reference_sha256": "d9214e47fbb59d74908274b20fc72b4161bc619b6461812408f3af9cca137059",
+        "resolved": false
+      },
+      "review": {
+        "author_only": {
+          "confirmed": 274,
+          "deferred": 0
+        },
+        "changes": 4,
+        "items": {
+          "accepted": 86,
+          "deferred": 0,
+          "rejected": 0
+        },
+        "uncertainties": {
+          "deferred": 4,
+          "resolved": 3
+        }
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2",
+            "status": "returned"
+          },
+          "exploratory_metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 9,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 1,
+                "expected": 9,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "levels": {
+                "actual": 1,
+                "expected": 9,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 36,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 15,
+              "coverage": 0.2,
+              "eligible": 75,
+              "matched": 15,
+              "reference_edges": 120
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "complete": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "forward": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "placement": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "round_trip": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "selectable_text": {
+                "expected": 1,
+                "matched": 1,
+                "recall": 1.0
+              },
+              "unanchored_markers": 1
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 9,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 9,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 36,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 0,
+                "expected": 9,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "targets": {
+                "actual": 0,
+                "expected": 9,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              }
+            }
+          },
+          "score_status": "exploratory"
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "457be7862fdc73720de89db9255e01cecf0d2005f0915de5f2297af125e3562a",
+            "status": "returned"
+          },
+          "exploratory_metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 9,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 9,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "levels": {
+                "actual": 0,
+                "expected": 9,
+                "matched": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 36,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 17,
+              "coverage": 0.22666666666666666,
+              "eligible": 75,
+              "matched": 17,
+              "reference_edges": 120
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "complete": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "forward": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "placement": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "round_trip": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "selectable_text": {
+                "expected": 1,
+                "matched": 1,
+                "recall": 1.0
+              },
+              "unanchored_markers": 1
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 9,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "labels": {
+                "actual": 1,
+                "expected": 9,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "order": {
+                "eligible": 36,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 1,
+                "expected": 9,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "targets": {
+                "actual": 1,
+                "expected": 9,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          },
+          "score_status": "exploratory"
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+            "status": "returned"
+          },
+          "exploratory_metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 9,
+                "matched": 6,
+                "recall": 0.6666666666666666
+              },
+              "labels": {
+                "actual": 10,
+                "expected": 9,
+                "matched": 8,
+                "precision": 0.8,
+                "recall": 0.8888888888888888
+              },
+              "levels": {
+                "actual": 10,
+                "expected": 9,
+                "matched": 6,
+                "precision": 0.6,
+                "recall": 0.6666666666666666
+              },
+              "order": {
+                "eligible": 36,
+                "expected": 28,
+                "matched": 28,
+                "recall": 1.0
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 31,
+              "coverage": 0.41333333333333333,
+              "eligible": 75,
+              "matched": 31,
+              "reference_edges": 120
+            },
+            "notes": {
+              "actual_bodies": 1,
+              "actual_markers": 1,
+              "body_text": {
+                "expected": 1,
+                "matched": 1,
+                "recall": 1.0
+              },
+              "complete": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "forward": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "placement": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "round_trip": {
+                "expected": 1,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "selectable_text": {
+                "expected": 1,
+                "matched": 1,
+                "recall": 1.0
+              },
+              "unanchored_markers": 1
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 9,
+                "matched": 6,
+                "recall": 0.6666666666666666
+              },
+              "labels": {
+                "actual": 10,
+                "expected": 9,
+                "matched": 8,
+                "precision": 0.8,
+                "recall": 0.8888888888888888
+              },
+              "order": {
+                "eligible": 36,
+                "expected": 28,
+                "matched": 28,
+                "recall": 1.0
+              },
+              "pairs": {
+                "actual": 10,
+                "expected": 9,
+                "matched": 8,
+                "precision": 0.8,
+                "recall": 0.8888888888888888
+              },
+              "targets": {
+                "actual": 10,
+                "expected": 9,
+                "matched": 8,
+                "precision": 0.8,
+                "recall": 0.8888888888888888
+              }
+            }
+          },
+          "score_status": "exploratory"
+        }
+      }
+    },
+    {
+      "id": "sbc-0087-ar-en",
+      "reference": {
+        "author_sha256": "dd7d4b98bc642d4f15dab1fe6fff447ae3281e57d60bee3c20b6b2aa2069bf5c",
+        "blind_sha256": "e867987cf19be7f82415d5cc365bf87e93303c6802695571aeaf2d8bdf51752b",
+        "decisions_sha256": "fd0fc83a2383a4318441cde096e5a844909214ffc0af1e226fa068879f49f573",
+        "deferred": {
+          "final_nodes": 0,
+          "reviewer_items": 0,
+          "uncertainties": 0
+        },
+        "evidence_sha256": "983a223d89255b7cedd9d2fa074643bf9f21ab5a8f7d0047921289a933631b71",
+        "final_sha256": "2153d20eb6beb651f48fb851e92c45a9ef848465d00c25df0c8d717fa926bb04",
+        "pages": 10,
+        "pdf_sha256": "904504f2e4d480a2c3c48295f6f84822fa0d14098b584596a2cffe4d35320c32",
+        "plan_sha256": "fe9ecc540ab6325fdeaecc11c64ed1c723f8d4fcc4a204a0197c11f9f60f3cee",
+        "reference_sha256": "d5e7c7350dbb696268644f69ed73609ee4b34f34e170606854d1a698aaf5acfc",
+        "resolved": true
+      },
+      "review": {
+        "author_only": {
+          "confirmed": 1,
+          "deferred": 0
+        },
+        "changes": 1,
+        "items": {
+          "accepted": 44,
+          "deferred": 0,
+          "rejected": 0
+        },
+        "uncertainties": {
+          "deferred": 0,
+          "resolved": 1
+        }
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "47e9be24a0f29183d3d8f41ee8eb279ac5c4242f56add4cbb676b053e16d7a23",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 0,
+                "matched": 0,
+                "precision": null,
+                "recall": null
+              },
+              "levels": {
+                "actual": 0,
+                "expected": 0,
+                "matched": 0,
+                "precision": null,
+                "recall": null
+              },
+              "order": {
+                "eligible": 0,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": null,
+              "comparable": 0,
+              "coverage": 0.0,
+              "eligible": 1,
+              "matched": 0,
+              "reference_edges": 28
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "complete": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "placement": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "selectable_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unanchored_markers": 0
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 0,
+                "matched": 0,
+                "precision": null,
+                "recall": null
+              },
+              "order": {
+                "eligible": 0,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 0,
+                "expected": 0,
+                "matched": 0,
+                "precision": null,
+                "recall": null
+              },
+              "targets": {
+                "actual": 0,
+                "expected": 0,
+                "matched": 0,
+                "precision": null,
+                "recall": null
+              }
+            }
+          },
+          "score_status": "scored"
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "72ea0e5b9435bec7792f63908c4c9c3ff62c3071de01360931057f26b316889d",
+            "status": "returned"
+          },
+          "metrics": {
+            "headings": {
+              "hierarchy": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "labels": {
+                "actual": 0,
+                "expected": 0,
+                "matched": 0,
+                "precision": null,
+                "recall": null
+              },
+              "levels": {
+                "actual": 0,
+                "expected": 0,
+                "matched": 0,
+                "precision": null,
+                "recall": null
+              },
+              "order": {
+                "eligible": 0,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unresolved_identities": 0
+            },
+            "main_order": {
+              "accuracy": 1.0,
+              "comparable": 1,
+              "coverage": 1.0,
+              "eligible": 1,
+              "matched": 1,
+              "reference_edges": 28
+            },
+            "notes": {
+              "actual_bodies": 0,
+              "actual_markers": 0,
+              "body_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "complete": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "internal_typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "marker": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "placement": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "selectable_text": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "unanchored_markers": 0
+            },
+            "toc": {
+              "hierarchy": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "labels": {
+                "actual": 1,
+                "expected": 0,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": null
+              },
+              "order": {
+                "eligible": 0,
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "pairs": {
+                "actual": 1,
+                "expected": 0,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": null
+              },
+              "targets": {
+                "actual": 1,
+                "expected": 0,
+                "matched": 0,
+                "precision": 0.0,
+                "recall": null
+              }
+            }
+          },
+          "score_status": "scored"
+        },
+        "vermicell": {
+          "artifact": {
+            "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+            "report_sha256": "c22f36d5d60fed24f399be9b18d5d061ae1bf73eca06da9cbee195c5d89fb556",
+            "status": "refused"
+          },
+          "score_status": "refused"
+        }
+      }
+    }
+  ],
+  "freeze_sha256": "ddde5e2ccb31f78025de876a7b5e5934717669ce3bd0aad3e172e99fda0f02b4",
+  "matrix_sha256": "6f6a6461a12ac57c17996e38e7d1fc3312fc9d7da87669af43a40bd69103460e",
+  "official": false,
+  "resolved_documents": 4,
+  "review": {
+    "author_only": {
+      "confirmed": 354,
+      "deferred": 0
+    },
+    "changes": 43,
+    "items": {
+      "accepted": 263,
+      "deferred": 0,
+      "rejected": 0
+    },
+    "uncertainties": {
+      "deferred": 4,
+      "resolved": 8
+    }
+  },
+  "seal_sha256": "1089b189138f916aff94be214e0ee6aa9f4ea5d60beb4f47f37eee871dbe9bcf",
+  "version": 1
+}

@@ -118,6 +118,8 @@ terms.
 
 See the [ideal EPUB specification](docs/ideal-epub.md) and
 [ground-truth architecture and experimental editorial evaluator](docs/ground-truth.md).
+The [semantic pilot](docs/semantic-pilot.md) measures notes, headings, navigation,
+and reading order on five model-reviewed documents.
 Run the [synthetic editorial controls](docs/editorial-controls.md) to exercise the PDF-bound gate.
 
 Run `reflowbench equations EPUB MATH_EVIDENCE` or
