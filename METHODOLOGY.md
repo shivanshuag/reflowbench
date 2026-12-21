@@ -13,6 +13,7 @@ An independent reference comes from the authored source or a checked
 transcription. If PDF-extracted text is used for an exploratory comparison,
 record the extractor and version and label the result as agreement with that
 extractor. See the [corpus registry](docs/corpus.md).
+The [ideal EPUB specification](docs/ideal-epub.md) defines the draft editorial target.
 
 Record one outcome per source for each run. Explicit refusals contribute
 empty output to the all-document scores. The paired subset requires EPUBs

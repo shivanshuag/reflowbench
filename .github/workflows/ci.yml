@@ -78,3 +78,16 @@ jobs:
           for doc_id in ids - structural_reasons.keys():
               assert regressions[doc_id].get("more_edits", 0) > 0, regressions[doc_id]
           PY
+      - name: Exercise the editorial gate
+        working-directory: ${{ runner.temp }}
+        shell: bash
+        run: |
+          python -m reflowbench.editorial_controls --out editorial-controls
+          args=(--pdf editorial-controls/source.pdf
+                --reference editorial-controls/reference.txt
+                --annotations editorial-controls/annotations.json
+                --baseline editorial-controls/clean.epub --gate)
+          reflowbench editorial "${args[@]}" --candidate editorial-controls/clean.epub --out approved-report
+          code=0
+          reflowbench editorial "${args[@]}" --candidate editorial-controls/damaged.epub --out damaged-report || code=$?
+          test "$code" -eq 2

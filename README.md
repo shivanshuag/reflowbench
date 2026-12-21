@@ -99,3 +99,7 @@ references, adapters, and results are welcome. See
 Code and documentation are licensed under [Apache 2.0](LICENSE).
 See [NOTICE](NOTICE) for attribution. Corpus items carry their own declared
 terms.
+
+See the [ideal EPUB specification](docs/ideal-epub.md) and
+[ground-truth architecture and experimental editorial evaluator](docs/ground-truth.md).
+Run the [synthetic editorial controls](docs/editorial-controls.md) to exercise the PDF-bound gate.

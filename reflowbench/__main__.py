@@ -13,6 +13,7 @@ COMMANDS = {
     "catalog": "catalog",
     "annotations": "annotations",
     "compare": "compare",
+    "editorial": "editorial",
     "run": "runner",
 }
 
