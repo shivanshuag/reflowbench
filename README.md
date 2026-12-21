@@ -85,6 +85,12 @@ The fixture and layout generators include reference and deliberately mutated
 EPUBs for paired scoring. The glyph generator provides source PDFs and
 reference text for use with a converter.
 
+The visual pilot documents [source crop proposals](docs/visual-sources.md),
+[source-only review and freeze](docs/visual-freeze.md), and
+[EPUB raster diagnostics](docs/visual-match.md). It covers standalone raster
+images for proposed figures and display equations. Approximate matches need
+review, and the pilot does not score visual fidelity or equation semantics.
+
 ## Project scope
 
 Future work tracks native EPUB conversion, extraction through a shared EPUB

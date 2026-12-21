@@ -26,8 +26,6 @@ jobs:
           wheels=(dist/reflowbench-*.whl)
           test "${#wheels[@]}" -eq 1
           python -m pip install "${wheels[0]}[fixtures,review]"
-      - name: Install PNG test dependency
-        run: python -m pip install Pillow
       - name: Run tests
         run: python -m unittest discover -s tests
       - name: Validate candidate catalogs offline

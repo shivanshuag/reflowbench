@@ -17,6 +17,8 @@ COMMANDS = {
     "equations": "equations",
     "structure-check": "structure_check",
     "run": "runner",
+    "visual-match": "visual_match",
+    "visual-freeze": "visual_freeze",
 }
 
 
