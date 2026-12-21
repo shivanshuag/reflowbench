@@ -1,0 +1,156 @@
+{
+  "status": "unreviewed",
+  "articles": [
+    {
+      "candidate_id": "plos-one-0315505",
+      "jats_sha256": "93cdcc31b13538197b1ab608fb4149c7a19e5f57a09a356d640fa90f9822856d",
+      "sections": 16,
+      "table_wrappers": 4,
+      "tables": 4,
+      "nested_tables": 0,
+      "table_rows": 35,
+      "table_cells": 235,
+      "table_headers": 27,
+      "cells_with_explicit_spans": 0,
+      "figures": 4,
+      "xrefs": 222,
+      "multi_target_xrefs": 0,
+      "xref_targets": {
+        "outside_body": 19,
+        "body": 203
+      }
+    },
+    {
+      "candidate_id": "plos-one-0318157",
+      "jats_sha256": "265cd652a6907b6fd289293df4c9cae31f9638cba0d3f18ec75b87763c4ef969",
+      "sections": 5,
+      "table_wrappers": 1,
+      "tables": 1,
+      "nested_tables": 0,
+      "table_rows": 27,
+      "table_cells": 270,
+      "table_headers": 10,
+      "cells_with_explicit_spans": 0,
+      "figures": 0,
+      "xrefs": 51,
+      "multi_target_xrefs": 0,
+      "xref_targets": {
+        "outside_body": 51
+      }
+    },
+    {
+      "candidate_id": "plos-one-0321154",
+      "jats_sha256": "074b9a65726b1aa24ab70f4770b0252e574a9911013a6ef53540d6ddb9efb901",
+      "sections": 20,
+      "table_wrappers": 17,
+      "tables": 17,
+      "nested_tables": 0,
+      "table_rows": 199,
+      "table_cells": 864,
+      "table_headers": 43,
+      "cells_with_explicit_spans": 47,
+      "figures": 6,
+      "xrefs": 63,
+      "multi_target_xrefs": 1,
+      "xref_targets": {
+        "outside_body": 37,
+        "body": 28
+      }
+    },
+    {
+      "candidate_id": "plos-one-0321778",
+      "jats_sha256": "950708ff64b403b7aefb01acf73b44f778cfad58bc1da6977e8e4c440166614a",
+      "sections": 8,
+      "table_wrappers": 0,
+      "tables": 0,
+      "nested_tables": 0,
+      "table_rows": 0,
+      "table_cells": 0,
+      "table_headers": 0,
+      "cells_with_explicit_spans": 0,
+      "figures": 6,
+      "xrefs": 78,
+      "multi_target_xrefs": 0,
+      "xref_targets": {
+        "outside_body": 72,
+        "body": 6
+      }
+    },
+    {
+      "candidate_id": "plos-one-0337884",
+      "jats_sha256": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+      "sections": 4,
+      "table_wrappers": 5,
+      "tables": 5,
+      "nested_tables": 0,
+      "table_rows": 40,
+      "table_cells": 168,
+      "table_headers": 26,
+      "cells_with_explicit_spans": 5,
+      "figures": 7,
+      "xrefs": 63,
+      "multi_target_xrefs": 0,
+      "xref_targets": {
+        "outside_body": 22,
+        "body": 41
+      }
+    },
+    {
+      "candidate_id": "plos-one-0346080",
+      "jats_sha256": "8f067c841747541ef654825683e8a8ad8ef924349c4bd6a43d02688b7a49d294",
+      "sections": 53,
+      "table_wrappers": 13,
+      "tables": 13,
+      "nested_tables": 0,
+      "table_rows": 93,
+      "table_cells": 397,
+      "table_headers": 67,
+      "cells_with_explicit_spans": 13,
+      "figures": 13,
+      "xrefs": 164,
+      "multi_target_xrefs": 0,
+      "xref_targets": {
+        "outside_body": 42,
+        "body": 122
+      }
+    },
+    {
+      "candidate_id": "plos-one-0347322",
+      "jats_sha256": "f79b44bda484ed4c87e3583bd16119dfaa39d4f585fe0ed92cfc0e0c6be99216",
+      "sections": 10,
+      "table_wrappers": 1,
+      "tables": 1,
+      "nested_tables": 0,
+      "table_rows": 10,
+      "table_cells": 57,
+      "table_headers": 9,
+      "cells_with_explicit_spans": 3,
+      "figures": 7,
+      "xrefs": 132,
+      "multi_target_xrefs": 0,
+      "xref_targets": {
+        "outside_body": 41,
+        "body": 91
+      }
+    },
+    {
+      "candidate_id": "plos-one-0354246",
+      "jats_sha256": "a7425e047e0591b4f38372667438635848e8227ace6efb7b37d5abf9f978cf46",
+      "sections": 8,
+      "table_wrappers": 4,
+      "tables": 4,
+      "nested_tables": 0,
+      "table_rows": 44,
+      "table_cells": 289,
+      "table_headers": 58,
+      "cells_with_explicit_spans": 11,
+      "figures": 8,
+      "xrefs": 87,
+      "multi_target_xrefs": 0,
+      "xref_targets": {
+        "outside_body": 46,
+        "body": 41
+      }
+    }
+  ]
+}

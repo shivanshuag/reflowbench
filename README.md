@@ -50,7 +50,8 @@ type, tier, and multilingual facets. See the
 
 The [catalog guide](docs/catalog.md) explains the download metadata, checksums,
 and licence evidence for candidate PDFs. The [alternate-source audit](docs/source-audit.md)
-records publisher-source availability and the draft pilot results. See the source notes for
+records publisher-source availability and the draft pilot results. The [edition alignment pilot](docs/edition.md)
+compares pinned publisher sources against the candidate PDF text layers. See the source notes for
 [books and long-form documents](corpus/books.md),
 [research papers](corpus/papers.md),
 [non-TeX documents](corpus/nontex.md),

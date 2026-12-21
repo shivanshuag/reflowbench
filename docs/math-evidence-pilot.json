@@ -1,0 +1,147 @@
+{
+  "articles": [
+    {
+      "candidate_id": "plos-one-0315505",
+      "formula_flags": {
+        "alternate-representations": 328
+      },
+      "fractions": 516,
+      "graphic_reference_obligations": 328,
+      "mathml_obligations": 328,
+      "mathml_tables": 270,
+      "nested_math_obligations": 0,
+      "obligations": {
+        "display-math": 220,
+        "figure": 4,
+        "inline-math": 108,
+        "table": 4
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0318157",
+      "formula_flags": {
+        "alternate-representations": 428
+      },
+      "fractions": 691,
+      "graphic_reference_obligations": 428,
+      "mathml_obligations": 428,
+      "mathml_tables": 76,
+      "nested_math_obligations": 191,
+      "obligations": {
+        "display-math": 80,
+        "inline-math": 348,
+        "table": 1
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0321154",
+      "formula_flags": {
+        "alternate-representations": 232
+      },
+      "fractions": 16,
+      "graphic_reference_obligations": 232,
+      "mathml_obligations": 232,
+      "mathml_tables": 17,
+      "nested_math_obligations": 26,
+      "obligations": {
+        "display-math": 31,
+        "figure": 6,
+        "inline-math": 201,
+        "table": 17
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0321778",
+      "formula_flags": {
+        "alternate-representations": 256
+      },
+      "fractions": 32,
+      "graphic_reference_obligations": 256,
+      "mathml_obligations": 256,
+      "mathml_tables": 2,
+      "nested_math_obligations": 2,
+      "obligations": {
+        "display-math": 56,
+        "figure": 6,
+        "inline-math": 200
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0337884",
+      "formula_flags": {
+        "alternate-representations": 241
+      },
+      "fractions": 15,
+      "graphic_reference_obligations": 241,
+      "mathml_obligations": 241,
+      "mathml_tables": 24,
+      "nested_math_obligations": 161,
+      "obligations": {
+        "display-math": 23,
+        "figure": 7,
+        "inline-math": 218,
+        "table": 5
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0346080",
+      "formula_flags": {
+        "alternate-representations": 666
+      },
+      "fractions": 43,
+      "graphic_reference_obligations": 666,
+      "mathml_obligations": 666,
+      "mathml_tables": 33,
+      "nested_math_obligations": 206,
+      "obligations": {
+        "display-math": 157,
+        "figure": 13,
+        "inline-math": 509,
+        "table": 13
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0347322",
+      "formula_flags": {
+        "alternate-representations": 227
+      },
+      "fractions": 326,
+      "graphic_reference_obligations": 227,
+      "mathml_obligations": 227,
+      "mathml_tables": 114,
+      "nested_math_obligations": 8,
+      "obligations": {
+        "display-math": 105,
+        "figure": 7,
+        "inline-math": 122,
+        "table": 1
+      },
+      "status": "unreviewed"
+    },
+    {
+      "candidate_id": "plos-one-0354246",
+      "formula_flags": {
+        "alternate-representations": 283
+      },
+      "fractions": 65,
+      "graphic_reference_obligations": 283,
+      "mathml_obligations": 283,
+      "mathml_tables": 83,
+      "nested_math_obligations": 0,
+      "obligations": {
+        "display-math": 68,
+        "figure": 8,
+        "inline-math": 215,
+        "table": 4
+      },
+      "status": "unreviewed"
+    }
+  ],
+  "format_version": 1
+}
