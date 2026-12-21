@@ -1,0 +1,1634 @@
+{
+  "documents": {
+    "civic-qld-banana": {
+      "blocked_categories": [
+        "accessibility",
+        "figures"
+      ],
+      "category_status": {
+        "crossrefs": "verified",
+        "figures": "unresolved",
+        "math": "not_applicable",
+        "tables": "not_applicable"
+      },
+      "graph_sha256": "0c7bea0cb2aa771c42bffa457d1502b496998ab3c7d67534cf0d2d41612f3f9b",
+      "overlay_sha256": "36919a67c0626dd4e461bb2fa601f810e24188815882ad8ab0dce25fbe5c1618",
+      "pdf_sha256": "50b6b004f8f7efab49e156d6ddce55ea4cc6b9380d9a8ecdd43c45560ef03af7",
+      "semantic_deferred": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "c87a9e3662968221b3353bb8830b60751b481696e027d80176336dada7cbe7dd",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 8
+                },
+                "association": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 8
+                },
+                "coverage": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 8
+                },
+                "visual_fidelity": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 8
+                }
+              },
+              "obligations": 14
+            }
+          },
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 6
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 6
+                },
+                "source_and_label": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 6
+                }
+              },
+              "obligations": 6
+            }
+          },
+          "visual_evidence": {
+            "evidence_sha256": "8778a5fb8677d5eff811e565d23cb661b2f758e29588d67774e71be909f58247",
+            "review_sha256": "cb1e900088bc9f64cdab049f5802109c494a1a904fca1ed86d322e04c2da9f3e",
+            "reviewer_type": "model"
+          }
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "067b0fbd93f0f76b0863ab904560357164f7e5044c55fde10f9466887acdf3a5",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 14
+                },
+                "association": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 14
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 14
+                },
+                "visual_fidelity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 14
+                }
+              },
+              "obligations": 14
+            }
+          },
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 6
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 6
+                },
+                "source_and_label": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 6
+                }
+              },
+              "obligations": 6
+            }
+          },
+          "visual_evidence": null
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 8
+                },
+                "association": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 8
+                },
+                "coverage": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 8
+                },
+                "visual_fidelity": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 8
+                }
+              },
+              "obligations": 14
+            }
+          },
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 6
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 6
+                },
+                "source_and_label": {
+                  "denominator": 6,
+                  "fail": 6,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 6
+                }
+              },
+              "obligations": 6
+            }
+          },
+          "visual_evidence": {
+            "evidence_sha256": "8778a5fb8677d5eff811e565d23cb661b2f758e29588d67774e71be909f58247",
+            "review_sha256": "437ea031e2b6f033a5d3b68e6a5c8c585c99a8d48cc270aac388b0779ce5d538",
+            "reviewer_type": "model"
+          }
+        }
+      }
+    },
+    "civic-wmde-cc-guide": {
+      "blocked_categories": [],
+      "category_status": {
+        "crossrefs": "verified",
+        "figures": "verified",
+        "math": "not_applicable",
+        "tables": "not_applicable"
+      },
+      "graph_sha256": "881438882a90654375be6a46029aed48ca01d9dd5ffa52668413a9bd9330b4e4",
+      "overlay_sha256": "3850c6ae0f579018c9d143b4061d5e31ba22d63c0f3ae7f42ad80fb96831fd5a",
+      "pdf_sha256": "94bba2647ca2af4c91f598b862ac18c8a2d69a050bb31bab2bc33d2c8263241e",
+      "semantic_deferred": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "7f206119e956355f4b98f4f92666a528a93c565bf9ea4b3731370bf12bd2884d",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {},
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 9
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 9
+                },
+                "source_and_label": {
+                  "denominator": 9,
+                  "fail": 9,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 9
+                }
+              },
+              "obligations": 9
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "association": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "visual_fidelity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                }
+              },
+              "obligations": 1
+            }
+          },
+          "visual_evidence": null
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "eb50ba214eb2b7649f99a28a473b7b1cd5de4ace98f6290160d5e19390eeb0f0",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {},
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 9
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 9
+                },
+                "source_and_label": {
+                  "denominator": 9,
+                  "fail": 9,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 9
+                }
+              },
+              "obligations": 9
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "association": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "visual_fidelity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                }
+              },
+              "obligations": 1
+            }
+          },
+          "visual_evidence": null
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "d24ce5e64823f9b36705d3c1c9aa82ee6d4064ff1663c198c1ad87d852d62353",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {},
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 1,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 8
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 1,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 8
+                },
+                "source_and_label": {
+                  "denominator": 9,
+                  "fail": 8,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 9
+                }
+              },
+              "obligations": 9
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "association": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "visual_fidelity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                }
+              },
+              "obligations": 1
+            }
+          },
+          "visual_evidence": null
+        }
+      }
+    },
+    "hal-licenses-slides-fr": {
+      "blocked_categories": [
+        "metadata"
+      ],
+      "category_status": {
+        "crossrefs": "verified",
+        "figures": "verified",
+        "math": "not_applicable",
+        "tables": "verified"
+      },
+      "graph_sha256": "c6fd52721e185614f3a49962a2e6c6b837dff4a056135e7b4751d0bc46832abb",
+      "overlay_sha256": "32217715e519de86d3724b6c51e0815d2c0d9be844f5640434a5045d1b145ea7",
+      "pdf_sha256": "851de4b6b1a67ad7fe073a827df38461086ec76c6be0aab93bf60c585f712792",
+      "semantic_deferred": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "f4cdf8d696e25d45e877b437c4d05ac6094342c244c23f10afbdac4f2262b714",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {},
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 0
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "source_and_label": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 0
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "association": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "visual_fidelity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                }
+              },
+              "obligations": 1
+            },
+            "tables": {
+              "dimensions": {
+                "accessibility": {
+                  "denominator": 1,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "cell_content": {
+                  "denominator": 1,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 0
+                },
+                "coverage": {
+                  "denominator": 1,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 0
+                },
+                "native_markup": {
+                  "denominator": 1,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "relationships": {
+                  "denominator": 1,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 0
+                },
+                "visual_legibility": {
+                  "denominator": 1,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 1
+            }
+          },
+          "visual_evidence": {
+            "evidence_sha256": "26d76daf46d630a9479ba9001df4f2d6abc67f54011331c98f29e18f07cd3b91",
+            "review_sha256": "17acc799d2bcdcfaf78a10e1f48c3e23d3460c78ff1283e48b14b6b7b25174c7",
+            "reviewer_type": "model"
+          }
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "2d2e538f777c7b93808105e62726e5c139dfde4e26835d3e01a3d0150a21251b",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {},
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 0
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "source_and_label": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 0
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "association": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "visual_fidelity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                }
+              },
+              "obligations": 1
+            },
+            "tables": {
+              "dimensions": {
+                "accessibility": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "cell_content": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "native_markup": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "relationships": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "visual_legibility": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                }
+              },
+              "obligations": 1
+            }
+          },
+          "visual_evidence": null
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {},
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 0
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "source_and_label": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 0
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "association": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                },
+                "visual_fidelity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 1
+                }
+              },
+              "obligations": 1
+            },
+            "tables": {
+              "dimensions": {
+                "accessibility": {
+                  "denominator": 1,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "cell_content": {
+                  "denominator": 1,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 0
+                },
+                "coverage": {
+                  "denominator": 1,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 0
+                },
+                "native_markup": {
+                  "denominator": 1,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "relationships": {
+                  "denominator": 1,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 0
+                },
+                "visual_legibility": {
+                  "denominator": 1,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 1
+            }
+          },
+          "visual_evidence": {
+            "evidence_sha256": "26d76daf46d630a9479ba9001df4f2d6abc67f54011331c98f29e18f07cd3b91",
+            "review_sha256": "3aad8c5f3cc02a3ab4fe30b85efbe0ae6ac6b44e148939ddd1d6aa1ac56a9992",
+            "reviewer_type": "model"
+          }
+        }
+      }
+    },
+    "plos-one-0337884": {
+      "blocked_categories": [
+        "accessibility",
+        "math"
+      ],
+      "category_status": {
+        "crossrefs": "verified",
+        "figures": "verified",
+        "math": "unresolved",
+        "tables": "verified"
+      },
+      "graph_sha256": "58faec61345999aad74733d803d7772d6a9e97c2b50fbafd5a17c956bedbf2c7",
+      "overlay_sha256": "478b31284c04581ce3e1b8bd0a12fe0942408079719beea9617b12666907b708",
+      "pdf_sha256": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec",
+      "semantic_deferred": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 4
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2",
+            "status": "returned"
+          },
+          "math_evidence": {
+            "jats_sha256": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+            "review_sha256": "561c11ba04b0eef10bcfcf0c7be059af61c3c21f00d843b0e6883d90d709038e"
+          },
+          "provisional": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 6,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 60
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 7,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 6,
+                  "unassessed": 60
+                },
+                "source_and_label": {
+                  "denominator": 67,
+                  "fail": 60,
+                  "not_applicable": 0,
+                  "pass": 7,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 1,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 66
+                }
+              },
+              "obligations": 67
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 7,
+                  "fail": 7,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "association": {
+                  "denominator": 7,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 7,
+                  "unassessed": 0
+                },
+                "coverage": {
+                  "denominator": 7,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 7,
+                  "unassessed": 0
+                },
+                "visual_fidelity": {
+                  "denominator": 7,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 7,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 7
+            },
+            "math": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 33,
+                  "fail": 22,
+                  "not_applicable": 0,
+                  "pass": 11,
+                  "unassessed": 208
+                },
+                "meaning": {
+                  "denominator": 3,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 2,
+                  "unassessed": 238
+                },
+                "native_math": {
+                  "denominator": 41,
+                  "fail": 41,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 200
+                },
+                "selectable_text": {
+                  "denominator": 17,
+                  "fail": 7,
+                  "not_applicable": 0,
+                  "pass": 10,
+                  "unassessed": 224
+                },
+                "structure": {
+                  "denominator": 34,
+                  "fail": 24,
+                  "not_applicable": 0,
+                  "pass": 10,
+                  "unassessed": 207
+                },
+                "visual": {
+                  "denominator": 25,
+                  "fail": 23,
+                  "not_applicable": 0,
+                  "pass": 2,
+                  "unassessed": 216
+                }
+              },
+              "obligations": 241
+            },
+            "tables": {
+              "dimensions": {
+                "accessibility": {
+                  "denominator": 5,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "cell_content": {
+                  "denominator": 5,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "coverage": {
+                  "denominator": 5,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 5,
+                  "unassessed": 0
+                },
+                "native_markup": {
+                  "denominator": 5,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "relationships": {
+                  "denominator": 5,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "visual_legibility": {
+                  "denominator": 5,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 5
+            }
+          },
+          "verified": {},
+          "visual_evidence": {
+            "evidence_sha256": "ceae4ba7a60cb32a0c4624ff4ef90ec093ae76bcb52463891609a00d550569f3",
+            "review_sha256": "c427c71fac3cd06c9bc24fe7552fc6374dcbf40e738300922b4bac43797c3a03",
+            "reviewer_type": "model"
+          }
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "457be7862fdc73720de89db9255e01cecf0d2005f0915de5f2297af125e3562a",
+            "status": "returned"
+          },
+          "math_evidence": {
+            "jats_sha256": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+            "review_sha256": null
+          },
+          "provisional": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 67
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 67
+                },
+                "source_and_label": {
+                  "denominator": 67,
+                  "fail": 67,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 67
+                }
+              },
+              "obligations": 67
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 7
+                },
+                "association": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 7
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 7
+                },
+                "visual_fidelity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 7
+                }
+              },
+              "obligations": 7
+            },
+            "math": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 10,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 10,
+                  "unassessed": 231
+                },
+                "meaning": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 241
+                },
+                "native_math": {
+                  "denominator": 12,
+                  "fail": 12,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 229
+                },
+                "selectable_text": {
+                  "denominator": 12,
+                  "fail": 2,
+                  "not_applicable": 0,
+                  "pass": 10,
+                  "unassessed": 229
+                },
+                "structure": {
+                  "denominator": 10,
+                  "fail": 2,
+                  "not_applicable": 0,
+                  "pass": 8,
+                  "unassessed": 231
+                },
+                "visual": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 241
+                }
+              },
+              "obligations": 241
+            },
+            "tables": {
+              "dimensions": {
+                "accessibility": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 5
+                },
+                "cell_content": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 5
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 5
+                },
+                "native_markup": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 5
+                },
+                "relationships": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 5
+                },
+                "visual_legibility": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 5
+                }
+              },
+              "obligations": 5
+            }
+          },
+          "verified": {},
+          "visual_evidence": null
+        },
+        "vermicell": {
+          "artifact": {
+            "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+            "status": "returned"
+          },
+          "math_evidence": {
+            "jats_sha256": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+            "review_sha256": "561c11ba04b0eef10bcfcf0c7be059af61c3c21f00d843b0e6883d90d709038e"
+          },
+          "provisional": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 30,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 30
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 37,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 37,
+                  "unassessed": 30
+                },
+                "source_and_label": {
+                  "denominator": 67,
+                  "fail": 30,
+                  "not_applicable": 0,
+                  "pass": 37,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 7,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 2,
+                  "unassessed": 60
+                }
+              },
+              "obligations": 67
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 7,
+                  "fail": 7,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "association": {
+                  "denominator": 7,
+                  "fail": 2,
+                  "not_applicable": 0,
+                  "pass": 5,
+                  "unassessed": 0
+                },
+                "coverage": {
+                  "denominator": 7,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 7,
+                  "unassessed": 0
+                },
+                "visual_fidelity": {
+                  "denominator": 7,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 7,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 7
+            },
+            "math": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 43,
+                  "fail": 3,
+                  "not_applicable": 0,
+                  "pass": 40,
+                  "unassessed": 198
+                },
+                "meaning": {
+                  "denominator": 25,
+                  "fail": 3,
+                  "not_applicable": 0,
+                  "pass": 22,
+                  "unassessed": 216
+                },
+                "native_math": {
+                  "denominator": 44,
+                  "fail": 44,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 197
+                },
+                "selectable_text": {
+                  "denominator": 40,
+                  "fail": 20,
+                  "not_applicable": 0,
+                  "pass": 20,
+                  "unassessed": 201
+                },
+                "structure": {
+                  "denominator": 44,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 39,
+                  "unassessed": 197
+                },
+                "visual": {
+                  "denominator": 25,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 20,
+                  "unassessed": 216
+                }
+              },
+              "obligations": 241
+            },
+            "tables": {
+              "dimensions": {
+                "accessibility": {
+                  "denominator": 5,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "cell_content": {
+                  "denominator": 5,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 4,
+                  "unassessed": 0
+                },
+                "coverage": {
+                  "denominator": 5,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 5,
+                  "unassessed": 0
+                },
+                "native_markup": {
+                  "denominator": 5,
+                  "fail": 2,
+                  "not_applicable": 0,
+                  "pass": 3,
+                  "unassessed": 0
+                },
+                "relationships": {
+                  "denominator": 5,
+                  "fail": 4,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 0
+                },
+                "visual_legibility": {
+                  "denominator": 5,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 5,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 5
+            }
+          },
+          "verified": {},
+          "visual_evidence": {
+            "evidence_sha256": "ceae4ba7a60cb32a0c4624ff4ef90ec093ae76bcb52463891609a00d550569f3",
+            "review_sha256": "12ecf4a59c540ed9d772c038d420ff9c1b6010f62a607b31bc8fd3567526b888",
+            "reviewer_type": "model"
+          }
+        }
+      }
+    },
+    "sbc-0087-ar-en": {
+      "blocked_categories": [],
+      "category_status": {
+        "crossrefs": "verified",
+        "figures": "verified",
+        "math": "not_applicable",
+        "tables": "not_applicable"
+      },
+      "graph_sha256": "2153d20eb6beb651f48fb851e92c45a9ef848465d00c25df0c8d717fa926bb04",
+      "overlay_sha256": "7ba0b2c42c4c3e5c18559d569a131c1b963763bf8c6322f850f70932ed60b41f",
+      "pdf_sha256": "904504f2e4d480a2c3c48295f6f84822fa0d14098b584596a2cffe4d35320c32",
+      "semantic_deferred": {
+        "final_nodes": 0,
+        "reviewer_items": 0,
+        "uncertainties": 0
+      },
+      "tools": {
+        "calibre": {
+          "artifact": {
+            "epub_sha256": "47e9be24a0f29183d3d8f41ee8eb279ac5c4242f56add4cbb676b053e16d7a23",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {},
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 0
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "source_and_label": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 0
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 12,
+                  "fail": 10,
+                  "not_applicable": 0,
+                  "pass": 2,
+                  "unassessed": 0
+                },
+                "association": {
+                  "denominator": 12,
+                  "fail": 1,
+                  "not_applicable": 0,
+                  "pass": 11,
+                  "unassessed": 0
+                },
+                "coverage": {
+                  "denominator": 12,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 12,
+                  "unassessed": 0
+                },
+                "visual_fidelity": {
+                  "denominator": 12,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 12,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 12
+            }
+          },
+          "visual_evidence": {
+            "evidence_sha256": "983a223d89255b7cedd9d2fa074643bf9f21ab5a8f7d0047921289a933631b71",
+            "review_sha256": "f752fd6c1d262587f8b590a06fdaba2b03b5e55b513d69c1f5848148b4702ad1",
+            "reviewer_type": "model"
+          }
+        },
+        "pymupdf": {
+          "artifact": {
+            "epub_sha256": "72ea0e5b9435bec7792f63908c4c9c3ff62c3071de01360931057f26b316889d",
+            "status": "returned"
+          },
+          "math_evidence": null,
+          "provisional": {},
+          "verified": {
+            "crossrefs": {
+              "diagnostics": {
+                "intact_link_with_unresolved_target_identity": 0,
+                "source_anchor_ambiguous_or_unavailable": 0,
+                "source_and_label_not_matched": 0
+              },
+              "dimensions": {
+                "link_integrity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "source_and_label": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                },
+                "target_semantics": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 0
+                }
+              },
+              "obligations": 0
+            },
+            "figures": {
+              "dimensions": {
+                "accessible_equivalent": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 12
+                },
+                "association": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 12
+                },
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 12
+                },
+                "visual_fidelity": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 12
+                }
+              },
+              "obligations": 12
+            }
+          },
+          "visual_evidence": null
+        },
+        "vermicell": {
+          "artifact": {
+            "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+            "report_sha256": "c22f36d5d60fed24f399be9b18d5d061ae1bf73eca06da9cbee195c5d89fb556",
+            "status": "refused"
+          },
+          "provisional": {},
+          "verified": {}
+        }
+      }
+    }
+  },
+  "freeze_sha256": "7004d1575fe53b4a000b98809c7c3d3f5a4fab24b83adce8d5c5e0aaf0f220ca",
+  "matrix_sha256": "6f6a6461a12ac57c17996e38e7d1fc3312fc9d7da87669af43a40bd69103460e",
+  "published_math_sha256": "1ed31e6c12ab05f6339359cc4c337f945683e45d6ed3fdf5fea0d1f47ee62f37",
+  "published_object_sha256": "7a26357065e8a1d46d9bf6471cd0eeca76971e458d101ff58eda982c35c755e6",
+  "version": 1
+}
