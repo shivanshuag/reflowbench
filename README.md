@@ -70,6 +70,8 @@ To use a candidate in scoring, follow the [local review workflow](docs/annotatio
 to prepare a checked reference and register the PDF and annotations in a
 [corpus manifest](docs/corpus.md). For exploratory scoring against a model
 transcription, use the [model-draft pilot workflow](docs/annotations.md#model-draft-pilot-scoring).
+The [five-document editorial pilot](docs/five-pilot.md) compares two converters
+against frozen, independently model-reviewed references.
 
 Generate [text and structure controls](docs/fixtures.md) to check the scorer,
 [layout controls](docs/layouts.md) to test geometry and reading order, and
