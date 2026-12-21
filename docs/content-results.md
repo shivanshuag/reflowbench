@@ -1,5 +1,9 @@
 # Five-document content comparison
 
+These historical results preserve the automated judgments from the five-document
+comparison. The [25-document pilot](pilot25.md#rendered-tables-and-figures) adds
+completed rendered table and figure reviews, including these five inputs.
+
 Calibre 9.18.0 returned five EPUBs. Vermicell 1053a24 returned four and refused the Arabic–English storybook under its slide-deck rule. On the 19,546 reference characters matched in both outputs, Calibre recorded 318 edits (1.63%) and Vermicell recorded 152 (0.78%). The PLOS article contributes 81% of the common characters.
 
 ## Selectable text

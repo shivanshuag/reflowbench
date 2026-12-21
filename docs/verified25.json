@@ -1,0 +1,1861 @@
+{
+  "bins": {
+    "all": {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 66127,
+          "ref_chars": 193321
+        },
+        "raw_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 69310,
+          "ref_chars": 199378
+        },
+        "refused": 0,
+        "returned": 25
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 37312,
+          "ref_chars": 193321
+        },
+        "raw_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 42085,
+          "ref_chars": 199378
+        },
+        "refused": 7,
+        "returned": 18
+      },
+      "documents": 25
+    },
+    "paired": {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 59350,
+          "ref_chars": 179932
+        },
+        "raw_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 62647,
+          "ref_chars": 185663
+        },
+        "refused": 0,
+        "returned": 18
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 23923,
+          "ref_chars": 179932
+        },
+        "raw_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 28370,
+          "ref_chars": 185663
+        },
+        "refused": 0,
+        "returned": 18
+      },
+      "documents": 18
+    },
+    "verified_transcription_all": {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 66127,
+          "ref_chars": 193321
+        },
+        "raw_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 69310,
+          "ref_chars": 199378
+        },
+        "refused": 0,
+        "returned": 25
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 37312,
+          "ref_chars": 193321
+        },
+        "raw_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 42085,
+          "ref_chars": 199378
+        },
+        "refused": 7,
+        "returned": 18
+      },
+      "documents": 25
+    },
+    "verified_transcription_paired": {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 59350,
+          "ref_chars": 179932
+        },
+        "raw_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 62647,
+          "ref_chars": 185663
+        },
+        "refused": 0,
+        "returned": 18
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 23923,
+          "ref_chars": 179932
+        },
+        "raw_metrics": {
+          "bounded": false,
+          "bounded_documents": 0,
+          "edits": 28370,
+          "ref_chars": 185663
+        },
+        "refused": 0,
+        "returned": 18
+      },
+      "documents": 18
+    }
+  },
+  "documents": [
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 2697,
+          "ref_chars": 4083
+        },
+        "element_status_counts": {
+          "ambiguous": 8,
+          "misordered": 4,
+          "missing": 17,
+          "present": 6,
+          "review": 6
+        },
+        "epub_sha256": "c87a9e3662968221b3353bb8830b60751b481696e027d80176336dada7cbe7dd",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 2559,
+          "ref_chars": 4831
+        },
+        "status": "returned",
+        "unexplained_spans": 9
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 2456,
+          "ref_chars": 4083
+        },
+        "element_status_counts": {
+          "ambiguous": 5,
+          "misordered": 10,
+          "missing": 17,
+          "present": 3,
+          "review": 6
+        },
+        "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 2543,
+          "ref_chars": 4831
+        },
+        "status": "returned",
+        "unexplained_spans": 10
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "civic-qld-banana",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 1,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "8778a5fb8677d5eff811e565d23cb661b2f758e29588d67774e71be909f58247",
+        "pdf": "50b6b004f8f7efab49e156d6ddce55ea4cc6b9380d9a8ecdd43c45560ef03af7",
+        "plan": "1d91788abf17aa801941fa6724a6ab7ce50bdde8fa54219481b9b71514201584",
+        "publisher_html": "3193566c826a4fd88135eb5d0db2ab47ca444f690692555bb6f2fcc447042cd9",
+        "reference": "2fd8cd5b6a9f0b8a394cfae69f7ae7bb64421c9781d0234aa0e402d64bc0d8aa",
+        "verification": "11c5f4b5f7593665eac33ac25dbb47514925e1eee4eae48ea6af64a52511bbc5"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1327,
+          "ref_chars": 2808
+        },
+        "element_status_counts": {
+          "missing": 24,
+          "present": 14,
+          "review": 1
+        },
+        "epub_sha256": "a4979e7985d89eda9a8b6936cea8731a8b0e21e5721d012f87328fbc6497ecce",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1397,
+          "ref_chars": 2880
+        },
+        "status": "returned",
+        "unexplained_spans": 3
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1377,
+          "ref_chars": 2808
+        },
+        "element_status_counts": {
+          "ambiguous": 2,
+          "misordered": 22,
+          "missing": 6,
+          "present": 8,
+          "review": 1
+        },
+        "epub_sha256": "0b7256e2a37cf17ce24d7d1cf8fabd27bbcf28d568bcdab1f7e433b690795906",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1444,
+          "ref_chars": 2880
+        },
+        "status": "returned",
+        "unexplained_spans": 6
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "civic-qld-intensive",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 1,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "f89a56b36149add842e72971c39783a89985b35a71d0aaee95f5f9d7cc097e35",
+        "pdf": "8c842c4b3988294bf5c7fcd7b83df63a25a20f1ab9d19fe600e7c0c0f6d2165d",
+        "plan": "461091a7ae8afc712c6ed36fb786ddd16e91316ec1c783282dbd2a64cc8ac43f",
+        "publisher_html": "1c6b8eabbd5e185f16869f4e387038013fa345d09d4449dfe37ee2c97e76623b",
+        "reference": "d14909cb1df7474778469f9f0eebde38e11985b2bee0e1b212acf27c8f0f17b8",
+        "verification": "da94bafe633754445b051175ab8f108849db21e25df4106ee5736a92391154f0"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 888,
+          "ref_chars": 2541
+        },
+        "element_status_counts": {
+          "ambiguous": 2,
+          "misordered": 2,
+          "missing": 8,
+          "present": 15,
+          "review": 1
+        },
+        "epub_sha256": "f4cdf8d696e25d45e877b437c4d05ac6094342c244c23f10afbdac4f2262b714",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1674,
+          "ref_chars": 3327
+        },
+        "status": "returned",
+        "unexplained_spans": 2
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1511,
+          "ref_chars": 2541
+        },
+        "element_status_counts": {
+          "misordered": 9,
+          "missing": 14,
+          "present": 4,
+          "review": 1
+        },
+        "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 2297,
+          "ref_chars": 3327
+        },
+        "status": "returned",
+        "unexplained_spans": 0
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "hal-licenses-slides-fr",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 1,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "26d76daf46d630a9479ba9001df4f2d6abc67f54011331c98f29e18f07cd3b91",
+        "pdf": "851de4b6b1a67ad7fe073a827df38461086ec76c6be0aab93bf60c585f712792",
+        "plan": "e8fbe59e4a663d56c70e952210ceb8bced3205b04f35b19a72c32f32a9221354",
+        "publisher_diagram": "1681ed218eef85861796435fcd0f1acd0b11094785c7f696ff72a07c5adf7801",
+        "publisher_html": "b64695ffff5b75a7669d4cec90558c860e0dd7533054a8c191b81a39339bf424",
+        "reference": "652e3e49e2234b51c32697e6263a9e0fcb3f68be25825573988b44f7714f0987",
+        "verification": "3d574d5a0f3c1915f8904804acd9fd64faee7277e25287d0d96e159be9dc0423"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 274,
+          "ref_chars": 996
+        },
+        "element_status_counts": {
+          "absent": 7,
+          "ambiguous": 17,
+          "missing": 11,
+          "present": 7,
+          "review": 6
+        },
+        "epub_sha256": "47e9be24a0f29183d3d8f41ee8eb279ac5c4242f56add4cbb676b053e16d7a23",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 265,
+          "ref_chars": 1100
+        },
+        "status": "returned",
+        "unexplained_spans": 8
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 996,
+          "ref_chars": 996
+        },
+        "element_status_counts": {
+          "absent": 16,
+          "missing": 26,
+          "review": 6
+        },
+        "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1100,
+          "ref_chars": 1100
+        },
+        "report_sha256": "c22f36d5d60fed24f399be9b18d5d061ae1bf73eca06da9cbee195c5d89fb556",
+        "status": "refused",
+        "unexplained_spans": 0
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "sbc-0087-ar-en",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 10,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "983a223d89255b7cedd9d2fa074643bf9f21ab5a8f7d0047921289a933631b71",
+        "pdf": "904504f2e4d480a2c3c48295f6f84822fa0d14098b584596a2cffe4d35320c32",
+        "plan": "fe9ecc540ab6325fdeaecc11c64ed1c723f8d4fcc4a204a0197c11f9f60f3cee",
+        "publisher_html": "b0c24f02f5579248095c155d1003edb70bc5583700f46639c68c047b1b372b9a",
+        "reference": "d5e7c7350dbb696268644f69ed73609ee4b34f34e170606854d1a698aaf5acfc",
+        "verification": "f190b836c387741756530b8be33c3f7300f1425595e9440ab96f8351021c222e"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 7028,
+          "ref_chars": 25393
+        },
+        "element_status_counts": {
+          "absent": 12,
+          "ambiguous": 4,
+          "misordered": 10,
+          "missing": 113,
+          "present": 46
+        },
+        "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 8003,
+          "ref_chars": 26368
+        },
+        "status": "returned",
+        "unexplained_spans": 27
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 6637,
+          "ref_chars": 25393
+        },
+        "element_status_counts": {
+          "absent": 12,
+          "ambiguous": 5,
+          "misordered": 25,
+          "missing": 92,
+          "present": 51
+        },
+        "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 7612,
+          "ref_chars": 26368
+        },
+        "status": "returned",
+        "unexplained_spans": 26
+      },
+      "disputed_item_count": 0,
+      "exception_count": 3,
+      "id": "plos-one-0337884",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "formula_placement_and_normalized_content": "verified",
+        "human_review": "outside_scope",
+        "pdf_math_visual_equivalence": "withheld",
+        "prose_and_caption_inventory": "verified",
+        "publisher_math_structure": "verified",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 12,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "ceae4ba7a60cb32a0c4624ff4ef90ec093ae76bcb52463891609a00d550569f3",
+        "formula_audit": "847570065953da31abd2fed4fe89772b14b7e3a0af8cdfd63b863a8f81705ece",
+        "pdf": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec",
+        "plan": "172b83056d83dee812a67504529dd429917c6638ffaeeebc97dab0e441e4c49b",
+        "publisher_jats": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+        "reference": "d9214e47fbb59d74908274b20fc72b4161bc619b6461812408f3af9cca137059",
+        "verification": "58c42690f66083cf2e3aafbf03530d6a9fc237dcb71075695680d503304264b1"
+      },
+      "tier": "publisher-backed-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 85,
+          "ref_chars": 1317
+        },
+        "element_status_counts": {
+          "absent": 7,
+          "ambiguous": 19,
+          "missing": 1,
+          "present": 21
+        },
+        "epub_sha256": "31e0388d6b08c30f24739e1c8b60e63002d5c77477fbb818ec8db5756d493e6c",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 66,
+          "ref_chars": 1365
+        },
+        "status": "returned",
+        "unexplained_spans": 11
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1317,
+          "ref_chars": 1317
+        },
+        "element_status_counts": {
+          "absent": 16,
+          "missing": 32
+        },
+        "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1365,
+          "ref_chars": 1365
+        },
+        "report_sha256": "aa8a868f8c3697ab35eb8671d8bae9482d3abb04a46af6f69c952d752ec44b4d",
+        "status": "refused",
+        "unexplained_spans": 0
+      },
+      "disputed_item_count": 0,
+      "exception_count": 3,
+      "id": "sbc-0327-am-en",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 10,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "17766f6c72a0f8d76123bd2b427503ca9125499614a25833f52db9b34a7dd66d",
+        "pdf": "c071384814b769d129fa77d07e55f47d20f93523e8ea933ffdbc55a355d17125",
+        "plan": "effded1e1e04d999e7a75e02261c1d7c689712bbb322f2fe4f703c60aa4b4e6c",
+        "publisher_html": "6c99db34bedad596138cb1f5825250cdd330bdbd3749586f45f4bbc7cd2f511c",
+        "reference": "4ec1edcc3413aa61524b8d158dbd4e5de99c782c14dc53da03b03f5ce7bb851d",
+        "verification": "1cb4379b803f310214b58af3dce080b3e0aa92e67f3f71acc9f21d25a62cd940"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 198,
+          "ref_chars": 844
+        },
+        "element_status_counts": {
+          "absent": 7,
+          "ambiguous": 24,
+          "missing": 11,
+          "present": 6
+        },
+        "epub_sha256": "3348e979bf45221d1c8136a5e3321eb176690eb574ac335357c829db86636eff",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 163,
+          "ref_chars": 892
+        },
+        "status": "returned",
+        "unexplained_spans": 6
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 844,
+          "ref_chars": 844
+        },
+        "element_status_counts": {
+          "absent": 16,
+          "missing": 32
+        },
+        "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 892,
+          "ref_chars": 892
+        },
+        "report_sha256": "a9d7a4d5722109bc7a95ee6cf2ab064403444e9f3577bc414b5fe6eccd2774ef",
+        "status": "refused",
+        "unexplained_spans": 0
+      },
+      "disputed_item_count": 0,
+      "exception_count": 2,
+      "id": "sbc-0302-fa-en",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 10,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "eaf4a635dc1744ff35fcaac214dfe73164b4d18fcfa8f661356095bf2247a617",
+        "pdf": "de3b513504c009af95535b11764fc1e4057b2f690d19855121b0ce7d620121eb",
+        "plan": "5805cfaaac0fe08ff999de52b464d96626e6c35ef24c4d50fa367afa84addda0",
+        "publisher_html": "bc7c56c841da66d6ddbd229a3af94c9d419d9361585ec2f0dfddbecd1ef60cd8",
+        "reference": "e95efe9aac2b927524338eca7d98211cca2d3c9891105630ca367095fdbcb087",
+        "verification": "4dd5e6185dc2758a39c06d2e9e0b1855e5d97c698857cbe1e04388a87293414f"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 102,
+          "ref_chars": 845
+        },
+        "element_status_counts": {
+          "absent": 4,
+          "ambiguous": 18,
+          "missing": 6,
+          "present": 8
+        },
+        "epub_sha256": "f5b628078c99ed90409f168b3293239582f332416a56f7bea7bffbe9918199c7",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 89,
+          "ref_chars": 875
+        },
+        "status": "returned",
+        "unexplained_spans": 8
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 845,
+          "ref_chars": 845
+        },
+        "element_status_counts": {
+          "absent": 10,
+          "missing": 26
+        },
+        "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 875,
+          "ref_chars": 875
+        },
+        "report_sha256": "2ad4801686dede30a824cd66a10d7b5668ae463795655a42a2d2600d46b84edc",
+        "status": "refused",
+        "unexplained_spans": 0
+      },
+      "disputed_item_count": 0,
+      "exception_count": 2,
+      "id": "sbc-0156-ja-en",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 7,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "7e63d96d7b83273c1ffe3eb4e97a1cd8e6861656e8ff17585851a4ec9ec07267",
+        "pdf": "7ecde87d38fef1c56134a5a9dfd4b688f73a4c6025b5f3ec0aa2c31879c0240c",
+        "plan": "62a684b3c13435ff50cb5357d8565bfe1801bd81a36646bcbb42406714c717db",
+        "publisher_html": "5d0d1e74748973f3c948aa0ac9ebf559fb0941775a927d896b97b567f0c5aa25",
+        "reference": "d9f014e79cfa073e29c02cc4a024af23913e5194d1a430f33aa7d1e13007b2cb",
+        "verification": "957e9f4625d92cdf015ff1f759a5557455127e7f7081321b33997592c5f08317"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 131,
+          "ref_chars": 830
+        },
+        "element_status_counts": {
+          "absent": 7,
+          "ambiguous": 23,
+          "missing": 1,
+          "present": 17
+        },
+        "epub_sha256": "c9ddc43481c69edf878e7dc0e3f1854b25d3eba546016ba1bed267b9a31d3f3f",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 112,
+          "ref_chars": 878
+        },
+        "status": "returned",
+        "unexplained_spans": 10
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 830,
+          "ref_chars": 830
+        },
+        "element_status_counts": {
+          "absent": 16,
+          "missing": 32
+        },
+        "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 878,
+          "ref_chars": 878
+        },
+        "report_sha256": "4948c8757342c656c2bbd92fb34391c234e6b169e0cf3e779fc7ac4670b9db5f",
+        "status": "refused",
+        "unexplained_spans": 0
+      },
+      "disputed_item_count": 0,
+      "exception_count": 2,
+      "id": "sbc-0008-so-en",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 10,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "13e87bd528ad860789383030b20df47b8ac151f8b675382e95c968fa28cd547f",
+        "pdf": "59224b60938c2eb5d55c6c127e4de0704e38a72aaeb8f44918ab1ec06b6633cb",
+        "plan": "5532f39665eb34921cecf2dbf273926e41ec988a44e754fb8d2924dabab86d3a",
+        "publisher_html": "42eedda0fb2b0e29f256f46ef4db297c64e3ebf408750a6fb836601a01d5b9b9",
+        "reference": "ca39a856e769139c7cc231fdc801bc7e0114f823c769a9dfc16162e4a3f0c7ea",
+        "verification": "a280f583daa000b4fd548f90c834445692610ec9646d107760bf6a5ce2aa0544"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 171,
+          "ref_chars": 2741
+        },
+        "element_status_counts": {
+          "absent": 6,
+          "ambiguous": 23,
+          "missing": 1,
+          "present": 18
+        },
+        "epub_sha256": "f4d30af0e938eda9f2ff5860e163bf7b297de6c3f0c08b3a144393195ce5ba54",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 152,
+          "ref_chars": 2789
+        },
+        "status": "returned",
+        "unexplained_spans": 12
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 2741,
+          "ref_chars": 2741
+        },
+        "element_status_counts": {
+          "absent": 16,
+          "missing": 32
+        },
+        "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 2789,
+          "ref_chars": 2789
+        },
+        "report_sha256": "0db914154e1959708ba970c45dd818f2b0c189704a3a4c97e4ef44fc72d38df3",
+        "status": "refused",
+        "unexplained_spans": 0
+      },
+      "disputed_item_count": 0,
+      "exception_count": 2,
+      "id": "sbc-0111-pl-en",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 10,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "40c18a8aa1ac765df1d7f24ce906e12e13781c284ea8be82d69760fdc86a8242",
+        "pdf": "e4ebca0a00cb1fc285df728d616c2454596a457970f455a479ea7fedeedaf75e",
+        "plan": "63e160c665f2e7f9d062d37ef35c4ec0a24eddc3d4e27cef1b7bd5c9b24e9f8b",
+        "publisher_html": "4dc4992168e65cae1689626975202f0f38ad14db7786283ecb9ac9fd7bdd2b67",
+        "reference": "a0e81ca74e6e4a4140d29650f616517f4f9f620242b7a288f296fedd5f768318",
+        "verification": "4e270b19bfcc21eb0ff60892f504840f270fbb3908d483162209ceb3bf4863c2"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1295,
+          "ref_chars": 2284
+        },
+        "element_status_counts": {
+          "ambiguous": 12,
+          "misordered": 36,
+          "missing": 6,
+          "present": 10
+        },
+        "epub_sha256": "19e656f1c11bad8d5bcce91da6e0c68af305597c0ae321653cb3f8a375f55b76",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1295,
+          "ref_chars": 2284
+        },
+        "status": "returned",
+        "unexplained_spans": 13
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1166,
+          "ref_chars": 2284
+        },
+        "element_status_counts": {
+          "ambiguous": 8,
+          "missing": 41,
+          "present": 15
+        },
+        "epub_sha256": "3f34d87ac8e4db631ce44a4a8b1d71ddf22aea34b84a434541e02f49874973c4",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1166,
+          "ref_chars": 2284
+        },
+        "status": "returned",
+        "unexplained_spans": 6
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "libreoffice-calc-reference",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 2,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "2672568e0143c016523cce088fcba7aa2349d23021c59abf0a03ec1f30191b3a",
+        "pdf": "d2aec31f1448a2c6663472602fdcb9c6ed7900b26c3b8fb32ffe6851ffe0138a",
+        "plan": "b25aee8b9e777262295420a34008bdd10b44ec4f07cb53ea2a3c6d4cedbfa0bd",
+        "reference": "a2c592ab4a4c5625d935f59653291c07637cb2e4f3b05e892167f14d3857ecac",
+        "verification": "754bacb15bd207061d37c92f2e562ba41f526d32aba4964a76ed02df11d72a79"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 5816,
+          "ref_chars": 5816
+        },
+        "element_status_counts": {
+          "missing": 38
+        },
+        "epub_sha256": "b3a378029e7acd65364432afc2233213d5f229aea157690ecc60058f12619d0c",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 5816,
+          "ref_chars": 5816
+        },
+        "status": "returned",
+        "unexplained_spans": 0
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 5816,
+          "ref_chars": 5816
+        },
+        "element_status_counts": {
+          "missing": 38
+        },
+        "log_sha256": "dd64cfe155b3e4108c40654bda89cfd87dbd609bcdb46a51298b1b6fe4027c41",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 5816,
+          "ref_chars": 5816
+        },
+        "report_sha256": "8fcaf3f3c63612810f02952af439e657ef08a48dec81451ff4c7277a240a4b82",
+        "status": "refused",
+        "unexplained_spans": 0
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "civic-leaflet-fi",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 2,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "a1a6220f811d7198c6bc6f265f03a353513fadc29528ff432be10c3f978b509b",
+        "pdf": "713ecdc6aecd77fd377119432c7d6a1ea88f3aac03fd9d60558f0dd2c4d3f444",
+        "plan": "63c8383f5ffb2bf1971b3f4df14c462955c40220f005f42056e71faf71d91fb1",
+        "reference": "415816285cd9316d9d77a3192860fb659d192d68c251baea06c0c0991aef1961",
+        "verification": "c85352c254abb82703b819c7fc9c0c572e63c18d19434874a00a490a9efdbfd4"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 68,
+          "ref_chars": 5340
+        },
+        "element_status_counts": {
+          "missing": 3,
+          "present": 38
+        },
+        "epub_sha256": "4b2e1ac7a19376650475ddee8858867751df4370bcd7ef29d7e261208e3d7775",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 68,
+          "ref_chars": 5340
+        },
+        "status": "returned",
+        "unexplained_spans": 1
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 67,
+          "ref_chars": 5340
+        },
+        "element_status_counts": {
+          "missing": 2,
+          "present": 39
+        },
+        "epub_sha256": "0a7b07c6df8e0f5c631c9676bbe38f98e6858241e8668367eb56ee2c539017ce",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 67,
+          "ref_chars": 5340
+        },
+        "status": "returned",
+        "unexplained_spans": 0
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "civic-qld-consumer",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 2,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "aaab5a2b9edd0f3a3c81173531a40dce3f085ea8df4bdf45cca1cd7d436fea48",
+        "pdf": "7add63ec6499654d9c2c5f8b4f4a5845e469d4f9b427ecb5f49233c4dfd90430",
+        "plan": "b5d2e30318138ddb04eb2ba5ab27c2b19ca5059dce54526c31e5e6a4ee3864a5",
+        "reference": "ace44667c3c7b30907aeaa6f7023e5a730cfe52503b7a5637b1c45e127abeaf8",
+        "verification": "e0869826a674fe89e04b328561135fa6e677b2aefff52ae8e889c5f3c7186336"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1989,
+          "ref_chars": 4275
+        },
+        "element_status_counts": {
+          "misordered": 5,
+          "missing": 34,
+          "present": 5
+        },
+        "epub_sha256": "93678cb1e81f643a7b1402f97a40bcb2d39061c97632d19ebe9b99b22d715c7a",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1989,
+          "ref_chars": 4275
+        },
+        "status": "returned",
+        "unexplained_spans": 10
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1896,
+          "ref_chars": 4275
+        },
+        "element_status_counts": {
+          "misordered": 14,
+          "missing": 18,
+          "present": 12
+        },
+        "epub_sha256": "798913ac5cc852fe9881ec73c424e490aa66992efea5493aef97c7b365004e7e",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1896,
+          "ref_chars": 4275
+        },
+        "status": "returned",
+        "unexplained_spans": 9
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "civic-qld-fire-arabic",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 2,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "f656de4703b7bb23a5beaefff7f0fc8ea3894e3b7aea6c0496a3e23199a7751c",
+        "pdf": "351889f4e35a6e7023540b66a068033a7b75792006f6f41534b0b54100085fcc",
+        "plan": "e11612b0c3802aae8e5717f5a0f6dba81a7a170555da8133c8a1dda6db982fe3",
+        "reference": "400f9c6ad4fc43c7c8b9f3630777243dcdb7e8c1b17c0558fe853696cfa2c1b1",
+        "verification": "8ff04018770d0fb520d88bacf2e9730a5ef0bef076f53f88588a485ab0be9a3e"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 3155,
+          "ref_chars": 6675
+        },
+        "element_status_counts": {
+          "ambiguous": 6,
+          "misordered": 9,
+          "missing": 20,
+          "present": 11
+        },
+        "epub_sha256": "8450266d58d1c63a8e9d28978ad4a457484b7422471578a311ffbacee6cede93",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 3155,
+          "ref_chars": 6675
+        },
+        "status": "returned",
+        "unexplained_spans": 13
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 175,
+          "ref_chars": 6675
+        },
+        "element_status_counts": {
+          "ambiguous": 7,
+          "misordered": 18,
+          "missing": 8,
+          "present": 13
+        },
+        "epub_sha256": "c2fb650b1ed53dacd12412daab1866aafa7d0ce55ff9be9b31adecd1ecaadf46",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 175,
+          "ref_chars": 6675
+        },
+        "status": "returned",
+        "unexplained_spans": 9
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "civic-qld-gambusia",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 2,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "879aac09af976d3909ed464c5d48c1e46e422c7d12adc3a48d5fa0b45648ab8f",
+        "pdf": "18220fc046edfb63cae83aa2df92b2835d891f221d0f8b202b3726030bc044ca",
+        "plan": "e2cd47768eb8330d7adacffe1477b1d9420c71283cfe456d429c130d1797e53a",
+        "reference": "f34b66e6f667ec974666918dc3951129ff47f43aa47a3d253f1f697b78afcc6d",
+        "verification": "cf889f03f91792f861b44abee9a6bc9391e8ad88cad0fb576120d632dc240fb0"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 262,
+          "ref_chars": 5216
+        },
+        "element_status_counts": {
+          "ambiguous": 10,
+          "missing": 5,
+          "present": 35
+        },
+        "epub_sha256": "a0ad6da7cc57b01fced2a0ef5f48a015185f572b89cf766f250c8a29ebf61e12",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 262,
+          "ref_chars": 5216
+        },
+        "status": "returned",
+        "unexplained_spans": 8
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 417,
+          "ref_chars": 5216
+        },
+        "element_status_counts": {
+          "ambiguous": 8,
+          "missing": 9,
+          "present": 33
+        },
+        "epub_sha256": "0b635bd996a8ff5214c15b686888bec477ec533f6e1504c49d07be913a41b084",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 417,
+          "ref_chars": 5216
+        },
+        "status": "returned",
+        "unexplained_spans": 9
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "civic-qld-image-consent",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 2,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "aa9935cb269d1dc5386c7077de2d5732f8ea1674e61cfb27d2b6b61d7492d165",
+        "pdf": "5bc9e0f7969d68ebe0d4c35f537470aa0422560968ca6a2a6ed36aee931ca180",
+        "plan": "336641da39735007289e3488e1ad1a8a5f9234ce13f40e4de1ed97b37702fcbf",
+        "reference": "e064d0edd735c68ed221518bd270c586e70955749996909973e4f09fdad03ba7",
+        "verification": "62f5541a1da308da03e45aefa09cd2380d5d63c8d5a863f329ac5628a73446d9"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1102,
+          "ref_chars": 4194
+        },
+        "element_status_counts": {
+          "ambiguous": 19,
+          "missing": 9,
+          "present": 4
+        },
+        "epub_sha256": "70db5e19c220a810629db0afb1f10340277c2e6a48ce7ecab041e4bfdf41214b",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1102,
+          "ref_chars": 4194
+        },
+        "status": "returned",
+        "unexplained_spans": 4
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 2389,
+          "ref_chars": 4194
+        },
+        "element_status_counts": {
+          "ambiguous": 23,
+          "misordered": 2,
+          "missing": 5,
+          "present": 2
+        },
+        "epub_sha256": "b597bef9236aa20e8ffa0113096421d241008725e99855c98ede62445d1cd93d",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 2389,
+          "ref_chars": 4194
+        },
+        "status": "returned",
+        "unexplained_spans": 4
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "civic-wuk-flyer",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 2,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "6f3b49a86180c5891521e4399403b6dcecd1bf9ed6db514c459dfc4b63a596f3",
+        "pdf": "7dd6cc4751ee16b8767b6b0874d50066b72a676b7d5253ce83ae7cf42099a30d",
+        "plan": "2daaaef1be6d8f0f92f6113bcbbca5243e401f0f7d79d8e7c55c59caec5f6430",
+        "reference": "4d1869af3f5b3f007ec9a0aa61ae86de049b63163383fe1894063b7b0b8273cf",
+        "verification": "670e20b8c71e50f8c6a732de2bfb18c38ce148a95dbb65d1d058de25eca26571"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 21,
+          "ref_chars": 6915
+        },
+        "element_status_counts": {
+          "ambiguous": 2,
+          "leaked": 1,
+          "missing": 1,
+          "present": 48
+        },
+        "epub_sha256": "04e7b4992cb49bcdc9d314279d122822cc90da1f3be479b452ffc3a299f07aba",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 17,
+          "ref_chars": 6919
+        },
+        "status": "returned",
+        "unexplained_spans": 3
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 17,
+          "ref_chars": 6915
+        },
+        "element_status_counts": {
+          "absent": 1,
+          "ambiguous": 2,
+          "missing": 1,
+          "present": 48
+        },
+        "epub_sha256": "8977dd38fda36720a42b677f8263c5b15edb7e4404e9050c524aaec1c3b92532",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 21,
+          "ref_chars": 6919
+        },
+        "status": "returned",
+        "unexplained_spans": 1
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "cc-open-culture-brief",
+      "layer_status": {
+        "accessibility_intent": "verified",
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 2,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "6c66af3f931199a4576c303f2e92e17e41b29162f062be9ccbe89a842665da6f",
+        "pdf": "f45848b60473827bfababf534151f2ca7dfff11f536338daa3a87ae02af3c112",
+        "plan": "3f7703e4d97334cd11a01a7ebbd296b3a9449a1513e2fa9977ab6b11f9d6d6bb",
+        "reference": "daccfc497f5f1923cc1d9916a23b3e215bec4604655447feaa4f1284e89031e7",
+        "verification": "a94aa361ff6be625c20bf5555e1d40576ead7168fb476cdf7b9970db7a398606"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 2501,
+          "ref_chars": 18580
+        },
+        "element_status_counts": {
+          "absent": 13,
+          "ambiguous": 7,
+          "misordered": 3,
+          "missing": 13,
+          "present": 55
+        },
+        "epub_sha256": "f2a18bf1370e65cd94ae2263f0b02d4f72510ba1700a7e7a96d59ebec0a8bffe",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 2762,
+          "ref_chars": 19364
+        },
+        "status": "returned",
+        "unexplained_spans": 13
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1976,
+          "ref_chars": 18580
+        },
+        "element_status_counts": {
+          "absent": 19,
+          "missing": 18,
+          "present": 54
+        },
+        "epub_sha256": "5813b44829f234f0241d5c199585fc8362f41063dae32c934417d1109aea6373",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 2723,
+          "ref_chars": 19364
+        },
+        "status": "returned",
+        "unexplained_spans": 13
+      },
+      "disputed_item_count": 0,
+      "exception_count": 2,
+      "id": "global-w4312410711",
+      "layer_status": {
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "pdf_optical_glyph_equivalence": "withheld",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 7,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "7d550a26cb8c2615a98a2f8caa67b92d29f0c7f4de56f4a7cca43bea7f615349",
+        "pdf": "98b36447cf48eef301cd967f15be2060002398b2dc9fee3a1491100eeae9946b",
+        "plan": "06e6a77a90b62e1feb15236cf481b2f128b619e1e7a5268d64ce1df8c60726cb",
+        "reference": "f4f2bbd6d606dab0cb54962869211c127f69ea5971dee27d834995f4f9a9c6d9",
+        "verification": "0f674de734dafcbae85db7774896985048fa8db9a1dca7f278cb654f3c651ad6"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 4,
+          "ref_chars": 5226
+        },
+        "element_status_counts": {
+          "absent": 3,
+          "missing": 4,
+          "present": 6
+        },
+        "epub_sha256": "87adb8ff310948db5a489f59f800a394e3c44a9c386be4688e93b1353fbb5c2e",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 292,
+          "ref_chars": 5514
+        },
+        "status": "returned",
+        "unexplained_spans": 3
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 8,
+          "ref_chars": 5226
+        },
+        "element_status_counts": {
+          "absent": 3,
+          "missing": 4,
+          "present": 6
+        },
+        "epub_sha256": "98a32627def435dd5d636c2099acdb13b1d47ff87096377540d3b2e019c4f85a",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 296,
+          "ref_chars": 5514
+        },
+        "status": "returned",
+        "unexplained_spans": 3
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "loc-emancipation-pamphlet",
+      "layer_status": {
+        "human_review": "outside_scope",
+        "pdf_optical_glyph_equivalence": "withheld",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 3,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "f2c3d2673e0a949250d66f29cf5fc45c7b906dbfeaaadf38c3d3e635b7b0e9e1",
+        "pdf": "db3ca0d3178432b814de6761bf5fb436210094e8e994996c48b357fd05905eac",
+        "plan": "737b4bb9e2d184516ba30a3f637227efb3e6ac72e9abc899450452a7bcc9c16a",
+        "reference": "10c9ec130b61b773a4c009de7cae1d32938730444bad677a494f07f9528d1d7d",
+        "verification": "6d967ac99aa5ce392751c437b315d2bcfcc4a9c3e06801e607fb63d291cd37f8"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1525,
+          "ref_chars": 8678
+        },
+        "element_status_counts": {
+          "absent": 2,
+          "ambiguous": 2,
+          "misordered": 8,
+          "missing": 14,
+          "present": 10,
+          "review": 43
+        },
+        "epub_sha256": "fdac66c2372479e63df97cae7c21b5ff7055830712f48c7017e1be224c35809f",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1938,
+          "ref_chars": 9183
+        },
+        "status": "returned",
+        "unexplained_spans": 12
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 954,
+          "ref_chars": 8678
+        },
+        "element_status_counts": {
+          "absent": 4,
+          "misordered": 22,
+          "missing": 3,
+          "present": 7,
+          "review": 43
+        },
+        "epub_sha256": "d9a4dd1c844480badca1de230a0fa5786bbde4be85bc94e1b84ef8bc5d485b3b",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1012,
+          "ref_chars": 9183
+        },
+        "status": "returned",
+        "unexplained_spans": 6
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "global-w4407378753",
+      "layer_status": {
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "pdf_optical_glyph_equivalence": "withheld",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 2,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "5a0f314fd162729910d400a7ce773df4e94970609c08ea651a642cedfb2a4258",
+        "pdf": "b2209982b0bd498f3193cbf91bb63b35597c0838676293751eab63e7ef9cade2",
+        "plan": "dc0d165cb0debd55ced89d5d626a2fbb5a899fb0f4c54fd9619ec8ceae2b6af8",
+        "reference": "dd2762df20cd9fe1cf389e420c458c2952bab33ba60246a23f607abb41f8f669",
+        "verification": "3772b5af30344a59a8f15f851180c2ef43acef46984decf76212c998eb83e69b"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 11248,
+          "ref_chars": 17138
+        },
+        "element_status_counts": {
+          "ambiguous": 6,
+          "leaked": 5,
+          "missing": 27,
+          "present": 4
+        },
+        "epub_sha256": "81d46cf829cc8dbc35abe2e2da7f28b3075195a925e27632adbdf4b434c0cb73",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 11208,
+          "ref_chars": 17486
+        },
+        "status": "returned",
+        "unexplained_spans": 3
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 16,
+          "ref_chars": 17138
+        },
+        "element_status_counts": {
+          "absent": 4,
+          "ambiguous": 13,
+          "missing": 4,
+          "present": 21
+        },
+        "epub_sha256": "789083bbf3f0b0366b9a1cd0fca6c9df6d8ffc33be4b2fa06b35924542d8af12",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 364,
+          "ref_chars": 17486
+        },
+        "status": "returned",
+        "unexplained_spans": 7
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "global-w4289308559",
+      "layer_status": {
+        "human_review": "outside_scope",
+        "pdf_optical_glyph_equivalence": "withheld",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 4,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "e1854214094b20f51e35355787795fb95377b96eb395c903a889f4d893f1e961",
+        "pdf": "1a313fa395d4568aeb58ffaaf999ae23f72b54c60b947e55a423b41c1baecd6b",
+        "plan": "2efbde815cb29ae950ca7b92b4e60a7fe87727828dbf7af74911a3f32923f54e",
+        "reference": "3a7e0d34958147887394ea8212a8e390cd50def252c2ebccde83384bae8687b3",
+        "verification": "29cfd400d17fbd698c508f86ce72d48ee9143c0f414520f05274867320eca90c"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 286,
+          "ref_chars": 23299
+        },
+        "element_status_counts": {
+          "absent": 6,
+          "ambiguous": 2,
+          "missing": 7,
+          "present": 15
+        },
+        "epub_sha256": "bca0c79c58852b22ad6d58c23a9f861074f2aecf4923eb36ffdbe9258406c887",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 522,
+          "ref_chars": 23575
+        },
+        "status": "returned",
+        "unexplained_spans": 2
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 306,
+          "ref_chars": 23299
+        },
+        "element_status_counts": {
+          "absent": 6,
+          "leaked": 1,
+          "misordered": 8,
+          "missing": 10,
+          "present": 5
+        },
+        "epub_sha256": "444b4f5a7ec7e8ff2025dfc8e5adfbc9dde6250aaef74df7ce1dfe006280c721",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 487,
+          "ref_chars": 23575
+        },
+        "status": "returned",
+        "unexplained_spans": 5
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "global-w7125795141",
+      "layer_status": {
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "pdf_optical_glyph_equivalence": "withheld",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 5,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "5101aa2628f3f3499ea7bc07c8a5b8c5275b6db8acfe0b03ed9c03fa29d68fb0",
+        "pdf": "282120d0b1d8312f0188c4ebe48a9204f39b2c4cc4ef1725397120815aed3d70",
+        "plan": "62b20c8b6e506980916ca0a43388ea230e4dd9575228123d6f57de080e05f33b",
+        "reference": "19d4a2f3e7d2b77f65e761bb834e07975a4afe8a1836ab40676b0f34d7024d79",
+        "verification": "9f40d585900a53c5009b5aba61bf49aca6b2324ac88101f3189a653a2d06a78d"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 19792,
+          "ref_chars": 30824
+        },
+        "element_status_counts": {
+          "absent": 17,
+          "ambiguous": 6,
+          "misordered": 2,
+          "missing": 113,
+          "present": 13
+        },
+        "epub_sha256": "874366d995d1319fea154bdc894faa855917e6647c925395223a2657c7accfee",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 20087,
+          "ref_chars": 31613
+        },
+        "status": "returned",
+        "unexplained_spans": 13
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 1670,
+          "ref_chars": 30824
+        },
+        "element_status_counts": {
+          "absent": 19,
+          "ambiguous": 6,
+          "misordered": 7,
+          "missing": 47,
+          "present": 72
+        },
+        "epub_sha256": "e97ebd6e8abdf72bf702a1145e2c81206d8d13a91d21bf7aea359fd87fec7f34",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 2459,
+          "ref_chars": 31613
+        },
+        "status": "returned",
+        "unexplained_spans": 14
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "agrmet-2400026",
+      "layer_status": {
+        "captions_and_visual_obligations": "verified",
+        "formula_placement_and_normalized_content": "verified",
+        "human_review": "outside_scope",
+        "pdf_optical_glyph_equivalence": "withheld",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 6,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "14af4656e0de16f0646340333057098bb0003a03a77f63ebfe173c151d0b08d7",
+        "pdf": "6828c2ca9a9e471aa15533bd1d8fb8e93ed6ef157d603505089ef71105a2d0a3",
+        "plan": "4d91a1e395260beb9755eccac1a3b31e39974344a62eeab512bc9db9be5da1e1",
+        "reference": "7dfd430f12d18f494241c1254d9dd21587405bc116c3d01ebf0c99a24a2e10b8",
+        "verification": "51fb65fea195b50d0bfee5bea654ad48622f20974d124e4d07f762522cd745e5"
+      },
+      "tier": "model-draft"
+    },
+    {
+      "baseline": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 4162,
+          "ref_chars": 6463
+        },
+        "element_status_counts": {
+          "absent": 10,
+          "missing": 119,
+          "present": 17
+        },
+        "epub_sha256": "0eef13cd96b4211d281c40f4e0bf434bef5304b2cc3acf71217424d1f4917ae2",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 4317,
+          "ref_chars": 6619
+        },
+        "status": "returned",
+        "unexplained_spans": 8
+      },
+      "candidate": {
+        "editorial_metrics": {
+          "bounded": 0,
+          "edits": 885,
+          "ref_chars": 6463
+        },
+        "element_status_counts": {
+          "absent": 10,
+          "misordered": 23,
+          "missing": 102,
+          "present": 11
+        },
+        "epub_sha256": "aaf7c87872d6687b72a3fc65b64a771fe4821bd924f95d5559e821ae377f5167",
+        "raw_metrics": {
+          "bounded": 0,
+          "edits": 1002,
+          "ref_chars": 6619
+        },
+        "status": "returned",
+        "unexplained_spans": 16
+      },
+      "disputed_item_count": 0,
+      "exception_count": 1,
+      "id": "global-jstage-corpus",
+      "layer_status": {
+        "captions_and_visual_obligations": "verified",
+        "human_review": "outside_scope",
+        "pdf_optical_glyph_equivalence": "withheld",
+        "redistribution_clearance": "outside_scope",
+        "reference_transcription": "verified",
+        "rendered_epub_and_official_scoring": "outside_scope",
+        "reported_rights_metadata": "verified",
+        "retention_and_reading_order": "verified",
+        "source_identity": "verified"
+      },
+      "pages_checked": 6,
+      "sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "2ae0c79d91a9d6f95b6c4a7ebb501361c6a41e3d1a815da4c5220b92d8931d76",
+        "pdf": "241eec48b0cc5e29276822646a931fec83b13450f085dbd1f5ad88fe5a8dff03",
+        "plan": "9527307316b2836ec9cffe150dba5ca9f6797d182059a350a2cb9aa6c382279e",
+        "reference": "39fd2a5673e2994cc3970ea140d773e219fd0a289fe340a0ec65b71c9e848277",
+        "verification": "e5e6bf92908a97466ba2a43bd2c4576f9e3f7973c1de1c30bada721da321c0ee"
+      },
+      "tier": "model-draft"
+    }
+  ],
+  "freeze_sha256": "c2e033556e103e3bc50c69752d2a04974ec292b1465e5f51fe0fffb1fb22f9b2",
+  "math_treatment": "Literal linearized notation proxy",
+  "official": false,
+  "refusal_treatment": "Full reference deletion in all bin",
+  "reviewer_model_count": 2,
+  "status": "Independent model review of declared layers",
+  "tools": {
+    "baseline": "Calibre 9.18.0",
+    "candidate": "vermicell-epub 1053a24"
+  },
+  "version": 1
+}

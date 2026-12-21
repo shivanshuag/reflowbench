@@ -1,5 +1,9 @@
 # Reviewed object fidelity
 
+The [25-document pilot](pilot25.md#rendered-tables-and-figures) reports completed
+model reviews of tables and figures. The [public JSON](objects25.json) includes
+all-input and paired counts, along with per-document hashes and outcomes.
+
 Score a single conversion against frozen visual evidence.
 
 ```sh

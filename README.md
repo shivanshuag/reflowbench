@@ -74,6 +74,8 @@ The [five-document editorial pilot](docs/five-pilot.md) compares two converters
 against frozen, independently model-reviewed references.
 The [content-aware results](docs/content-results.md) report matched text fidelity,
 coverage, reading order, and separate math and table evidence on the same inputs.
+The [25-document pilot](docs/pilot25.md) extends the comparison with
+independently model-reviewed references and rendered table and figure results.
 
 Generate [text and structure controls](docs/fixtures.md) to check the scorer,
 [layout controls](docs/layouts.md) to test geometry and reading order, and
