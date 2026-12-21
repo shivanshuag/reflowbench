@@ -33,6 +33,17 @@ REQUIRED_KINDS = {
 }
 
 
+CALLOUT_TARGET_KINDS = {
+    "bibliography-callout": {"bibliography-entry"},
+    "equation-callout": {"display-math", "inline-math"},
+    "figure-callout": {"figure"},
+    "metadata-callout": {"metadata", "affiliation"},
+    "note-callout": {"note", "footnote", "endnote"},
+    "section-callout": {"heading", "title", "subtitle", "section"},
+    "table-callout": {"table"},
+}
+
+
 def object_keys(value, keys, field):
     require(isinstance(value, dict) and value.keys() == set(keys), field)
     return value
@@ -131,9 +142,16 @@ def validate_report(report, doc, pins, nodes, *, blind=False):
                 and all(nonblank(row.get(k)) for k in ("visible", "observed", "canonical", "reason")),
                 "discrepancy evidence")
     for row in index(report.get("relations"), "relations").values():
-        endpoints = [row.get("source"), row.get("target")]
-        require(nonblank(row.get("kind")) and len(node_refs(endpoints, nodes, "relation endpoints")) == 2,
-                "relation")
+        kind = row.get("kind")
+        require(nonblank(kind), "relation kind")
+        source, target = node_refs([row.get("source"), row.get("target")], nodes,
+                                   "relation endpoints")
+        if kind.endswith("-callout"):
+            require(nonblank(row.get("label")), "callout label")
+            require(nodes[source]["kind"] != "exclude", "callout source kind")
+            require(kind in CALLOUT_TARGET_KINDS
+                    and nodes[target]["kind"] in CALLOUT_TARGET_KINDS[kind], "callout target kind")
+            require(categories["crossrefs"]["status"] != "not_applicable", "callout crossrefs coverage")
     return None
 
 

@@ -160,3 +160,28 @@ class LayerReferenceTest(unittest.TestCase):
         self.blind["items"] = []
         with self.assertRaisesRegex(layer.ReferenceError, "blind verified category evidence"):
             self.seal()
+
+    def test_callout_target_label_endpoints_and_category(self):
+        relation = {"id": "r1", "kind": "table-callout", "source": "n1",
+                    "target": "n2", "label": "Table 2"}
+        self.author["relations"] = [relation]
+        with self.assertRaisesRegex(layer.ReferenceError, "callout crossrefs coverage"):
+            self.seal()
+        self.author["categories"]["crossrefs"] = {
+            "status": "verified", "basis": "Visible callout", "nodes": ["n1", "n2"],
+        }
+        for field, value, error in (
+            ("label", " ", "callout label"),
+            ("kind", "equation-callout", "callout target kind"),
+            ("source", "n3", "callout source kind"),
+            ("source", "n2", "relation endpoints"),
+            ("target", "missing", "relation endpoints"),
+        ):
+            with self.subTest(field=field, value=value):
+                self.author["relations"] = [dict(relation, **{field: value})]
+                with self.assertRaisesRegex(layer.ReferenceError, error):
+                    self.seal()
+        self.author["relations"] = [relation, {
+            "id": "r2", "kind": "anchored-to", "source": "n3", "target": "n1",
+        }]
+        self.seal()
