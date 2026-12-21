@@ -182,16 +182,7 @@ def summary(rows):
     return result
 
 
-def run(args):
-    if args.command == "freeze":
-        require(len(set(args.ids)) == len(args.ids), "Expected unique document IDs")
-        require(all(re.fullmatch(r"[a-z0-9][a-z0-9-]*", item) for item in args.ids),
-                "Invalid document ID")
-        records = [load_bundle(args, identifier)[0] for identifier in args.ids]
-        manifest = {"version": 1, "status": SCOPE, "official": False, "documents": records}
-        write_new(args.manifest, manifest)
-        print(digest(json_bytes(manifest)))
-        return
+def frozen_inputs(args):
     frozen = args.manifest.read_bytes()
     require(digest(frozen) == args.freeze_sha256, "Frozen manifest SHA-256 differs")
     manifest = read_json(frozen)
@@ -206,24 +197,44 @@ def run(args):
     require([item[0] for item in bundles] == records, "Frozen source bundle differs")
     outputs = [[output(directory, identifier) for directory in (args.baseline, args.candidate)]
                for identifier in ids]
+    return bundles, outputs
+
+
+def compare_bundle(record, data, plan, tools):
+    report = evaluate(data["reference"], plan, *(item[0] for item in tools), pdf=data["pdf"])
+    row = {key: value for key, value in record.items() if key != "reviewer"}
+    for side, (_, artifact) in zip(SIDES, tools, strict=True):
+        details = report[side]
+        require(details["epub_sha256"] == artifact.get("epub_sha256"),
+                "An EPUB changed during comparison")
+        row[side] = {**artifact, **{
+            metric: {key: details[metric][key] for key in ("edits", "ref_chars", "bounded")}
+            for metric in METRICS
+        }, "element_status_counts": dict(Counter(
+            item["status"] for item in details["elements"].values())),
+            "unexplained_spans": len(details["unexplained_spans"])}
+    return row, report
+
+
+def run(args):
+    if args.command == "freeze":
+        require(len(set(args.ids)) == len(args.ids), "Expected unique document IDs")
+        require(all(re.fullmatch(r"[a-z0-9][a-z0-9-]*", item) for item in args.ids),
+                "Invalid document ID")
+        records = [load_bundle(args, identifier)[0] for identifier in args.ids]
+        manifest = {"version": 1, "status": SCOPE, "official": False, "documents": records}
+        write_new(args.manifest, manifest)
+        print(digest(json_bytes(manifest)))
+        return
+    bundles, outputs = frozen_inputs(args)
+    records = [record for record, _, _ in bundles]
     if args.public:
         require(not args.public.exists(), "Choose a new public report path")
     args.out.mkdir(parents=True, exist_ok=False)
     rows = []
     for (record, data, plan), tools in zip(bundles, outputs, strict=True):
         identifier = record["id"]
-        report = evaluate(data["reference"], plan, *(item[0] for item in tools), pdf=data["pdf"])
-        row = {key: value for key, value in record.items() if key != "reviewer"}
-        for side, (_, artifact) in zip(SIDES, tools, strict=True):
-            details = report[side]
-            require(details["epub_sha256"] == artifact.get("epub_sha256"),
-                    "An EPUB changed during comparison")
-            row[side] = {**artifact, **{
-                metric: {key: details[metric][key] for key in ("edits", "ref_chars", "bounded")}
-                for metric in METRICS
-            }, "element_status_counts": dict(Counter(
-                item["status"] for item in details["elements"].values())),
-                "unexplained_spans": len(details["unexplained_spans"])}
+        row, report = compare_bundle(record, data, plan, tools)
         report["annotations_sha256"] = record["sha256"]["plan"]
         folder = args.out / identifier
         folder.mkdir()

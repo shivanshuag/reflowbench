@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "document_id": "hal-licenses-slides-fr",
+  "plan_sha256": "e8fbe59e4a663d56c70e952210ceb8bced3205b04f35b19a72c32f32a9221354",
+  "reference_sha256": "652e3e49e2234b51c32697e6263a9e0fcb3f68be25825573988b44f7714f0987",
+  "alignment_sha256": "d4180110aef1094dd50adb37f989fd8ee38d709631ff30347e12e3fd5b7d16c4",
+  "pdf_sha256": "851de4b6b1a67ad7fe073a827df38461086ec76c6be0aab93bf60c585f712792",
+  "sides": {
+    "baseline": {
+      "epub_sha256": "f4cdf8d696e25d45e877b437c4d05ac6094342c244c23f10afbdac4f2262b714",
+      "units": [
+        {
+          "id": "p001-r001",
+          "image": "index-1_1.png",
+          "image_sha256": "29c3e720c1688c6394338fe4d0bc309637fdbe42ff987d7a8e6e3a47eb27c16d",
+          "status": "full"
+        },
+        {
+          "id": "p001-r004",
+          "image": "index-1_3.png",
+          "image_sha256": "475ca1ec898ff2bd3cf2634a136ccd085781b7db5eef54df0c4015ebd18c9187",
+          "status": "full"
+        },
+        {
+          "id": "p001-r010",
+          "image": "index-1_2.png",
+          "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+          "status": "full"
+        },
+        {
+          "id": "p001-r012",
+          "image": "index-1_2.png",
+          "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+          "status": "partial"
+        },
+        {
+          "id": "p001-r013",
+          "image": "index-1_2.png",
+          "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+          "status": "partial"
+        },
+        {
+          "id": "p001-r014",
+          "image": "index-1_2.png",
+          "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+          "status": "partial"
+        },
+        {
+          "id": "p001-r015",
+          "image": "index-1_2.png",
+          "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+          "status": "partial"
+        },
+        {
+          "id": "p001-r016",
+          "image": "index-1_2.png",
+          "image_sha256": "b679c5748b3d119342440cabe73c541a64f0f5ac563a0fa588db64e617b3eb3a",
+          "status": "partial"
+        }
+      ]
+    },
+    "candidate": {
+      "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+      "units": [
+        {
+          "id": "p001-r001",
+          "image": "OEBPS/images/img-p1-1.png",
+          "image_sha256": "02d5ac42ea9f2120ce42a1be566649eb0f882dceb8de507edadee19c4a2d57da",
+          "status": "full"
+        },
+        {
+          "id": "p001-r004",
+          "image": "OEBPS/images/img-p1-2.png",
+          "image_sha256": "2b069c725d8d27f37fdeb009a9a771ed0a427bf715fc42d6b4c7d971089dc53b",
+          "status": "full"
+        },
+        {
+          "id": "p001-r006",
+          "image": "OEBPS/images/float-p1-1.png",
+          "image_sha256": "58995fac7fdadcae39b3f7be5e9490a30b10900a20ec935134f9e9b961de3a36",
+          "status": "full"
+        },
+        {
+          "id": "p001-r010",
+          "image": "OEBPS/images/img-p1-3.png",
+          "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+          "status": "full"
+        },
+        {
+          "id": "p001-r012",
+          "image": "OEBPS/images/img-p1-3.png",
+          "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+          "status": "partial"
+        },
+        {
+          "id": "p001-r013",
+          "image": "OEBPS/images/img-p1-3.png",
+          "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+          "status": "partial"
+        },
+        {
+          "id": "p001-r014",
+          "image": "OEBPS/images/img-p1-3.png",
+          "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+          "status": "partial"
+        },
+        {
+          "id": "p001-r015",
+          "image": "OEBPS/images/img-p1-3.png",
+          "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+          "status": "partial"
+        },
+        {
+          "id": "p001-r016",
+          "image": "OEBPS/images/img-p1-3.png",
+          "image_sha256": "5de6d05ff2bdba5042ff9b236f1b9a7fa2e5d9af08f5e73072ae528740d721b0",
+          "status": "partial"
+        },
+        {
+          "id": "p001-r019",
+          "image": "OEBPS/images/float-p1-1.png",
+          "image_sha256": "58995fac7fdadcae39b3f7be5e9490a30b10900a20ec935134f9e9b961de3a36",
+          "status": "full"
+        },
+        {
+          "id": "p001-r025",
+          "image": "OEBPS/images/float-p1-2.png",
+          "image_sha256": "a051dc9172b90a432ff8ca7eed90e8c6f59cded40dfa88a69dfa58936058191f",
+          "status": "full"
+        },
+        {
+          "id": "p001-r026",
+          "image": "OEBPS/images/float-p1-2.png",
+          "image_sha256": "a051dc9172b90a432ff8ca7eed90e8c6f59cded40dfa88a69dfa58936058191f",
+          "status": "full"
+        },
+        {
+          "id": "p001-r027",
+          "image": "OEBPS/images/float-p1-2.png",
+          "image_sha256": "a051dc9172b90a432ff8ca7eed90e8c6f59cded40dfa88a69dfa58936058191f",
+          "status": "full"
+        },
+        {
+          "id": "p001-r028",
+          "image": "OEBPS/images/float-p1-2.png",
+          "image_sha256": "a051dc9172b90a432ff8ca7eed90e8c6f59cded40dfa88a69dfa58936058191f",
+          "status": "full"
+        }
+      ]
+    }
+  },
+  "results": {
+    "baseline": {
+      "alignment_units": 27,
+      "selectable_matched_units": 19,
+      "alignment_unresolved_units": 8,
+      "reviewed_raster_full_units": 3,
+      "reviewed_raster_partial_units": 5,
+      "unreviewed_unresolved_units": 0
+    },
+    "candidate": {
+      "alignment_units": 27,
+      "selectable_matched_units": 13,
+      "alignment_unresolved_units": 14,
+      "reviewed_raster_full_units": 9,
+      "reviewed_raster_partial_units": 5,
+      "unreviewed_unresolved_units": 0
+    }
+  }
+}

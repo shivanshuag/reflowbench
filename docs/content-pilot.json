@@ -1,0 +1,1517 @@
+{
+  "bins": {
+    "all": {
+      "baseline": {
+        "math": {
+          "axes": {
+            "coverage": {
+              "fail": 22,
+              "pass": 1
+            },
+            "meaning": {
+              "fail": 1,
+              "unresolved": 22
+            },
+            "selectable_text": {
+              "unresolved": 23
+            },
+            "structure": {
+              "fail": 23
+            },
+            "visual": {
+              "fail": 23
+            }
+          },
+          "obligations": 23,
+          "representation": {
+            "text": 23
+          }
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {
+              "unresolved": 6
+            },
+            "native_table": {
+              "fail": 6
+            },
+            "structure": {
+              "unresolved": 6
+            }
+          },
+          "obligations": 6
+        },
+        "text": {
+          "anchored_pairs": 4339,
+          "character_coverage": 0.6741215106732348,
+          "exact_duplicate_output_chars": 57,
+          "inversion_fraction": 0.006453099792578935,
+          "inversions": 28,
+          "matched_cer": 0.015978954547668924,
+          "matched_chars": 20527,
+          "matched_edits": 328,
+          "matched_units": 148,
+          "output_chars": 36292,
+          "reference_chars": 30450,
+          "reference_units": 236,
+          "refused_units": 0,
+          "unassigned_output_chars": 15490,
+          "unassigned_output_fraction": 0.4268158271795437,
+          "unit_coverage": 0.6271186440677966,
+          "unresolved_units": 88
+        },
+        "token_inventory": {
+          "output_tokens": 6380,
+          "required_tokens": 4857,
+          "shared_tokens": 4342
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 44
+            },
+            "asset_presence": {
+              "unresolved": 44
+            },
+            "visual": {
+              "unresolved": 44
+            }
+          },
+          "obligations": 44
+        }
+      },
+      "candidate": {
+        "math": {
+          "axes": {
+            "coverage": {
+              "fail": 3,
+              "pass": 20
+            },
+            "meaning": {
+              "fail": 3,
+              "pass": 20
+            },
+            "selectable_text": {
+              "fail": 18,
+              "unresolved": 5
+            },
+            "structure": {
+              "fail": 5,
+              "pass": 18
+            },
+            "visual": {
+              "fail": 5,
+              "pass": 18
+            }
+          },
+          "obligations": 23,
+          "representation": {
+            "image": 18,
+            "mixed": 2,
+            "text": 3
+          }
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {
+              "fail": 3,
+              "unresolved": 3
+            },
+            "native_table": {
+              "fail": 3,
+              "pass": 3
+            },
+            "structure": {
+              "fail": 3,
+              "unresolved": 3
+            }
+          },
+          "obligations": 6
+        },
+        "text": {
+          "anchored_pairs": 5497,
+          "character_coverage": 0.8035467980295566,
+          "exact_duplicate_output_chars": 348,
+          "inversion_fraction": 0.028561033290885936,
+          "inversions": 157,
+          "matched_cer": 0.006866110838646395,
+          "matched_chars": 24468,
+          "matched_edits": 168,
+          "matched_units": 160,
+          "output_chars": 32110,
+          "reference_chars": 30450,
+          "reference_units": 236,
+          "refused_units": 26,
+          "unassigned_output_chars": 7414,
+          "unassigned_output_fraction": 0.23089380255372158,
+          "unit_coverage": 0.6779661016949152,
+          "unresolved_units": 50
+        },
+        "token_inventory": {
+          "output_tokens": 4886,
+          "required_tokens": 4857,
+          "shared_tokens": 4137
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 44
+            },
+            "asset_presence": {
+              "unresolved": 44
+            },
+            "visual": {
+              "unresolved": 44
+            }
+          },
+          "obligations": 44
+        }
+      },
+      "documents": 5,
+      "intersection": {
+        "anchored_pairs": 4041,
+        "baseline": {
+          "cer": 0.01626931341450936,
+          "edits": 318,
+          "inversion_fraction": 0.006186587478346944,
+          "inversions": 25
+        },
+        "candidate": {
+          "cer": 0.007776527166683721,
+          "edits": 152,
+          "inversion_fraction": 0.00989853996535511,
+          "inversions": 40
+        },
+        "chars": 19546,
+        "units": 123
+      },
+      "legacy": {
+        "baseline": {
+          "editorial_metrics": {
+            "bounded": false,
+            "bounded_documents": 0,
+            "edits": 12214,
+            "ref_chars": 35821
+          },
+          "raw_metrics": {
+            "bounded": false,
+            "bounded_documents": 0,
+            "edits": 13898,
+            "ref_chars": 38506
+          },
+          "refused": 0,
+          "returned": 5
+        },
+        "candidate": {
+          "editorial_metrics": {
+            "bounded": false,
+            "bounded_documents": 0,
+            "edits": 12977,
+            "ref_chars": 35821
+          },
+          "raw_metrics": {
+            "bounded": false,
+            "bounded_documents": 0,
+            "edits": 14996,
+            "ref_chars": 38506
+          },
+          "refused": 1,
+          "returned": 4
+        },
+        "documents": 5
+      }
+    },
+    "paired": {
+      "baseline": {
+        "math": {
+          "axes": {
+            "coverage": {
+              "fail": 22,
+              "pass": 1
+            },
+            "meaning": {
+              "fail": 1,
+              "unresolved": 22
+            },
+            "selectable_text": {
+              "unresolved": 23
+            },
+            "structure": {
+              "fail": 23
+            },
+            "visual": {
+              "fail": 23
+            }
+          },
+          "obligations": 23,
+          "representation": {
+            "text": 23
+          }
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {
+              "unresolved": 6
+            },
+            "native_table": {
+              "fail": 6
+            },
+            "structure": {
+              "unresolved": 6
+            }
+          },
+          "obligations": 6
+        },
+        "text": {
+          "anchored_pairs": 4273,
+          "character_coverage": 0.6791614369551205,
+          "exact_duplicate_output_chars": 10,
+          "inversion_fraction": 0.006552773227240814,
+          "inversions": 28,
+          "matched_cer": 0.016382798062034864,
+          "matched_chars": 20021,
+          "matched_edits": 328,
+          "matched_units": 136,
+          "output_chars": 35209,
+          "reference_chars": 29479,
+          "reference_units": 210,
+          "refused_units": 0,
+          "unassigned_output_chars": 14936,
+          "unassigned_output_fraction": 0.42420971910591043,
+          "unit_coverage": 0.6476190476190476,
+          "unresolved_units": 74
+        },
+        "token_inventory": {
+          "output_tokens": 6171,
+          "required_tokens": 4703,
+          "shared_tokens": 4216
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 28
+            },
+            "asset_presence": {
+              "unresolved": 28
+            },
+            "visual": {
+              "unresolved": 28
+            }
+          },
+          "obligations": 28
+        }
+      },
+      "candidate": {
+        "math": {
+          "axes": {
+            "coverage": {
+              "fail": 3,
+              "pass": 20
+            },
+            "meaning": {
+              "fail": 3,
+              "pass": 20
+            },
+            "selectable_text": {
+              "fail": 18,
+              "unresolved": 5
+            },
+            "structure": {
+              "fail": 5,
+              "pass": 18
+            },
+            "visual": {
+              "fail": 5,
+              "pass": 18
+            }
+          },
+          "obligations": 23,
+          "representation": {
+            "image": 18,
+            "mixed": 2,
+            "text": 3
+          }
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {
+              "fail": 3,
+              "unresolved": 3
+            },
+            "native_table": {
+              "fail": 3,
+              "pass": 3
+            },
+            "structure": {
+              "fail": 3,
+              "unresolved": 3
+            }
+          },
+          "obligations": 6
+        },
+        "text": {
+          "anchored_pairs": 5497,
+          "character_coverage": 0.8300145866549069,
+          "exact_duplicate_output_chars": 348,
+          "inversion_fraction": 0.028561033290885936,
+          "inversions": 157,
+          "matched_cer": 0.006866110838646395,
+          "matched_chars": 24468,
+          "matched_edits": 168,
+          "matched_units": 160,
+          "output_chars": 32110,
+          "reference_chars": 29479,
+          "reference_units": 210,
+          "refused_units": 0,
+          "unassigned_output_chars": 7414,
+          "unassigned_output_fraction": 0.23089380255372158,
+          "unit_coverage": 0.7619047619047619,
+          "unresolved_units": 50
+        },
+        "token_inventory": {
+          "output_tokens": 4886,
+          "required_tokens": 4703,
+          "shared_tokens": 4137
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 28
+            },
+            "asset_presence": {
+              "unresolved": 28
+            },
+            "visual": {
+              "unresolved": 28
+            }
+          },
+          "obligations": 28
+        }
+      },
+      "documents": 4,
+      "intersection": {
+        "anchored_pairs": 4041,
+        "baseline": {
+          "cer": 0.01626931341450936,
+          "edits": 318,
+          "inversion_fraction": 0.006186587478346944,
+          "inversions": 25
+        },
+        "candidate": {
+          "cer": 0.007776527166683721,
+          "edits": 152,
+          "inversion_fraction": 0.00989853996535511,
+          "inversions": 40
+        },
+        "chars": 19546,
+        "units": 123
+      },
+      "legacy": {
+        "baseline": {
+          "editorial_metrics": {
+            "bounded": false,
+            "bounded_documents": 0,
+            "edits": 11940,
+            "ref_chars": 34825
+          },
+          "raw_metrics": {
+            "bounded": false,
+            "bounded_documents": 0,
+            "edits": 13633,
+            "ref_chars": 37406
+          },
+          "refused": 0,
+          "returned": 4
+        },
+        "candidate": {
+          "editorial_metrics": {
+            "bounded": false,
+            "bounded_documents": 0,
+            "edits": 11981,
+            "ref_chars": 34825
+          },
+          "raw_metrics": {
+            "bounded": false,
+            "bounded_documents": 0,
+            "edits": 13896,
+            "ref_chars": 37406
+          },
+          "refused": 0,
+          "returned": 4
+        },
+        "documents": 4
+      }
+    }
+  },
+  "documents": [
+    {
+      "baseline": {
+        "artifact": {
+          "epub_sha256": "c87a9e3662968221b3353bb8830b60751b481696e027d80176336dada7cbe7dd",
+          "status": "returned"
+        },
+        "legacy": {
+          "editorial_metrics": {
+            "bounded": 0,
+            "edits": 2697,
+            "ref_chars": 4083
+          },
+          "element_status_counts": {
+            "ambiguous": 8,
+            "misordered": 4,
+            "missing": 17,
+            "present": 6,
+            "review": 6
+          },
+          "epub_sha256": "c87a9e3662968221b3353bb8830b60751b481696e027d80176336dada7cbe7dd",
+          "raw_metrics": {
+            "bounded": 0,
+            "edits": 2559,
+            "ref_chars": 4831
+          },
+          "status": "returned",
+          "unexplained_spans": 9
+        },
+        "math": {
+          "axes": {
+            "coverage": {},
+            "meaning": {},
+            "selectable_text": {},
+            "structure": {},
+            "visual": {}
+          },
+          "obligations": 0,
+          "representation": {}
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {},
+            "native_table": {},
+            "structure": {}
+          },
+          "obligations": 0
+        },
+        "text": {
+          "anchored_pairs": 66,
+          "character_coverage": 0.2817979748085947,
+          "exact_duplicate_output_chars": 10,
+          "inversion_fraction": 0.06060606060606061,
+          "inversions": 4,
+          "matched_cer": 0.0,
+          "matched_chars": 1141,
+          "matched_edits": 0,
+          "matched_units": 12,
+          "output_chars": 4808,
+          "reference_chars": 4049,
+          "reference_units": 35,
+          "refused_units": 0,
+          "unassigned_output_chars": 3647,
+          "unassigned_output_fraction": 0.7585274542429284,
+          "unit_coverage": 0.34285714285714286,
+          "unresolved_units": 23
+        },
+        "token_inventory": {
+          "output_tokens": 724,
+          "required_tokens": 591,
+          "shared_tokens": 582
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 15
+            },
+            "asset_presence": {
+              "unresolved": 15
+            },
+            "visual": {
+              "unresolved": 15
+            }
+          },
+          "obligations": 15
+        }
+      },
+      "candidate": {
+        "artifact": {
+          "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+          "status": "returned"
+        },
+        "legacy": {
+          "editorial_metrics": {
+            "bounded": 0,
+            "edits": 2456,
+            "ref_chars": 4083
+          },
+          "element_status_counts": {
+            "ambiguous": 5,
+            "misordered": 10,
+            "missing": 17,
+            "present": 3,
+            "review": 6
+          },
+          "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+          "raw_metrics": {
+            "bounded": 0,
+            "edits": 2543,
+            "ref_chars": 4831
+          },
+          "status": "returned",
+          "unexplained_spans": 10
+        },
+        "math": {
+          "axes": {
+            "coverage": {},
+            "meaning": {},
+            "selectable_text": {},
+            "structure": {},
+            "visual": {}
+          },
+          "obligations": 0,
+          "representation": {}
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {},
+            "native_table": {},
+            "structure": {}
+          },
+          "obligations": 0
+        },
+        "text": {
+          "anchored_pairs": 105,
+          "character_coverage": 0.4801185477895777,
+          "exact_duplicate_output_chars": 348,
+          "inversion_fraction": 0.14285714285714285,
+          "inversions": 15,
+          "matched_cer": 0.0,
+          "matched_chars": 1944,
+          "matched_edits": 0,
+          "matched_units": 15,
+          "output_chars": 4984,
+          "reference_chars": 4049,
+          "reference_units": 35,
+          "refused_units": 0,
+          "unassigned_output_chars": 3017,
+          "unassigned_output_fraction": 0.6053370786516854,
+          "unit_coverage": 0.42857142857142855,
+          "unresolved_units": 20
+        },
+        "token_inventory": {
+          "output_tokens": 779,
+          "required_tokens": 591,
+          "shared_tokens": 579
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 15
+            },
+            "asset_presence": {
+              "unresolved": 15
+            },
+            "visual": {
+              "unresolved": 15
+            }
+          },
+          "obligations": 15
+        }
+      },
+      "excluded_text_units": 0,
+      "id": "civic-qld-banana",
+      "intersection": {
+        "anchored_pairs": 15,
+        "baseline": {
+          "cer": 0.0,
+          "edits": 0,
+          "inversion_fraction": 0.06666666666666667,
+          "inversions": 1
+        },
+        "candidate": {
+          "cer": 0.0,
+          "edits": 0,
+          "inversion_fraction": 0.0,
+          "inversions": 0
+        },
+        "chars": 965,
+        "units": 6
+      },
+      "source_sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "8778a5fb8677d5eff811e565d23cb661b2f758e29588d67774e71be909f58247",
+        "pdf": "50b6b004f8f7efab49e156d6ddce55ea4cc6b9380d9a8ecdd43c45560ef03af7",
+        "plan": "1d91788abf17aa801941fa6724a6ab7ce50bdde8fa54219481b9b71514201584",
+        "publisher_html": "3193566c826a4fd88135eb5d0db2ab47ca444f690692555bb6f2fcc447042cd9",
+        "reference": "2fd8cd5b6a9f0b8a394cfae69f7ae7bb64421c9781d0234aa0e402d64bc0d8aa",
+        "verification": "11c5f4b5f7593665eac33ac25dbb47514925e1eee4eae48ea6af64a52511bbc5"
+      }
+    },
+    {
+      "baseline": {
+        "artifact": {
+          "epub_sha256": "a4979e7985d89eda9a8b6936cea8731a8b0e21e5721d012f87328fbc6497ecce",
+          "status": "returned"
+        },
+        "legacy": {
+          "editorial_metrics": {
+            "bounded": 0,
+            "edits": 1327,
+            "ref_chars": 2808
+          },
+          "element_status_counts": {
+            "missing": 24,
+            "present": 14,
+            "review": 1
+          },
+          "epub_sha256": "a4979e7985d89eda9a8b6936cea8731a8b0e21e5721d012f87328fbc6497ecce",
+          "raw_metrics": {
+            "bounded": 0,
+            "edits": 1397,
+            "ref_chars": 2880
+          },
+          "status": "returned",
+          "unexplained_spans": 3
+        },
+        "math": {
+          "axes": {
+            "coverage": {},
+            "meaning": {},
+            "selectable_text": {},
+            "structure": {},
+            "visual": {}
+          },
+          "obligations": 0,
+          "representation": {}
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {},
+            "native_table": {},
+            "structure": {}
+          },
+          "obligations": 0
+        },
+        "text": {
+          "anchored_pairs": 120,
+          "character_coverage": 0.4972933958859617,
+          "exact_duplicate_output_chars": 0,
+          "inversion_fraction": 0.025,
+          "inversions": 3,
+          "matched_cer": 0.013788098693759071,
+          "matched_chars": 1378,
+          "matched_edits": 19,
+          "matched_units": 16,
+          "output_chars": 2875,
+          "reference_chars": 2771,
+          "reference_units": 38,
+          "refused_units": 0,
+          "unassigned_output_chars": 1459,
+          "unassigned_output_fraction": 0.5074782608695653,
+          "unit_coverage": 0.42105263157894735,
+          "unresolved_units": 22
+        },
+        "token_inventory": {
+          "output_tokens": 405,
+          "required_tokens": 397,
+          "shared_tokens": 396
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 5
+            },
+            "asset_presence": {
+              "unresolved": 5
+            },
+            "visual": {
+              "unresolved": 5
+            }
+          },
+          "obligations": 5
+        }
+      },
+      "candidate": {
+        "artifact": {
+          "epub_sha256": "0b7256e2a37cf17ce24d7d1cf8fabd27bbcf28d568bcdab1f7e433b690795906",
+          "status": "returned"
+        },
+        "legacy": {
+          "editorial_metrics": {
+            "bounded": 0,
+            "edits": 1377,
+            "ref_chars": 2808
+          },
+          "element_status_counts": {
+            "ambiguous": 2,
+            "misordered": 22,
+            "missing": 6,
+            "present": 8,
+            "review": 1
+          },
+          "epub_sha256": "0b7256e2a37cf17ce24d7d1cf8fabd27bbcf28d568bcdab1f7e433b690795906",
+          "raw_metrics": {
+            "bounded": 0,
+            "edits": 1444,
+            "ref_chars": 2880
+          },
+          "status": "returned",
+          "unexplained_spans": 6
+        },
+        "math": {
+          "axes": {
+            "coverage": {},
+            "meaning": {},
+            "selectable_text": {},
+            "structure": {},
+            "visual": {}
+          },
+          "obligations": 0,
+          "representation": {}
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {},
+            "native_table": {},
+            "structure": {}
+          },
+          "obligations": 0
+        },
+        "text": {
+          "anchored_pairs": 561,
+          "character_coverage": 0.9144713099963911,
+          "exact_duplicate_output_chars": 0,
+          "inversion_fraction": 0.1408199643493761,
+          "inversions": 79,
+          "matched_cer": 0.006314127861089187,
+          "matched_chars": 2534,
+          "matched_edits": 16,
+          "matched_units": 34,
+          "output_chars": 2877,
+          "reference_chars": 2771,
+          "reference_units": 38,
+          "refused_units": 0,
+          "unassigned_output_chars": 290,
+          "unassigned_output_fraction": 0.1007994438651373,
+          "unit_coverage": 0.8947368421052632,
+          "unresolved_units": 4
+        },
+        "token_inventory": {
+          "output_tokens": 406,
+          "required_tokens": 397,
+          "shared_tokens": 396
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 5
+            },
+            "asset_presence": {
+              "unresolved": 5
+            },
+            "visual": {
+              "unresolved": 5
+            }
+          },
+          "obligations": 5
+        }
+      },
+      "excluded_text_units": 0,
+      "id": "civic-qld-intensive",
+      "intersection": {
+        "anchored_pairs": 120,
+        "baseline": {
+          "cer": 0.013788098693759071,
+          "edits": 19,
+          "inversion_fraction": 0.025,
+          "inversions": 3
+        },
+        "candidate": {
+          "cer": 0.0,
+          "edits": 0,
+          "inversion_fraction": 0.0,
+          "inversions": 0
+        },
+        "chars": 1378,
+        "units": 16
+      },
+      "source_sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "f89a56b36149add842e72971c39783a89985b35a71d0aaee95f5f9d7cc097e35",
+        "pdf": "8c842c4b3988294bf5c7fcd7b83df63a25a20f1ab9d19fe600e7c0c0f6d2165d",
+        "plan": "461091a7ae8afc712c6ed36fb786ddd16e91316ec1c783282dbd2a64cc8ac43f",
+        "publisher_html": "1c6b8eabbd5e185f16869f4e387038013fa345d09d4449dfe37ee2c97e76623b",
+        "reference": "d14909cb1df7474778469f9f0eebde38e11985b2bee0e1b212acf27c8f0f17b8",
+        "verification": "da94bafe633754445b051175ab8f108849db21e25df4106ee5736a92391154f0"
+      }
+    },
+    {
+      "baseline": {
+        "artifact": {
+          "epub_sha256": "f4cdf8d696e25d45e877b437c4d05ac6094342c244c23f10afbdac4f2262b714",
+          "status": "returned"
+        },
+        "legacy": {
+          "editorial_metrics": {
+            "bounded": 0,
+            "edits": 888,
+            "ref_chars": 2541
+          },
+          "element_status_counts": {
+            "ambiguous": 2,
+            "misordered": 2,
+            "missing": 8,
+            "present": 15,
+            "review": 1
+          },
+          "epub_sha256": "f4cdf8d696e25d45e877b437c4d05ac6094342c244c23f10afbdac4f2262b714",
+          "raw_metrics": {
+            "bounded": 0,
+            "edits": 1674,
+            "ref_chars": 3327
+          },
+          "status": "returned",
+          "unexplained_spans": 2
+        },
+        "math": {
+          "axes": {
+            "coverage": {},
+            "meaning": {},
+            "selectable_text": {},
+            "structure": {},
+            "visual": {}
+          },
+          "obligations": 0,
+          "representation": {}
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {
+              "unresolved": 1
+            },
+            "native_table": {
+              "fail": 1
+            },
+            "structure": {
+              "unresolved": 1
+            }
+          },
+          "obligations": 1
+        },
+        "text": {
+          "anchored_pairs": 171,
+          "character_coverage": 0.6616302186878728,
+          "exact_duplicate_output_chars": 0,
+          "inversion_fraction": 0.005847953216374269,
+          "inversions": 1,
+          "matched_cer": 0.0006009615384615385,
+          "matched_chars": 1664,
+          "matched_edits": 1,
+          "matched_units": 19,
+          "output_chars": 1681,
+          "reference_chars": 2515,
+          "reference_units": 27,
+          "refused_units": 0,
+          "unassigned_output_chars": 0,
+          "unassigned_output_fraction": 0.0,
+          "unit_coverage": 0.7037037037037037,
+          "unresolved_units": 8
+        },
+        "token_inventory": {
+          "output_tokens": 253,
+          "required_tokens": 373,
+          "shared_tokens": 252
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 1
+            },
+            "asset_presence": {
+              "unresolved": 1
+            },
+            "visual": {
+              "unresolved": 1
+            }
+          },
+          "obligations": 1
+        }
+      },
+      "candidate": {
+        "artifact": {
+          "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+          "status": "returned"
+        },
+        "legacy": {
+          "editorial_metrics": {
+            "bounded": 0,
+            "edits": 1511,
+            "ref_chars": 2541
+          },
+          "element_status_counts": {
+            "misordered": 9,
+            "missing": 14,
+            "present": 4,
+            "review": 1
+          },
+          "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+          "raw_metrics": {
+            "bounded": 0,
+            "edits": 2297,
+            "ref_chars": 3327
+          },
+          "status": "returned",
+          "unexplained_spans": 0
+        },
+        "math": {
+          "axes": {
+            "coverage": {},
+            "meaning": {},
+            "selectable_text": {},
+            "structure": {},
+            "visual": {}
+          },
+          "obligations": 0,
+          "representation": {}
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {
+              "unresolved": 1
+            },
+            "native_table": {
+              "fail": 1
+            },
+            "structure": {
+              "unresolved": 1
+            }
+          },
+          "obligations": 1
+        },
+        "text": {
+          "anchored_pairs": 78,
+          "character_coverage": 0.5761431411530815,
+          "exact_duplicate_output_chars": 0,
+          "inversion_fraction": 0.2564102564102564,
+          "inversions": 20,
+          "matched_cer": 0.0,
+          "matched_chars": 1449,
+          "matched_edits": 0,
+          "matched_units": 13,
+          "output_chars": 1461,
+          "reference_chars": 2515,
+          "reference_units": 27,
+          "refused_units": 0,
+          "unassigned_output_chars": 0,
+          "unassigned_output_fraction": 0.0,
+          "unit_coverage": 0.48148148148148145,
+          "unresolved_units": 14
+        },
+        "token_inventory": {
+          "output_tokens": 222,
+          "required_tokens": 373,
+          "shared_tokens": 222
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 1
+            },
+            "asset_presence": {
+              "unresolved": 1
+            },
+            "visual": {
+              "unresolved": 1
+            }
+          },
+          "obligations": 1
+        }
+      },
+      "excluded_text_units": 0,
+      "id": "hal-licenses-slides-fr",
+      "intersection": {
+        "anchored_pairs": 78,
+        "baseline": {
+          "cer": 0.0006901311249137336,
+          "edits": 1,
+          "inversion_fraction": 0.01282051282051282,
+          "inversions": 1
+        },
+        "candidate": {
+          "cer": 0.0,
+          "edits": 0,
+          "inversion_fraction": 0.2564102564102564,
+          "inversions": 20
+        },
+        "chars": 1449,
+        "units": 13
+      },
+      "source_sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "26d76daf46d630a9479ba9001df4f2d6abc67f54011331c98f29e18f07cd3b91",
+        "pdf": "851de4b6b1a67ad7fe073a827df38461086ec76c6be0aab93bf60c585f712792",
+        "plan": "e8fbe59e4a663d56c70e952210ceb8bced3205b04f35b19a72c32f32a9221354",
+        "publisher_diagram": "1681ed218eef85861796435fcd0f1acd0b11094785c7f696ff72a07c5adf7801",
+        "publisher_html": "b64695ffff5b75a7669d4cec90558c860e0dd7533054a8c191b81a39339bf424",
+        "reference": "652e3e49e2234b51c32697e6263a9e0fcb3f68be25825573988b44f7714f0987",
+        "verification": "3d574d5a0f3c1915f8904804acd9fd64faee7277e25287d0d96e159be9dc0423"
+      }
+    },
+    {
+      "baseline": {
+        "artifact": {
+          "epub_sha256": "47e9be24a0f29183d3d8f41ee8eb279ac5c4242f56add4cbb676b053e16d7a23",
+          "status": "returned"
+        },
+        "legacy": {
+          "editorial_metrics": {
+            "bounded": 0,
+            "edits": 274,
+            "ref_chars": 996
+          },
+          "element_status_counts": {
+            "absent": 7,
+            "ambiguous": 17,
+            "missing": 11,
+            "present": 7,
+            "review": 6
+          },
+          "epub_sha256": "47e9be24a0f29183d3d8f41ee8eb279ac5c4242f56add4cbb676b053e16d7a23",
+          "raw_metrics": {
+            "bounded": 0,
+            "edits": 265,
+            "ref_chars": 1100
+          },
+          "status": "returned",
+          "unexplained_spans": 8
+        },
+        "math": {
+          "axes": {
+            "coverage": {},
+            "meaning": {},
+            "selectable_text": {},
+            "structure": {},
+            "visual": {}
+          },
+          "obligations": 0,
+          "representation": {}
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {},
+            "native_table": {},
+            "structure": {}
+          },
+          "obligations": 0
+        },
+        "text": {
+          "anchored_pairs": 66,
+          "character_coverage": 0.5211122554067971,
+          "exact_duplicate_output_chars": 47,
+          "inversion_fraction": 0.0,
+          "inversions": 0,
+          "matched_cer": 0.0,
+          "matched_chars": 506,
+          "matched_edits": 0,
+          "matched_units": 12,
+          "output_chars": 1083,
+          "reference_chars": 971,
+          "reference_units": 26,
+          "refused_units": 0,
+          "unassigned_output_chars": 554,
+          "unassigned_output_fraction": 0.5115420129270545,
+          "unit_coverage": 0.46153846153846156,
+          "unresolved_units": 14
+        },
+        "token_inventory": {
+          "output_tokens": 209,
+          "required_tokens": 154,
+          "shared_tokens": 126
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 16
+            },
+            "asset_presence": {
+              "unresolved": 16
+            },
+            "visual": {
+              "unresolved": 16
+            }
+          },
+          "obligations": 16
+        }
+      },
+      "candidate": {
+        "artifact": {
+          "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+          "report_sha256": "c22f36d5d60fed24f399be9b18d5d061ae1bf73eca06da9cbee195c5d89fb556",
+          "status": "refused"
+        },
+        "legacy": {
+          "editorial_metrics": {
+            "bounded": 0,
+            "edits": 996,
+            "ref_chars": 996
+          },
+          "element_status_counts": {
+            "absent": 16,
+            "missing": 26,
+            "review": 6
+          },
+          "log_sha256": "dd76ae0d7604921bacd0771f9f50d604018497205cab536bfda9fed6fec1e395",
+          "raw_metrics": {
+            "bounded": 0,
+            "edits": 1100,
+            "ref_chars": 1100
+          },
+          "report_sha256": "c22f36d5d60fed24f399be9b18d5d061ae1bf73eca06da9cbee195c5d89fb556",
+          "status": "refused",
+          "unexplained_spans": 0
+        },
+        "math": {
+          "axes": {
+            "coverage": {},
+            "meaning": {},
+            "selectable_text": {},
+            "structure": {},
+            "visual": {}
+          },
+          "obligations": 0,
+          "representation": {}
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {},
+            "native_table": {},
+            "structure": {}
+          },
+          "obligations": 0
+        },
+        "text": {
+          "anchored_pairs": 0,
+          "character_coverage": 0.0,
+          "exact_duplicate_output_chars": 0,
+          "inversion_fraction": null,
+          "inversions": 0,
+          "matched_cer": null,
+          "matched_chars": 0,
+          "matched_edits": 0,
+          "matched_units": 0,
+          "output_chars": 0,
+          "reference_chars": 971,
+          "reference_units": 26,
+          "refused_units": 26,
+          "unassigned_output_chars": 0,
+          "unassigned_output_fraction": null,
+          "unit_coverage": 0.0,
+          "unresolved_units": 0
+        },
+        "token_inventory": {
+          "output_tokens": 0,
+          "required_tokens": 154,
+          "shared_tokens": 0
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 16
+            },
+            "asset_presence": {
+              "unresolved": 16
+            },
+            "visual": {
+              "unresolved": 16
+            }
+          },
+          "obligations": 16
+        }
+      },
+      "excluded_text_units": 0,
+      "id": "sbc-0087-ar-en",
+      "intersection": {
+        "anchored_pairs": 0,
+        "baseline": {
+          "cer": null,
+          "edits": 0,
+          "inversion_fraction": null,
+          "inversions": 0
+        },
+        "candidate": {
+          "cer": null,
+          "edits": 0,
+          "inversion_fraction": null,
+          "inversions": 0
+        },
+        "chars": 0,
+        "units": 0
+      },
+      "source_sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "983a223d89255b7cedd9d2fa074643bf9f21ab5a8f7d0047921289a933631b71",
+        "pdf": "904504f2e4d480a2c3c48295f6f84822fa0d14098b584596a2cffe4d35320c32",
+        "plan": "fe9ecc540ab6325fdeaecc11c64ed1c723f8d4fcc4a204a0197c11f9f60f3cee",
+        "publisher_html": "b0c24f02f5579248095c155d1003edb70bc5583700f46639c68c047b1b372b9a",
+        "reference": "d5e7c7350dbb696268644f69ed73609ee4b34f34e170606854d1a698aaf5acfc",
+        "verification": "f190b836c387741756530b8be33c3f7300f1425595e9440ab96f8351021c222e"
+      }
+    },
+    {
+      "baseline": {
+        "artifact": {
+          "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2",
+          "status": "returned"
+        },
+        "legacy": {
+          "editorial_metrics": {
+            "bounded": 0,
+            "edits": 7028,
+            "ref_chars": 25393
+          },
+          "element_status_counts": {
+            "absent": 12,
+            "ambiguous": 4,
+            "misordered": 10,
+            "missing": 113,
+            "present": 46
+          },
+          "epub_sha256": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2",
+          "raw_metrics": {
+            "bounded": 0,
+            "edits": 8003,
+            "ref_chars": 26368
+          },
+          "status": "returned",
+          "unexplained_spans": 27
+        },
+        "math": {
+          "axes": {
+            "coverage": {
+              "fail": 22,
+              "pass": 1
+            },
+            "meaning": {
+              "fail": 1,
+              "unresolved": 22
+            },
+            "selectable_text": {
+              "unresolved": 23
+            },
+            "structure": {
+              "fail": 23
+            },
+            "visual": {
+              "fail": 23
+            }
+          },
+          "obligations": 23,
+          "representation": {
+            "text": 23
+          }
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {
+              "unresolved": 5
+            },
+            "native_table": {
+              "fail": 5
+            },
+            "structure": {
+              "unresolved": 5
+            }
+          },
+          "obligations": 5
+        },
+        "text": {
+          "anchored_pairs": 3916,
+          "character_coverage": 0.7862390786338364,
+          "exact_duplicate_output_chars": 0,
+          "inversion_fraction": 0.005107252298263534,
+          "inversions": 20,
+          "matched_cer": 0.01944689986109357,
+          "matched_chars": 15838,
+          "matched_edits": 308,
+          "matched_units": 89,
+          "output_chars": 25845,
+          "reference_chars": 20144,
+          "reference_units": 110,
+          "refused_units": 0,
+          "unassigned_output_chars": 9830,
+          "unassigned_output_fraction": 0.3803443606113368,
+          "unit_coverage": 0.8090909090909091,
+          "unresolved_units": 21
+        },
+        "token_inventory": {
+          "output_tokens": 4789,
+          "required_tokens": 3342,
+          "shared_tokens": 2986
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 7
+            },
+            "asset_presence": {
+              "unresolved": 7
+            },
+            "visual": {
+              "unresolved": 7
+            }
+          },
+          "obligations": 7
+        }
+      },
+      "candidate": {
+        "artifact": {
+          "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+          "status": "returned"
+        },
+        "legacy": {
+          "editorial_metrics": {
+            "bounded": 0,
+            "edits": 6637,
+            "ref_chars": 25393
+          },
+          "element_status_counts": {
+            "absent": 12,
+            "ambiguous": 5,
+            "misordered": 25,
+            "missing": 92,
+            "present": 51
+          },
+          "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+          "raw_metrics": {
+            "bounded": 0,
+            "edits": 7612,
+            "ref_chars": 26368
+          },
+          "status": "returned",
+          "unexplained_spans": 26
+        },
+        "math": {
+          "axes": {
+            "coverage": {
+              "fail": 3,
+              "pass": 20
+            },
+            "meaning": {
+              "fail": 3,
+              "pass": 20
+            },
+            "selectable_text": {
+              "fail": 18,
+              "unresolved": 5
+            },
+            "structure": {
+              "fail": 5,
+              "pass": 18
+            },
+            "visual": {
+              "fail": 5,
+              "pass": 18
+            }
+          },
+          "obligations": 23,
+          "representation": {
+            "image": 18,
+            "mixed": 2,
+            "text": 3
+          }
+        },
+        "tables": {
+          "axes": {
+            "cell_values": {
+              "fail": 3,
+              "unresolved": 2
+            },
+            "native_table": {
+              "fail": 2,
+              "pass": 3
+            },
+            "structure": {
+              "fail": 3,
+              "unresolved": 2
+            }
+          },
+          "obligations": 5
+        },
+        "text": {
+          "anchored_pairs": 4753,
+          "character_coverage": 0.920422954725973,
+          "exact_duplicate_output_chars": 0,
+          "inversion_fraction": 0.009046917736166631,
+          "inversions": 43,
+          "matched_cer": 0.008198047570249717,
+          "matched_chars": 18541,
+          "matched_edits": 152,
+          "matched_units": 98,
+          "output_chars": 22788,
+          "reference_chars": 20144,
+          "reference_units": 110,
+          "refused_units": 0,
+          "unassigned_output_chars": 4107,
+          "unassigned_output_fraction": 0.18022643496577145,
+          "unit_coverage": 0.8909090909090909,
+          "unresolved_units": 12
+        },
+        "token_inventory": {
+          "output_tokens": 3479,
+          "required_tokens": 3342,
+          "shared_tokens": 2940
+        },
+        "visual": {
+          "axes": {
+            "accessible_equivalent": {
+              "unresolved": 7
+            },
+            "asset_presence": {
+              "unresolved": 7
+            },
+            "visual": {
+              "unresolved": 7
+            }
+          },
+          "obligations": 7
+        }
+      },
+      "excluded_text_units": 63,
+      "id": "plos-one-0337884",
+      "intersection": {
+        "anchored_pairs": 3828,
+        "baseline": {
+          "cer": 0.018915830900088866,
+          "edits": 298,
+          "inversion_fraction": 0.00522466039707419,
+          "inversions": 20
+        },
+        "candidate": {
+          "cer": 0.009648343277897677,
+          "edits": 152,
+          "inversion_fraction": 0.00522466039707419,
+          "inversions": 20
+        },
+        "chars": 15754,
+        "units": 88
+      },
+      "source_sha256": {
+        "editorial_specification": "3ef1cbf5bb22d6330fb15d7250d581df5a40e0f4606d11f00c0c33942785f3e5",
+        "evidence": "ceae4ba7a60cb32a0c4624ff4ef90ec093ae76bcb52463891609a00d550569f3",
+        "formula_audit": "847570065953da31abd2fed4fe89772b14b7e3a0af8cdfd63b863a8f81705ece",
+        "pdf": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec",
+        "plan": "172b83056d83dee812a67504529dd429917c6638ffaeeebc97dab0e441e4c49b",
+        "publisher_jats": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+        "reference": "d9214e47fbb59d74908274b20fc72b4161bc619b6461812408f3af9cca137059",
+        "verification": "58c42690f66083cf2e3aafbf03530d6a9fc237dcb71075695680d503304264b1"
+      }
+    }
+  ],
+  "freeze_sha256": "f8ade1b5ea7826c2bd6c89b12f3ae5ea83b19480dd27137aeb9241f85a12f72b",
+  "legacy_pin_sha256": "8c4500db80d158c4ba03bfce432199c649f07ed5ccc62878d0b9652c6da09941",
+  "math_pin_sha256": "1ed31e6c12ab05f6339359cc4c337f945683e45d6ed3fdf5fea0d1f47ee62f37",
+  "official": false,
+  "status": "Independent model review of declared layers",
+  "tools": {
+    "baseline": "Calibre 9.18.0",
+    "candidate": "vermicell-epub 1053a24"
+  },
+  "version": 1
+}

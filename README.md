@@ -72,6 +72,8 @@ to prepare a checked reference and register the PDF and annotations in a
 transcription, use the [model-draft pilot workflow](docs/annotations.md#model-draft-pilot-scoring).
 The [five-document editorial pilot](docs/five-pilot.md) compares two converters
 against frozen, independently model-reviewed references.
+The [content-aware results](docs/content-results.md) report matched text fidelity,
+coverage, reading order, and separate math and table evidence on the same inputs.
 
 Generate [text and structure controls](docs/fixtures.md) to check the scorer,
 [layout controls](docs/layouts.md) to test geometry and reading order, and
