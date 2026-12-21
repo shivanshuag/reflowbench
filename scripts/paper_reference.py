@@ -39,13 +39,13 @@ def linear_math(element, variant="normal"):
             return "".join(children)
         case "msub":
             base, subscript = children
-            return f"{base}_{{{subscript}}}"
+            return f"{base}_{{{subscript.strip()}}}"
         case "msup":
             base, superscript = children
-            return f"{base}^{{{superscript}}}"
+            return f"{base}^{{{superscript.strip()}}}"
         case "msubsup":
             base, subscript, superscript = children
-            return f"{base}_{{{subscript}}}^{{{superscript}}}"
+            return f"{base}_{{{subscript.strip()}}}^{{{superscript.strip()}}}"
         case "mfrac":
             numerator, denominator = children
             return f"({numerator})/({denominator})"
@@ -55,6 +55,8 @@ def linear_math(element, variant="normal"):
         case "mtr":
             return " | ".join(children)
         case "mtable":
+            if len(element) == 1 and local_name(element[0]) == "mtr" and len(element[0]) == 1:
+                return children[0]
             return "[ " + " ; ".join(children) + " ]"
         case _:
             raise ValueError(f"Unsupported MathML element {tag}")

@@ -37,3 +37,16 @@ class PaperReferenceTests(unittest.TestCase):
         )
         with self.assertRaisesRegex(ValueError, "Unsupported MathML variant"):
             text(node)
+
+    def test_single_cell_layout_preserves_only_source_delimiters(self):
+        node = ET.fromstring("""<p><inline-formula><math><mtable><mtr><mtd>
+            <mi>t</mi><mo>∈</mo><mo>[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>]</mo>
+            </mtd></mtr></mtable></math></inline-formula></p>""")
+        self.assertEqual(text(node), "t∈[0,1]")
+
+    def test_multi_cell_layout_and_subscript_padding(self):
+        node = ET.fromstring("""<p><inline-formula><math><mtable><mtr>
+            <mtd><msub><mi>c</mi><mrow><mi>j</mi><mspace/></mrow></msub></mtd>
+            <mtd><mi>t</mi></mtd>
+            </mtr></mtable></math></inline-formula></p>""")
+        self.assertEqual(text(node), "[ c_{j} | t ]")

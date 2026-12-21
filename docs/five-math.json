@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "document_id": "plos-one-0337884",
+  "converters": {
+    "baseline": {
+      "tool": "Calibre",
+      "version": "9.18.0"
+    },
+    "candidate": {
+      "tool": "vermicell-epub",
+      "version": "1053a24"
+    }
+  },
+  "sha256": {
+    "reference_pdf": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec",
+    "jats": "f9aefe74d6db7c8578b10c97e0249b7ff3c464a69e2fea3817cbd8498abfac93",
+    "epubs": {
+      "baseline": "51335c4a55e397648e119329286658d57603775e12be039c5aee07e064a368e2",
+      "candidate": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278"
+    },
+    "final_math_reviews": "561c11ba04b0eef10bcfcf0c7be059af61c3c21f00d843b0e6883d90d709038e"
+  },
+  "rendering": {
+    "pdf": {
+      "tool": "MuPDF",
+      "version": "1.28.7",
+      "binding": "PyMuPDF 2.3"
+    },
+    "both_epubs": {
+      "tool": "Headless Chromium",
+      "version": "159.0.8154.107",
+      "platform": "Linux x86_64",
+      "viewport_css_px": [
+        900,
+        900
+      ],
+      "device_scale_factor": 1,
+      "font_settings": "Browser defaults on the same host",
+      "stylesheets": "Packaged EPUB styles applied without overrides",
+      "network": "HTTP and HTTPS blocked"
+    }
+  },
+  "selection": {
+    "exposure": "Exploratory review of previously inspected converter outputs. Document and diagnostic rows were selected after prior exposure. No blinded or held-out claim.",
+    "display": "All 23 numbered display formulas.",
+    "inline": "The two Vermicell inline formulas with failed strict selectable glyph fidelity in the unreviewed run. Diagnostic selection, with no representativeness claim.",
+    "inline_ordinals": [
+      11,
+      48
+    ]
+  },
+  "all_formulas_by_role": {
+    "disp-formula": {
+      "formulas": 23,
+      "baseline": {
+        "coverage": {
+          "pass": 1,
+          "fail": 22,
+          "unresolved": 0
+        },
+        "visual": {
+          "pass": 0,
+          "fail": 23,
+          "unresolved": 0
+        },
+        "meaning": {
+          "pass": 0,
+          "fail": 1,
+          "unresolved": 22
+        },
+        "structure": {
+          "pass": 0,
+          "fail": 23,
+          "unresolved": 0
+        },
+        "selectable_text": {
+          "pass": 0,
+          "fail": 0,
+          "unresolved": 23
+        }
+      },
+      "candidate": {
+        "coverage": {
+          "pass": 20,
+          "fail": 3,
+          "unresolved": 0
+        },
+        "visual": {
+          "pass": 18,
+          "fail": 5,
+          "unresolved": 0
+        },
+        "meaning": {
+          "pass": 20,
+          "fail": 3,
+          "unresolved": 0
+        },
+        "structure": {
+          "pass": 18,
+          "fail": 5,
+          "unresolved": 0
+        },
+        "selectable_text": {
+          "pass": 0,
+          "fail": 18,
+          "unresolved": 5
+        }
+      }
+    },
+    "inline-formula": {
+      "formulas": 218,
+      "baseline": {
+        "coverage": {
+          "pass": 10,
+          "fail": 0,
+          "unresolved": 208
+        },
+        "visual": {
+          "pass": 2,
+          "fail": 0,
+          "unresolved": 216
+        },
+        "meaning": {
+          "pass": 2,
+          "fail": 0,
+          "unresolved": 216
+        },
+        "structure": {
+          "pass": 10,
+          "fail": 1,
+          "unresolved": 207
+        },
+        "selectable_text": {
+          "pass": 10,
+          "fail": 7,
+          "unresolved": 201
+        }
+      },
+      "candidate": {
+        "coverage": {
+          "pass": 20,
+          "fail": 0,
+          "unresolved": 198
+        },
+        "visual": {
+          "pass": 2,
+          "fail": 0,
+          "unresolved": 216
+        },
+        "meaning": {
+          "pass": 2,
+          "fail": 0,
+          "unresolved": 216
+        },
+        "structure": {
+          "pass": 21,
+          "fail": 0,
+          "unresolved": 197
+        },
+        "selectable_text": {
+          "pass": 20,
+          "fail": 2,
+          "unresolved": 196
+        }
+      }
+    }
+  },
+  "paired_reviewed_subset_by_role": {
+    "disp-formula": {
+      "formulas": 23,
+      "baseline": {
+        "coverage": {
+          "pass": 1,
+          "fail": 22,
+          "unresolved": 0
+        },
+        "visual": {
+          "pass": 0,
+          "fail": 23,
+          "unresolved": 0
+        },
+        "meaning": {
+          "pass": 0,
+          "fail": 1,
+          "unresolved": 22
+        },
+        "structure": {
+          "pass": 0,
+          "fail": 23,
+          "unresolved": 0
+        },
+        "selectable_text": {
+          "pass": 0,
+          "fail": 0,
+          "unresolved": 23
+        }
+      },
+      "candidate": {
+        "coverage": {
+          "pass": 20,
+          "fail": 3,
+          "unresolved": 0
+        },
+        "visual": {
+          "pass": 18,
+          "fail": 5,
+          "unresolved": 0
+        },
+        "meaning": {
+          "pass": 20,
+          "fail": 3,
+          "unresolved": 0
+        },
+        "structure": {
+          "pass": 18,
+          "fail": 5,
+          "unresolved": 0
+        },
+        "selectable_text": {
+          "pass": 0,
+          "fail": 18,
+          "unresolved": 5
+        }
+      }
+    },
+    "inline-formula": {
+      "formulas": 2,
+      "baseline": {
+        "coverage": {
+          "pass": 0,
+          "fail": 0,
+          "unresolved": 2
+        },
+        "visual": {
+          "pass": 2,
+          "fail": 0,
+          "unresolved": 0
+        },
+        "meaning": {
+          "pass": 2,
+          "fail": 0,
+          "unresolved": 0
+        },
+        "structure": {
+          "pass": 1,
+          "fail": 0,
+          "unresolved": 1
+        },
+        "selectable_text": {
+          "pass": 0,
+          "fail": 1,
+          "unresolved": 1
+        }
+      },
+      "candidate": {
+        "coverage": {
+          "pass": 0,
+          "fail": 0,
+          "unresolved": 2
+        },
+        "visual": {
+          "pass": 2,
+          "fail": 0,
+          "unresolved": 0
+        },
+        "meaning": {
+          "pass": 2,
+          "fail": 0,
+          "unresolved": 0
+        },
+        "structure": {
+          "pass": 1,
+          "fail": 0,
+          "unresolved": 1
+        },
+        "selectable_text": {
+          "pass": 0,
+          "fail": 2,
+          "unresolved": 0
+        }
+      }
+    }
+  },
+  "limitations": [
+    "One math-bearing document. The aggregate inline counts combine automatic evidence with manual review of two diagnostic instances.",
+    "The strict raw diagnostic retains the JATS discrepancy for e011. PDF review resolves visible appearance, structure and meaning. The strict selectable-text outcome remains as reported by the original glyph matcher.",
+    "Image-only displays fail selectable-text fidelity. Text copying is unverified for reviewed display text, and automatic inline selectability uses DOM glyph fidelity as a proxy.",
+    "Visual judgments apply to the stated browser, viewport and styles. An exploratory MuPDF EPUB rendering showed paragraph overlaps outside the scored Chromium conditions.",
+    "Unclear mathematical meaning was left unresolved. Axis counts are independent and no composite score is reported."
+  ]
+}
