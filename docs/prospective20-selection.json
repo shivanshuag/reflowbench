@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "sbc-0002-fr-en",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/fr-en/0002_animals-bilingual_fr-en.pdf",
+      "source_url": "https://storybookscanada.ca/stories/fr/0002/",
+      "pdf_sha256": "3c16d3509f91f06d6071427ae32c7e70ea84314bdf67368b8db770dc9a33763c",
+      "source_sha256": "d967d6810b60e31f0bb8912a31c3f614a4d704cfce1e995b23a93387976502a2"
+    },
+    {
+      "id": "sbc-0003-ar-en",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/ar-en/0003_clothes-bilingual_ar-en.pdf",
+      "source_url": "https://storybookscanada.ca/stories/ar/0003/",
+      "pdf_sha256": "bcc4cc4f94bb3eaaa43c25bebc2a56b23140e35ee05dc0b7e5f6bd35eed08038",
+      "source_sha256": "1af4fb89050b07a6f18458ad68807ec97d2e8ab0d9d50784b320b32fa98601c6"
+    },
+    {
+      "id": "sbc-0009-bn-en",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/bn-en/0009_where-bilingual_bn-en.pdf",
+      "source_url": "https://storybookscanada.ca/stories/bn/0009/",
+      "pdf_sha256": "d83d16100319de3c3ad5eec06cda40be042f8da2d268d71d5bd08322603440be",
+      "source_sha256": "59e778c1aa53b1d575fac20e35edf22a14b99176d4a7699008b3bc97b1ebdb57"
+    },
+    {
+      "id": "sbc-0030-ja-en",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/ja-en/0030_feelings-bilingual_ja-en.pdf",
+      "source_url": "https://storybookscanada.ca/stories/ja/0030/",
+      "pdf_sha256": "419805dfbbcd909c5fa59bc0d9c20e7fe8207275a57942f78cfbf3edb5a83662",
+      "source_sha256": "22e688d09d61a4449144ab942ed69e3f8a9fa50363c0a2224002e8dcee6a2bb5"
+    },
+    {
+      "id": "sbc-0067-sw-en",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/sw-en/0067_cooking-bilingual_sw-en.pdf",
+      "source_url": "https://storybookscanada.ca/stories/sw/0067/",
+      "pdf_sha256": "226c80813560e81230ac8f04cd281b732932ee9b30b806f8fe6dbd397d9b8177",
+      "source_sha256": "280f25667c71c464ad8a3c215f5dffd3312ba98d8898d343dbddecb1f2dabedc"
+    },
+    {
+      "id": "sbc-0112-zh-en",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/zh-en/0112_body-bilingual_zh-en.pdf",
+      "source_url": "https://storybookscanada.ca/stories/zh/0112/",
+      "pdf_sha256": "654ce468c35543a73e01d956f5df0939bbe04d8877664abd42369eeefc8da5aa",
+      "source_sha256": "5bebc1fc665103f895a68ff2ac59b389ca62b085deab0e5a533ebdcb96185db4"
+    },
+    {
+      "id": "sbc-0120-uk-en",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/uk-en/0120_hair-bilingual_uk-en.pdf",
+      "source_url": "https://storybookscanada.ca/stories/uk/0120/",
+      "pdf_sha256": "96b4fa2c36d73093ae1dfe340038ef1645357e38b13d2a93d18b60cf0dd87a8e",
+      "source_sha256": "13110ef76a079c12857276d76591b5d87beb5682a086c93a1fc2846dc106da2e"
+    },
+    {
+      "id": "sbc-0129-ur-en",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/ur-en/0129_lazy-bilingual_ur-en.pdf",
+      "source_url": "https://storybookscanada.ca/stories/ur/0129/",
+      "pdf_sha256": "732d6fc1e5a02158a591ca9c4c2109f62e00a14fbeff55eb16f5fe24a1e68d27",
+      "source_sha256": "8ab0ebe6cf0e2d5ad638f478bea650420b38bfa20f94b6a7972475d0d777c89a"
+    },
+    {
+      "id": "sbc-0231-de-en",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/de-en/0231_weather-bilingual_de-en.pdf",
+      "source_url": "https://storybookscanada.ca/stories/de/0231/",
+      "pdf_sha256": "5bd570101cf90f5bda1b7805a29bef241aa952e775268a2bcfd8f500c421b18b",
+      "source_sha256": "0ba93d68f034f09e7ce2c06bcce103e1e0932631895726daea65e29e4b250aef"
+    },
+    {
+      "id": "sbc-0234-es-en",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/es-en/0234_andiswa-bilingual_es-en.pdf",
+      "source_url": "https://storybookscanada.ca/stories/es/0234/",
+      "pdf_sha256": "4dc0733d209b9ecf1a71d1a792fada1ecf8b14684ff06131804c9c18c3d39d91",
+      "source_sha256": "62b48ff07fc5c7f31afa1c0d66fa8e0e74d9a23fd8ef1252d23feeda080a0ab9"
+    },
+    {
+      "id": "plos-one-0315506",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315506&type=printable",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315506&type=manuscript",
+      "pdf_sha256": "10c2aaa5c187dd57cdfb37afadc080709acb658f2f7e9fba88c37caa17f66c22",
+      "source_sha256": "ed881e12016c0d67db3ec944398acb987958b6c9ac5629ef2e233dd32ce11bb8"
+    },
+    {
+      "id": "plos-one-0315507",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315507&type=printable",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315507&type=manuscript",
+      "pdf_sha256": "663cba91e5b326af309fb6867506804fe11b9b7fdbc1ca3cf1697fc8d1867b79",
+      "source_sha256": "7ae71f6da14ecd55ae8a7b4510fe2443cfcedbbe9fe963d59c979d73e808477b"
+    },
+    {
+      "id": "plos-one-0315508",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315508&type=printable",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315508&type=manuscript",
+      "pdf_sha256": "02bc426b251f66119e25fdacad02a8641a1c3771fafca7ce3c9a9e5f0ea15b0c",
+      "source_sha256": "0d91a0596e45c8377683e7c24b3831aec3d20da4f89431522691cd6041204f1a"
+    },
+    {
+      "id": "plos-one-0315509",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315509&type=printable",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315509&type=manuscript",
+      "pdf_sha256": "3a9e783af194ab95e1790d25739f98df8d1f996ba9781f210d12b670471f78e5",
+      "source_sha256": "08031f98bdfd9246c5074c19a10f6ceda0d30e88c9fd4e9efecc728a8a3b6a2d"
+    },
+    {
+      "id": "plos-one-0315512",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315512&type=printable",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315512&type=manuscript",
+      "pdf_sha256": "850e6a7eed4284f159515e6ba10dff2356cb663f5eb14304083e628ab56fac44",
+      "source_sha256": "dab17f8525f4924450435552eea8cee3b2e121dde5be50c327f333e8baad3d17"
+    },
+    {
+      "id": "plos-one-0337885",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337885&type=printable",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337885&type=manuscript",
+      "pdf_sha256": "797226028092ba4b89d25e9f4abdbde753bbda4cc88599eb80cccf721975987f",
+      "source_sha256": "9af37f947870bf816c434e196847fa0507ba46e3413a2802e4598ac6211aa8df"
+    },
+    {
+      "id": "plos-one-0337886",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337886&type=printable",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337886&type=manuscript",
+      "pdf_sha256": "7b20f6e5c6cf087dd92d0d56bf8bd9990f8876f4057c629370b5c6fbc172889a",
+      "source_sha256": "02ed18e9071c3a2b4a61a93db9856d229ad10ec537fa7864f0c202338928fae8"
+    },
+    {
+      "id": "plos-one-0337887",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337887&type=printable",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337887&type=manuscript",
+      "pdf_sha256": "c49812b8a5d54d94e44df38dba7dcfef93d697b376b837d9a25a8794f65b5ba8",
+      "source_sha256": "b35a31aeaf02adfe5708d08aeb95027101671c69fd44fe383236d31cdef2153c"
+    },
+    {
+      "id": "plos-one-0337889",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337889&type=printable",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337889&type=manuscript",
+      "pdf_sha256": "83a5aac4e644d4cc2d4f74d1ba95281c7f6dd3780c2522d964ebdbd1fee536d0",
+      "source_sha256": "c18c9a9e5d960e52da96437ee53955c2dcbd0a986329fd7cca74f0e702b80a70"
+    },
+    {
+      "id": "plos-one-0337893",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337893&type=printable",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337893&type=manuscript",
+      "pdf_sha256": "2194fb90b261a6a9e667fd97d71bd92f7d6a26f37c251d0b076e5ede2e9eb2aa",
+      "source_sha256": "621f9d48c4d591b181591f220ba8123d1ee488fb15383ff74bd795e73d0970d0"
+    }
+  ]
+}

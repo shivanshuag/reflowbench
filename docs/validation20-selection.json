@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "cohort": "pilot50_extension",
+  "prior_exposure": "All selected documents were converted and scored in the published 50-document pilot. This is validation outside the calibration five on previously exposed documents.",
+  "selection_method": "Purposive selection from reviewed Pilot 50 PDFs using catalog language, document type and layout features. Includes previously documented cases where needed to represent OCR, parallel-script, folded-panel or research layouts.",
+  "calibration_ids": [
+    "civic-qld-banana",
+    "civic-wmde-cc-guide",
+    "hal-licenses-slides-fr",
+    "plos-one-0337884",
+    "sbc-0087-ar-en"
+  ],
+  "freeze_sha256": "739a5e3c47a893773be93c95142a9560b954cc44f4aa0d0ab173f80735aec238",
+  "tools": {
+    "calibre": {
+      "ledger_sha256": "dae61089925abe7e23a8c64aff44365f656f87df6888dfef3fd4a0fcd1e057b1",
+      "version": "9.18.0"
+    },
+    "vermicell": {
+      "ledger_sha256": "ea4ab1e053e04c1b73d005daaf1ee1ea8f63d404c96f55a7f063def50663227e",
+      "version": "1053a24"
+    },
+    "pymupdf": {
+      "ledger_sha256": "9b691a1c90f16048b10aa64f665283a89ea8cb0b205294fe89568d30011a16a5",
+      "version": "2.3"
+    }
+  },
+  "documents": [
+    {
+      "id": "agrmet-2400026",
+      "description": "English research paper with tables and figures",
+      "type": "research-paper",
+      "languages": [
+        "en"
+      ],
+      "publisher": "Society of Agricultural Meteorology of Japan",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "cc-open-culture-brief",
+      "description": "Creative Commons leaflet with graphics",
+      "type": "leaflet",
+      "languages": [
+        "en"
+      ],
+      "publisher": "Creative Commons",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "civic-ilo-court",
+      "description": "Ukrainian casebook with vector graphics",
+      "type": "casebook",
+      "languages": [
+        "uk"
+      ],
+      "publisher": "International Labour Organization",
+      "mentioned_in_converter_findings": false
+    },
+    {
+      "id": "civic-leaflet-fi",
+      "description": "Image-only Finnish fold-out leaflet",
+      "type": "leaflet",
+      "languages": [
+        "fi"
+      ],
+      "publisher": "Finnish Wikipedia contributors",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "civic-make-plan-mi",
+      "description": "Māori emergency planning form with write-in fields",
+      "type": "form",
+      "languages": [
+        "mi"
+      ],
+      "publisher": "New Zealand National Emergency Management Agency",
+      "mentioned_in_converter_findings": false
+    },
+    {
+      "id": "civic-qld-consumer",
+      "description": "Consumer factsheet with embedded images",
+      "type": "fact-sheet",
+      "languages": [
+        "en"
+      ],
+      "publisher": "Queensland Office of Fair Trading",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "civic-qld-fire-arabic",
+      "description": "Arabic and English folded emergency factsheet",
+      "type": "fact-sheet",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "publisher": "Queensland Fire and Emergency Services",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "civic-qld-hr-vi",
+      "description": "Vietnamese brochure with embedded images",
+      "type": "brochure",
+      "languages": [
+        "vi"
+      ],
+      "publisher": "Queensland Government",
+      "mentioned_in_converter_findings": false
+    },
+    {
+      "id": "civic-wuk-flyer",
+      "description": "Folded flyer with embedded images",
+      "type": "flyer",
+      "languages": [
+        "en"
+      ],
+      "publisher": "Wikimedia UK",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "global-w4289308559",
+      "description": "Portuguese editorial with columns and running heads",
+      "type": "editorial",
+      "languages": [
+        "pt"
+      ],
+      "publisher": "Sociedade Brasileira de Atividade Física & Saúde",
+      "mentioned_in_converter_findings": false
+    },
+    {
+      "id": "global-w4300981310",
+      "description": "Indonesian research paper with illustrations",
+      "type": "research-paper",
+      "languages": [
+        "id"
+      ],
+      "publisher": "PT Formosa Cendekia Global",
+      "mentioned_in_converter_findings": false
+    },
+    {
+      "id": "global-w4380537769",
+      "description": "Ukrainian and English research paper with parallel abstracts",
+      "type": "research-paper",
+      "languages": [
+        "uk",
+        "en"
+      ],
+      "publisher": "Publishing House \"Helvetica\" (Ukraine)",
+      "mentioned_in_converter_findings": false
+    },
+    {
+      "id": "global-w4407378753",
+      "description": "German commentary with columns and charts",
+      "type": "commentary",
+      "languages": [
+        "de"
+      ],
+      "publisher": "Sciendo",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "global-w7125795141",
+      "description": "French and English clinical case report with photographs",
+      "type": "case-report",
+      "languages": [
+        "fr",
+        "en"
+      ],
+      "publisher": "Société Africaine de Rhumatologie",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "hans-tea-culture",
+      "description": "Simplified Chinese and English research paper with bilingual abstract",
+      "type": "research-paper",
+      "languages": [
+        "zh-Hans",
+        "en"
+      ],
+      "publisher": "Hans Publishers",
+      "mentioned_in_converter_findings": false
+    },
+    {
+      "id": "loc-emancipation-pamphlet",
+      "description": "Historical pamphlet with a source transcription",
+      "type": "pamphlet",
+      "languages": [
+        "en"
+      ],
+      "publisher": "Library of Congress",
+      "mentioned_in_converter_findings": false
+    },
+    {
+      "id": "plos-one-0321154",
+      "description": "English research paper with equations, grouped table headers and publisher JATS",
+      "type": "research-paper",
+      "languages": [
+        "en"
+      ],
+      "publisher": "Public Library of Science",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "sbc-0006-pa-en",
+      "description": "Illustrated Punjabi and English story with Gurmukhi script",
+      "type": "book",
+      "languages": [
+        "pa",
+        "en"
+      ],
+      "publisher": "Storybooks Canada",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "sbc-0111-pl-en",
+      "description": "Illustrated Polish and English story with parallel text",
+      "type": "book",
+      "languages": [
+        "pl",
+        "en"
+      ],
+      "publisher": "Storybooks Canada",
+      "mentioned_in_converter_findings": true
+    },
+    {
+      "id": "sbc-0327-am-en",
+      "description": "Illustrated Amharic and English story with Ethiopic script",
+      "type": "book",
+      "languages": [
+        "am",
+        "en"
+      ],
+      "publisher": "Storybooks Canada",
+      "mentioned_in_converter_findings": true
+    }
+  ]
+}
