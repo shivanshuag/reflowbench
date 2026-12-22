@@ -1,0 +1,873 @@
+{
+  "version": 1,
+  "cohort": "round56",
+  "official": false,
+  "diagnostic_revision": "f5542e7",
+  "selection_method": "Purposive selection across script, article layout, table complexity, and book subject. See round56.md for the screening and exclusion rules.",
+  "documents": [
+    {
+      "id": "lida-0029-ar-en",
+      "title": "الذهاب إلى النرويج",
+      "publisher": "LIDA Stories",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_suffix": "html",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://lidastories.net/uk/stories/ar/0029/",
+      "pdf_url": "https://lidastories.net/media/editions/bilingual/ar-en/0029_norway-bilingual_ar-en.pdf",
+      "source_url": "https://lidastories.net/uk/stories/ar/0029/",
+      "pdf_sha256": "81bc87378dea76319606f0cedec5878648d9e2dba7b9f96e5d845ca63d9ce816",
+      "source_sha256": "b59257d7aef53568002a92c28491429e202c05c712d8b989db544b70b114bb94"
+    },
+    {
+      "id": "lida-0007-hi-en",
+      "title": "सोने जाना",
+      "publisher": "LIDA Stories Canada",
+      "languages": [
+        "hi",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_suffix": "html",
+      "licence": "CC-BY-NC-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "provenance": "https://lidastories.net/canada/stories/hi/0007/",
+      "pdf_url": "https://lidastories.net/media/editions/bilingual/hi-en/0007_bed-bilingual_hi-en.pdf",
+      "source_url": "https://lidastories.net/canada/stories/hi/0007/",
+      "pdf_sha256": "eff48e4821fd78f5efd5aa988b1efb0de6241d367cb85f8450d866d469ae7452",
+      "source_sha256": "37f35d330716825ab0c82a00f6021c29272a2d0f0e4b1865cfe74b9d22c90510"
+    },
+    {
+      "id": "lida-0025-bn-en",
+      "title": "পরিবার সম্পর্কে কথাবার্তা",
+      "publisher": "LIDA Stories Canada",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_suffix": "html",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://lidastories.net/canada/stories/bn/0025/",
+      "pdf_url": "https://lidastories.net/media/editions/bilingual/bn-en/0025_talkfamily-bilingual_bn-en.pdf",
+      "source_url": "https://lidastories.net/canada/stories/bn/0025/",
+      "pdf_sha256": "15c4f4d8c9306661ac2527c0fcdb52893ba6c3f967372db694b2e14b9f7fc1d2",
+      "source_sha256": "eb24060d214ebe297dfe2651509048c3695abffa4fe71b7213a5ec0f9a7fbc0d"
+    },
+    {
+      "id": "lida-0019-yue-en",
+      "title": "我屋企人",
+      "publisher": "LIDA Stories Canada",
+      "languages": [
+        "yue",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_suffix": "html",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://lidastories.net/canada/stories/yue/0019/",
+      "pdf_url": "https://lidastories.net/media/editions/bilingual/yue-en/0019_family-bilingual_yue-en.pdf",
+      "source_url": "https://lidastories.net/canada/stories/yue/0019/",
+      "pdf_sha256": "874e5d6efd102f5f4396e4a6aa76c00da7ebe8e1c374a5c9bc85945a92755c7f",
+      "source_sha256": "99ff548279b52fd46af43e2b40b5b91ecefddbfe9ba0fcdcb67270261842e0ed"
+    },
+    {
+      "id": "lida-0018-uk-en",
+      "title": "Їжа",
+      "publisher": "LIDA Stories",
+      "languages": [
+        "uk",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_suffix": "html",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://lidastories.net/uk/stories/uk/0018/",
+      "pdf_url": "https://lidastories.net/media/editions/bilingual/uk-en/0018_food-bilingual_uk-en.pdf",
+      "source_url": "https://lidastories.net/uk/stories/uk/0018/",
+      "pdf_sha256": "b19baf0230176efc9461ff25058f1f8ce875a5ecfd72eea739edc8d09cb3b543",
+      "source_sha256": "944b29ce2157685753dfca990181a70e403aae35e7090fe79a9ce8606251fbc0"
+    },
+    {
+      "id": "lida-0021-am-en",
+      "title": "ልብስ መግዛት",
+      "publisher": "LIDA Stories Canada",
+      "languages": [
+        "am",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_suffix": "html",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://lidastories.net/canada/stories/am/0021/",
+      "pdf_url": "https://lidastories.net/media/editions/bilingual/am-en/0021_clothes-bilingual_am-en.pdf",
+      "source_url": "https://lidastories.net/canada/stories/am/0021/",
+      "pdf_sha256": "da57410bd28a932667a5d51b80435a306df6b9cb868c995586ae0a4fe20f97f4",
+      "source_sha256": "1817e55a2a2c65e8b8ad2a1235051ce226e4586b374f1f9d2660dbe6cc545d1a"
+    },
+    {
+      "id": "lida-0014-din-en",
+      "title": "Anyiköl Malik",
+      "publisher": "LIDA Stories",
+      "languages": [
+        "din",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_suffix": "html",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://lidastories.net/uk/stories/din/0014/",
+      "pdf_url": "https://lidastories.net/media/editions/bilingual/din-en/0014_malik-bilingual_din-en.pdf",
+      "source_url": "https://lidastories.net/uk/stories/din/0014/",
+      "pdf_sha256": "0b989dc4b77560e55102a337e456fc281252db9fbd85c76a51b59d4d0cd7eb5c",
+      "source_sha256": "66f7f956d1d23b8284a2c0ec5326ed733525432352cbfc1d3b4a19a938c5c1d0"
+    },
+    {
+      "id": "indigenous-0004-crk",
+      "title": "ᐊᐢᑭᐤ ᒣᐢᑯᒋᐸᔪᐏᓇ",
+      "publisher": "Indigenous Storybooks",
+      "languages": [
+        "crk"
+      ],
+      "stratum": "monolingual-picture-book",
+      "source_kind": "story",
+      "source_suffix": "html",
+      "licence": "CC-BY-NC-SA-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "provenance": "https://indigenousstorybooks.ca/stories/crk/0004/",
+      "pdf_url": "https://indigenousstorybooks.ca/pdf/crk/crk-0004_seasons.pdf",
+      "source_url": "https://indigenousstorybooks.ca/stories/crk/0004/",
+      "pdf_sha256": "1a4f53bb52548928c4d4fbc048b993fe0a071f452c272c8abed98c1670919548",
+      "source_sha256": "d770eab92fad1ec32f331721fc637a174b5fd67b612d6e4e5020d7213c71e486"
+    },
+    {
+      "id": "pmc12540751",
+      "title": "A new Landslide Investigation and Simulation Archive through downscaled landslide experiments",
+      "publisher": "Nature Publishing Group",
+      "journal": "Scientific Data",
+      "doi": "10.1038/s41597-025-05948-z",
+      "languages": [
+        "en"
+      ],
+      "stratum": "complex-table-article",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12540751/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12540751.1/PMC12540751.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12540751.1/PMC12540751.1.xml",
+      "pdf_sha256": "b0a586600449b4dce0db68afab2acaecee8588e2ebe0f3ae56fd4ecda5d12831",
+      "source_sha256": "6992f59d697165c7a1ba394be9c88427045df7202009406ef7fd8f1a21adfed5",
+      "layout_evidence": {
+        "tables": 9,
+        "figures": 21,
+        "columns": [
+          6,
+          7,
+          4,
+          2,
+          5,
+          5,
+          5,
+          5,
+          4
+        ],
+        "header_rows": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "header_spans": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "near_neighbor_tables": [
+          {
+            "labels": [
+              "Table 6",
+              "Table 7"
+            ],
+            "caption_pages": [
+              12,
+              13
+            ],
+            "header_word_jaccard": 1.0
+          },
+          {
+            "labels": [
+              "Table 6",
+              "Table 8"
+            ],
+            "caption_pages": [
+              12,
+              13
+            ],
+            "header_word_jaccard": 0.91
+          },
+          {
+            "labels": [
+              "Table 7",
+              "Table 8"
+            ],
+            "caption_pages": [
+              13,
+              13
+            ],
+            "header_word_jaccard": 0.91
+          }
+        ]
+      }
+    },
+    {
+      "id": "pmc12965609",
+      "title": "Hybridizing deep learning algorithms and geostatistical approaches for improved crop yield disaggregation",
+      "publisher": "PLOS",
+      "journal": "PLOS One",
+      "doi": "10.1371/journal.pone.0344081",
+      "languages": [
+        "en"
+      ],
+      "stratum": "complex-table-article",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965609/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12965609.1/PMC12965609.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12965609.1/PMC12965609.1.xml",
+      "pdf_sha256": "637768c719812dc1dafe50a0f137e6f37cc856a199f681949c2034018ddd028b",
+      "source_sha256": "2632d28221998a9cce214dd2915f84b87c5eaca46df7ea1912830175cdae4938",
+      "layout_evidence": {
+        "tables": 11,
+        "figures": 13,
+        "columns": [
+          6,
+          5,
+          6,
+          4,
+          3,
+          7,
+          8,
+          7,
+          9,
+          10,
+          10
+        ],
+        "header_rows": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "header_spans": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "near_neighbor_tables": [
+          {
+            "labels": [
+              "Table 10",
+              "Table 11"
+            ],
+            "caption_pages": [
+              25,
+              26
+            ],
+            "header_word_jaccard": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "pmc6637927",
+      "title": "Diversity, ecology and distribution of benthic diatoms in thermo-mineral springs in Auvergne (France) and Sardinia (Italy)",
+      "publisher": "PeerJ, Inc",
+      "journal": "PeerJ",
+      "doi": "10.7717/peerj.7238",
+      "languages": [
+        "en"
+      ],
+      "stratum": "complex-table-article",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6637927/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6637927.1/PMC6637927.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6637927.1/PMC6637927.1.xml",
+      "pdf_sha256": "688b0a7caebaf9308252f8dd225a5fb357a7e8af1de7c289a9c710606cda84c0",
+      "source_sha256": "f2b4d8bc792c77359c5d4e47eb51dc4ce9e5d4645fad5a120f8b5e3ea4896769",
+      "layout_evidence": {
+        "tables": 5,
+        "figures": 6,
+        "columns": [
+          7,
+          17,
+          22,
+          4,
+          3
+        ],
+        "header_rows": [
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "header_spans": [
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        "near_neighbor_tables": []
+      }
+    },
+    {
+      "id": "pmc10282761",
+      "title": "Simulating soil salinity dynamics, cotton yield and evapotranspiration under drip irrigation by ensemble machine learning",
+      "publisher": "Frontiers Media SA",
+      "journal": "Frontiers in Plant Science",
+      "doi": "10.3389/fpls.2023.1143462",
+      "languages": [
+        "en"
+      ],
+      "stratum": "complex-table-article",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10282761/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10282761.1/PMC10282761.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10282761.1/PMC10282761.1.xml",
+      "pdf_sha256": "1445eaba26730cb9926508499bdcf5d2e864aaac5d7567836c94518d49308df8",
+      "source_sha256": "9f42749032ff16fd6300ecca4b0016d5e1b605ec0e8cb90b0af7b616d6a63687",
+      "layout_evidence": {
+        "tables": 4,
+        "figures": 6,
+        "columns": [
+          17,
+          4,
+          9,
+          9
+        ],
+        "header_rows": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "header_spans": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "near_neighbor_tables": [
+          {
+            "labels": [
+              "Table 3",
+              "Table 4"
+            ],
+            "caption_pages": [
+              9,
+              10
+            ],
+            "header_word_jaccard": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "pmc6197421",
+      "title": "Energy security for socio-economic and environmental sustainability in Pakistan",
+      "publisher": "Elsevier",
+      "journal": "Heliyon",
+      "doi": "10.1016/j.heliyon.2018.e00854",
+      "languages": [
+        "en"
+      ],
+      "stratum": "complex-table-article",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6197421/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6197421.1/PMC6197421.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6197421.1/PMC6197421.1.xml",
+      "pdf_sha256": "839f2bbd8134ad576bb0948a347bfd165bce32b3e5a669bd1806ab214dee96c4",
+      "source_sha256": "634c50c770255e3d4ff570ac1433638584cbe21b184af9340fdb2bf2607bd3d2",
+      "layout_evidence": {
+        "tables": 7,
+        "figures": 5,
+        "columns": [
+          2,
+          7,
+          6,
+          3,
+          3,
+          4,
+          4
+        ],
+        "header_rows": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "header_spans": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "near_neighbor_tables": []
+      }
+    },
+    {
+      "id": "pmc13010009",
+      "title": "Impact of Voxel Grid Size and Statistical Uncertainty on Surface Depth Dose Via Various Planning Techniques and Immobilization Devices Using Monte Carlo Algorithm",
+      "publisher": "SAGE Publications",
+      "journal": "Technology in Cancer Research & Treatment",
+      "doi": "10.1177/15330338261425904",
+      "languages": [
+        "en"
+      ],
+      "stratum": "complex-table-article",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010009/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13010009.1/PMC13010009.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13010009.1/PMC13010009.1.xml",
+      "pdf_sha256": "84c3d8588616a781141565da84dff558cf5b349dfce5a28d77e8ad9d8b9e646c",
+      "source_sha256": "5eae1bed4858bfaf51ed4e81ee11c01e1100c0b9156c1072f088a2f58ff0ef68",
+      "layout_evidence": {
+        "tables": 5,
+        "figures": 4,
+        "columns": [
+          21,
+          21,
+          21,
+          21,
+          12
+        ],
+        "header_rows": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "header_spans": [
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "near_neighbor_tables": [
+          {
+            "labels": [
+              "Table 1.",
+              "Table 1A."
+            ],
+            "caption_pages": [
+              5,
+              6
+            ],
+            "header_word_jaccard": 0.53
+          },
+          {
+            "labels": [
+              "Table 1A.",
+              "Table 1B."
+            ],
+            "caption_pages": [
+              6,
+              7
+            ],
+            "header_word_jaccard": 0.69
+          },
+          {
+            "labels": [
+              "Table 1A.",
+              "Table 1C."
+            ],
+            "caption_pages": [
+              6,
+              8
+            ],
+            "header_word_jaccard": 0.69
+          },
+          {
+            "labels": [
+              "Table 1B.",
+              "Table 1C."
+            ],
+            "caption_pages": [
+              7,
+              8
+            ],
+            "header_word_jaccard": 0.69
+          }
+        ]
+      }
+    },
+    {
+      "id": "pmc13010069",
+      "title": "Postpancreatectomy diarrhoea: prospective, single-centre longitudinal analysis of incidence, risk factors, management, and impact on quality of life.",
+      "publisher": "Oxford University Press",
+      "journal": "BJS Open",
+      "doi": "10.1093/bjsopen/zrag017",
+      "languages": [
+        "en"
+      ],
+      "stratum": "complex-table-article",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010069/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13010069.1/PMC13010069.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13010069.1/PMC13010069.1.xml",
+      "pdf_sha256": "d16ad94271c93c46981640d72a32b60d57deaeacf4556ec676b857b3b7f009d6",
+      "source_sha256": "fffa6750e9906a77386fd9966e39433a13c08f51d745833322cf260a6a26f24c",
+      "layout_evidence": {
+        "tables": 5,
+        "figures": 3,
+        "columns": [
+          2,
+          5,
+          5,
+          5,
+          5
+        ],
+        "header_rows": [
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "header_spans": [
+          0,
+          0,
+          3,
+          3,
+          3
+        ],
+        "near_neighbor_tables": []
+      }
+    },
+    {
+      "id": "pmc12823382",
+      "title": "Measuring electric-acoustic heterodyning in piezoelectric materials",
+      "publisher": "Nature Portfolio",
+      "journal": "Communications Physics",
+      "doi": "10.1038/s42005-025-02457-8",
+      "languages": [
+        "en"
+      ],
+      "stratum": "dense-inline-math-multicolumn",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/Open",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12823382/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12823382.1/PMC12823382.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12823382.1/PMC12823382.1.xml",
+      "pdf_sha256": "e13acad270249f90a14b9ba37c74420bc44ce08164aba9e65699141b95187419",
+      "source_sha256": "7c2c6487b07ffd27634b35be170ca18f02def5d0dc1ed0157d92b3b14eb93b3c",
+      "layout_evidence": {
+        "two_column_candidates": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "method": "PDF text-block geometry. A page votes for two columns when substantial prose blocks appear on both sides of the center and overlap vertically by more than 25 points.",
+        "nested_mathml_count": 0
+      }
+    },
+    {
+      "id": "pmc12894368",
+      "title": "Symmetry breaking and avalanche shapes in modular neural networks",
+      "publisher": "Frontiers Media SA",
+      "journal": "Frontiers in Computational Neuroscience",
+      "doi": "10.3389/fncom.2026.1744991",
+      "languages": [
+        "en"
+      ],
+      "stratum": "dense-inline-math-multicolumn",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/This",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12894368/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12894368.1/PMC12894368.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12894368.1/PMC12894368.1.xml",
+      "pdf_sha256": "06d8bf35996605787091c7bf2f71c973b46a0cd6de8094c6053a6d05c64655a3",
+      "source_sha256": "431884e62c894374a464f12502a54c6331ce9c70d90dcf2661d6b3a8e5c9758e",
+      "layout_evidence": {
+        "two_column_candidates": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "method": "PDF text-block geometry. A page votes for two columns when substantial prose blocks appear on both sides of the center and overlap vertically by more than 25 points.",
+        "nested_mathml_count": 29
+      }
+    },
+    {
+      "id": "pmc13243320",
+      "title": "Stochastic Reaction Networks Within Interacting Compartments with Content-Dependent Fragmentation",
+      "publisher": "Springer Nature",
+      "journal": "Bulletin of Mathematical Biology",
+      "doi": "10.1007/s11538-026-01659-7",
+      "languages": [
+        "en"
+      ],
+      "stratum": "dense-inline-math",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/Open",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13243320/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13243320.1/PMC13243320.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13243320.1/PMC13243320.1.xml",
+      "pdf_sha256": "ae577de509e7a2e113b1316e08042fa786e77d1b99e2ae03396c9fcddab553c3",
+      "source_sha256": "9c3165a776c3e376eae1ad5b2db5d7cee6a434564d6e24ac801f0d875016e32e",
+      "layout_evidence": {
+        "two_column_candidates": [],
+        "method": "PDF text-block geometry. A page votes for two columns when substantial prose blocks appear on both sides of the center and overlap vertically by more than 25 points.",
+        "nested_mathml_count": 4
+      }
+    },
+    {
+      "id": "pmc13330858",
+      "title": "Solving the cooling flow problem with combined jet-wind AGN feedback",
+      "publisher": "American Association for the Advancement of Science",
+      "journal": "Science Advances",
+      "doi": "10.1126/sciadv.aed6394",
+      "languages": [
+        "en"
+      ],
+      "stratum": "dense-inline-math-multicolumn",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/This",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13330858/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13330858.1/PMC13330858.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13330858.1/PMC13330858.1.xml",
+      "pdf_sha256": "0c73423d74e3990f2ab8f70e9ba3dec91c3133b3a098d5a3d39d54d77b53030b",
+      "source_sha256": "f837bd1c124638366812a3f2b51745d3c147cd9368c762e2668c46d8adab5a7d",
+      "layout_evidence": {
+        "two_column_candidates": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "method": "PDF text-block geometry. A page votes for two columns when substantial prose blocks appear on both sides of the center and overlap vertically by more than 25 points.",
+        "nested_mathml_count": 0
+      }
+    },
+    {
+      "id": "pmc13703052",
+      "title": "Extended Kalman Filters, Least Squares Methods, and Successive Linear Estimator for Inverse Problems in Groundwater Flow",
+      "publisher": "MDPI",
+      "journal": "Entropy",
+      "doi": "10.3390/e28101053",
+      "languages": [
+        "en"
+      ],
+      "stratum": "dense-inline-math",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/Licensee",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13703052/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13703052.1/PMC13703052.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13703052.1/PMC13703052.1.xml",
+      "pdf_sha256": "70ec1c6cca5b974826bfde82eebf528e9d0f2549a64d016113e1277ac204aed6",
+      "source_sha256": "aff11100cf18b2fda14762038a2d86ec943003f8d2671ffccd50118e64c93337",
+      "layout_evidence": {
+        "two_column_candidates": [],
+        "method": "PDF text-block geometry. A page votes for two columns when substantial prose blocks appear on both sides of the center and overlap vertically by more than 25 points.",
+        "nested_mathml_count": 9
+      }
+    },
+    {
+      "id": "pmc13873406",
+      "title": "Social learning undermines performance and increases inequality when decision outcomes depend on prior success",
+      "publisher": "The Royal Society",
+      "journal": "Royal Society Open Science",
+      "doi": "10.1098/rsos.261578",
+      "languages": [
+        "en"
+      ],
+      "stratum": "dense-inline-math-multicolumn",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/Published",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13873406/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873406.1/PMC13873406.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873406.1/PMC13873406.1.xml",
+      "pdf_sha256": "91ef096d63e170df4f49eab0fc5d646cadc4c586149d5892aec676dd60cb4adc",
+      "source_sha256": "02a5726d6e8d8578f009dba11ef8b59387c8a4a8951213211f301ce8463d7b85",
+      "layout_evidence": {
+        "two_column_candidates": [
+          1
+        ],
+        "method": "PDF text-block geometry. A page votes for two columns when substantial prose blocks appear on both sides of the center and overlap vertically by more than 25 points.",
+        "nested_mathml_count": 0
+      }
+    },
+    {
+      "id": "openlibrary-576",
+      "title": "Human Anatomy Lab Manual",
+      "publisher": "Mavs Open Press, University of Texas at Arlington",
+      "languages": [
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_suffix": "html",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/576",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/576/4/Human-Anatomy-Lab-Manual-1556287630.pdf",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/576/7/Human-Anatomy-Lab-Manual-1535056941.html",
+      "pdf_sha256": "a05edda54a76a23a6b66c858c0eb7855cce3224a0b29d137060a44fd23503b7c",
+      "source_sha256": "5dd2ba92410afdf71353d0bb2bb1f26d6909795c355bf1837210e664990126da"
+    },
+    {
+      "id": "openlibrary-2185",
+      "title": "Introduction aux méthodes statistiques en ingénierie",
+      "publisher": "eCampusOntario",
+      "languages": [
+        "fr"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_suffix": "html",
+      "licence": "CC-BY-NC-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/2185",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2185/2/Introductionauxmethodesstatistiqueseningenierie-PDF.pdf",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2185/3/Introductionauxmethodesstatistiqueseningenierie-HTMLBook.-htmlbook.html",
+      "pdf_sha256": "f84726ca7d1fe2fbaa687ca33a33ecd37ce3165ad0aa55d1ec44d0199cd5d7e1",
+      "source_sha256": "a081ab7c97d0f856dd000e33a0747e947c1acb0d7a679c80e9aab799644027bb"
+    },
+    {
+      "id": "openlibrary-1604",
+      "title": "Introduction to French (2nd ed.)",
+      "publisher": "Conestoga College",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_suffix": "html",
+      "licence": "CC-BY-NC-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/1604",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1604/6/Introduction-to-French-2nd-ed-1646065550.pdf",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1604/5/Introduction-to-French-2nd-ed-1646065540.-htmlbook.html",
+      "pdf_sha256": "5c54621d7f52f6ca069442c77a2e6e53d27d84db2532069cfa62e975408ca5b7",
+      "source_sha256": "37bc4b802536a0e3c0795980297448a7510451ca2d94ea2a168fead337d42147"
+    },
+    {
+      "id": "openlibrary-510",
+      "title": "Naming the Unnameable : An Approach to Poetry for New Generations",
+      "publisher": "Open SUNY Textbooks",
+      "languages": [
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_suffix": "html",
+      "licence": "CC-BY-NC-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/510",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/510/1/Naming-the-Unnameable-An-Approach-to-Poetry-for-New-Generations-1539353542.pdf",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/510/6/Naming-the-Unnameable-An-Approach-to-Poetry-for-New-Generations-1539353513.html",
+      "pdf_sha256": "c7bb002c487056ad28f8e15ea31c36c1c7e1a24401aa4d2020d63134a517d8c4",
+      "source_sha256": "fad7f6faed9301ac7274230fbd4105d40ae95d86adb6df0210e3fe8687b7c70d"
+    }
+  ]
+}

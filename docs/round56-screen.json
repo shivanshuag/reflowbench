@@ -1,0 +1,1700 @@
+{
+  "version": 1,
+  "official": false,
+  "screened_reserves": [
+    {
+      "id": "lida-0026-zh-en",
+      "title": "聊天气",
+      "publisher": "LIDA Stories Canada",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_suffix": "html",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://lidastories.net/canada/stories/zh/0026/",
+      "pdf_url": "https://lidastories.net/media/editions/bilingual/zh-en/0026_talkweather-bilingual_zh-en.pdf",
+      "source_url": "https://lidastories.net/canada/stories/zh/0026/",
+      "pdf_sha256": "ca818ff784e5a3a38ef7f35e10169f862d0e2d0f5ee3d65e206a78c33a721fd7",
+      "source_sha256": "6dd97308d266d7ddf77362b5bbc11a97f3e7ae0f27d850cae0093b41a72457b1"
+    },
+    {
+      "id": "pmc12453808",
+      "title": "Design of efficient generalized digital fractional order differentiators using an improved whale optimization algorithm",
+      "publisher": "PeerJ, Inc",
+      "journal": "PeerJ Computer Science",
+      "doi": "10.7717/peerj-cs.2971",
+      "languages": [
+        "en"
+      ],
+      "stratum": "dense-inline-math",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/This",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12453808/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12453808.1/PMC12453808.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12453808.1/PMC12453808.1.xml",
+      "pdf_sha256": "85bbb611f178b548f95a2b88eae255019b9e435f29fef151f92e1c961131c53e",
+      "source_sha256": "22e2f637ea509037b1270d70aaef89d07c7c8df0d60f013d62cdbbc36070c1ae"
+    },
+    {
+      "id": "pmc13557502",
+      "title": "Population morphology implies a common developmental blueprint for Drosophila motion detectors",
+      "publisher": "PLOS",
+      "journal": "PLOS Computational Biology",
+      "doi": "10.1371/journal.pcbi.1014657",
+      "languages": [
+        "en"
+      ],
+      "stratum": "dense-inline-math",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/This",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13557502/",
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13557502.1/PMC13557502.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13557502.1/PMC13557502.1.xml",
+      "pdf_sha256": "c6625435811c85c020c805511d8b80f4e23ba76fd8b8ed47d39334e296bfa3d2",
+      "source_sha256": "51369dff6d5be9c6086ac908a45e2f82a96f78d7018f037f25504e1fb81d66e1"
+    },
+    {
+      "id": "openlibrary-2327",
+      "title": "Advanced Research Skills : Conducting Literature and Systematic Reviews, 3rd edition",
+      "publisher": "Toronto Metropolitan University Libraries",
+      "languages": [
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_suffix": "html",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/2327",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2327/5/Advanced-Research-Skills-Conducting-Literature-and-Systematic-Reviews-3rd-Edition-1727726330.pdf",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2327/4/Advanced-Research-Skills-Conducting-Literature-and-Systematic-Reviews-3rd-Edition-1727726345.html",
+      "pdf_sha256": "0b68fc42ce5c279875b6bf1abcb211edd8b1a76e96949fa02582c46ecffdf408",
+      "source_sha256": "9c941615815455278be306d52052b04d3b6a2dd897c4a2b693ab0e54d935aefb"
+    },
+    {
+      "id": "openlibrary-998",
+      "title": "Decolonization and Justice : An Introductory Overview",
+      "publisher": "University of Regina OER Publishing Program",
+      "languages": [
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_suffix": "html",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/998",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/998/3/Decolonization-and-Justice-An-Introductory-Overview-1643641303.pdf",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/998/5/Decolonization-and-Justice-An-Introductory-Overview-1643641295.-htmlbook.html",
+      "pdf_sha256": "f8812149e4d6d16a33377c39a0c0a9cf019ab0070802149ef0e523989f74bb4d",
+      "source_sha256": "337234ad0dfdab27b58d2a90cf39fa3113df0d89d8735399d53cf3c2c321cbec"
+    },
+    {
+      "id": "openlibrary-1348",
+      "title": "Indigenous Lifeways in Canadian Business",
+      "publisher": "Office of Open Learning, University of Windsor",
+      "languages": [
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_suffix": "html",
+      "licence": "CC-BY-NC-ND-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/1348",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1348/16/Indigenous-Lifeways-in-Canadian-Business-ECO-1646079355.pdf",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1348/14/Indigenous-Lifeways-in-Canadian-Business-ECO-1646079346.-htmlbook.html",
+      "pdf_sha256": "ff939ad7194dd5aec5dca854dd1c8365173a54965802fe4435ebc0bbbdc0da7f",
+      "source_sha256": "85872f2ebbf3862a7a63c81e12eb80490c2a1cb180f4d676e1a48327cab6dab2"
+    },
+    {
+      "id": "openlibrary-293",
+      "title": "Knowing Home : Braiding Indigenous Science with Western Science, Book 1",
+      "publisher": "University of Victoria",
+      "languages": [
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_suffix": "html",
+      "licence": "CC-BY-NC-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/293",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/293/1/KH%20Digital%20PDF%20FINAL%20Feb%2028.pdf",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/293/2/Knowing-Home-Braiding-Indigenous-Science-with-Western-Science-Book-1-1484769041.html",
+      "pdf_sha256": "89f095ee8dc3f9feaf53cc8f35f33d3880f5a762a100d45db00112a8ee6279f6",
+      "source_sha256": "6bcd2db7ba682161b1e9e9f2709b809418d133b6b111b22ffcd4b9e01423a4e6"
+    },
+    {
+      "id": "openlibrary-594",
+      "title": "Microbiology : A Laboratory Experience",
+      "publisher": "Open SUNY Textbooks",
+      "languages": [
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_suffix": "html",
+      "licence": "CC-BY-NC-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/594",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/594/2/Microbiology-A-Laboratory-Experience-1540404013.pdf",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/594/3/Microbiology-A-Laboratory-Experience-1548185784.html",
+      "pdf_sha256": "afcccc9bd5bf20d8b0e5a105e1857ec2c921d752c92abe13837290ea8a2d873e",
+      "source_sha256": "05b5f76f08782fee0372ac6a32a80c9ad4c34ca2199d96ad529a2db20f6cb177"
+    },
+    {
+      "id": "openlibrary-988",
+      "title": "Northern and Indigenous Health and Healthcare",
+      "publisher": "University of Saskatchewan",
+      "languages": [
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_suffix": "html",
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/988",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/988/3/Northern-and-Indigenous-Health-and-Healthcare-1601412870.pdf",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/988/6/Northern-and-Indigenous-Health-and-Healthcare-1601412869.html",
+      "pdf_sha256": "8f76cc0a562c7e9eb1739260850cc796985be9c525484fa4169829d28a63a472",
+      "source_sha256": "a6f6dc229651853319b875bf9f551fde1e8e04b407a2926a45275edf4fbb8c6c"
+    }
+  ],
+  "exclusions": [
+    {
+      "screen": "languages",
+      "id": "lida-0019-yue",
+      "reason": "Publisher monolingual link yields matched English body passages"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0024-th-en",
+      "reason": "Only 2 verified th body passages"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0024-th",
+      "reason": "Publisher story pages could not be aligned to PDF"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0017-th-en",
+      "reason": "Only 1 verified th body passages"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0017-th",
+      "reason": "Publisher story pages could not be aligned to PDF"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0020-ja-en",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0020-ja",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "languages",
+      "id": "indigenous-0005-zh",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "languages",
+      "id": "indigenous-0018-uk",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0023-ar-en",
+      "reason": "Verified alternate for an already covered language or overlapping work"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0012-hi-en",
+      "reason": "Verified alternate for an already covered language or overlapping work"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0030-bn-en",
+      "reason": "Verified alternate for an already covered language or overlapping work"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0024-ru-en",
+      "reason": "Verified alternate for an already covered language or overlapping work"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0028-am-en",
+      "reason": "Verified alternate for an already covered language or overlapping work"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0011-am-en",
+      "reason": "Verified alternate for an already covered language or overlapping work"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0013-sw-en",
+      "reason": "Verified alternate for an already covered language or overlapping work"
+    },
+    {
+      "screen": "languages",
+      "id": "lida-0015-so-en",
+      "reason": "Verified alternate for an already covered language or overlapping work"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc4516333",
+      "reason": "Verified alternate. Selected wider or more closely neighboring table layouts, another discipline, or a publisher already represented by a stronger candidate."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc4793335",
+      "reason": "Verified alternate. Selected wider or more closely neighboring table layouts, another discipline, or a publisher already represented by a stronger candidate."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc4867929",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc5542015",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc5980597",
+      "reason": "Verified alternate. Selected wider or more closely neighboring table layouts, another discipline, or a publisher already represented by a stronger candidate."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc6467845",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc8070545",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc8144475",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc8747637",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc8935973",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9659963",
+      "reason": "Verified alternate. Selected wider or more closely neighboring table layouts, another discipline, or a publisher already represented by a stronger candidate."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9767807",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9880273",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9920371",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931201",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931203",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931205",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931207",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931209",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931211",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931213",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931215",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931217",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931219",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931221",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931223",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931225",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931227",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931229",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931231",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931233",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931235",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931237",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931239",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931241",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931243",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931245",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931247",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931249",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931251",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931253",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931255",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931257",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931259",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931261",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931263",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931265",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931267",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931269",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931271",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931273",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931275",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931277",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931279",
+      "reason": "Topic outside requested layout-focused disciplinary selection"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931281",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931283",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931285",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931287",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931289",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931291",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931293",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931295",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931297",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9931299",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc9992775",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc11018049",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc11723037",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458001",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458003",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458005",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458007",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458009",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458011",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458013",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458015",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458017",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458019",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458021",
+      "reason": "Verified alternate. Selected wider or more closely neighboring table layouts, another discipline, or a publisher already represented by a stronger candidate."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458023",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458025",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458027",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458029",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458031",
+      "reason": "Verified alternate. Selected wider or more closely neighboring table layouts, another discipline, or a publisher already represented by a stronger candidate."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458033",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458035",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458037",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458039",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458041",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458043",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458045",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458047",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458049",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458051",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458053",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458055",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458057",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458059",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458061",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458063",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458065",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458067",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458069",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458071",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458073",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458075",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458077",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458079",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458081",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458083",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458085",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458087",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458089",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458091",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458093",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458095",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458097",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458099",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458101",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458103",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458105",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458107",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458109",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458111",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458113",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458115",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458117",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458119",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458121",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458123",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458125",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458127",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458129",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458131",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458133",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458135",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458137",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458139",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458141",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458143",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458145",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458147",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc12458149",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010001",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010003",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010005",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010007",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010011",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010013",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010015",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010017",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010019",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010021",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010023",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010025",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010027",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010029",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010031",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010033",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010035",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010037",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010039",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010041",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010043",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010045",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010047",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010049",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010051",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010053",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010055",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010057",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010059",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010061",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010063",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010065",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010067",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010071",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010073",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010075",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010077",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010079",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010081",
+      "reason": "publisher DOI not confirmed on PDF first page, metadata or links"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010083",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010085",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010087",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010089",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010091",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010093",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010095",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010097",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010099",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010101",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010103",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010105",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010107",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010109",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010111",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010113",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010115",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010117",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010119",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010121",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010123",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010125",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010127",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010129",
+      "reason": "Missing recognized CC license, DOI or publisher from JATS"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010131",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010133",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010135",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010137",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010139",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010141",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010143",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010145",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010147",
+      "reason": "Insufficient complexity, table or figure coverage"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13010149",
+      "reason": "JATS HTTP Error 404: Not Found"
+    },
+    {
+      "screen": "tables",
+      "id": "pmc13024245",
+      "reason": "JATS met the preliminary screen. Other candidates better fit publisher diversity and table layout coverage, so no PDF was validated."
+    },
+    {
+      "screen": "math",
+      "id": "pmc13481246",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12638240",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13873422",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13777464",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13777438",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13641944",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13714374",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13309534",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13558554",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13324422",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13542108",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13415562",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13346984",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12475502",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13213066",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13554082",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13022488",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13538566",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12318084",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12484876",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13331872",
+      "reason": "Other eligible pairs provided CC BY 4.0 coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13525034",
+      "reason": "Only 11 independently PDF-context-confirmed inline formulas"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13433386",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13319428",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12999656",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13787812",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13645236",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13823096",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13660992",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13506104",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13773490",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13588538",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13541254",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13136274",
+      "reason": "Only 2 independently PDF-context-confirmed inline formulas"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13067874",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13534066",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13642302",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13631044",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13442640",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12451236",
+      "reason": "Only 8 independently PDF-context-confirmed inline formulas"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12909508",
+      "reason": "Only 6 independently PDF-context-confirmed inline formulas"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13512130",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13703108",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13703080",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13861950",
+      "reason": "Only 0 independently PDF-context-confirmed inline formulas"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13517526",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13512182",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13801994",
+      "reason": "Other eligible pairs provided CC BY 4.0 coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13475490",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13860238",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13580536",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13220866",
+      "reason": "Other eligible pairs provided CC BY 4.0 coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12513414",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13274596",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13694898",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13734792",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13546916",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13657368",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc13264378",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12547254",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc11978326",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc11365398",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc10959654",
+      "reason": "Other eligible pairs provided CC BY 4.0 coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12192830",
+      "reason": "Only 5 independently PDF-context-confirmed inline formulas"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12190706",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12453800",
+      "reason": "Outside the four highest JATS body MathML inventories in this publisher search stratum"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12192648",
+      "reason": "Only 7 independently PDF-context-confirmed inline formulas"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12190738",
+      "reason": "Eligible reserve. The selected set prioritized complementary topic, formula structure and publisher layout coverage"
+    },
+    {
+      "screen": "math",
+      "id": "pmc11888922",
+      "reason": "Fewer than 12 JATS body inline formulas with MathML"
+    },
+    {
+      "screen": "math",
+      "id": "pmc12040424",
+      "reason": "PMC metadata did not identify a current open-access publisher edition"
+    },
+    {
+      "screen": "books",
+      "id": "openlibrary-2794",
+      "reason": "HTML is an accessibility report, not the textbook."
+    },
+    {
+      "screen": "books",
+      "id": "openlibrary-604",
+      "reason": "Missing publisher field in the repository metadata."
+    }
+  ]
+}
