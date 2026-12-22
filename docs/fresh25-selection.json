@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "cohort": "fresh25",
+  "official": false,
+  "selection_method": "Purposeful source-first coverage across PDF production systems, languages, book and article formats, table and formula density, and an archival facsimile. Document IDs, editions and source-byte hashes were selected before generating converter outputs.",
+  "prior_exposure": "No selected PDF ID, normalized PDF URL, DOI or SHA-256 was found in the previous public cohort and corpus records. Some picture-book works have previously cataloged language editions. The exact language and PDF editions here are fresh.",
+  "documents": [
+    {
+      "id": "nara-constitution-page1",
+      "title": "Constitution of the United States, original parchment page 1",
+      "publisher": "U.S. National Archives and Records Administration",
+      "languages": [
+        "en"
+      ],
+      "stratum": "archival-scan",
+      "source_kind": "linked-transcript",
+      "source_suffix": "pdf",
+      "transcript": {
+        "article_heading": "Article. I.",
+        "last_complete_section": 5
+      },
+      "pdf_url": "https://www.archives.gov/files/education/lessons/constitution-workshop/images/Constitution_Pg1of4_AC.pdf",
+      "source_url": "https://www.archives.gov/files/education/lessons/constitution-workshop/images/Constitution_Pg1of4_AC-txt.pdf",
+      "provenance": "https://www.archives.gov/education/lessons/constitution-workshop",
+      "licence": "Public-Domain",
+      "licence_url": "https://www.archives.gov/founding-docs/downloads",
+      "pdf_sha256": "aa53c6eed746f6f9952739bd99338e100c7a2a753dee37d46350163acc6d60be",
+      "source_sha256": "6ee1b72613bb5816f6edbbddbe9d9e3ea4a1604d9b1adbe4517fb332d4671040"
+    },
+    {
+      "title": "সিম্বেগুইরে",
+      "publisher": "Storybooks Canada",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_url": "https://storybookscanada.ca/stories/bn/0052/",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/bn-en/0052_simbegwire-bilingual_bn-en.pdf",
+      "source_suffix": "html",
+      "id": "sbc-0052-bn-en",
+      "licence": "CC-BY-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "provenance": "https://storybookscanada.ca/stories/bn/0052/",
+      "pdf_sha256": "25a9a31173f1bd6cd9a7d5d3d7d8e69e9f717cff1b47f632b769abea89f9b13e",
+      "source_sha256": "f8680f56c6ef78fa5f3f6cfe3a34f5859c735141c764fd78ada929a017eda70d"
+    },
+    {
+      "title": "انتقام طائر دليل المناحل",
+      "publisher": "Storybooks Canada",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_url": "https://storybookscanada.ca/stories/ar/0072/",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/ar-en/0072_honeyguide-bilingual_ar-en.pdf",
+      "source_suffix": "html",
+      "id": "sbc-0072-ar-en",
+      "licence": "CC-BY-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "provenance": "https://storybookscanada.ca/stories/ar/0072/",
+      "pdf_sha256": "79736b3b03b82d07ad397918c489bdd18da5263ee1fa5375ab7c632e71ccebe7",
+      "source_sha256": "a8a84a8515de5cd1db36fd96f659e39ee4aec7b85eafd26696562be70566dff5"
+    },
+    {
+      "title": "Що сказала сестра Вузі",
+      "publisher": "Storybooks Canada",
+      "languages": [
+        "uk",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_url": "https://storybookscanada.ca/stories/uk/0291/",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/uk-en/0291_vusi-bilingual_uk-en.pdf",
+      "source_suffix": "html",
+      "id": "sbc-0291-uk-en",
+      "licence": "CC-BY-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "provenance": "https://storybookscanada.ca/stories/uk/0291/",
+      "pdf_sha256": "0af735c38fa6dec8769f81c014d5fe7a3df51f467f3ef79dd68b76b750f422d7",
+      "source_sha256": "8ef560f98a3d117519b669bba0d3a8697ad8a4c6079713a7240f2307374b9bf7"
+    },
+    {
+      "title": "Sakimas Lied",
+      "publisher": "Storybooks Canada",
+      "languages": [
+        "de",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_url": "https://storybookscanada.ca/stories/de/0315/",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/de-en/0315_sakima-bilingual_de-en.pdf",
+      "source_suffix": "html",
+      "id": "sbc-0315-de-en",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "https://storybookscanada.ca/stories/de/0315/",
+      "pdf_sha256": "c7cc8cae973d645877abb14ce44412eb763cbf6f815c13d8b5eca69b3eb7c816",
+      "source_sha256": "ea0915c504a0fd9a239cecbad8ee16a69219c4aa3bd225d652a0296fb3127eec"
+    },
+    {
+      "title": "ワックスの子供たち",
+      "publisher": "Storybooks Canada",
+      "languages": [
+        "ja",
+        "en"
+      ],
+      "stratum": "bilingual-picture-book",
+      "source_kind": "story",
+      "source_url": "https://storybookscanada.ca/stories/ja/0337/",
+      "pdf_url": "https://storybookscanada.ca/editions/bilingual/ja-en/0337_wax-bilingual_ja-en.pdf",
+      "source_suffix": "html",
+      "id": "sbc-0337-ja-en",
+      "licence": "CC-BY-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "provenance": "https://storybookscanada.ca/stories/ja/0337/",
+      "pdf_sha256": "2fe8db38b840fdd0d6ce0c14aaea63ee8ed11094c0c79987ca0636b8ba02ac02",
+      "source_sha256": "d03738fff3f42ee33ffae7ed96604471d06ce253846d03a98066c03d6eadd3f0"
+    },
+    {
+      "id": "pmc12122011",
+      "title": "New metrics for multiple testing with correlated outcomes.",
+      "publisher": "Frontiers Media SA",
+      "journal": "Front Appl Math Stat",
+      "doi": "10.3389/fams.2023.1151314",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12122011/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "math-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12122011.1/PMC12122011.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12122011.1/PMC12122011.1.xml",
+      "pdf_sha256": "fc50cd0a5d4d2875def1e6aec1d4cd295921cb33937a46ff6befe2b7bf80ad1e",
+      "source_sha256": "1e63b3211dd1517b5227f7283a59331c5ac1d889ac99316d8bf43b78d9738720"
+    },
+    {
+      "id": "pmc12646748",
+      "title": "Misinformation interventions and online sharing behaviour: lessons learned from two pre-registered field studies.",
+      "publisher": "The Royal Society",
+      "journal": "R Soc Open Sci",
+      "doi": "10.1098/rsos.251377",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12646748/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "math-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12646748.1/PMC12646748.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12646748.1/PMC12646748.1.xml",
+      "pdf_sha256": "3571a9088ca6039b4e7008b78c3b68e33946e67f62f2847182917c18548c8b1a",
+      "source_sha256": "af831c96c7807407bd42343554cc91b075df037c3aaedb74ea5035720353d66d"
+    },
+    {
+      "id": "pmc12669336",
+      "title": "A 3D-1D-0D multiscale model of the neuro-glial-vascular unit for synaptic and vascular dynamics in the dorsal vagal complex.",
+      "publisher": "Springer Nature",
+      "journal": "J Math Biol",
+      "doi": "10.1007/s00285-025-02317-7",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12669336/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "math-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12669336.1/PMC12669336.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12669336.1/PMC12669336.1.xml",
+      "pdf_sha256": "8023f7adbb81c45528fadd5f74818f93a2fd1ceeb95a3ad889feb16ef581a218",
+      "source_sha256": "4c203e0b6130c0792b4b27b012343c0d0ee14a1de691cd32bc1c545cd56ddb74"
+    },
+    {
+      "id": "pmc12755881",
+      "title": "Coordinated spinal locomotor network dynamics emerge from cell-type-specific connectivity patterns.",
+      "publisher": "eLife Sciences Publications, Ltd",
+      "journal": "Elife",
+      "doi": "10.7554/elife.106658",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755881/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "math-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12755881.1/PMC12755881.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12755881.1/PMC12755881.1.xml",
+      "pdf_sha256": "e4baefe4c2867cc3a5b417df2fbb7fc7c84554a8e70bbce47e5033eb56b2d062",
+      "source_sha256": "1467171c40d0ee2cfd0e1c92e47cff5c27a3708ae408091fcceafd81a522d1af"
+    },
+    {
+      "id": "pmc12755882",
+      "title": "Decision-making components and times revealed by the single-trial electroencephalogram.",
+      "publisher": "eLife Sciences Publications, Ltd",
+      "journal": "Elife",
+      "doi": "10.7554/elife.108049",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755882/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "math-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12755882.1/PMC12755882.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12755882.1/PMC12755882.1.xml",
+      "pdf_sha256": "e6782d975905b1ad494e6cb60e6650cd97f3bbccf661f44d8930363111231c0c",
+      "source_sha256": "7c70e27e621571c1eda36fbaa5e1e4c6c4ca6117bc0aff1b98ebd1596136eec0"
+    },
+    {
+      "id": "pmc12799183",
+      "title": "Using artificial neural networks to reveal the human confidence computation.",
+      "publisher": "PLOS",
+      "journal": "PLoS Comput Biol",
+      "doi": "10.1371/journal.pcbi.1013827",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799183/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "math-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12799183.1/PMC12799183.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12799183.1/PMC12799183.1.xml",
+      "pdf_sha256": "21bbe2797678afc55b853b2472c5e234a41526d7b6a36d33930bc6693695db57",
+      "source_sha256": "eab625d28b85c92c34e3dbf28838d382b84c47cb593a7cbea4080ad4b996cb48"
+    },
+    {
+      "id": "pmc12839711",
+      "title": "Interpreting Performance of Deep Neural Networks with Partial Information Decomposition.",
+      "publisher": "MDPI",
+      "journal": "Entropy (Basel)",
+      "doi": "10.3390/e28010050",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12839711/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "math-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12839711.1/PMC12839711.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12839711.1/PMC12839711.1.xml",
+      "pdf_sha256": "26b1c734997e58f33e595ad7aaff99b7df8560d6ac1dd5c7f5f0fb79a24f5646",
+      "source_sha256": "e0ecb6c290407c7d165b969d542d5d732db8643325ea9ed036ba3cbf42d3cddc"
+    },
+    {
+      "id": "pmc12840505",
+      "title": "Entropy of a Quasi-de Sitter Spacetime and the Role of Specific Heat.",
+      "publisher": "MDPI",
+      "journal": "Entropy (Basel)",
+      "doi": "10.3390/e28010043",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840505/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "math-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12840505.1/PMC12840505.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12840505.1/PMC12840505.1.xml",
+      "pdf_sha256": "3f72f18ebca81f0b576d20445aafb3afabbd4114d99f7ed6daa37c8e2cd00ada",
+      "source_sha256": "00e0c014431ab77af8d865acf04e757d6e86bf8f60c41fbc74b834fed321881a"
+    },
+    {
+      "title": "Self-Publishing Guide",
+      "publisher": "BCcampus Open Education",
+      "languages": [
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/517/6/Self-Publishing-Guide-1539354469.html",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/517/1/Self-Publishing-Guide-1539354495.pdf",
+      "source_suffix": "html",
+      "id": "bccampus-self-publishing",
+      "licence": "CC-BY-4.0",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/517",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pdf_sha256": "0bf977936d2d1ce1a45fbaa3f0bf6118ee09a48285d2d2fd89e1eb841c7a48a4",
+      "source_sha256": "c7e9e5bf862a305fdc5522fbeadc34c8df82b40e27c024ec63cf6fd8e3033b71"
+    },
+    {
+      "title": "Introducción al Español",
+      "publisher": "Conestoga College",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1603/4/Introduccion-al-Espanol-1646065538.-htmlbook.html",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1603/5/Introduccion-al-Espanol-1646065549.pdf",
+      "source_suffix": "html",
+      "id": "conestoga-introduccion-espanol",
+      "licence": "CC-BY-NC-SA-4.0",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/1603",
+      "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "pdf_sha256": "13ecabe8160ba543df0abd230d2fb607d1703ad57f2f4c783c1770257c892cea",
+      "source_sha256": "46228a721f9655970cb49b7db10a65f3e47a1229ec84756a091b28a82423518e"
+    },
+    {
+      "title": "Au-delà de l’horizon : approfondir notre compréhension de l’efficacité des REL",
+      "publisher": "eCampusOntario FSL",
+      "languages": [
+        "fr"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1953/3/Au-dela-de-lhorizon-approfondir-notre-comprehension-de-lefficacite-des-REL-1705086205.html",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1953/7/Au-dela-de-lhorizon-approfondir-notre-comprehension-de-lefficacite-des-REL-1705086219.pdf",
+      "source_suffix": "html",
+      "id": "ecampus-au-dela-horizon",
+      "licence": "CC-BY-4.0",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/1953",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pdf_sha256": "fb9760666e3b34e101751ae35b9e062f453b2f0cff47d4169801269b6fbc0b2b",
+      "source_sha256": "792c8e4ef252f08ee77df1a6c5c25ce4736d16d296965e705faf69d6cf064c78"
+    },
+    {
+      "title": "Introduction to Philosophy: Philosophy of Mind",
+      "publisher": "Rebus Community",
+      "languages": [
+        "en"
+      ],
+      "stratum": "open-book",
+      "source_kind": "html",
+      "source_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/637/6/Introduction-to-Philosophy-Philosophy-of-Mind-1578807774.html",
+      "pdf_url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/637/3/Introduction-to-Philosophy-Philosophy-of-Mind-1578807781.pdf",
+      "source_suffix": "html",
+      "id": "rebus-philosophy-mind",
+      "licence": "CC-BY-4.0",
+      "provenance": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/637",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pdf_sha256": "20c513a7bc46ad7259600daa6298594ad4c8010ef8e0c445f226f7a91fa9929a",
+      "source_sha256": "7c4c26c059be68826d4367ace8bee54f185a7414c88a961f4754a9b32bac9213"
+    },
+    {
+      "id": "pmc12453783",
+      "title": "A method for semantic textual similarity on long texts.",
+      "publisher": "PeerJ, Inc",
+      "journal": "PeerJ Comput Sci",
+      "doi": "10.7717/peerj-cs.3202",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12453783/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "table-rich-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12453783.1/PMC12453783.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12453783.1/PMC12453783.1.xml",
+      "pdf_sha256": "fe0dda1a6f7841febef14ebba8164782f997d7b3cc7c53f83fad1c72230a1cdd",
+      "source_sha256": "656461d6115ef1a2aa8728da5ef3e9eb23adeb694a2c7d5f600aa5185247a533"
+    },
+    {
+      "id": "pmc12530089",
+      "title": "The enduring advantages of the SLOW5 file format for raw nanopore sequencing data.",
+      "publisher": "Oxford University Press",
+      "journal": "Gigascience",
+      "doi": "10.1093/gigascience/giaf118",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12530089/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "table-rich-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12530089.1/PMC12530089.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12530089.1/PMC12530089.1.xml",
+      "pdf_sha256": "090019b34df648cffc912265cb7b65e941e5b693eb31305ee71487a885352806",
+      "source_sha256": "5ffc44153f1937d2f8e2c5bd77ade2de761f74fc9b651768b578658b4e984bd0"
+    },
+    {
+      "id": "pmc12704617",
+      "title": "KomoTrip: a multi-day travel itinerary recommendation method based on the discrete komodo mlipir algorithm.",
+      "publisher": "PeerJ, Inc",
+      "journal": "PeerJ Comput Sci",
+      "doi": "10.7717/peerj-cs.3350",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12704617/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "table-rich-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12704617.1/PMC12704617.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12704617.1/PMC12704617.1.xml",
+      "pdf_sha256": "3d1ff57ce6b7cd14041e6787e06cea27888ec6cd770e986700968590249a8779",
+      "source_sha256": "9358707d9147feb4ccc9a05bd93d2be6e2091c970aae74e968bfb77893ab7846"
+    },
+    {
+      "id": "pmc12805227",
+      "title": "Do hotel green practices influence customer satisfaction? Evidence from the Indian hospitality sector.",
+      "publisher": "Faculty of 1000 Ltd",
+      "journal": "F1000Res",
+      "doi": "10.12688/f1000research.175471.1",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12805227/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "table-rich-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12805227.1/PMC12805227.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12805227.1/PMC12805227.1.xml",
+      "pdf_sha256": "7f55d30e7daf83ec5431630c210c6bacb7010c3879c076fecda19fd1294f96fd",
+      "source_sha256": "3a7644a796b481b3ae46ef3381a4c95a91d8b9c90d4dc3da98bd38c1425462e8"
+    },
+    {
+      "id": "pmc12852775",
+      "title": "Curvelet-enhanced transformer architecture for blurred action fine-grained detection.",
+      "publisher": "Nature Publishing Group",
+      "journal": "Sci Rep",
+      "doi": "10.1038/s41598-025-33985-6",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852775/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "table-rich-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12852775.1/PMC12852775.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12852775.1/PMC12852775.1.xml",
+      "pdf_sha256": "2bb3c306c8685e36214d698194facbee4bc9f379290334ceafa188d49956e62f",
+      "source_sha256": "3b606c4ab492b823cac9ed40214db1b3fcb45a39dfcd3c2687869ead80837713"
+    },
+    {
+      "id": "pmc12866578",
+      "title": "DCPR: a deep learning framework for circadian phase reconstruction.",
+      "publisher": "BMC",
+      "journal": "BMC Bioinformatics",
+      "doi": "10.1186/s12859-025-06363-2",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12866578/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "table-rich-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12866578.1/PMC12866578.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12866578.1/PMC12866578.1.xml",
+      "pdf_sha256": "383ca01a3924cb279c32864d0b220c6525e08986e4faa5193e6b47659a595c8a",
+      "source_sha256": "683c032ffc7a4065cde1ad27eddc4ae9e4b8436b79ebe60eedae13871a3bd442"
+    },
+    {
+      "id": "pmc12911784",
+      "title": "Implementation of the community health system innovation project in three low- and middle-income countries: COHESION-I study protocol.",
+      "publisher": "BMJ Publishing Group",
+      "journal": "BMJ Open",
+      "doi": "10.1136/bmjopen-2025-109433",
+      "source_kind": "jats",
+      "source_suffix": "xml",
+      "provenance": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12911784/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "stratum": "table-rich-article",
+      "languages": [
+        "en"
+      ],
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12911784.1/PMC12911784.1.pdf",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12911784.1/PMC12911784.1.xml",
+      "pdf_sha256": "b34c4c0fbaa95c97190fda19f6d39a89acaef5e91720287b0a9818908c957faa",
+      "source_sha256": "bd9980b6b4a6c0873856dc6e8bc2000885377aa2dafc2be0e3122114d5c04ee2"
+    }
+  ]
+}

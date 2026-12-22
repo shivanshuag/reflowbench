@@ -25,7 +25,7 @@ def sha256(path):
         return file_digest(stream, "sha256").hexdigest()
 
 
-def run_engine(engine, command, root, sources, rows):
+def run_engine(engine, command, root, sources, rows, *, continue_on_failure=False):
     folder = root / engine
     folder.mkdir()
     artifacts = {}
@@ -48,6 +48,13 @@ def run_engine(engine, command, root, sources, rows):
                 refusal.unlink()
                 _, pin = output(folder, identifier)
                 result |= pin
+            elif result["status"] in {"error", "timeout"} and continue_on_failure:
+                # Preserve any failed native report without treating it as a refusal.
+                native_report = folder / f"{identifier}.report.json"
+                if native_report.exists():
+                    native_report.rename(folder / f"{identifier}.failed-report.json")
+                if log.is_file():
+                    result["log_sha256"] = sha256(log)
             entry = {
                 "id": identifier, "tool": {"name": engine, "version": VERSIONS[engine]},
                 "source_sha256": row["source_sha256"]["pdf"], "reused": False,
@@ -56,7 +63,10 @@ def run_engine(engine, command, root, sources, rows):
             ledger.write(json.dumps(entry, sort_keys=True) + "\n")
             ledger.flush()
             if result["status"] not in {"emitted", "refused"}:
-                raise RuntimeError(f"{engine}/{identifier} failed. See the local ledger.")
+                if not continue_on_failure:
+                    raise RuntimeError(f"{engine}/{identifier} failed. See the local ledger.")
+                artifact(folder, identifier, entry)
+                continue
             pin, _ = artifact(folder, identifier, entry)
             bind_output(folder, identifier, pin)
             artifacts[identifier] = {"artifact": pin}
