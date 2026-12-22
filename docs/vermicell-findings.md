@@ -130,3 +130,9 @@ The [audit](reading-audit.md) also detected the stored strip in VM-008. The matc
 | VM-050 | High | `plos-one-0337893`, p. 7, e036–037 | The product and its following explanation both print R with a lowered S. The EPUB stores both as baseline RS even though the subscript SS on Σ survives. | Check subscript attachment for adjacent bold italic identifiers and preserve the separate roles of R and S. |
 
 The [page 7 comparison](dense-math.md) confirms the k in VM-049 belongs on the closing bracket of e053 in VM-045. The PDF and publisher MathML agree on the exponent.
+
+## Cross-publisher check
+
+| ID | Severity | Example | Observation | Follow-up |
+| --- | --- | --- | --- | --- |
+| VM-051 | High | [iScience article](https://doi.org/10.1016/j.isci.2025.111826), PDF p. 17, source paragraph 81 | The page shows δ with subscript ABC followed by 0.05 and 0.1. The EPUB retains the subscript but substitutes d for δ and prints 0:05 and 0:1. The same character changes appear in the PDF text extraction. | Compare the visible glyphs and the text mapping. Check the effect on nearby numbers, including genuine times and ratios, before changing punctuation handling. |

@@ -1,9 +1,10 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest import TestCase
+from zipfile import ZipFile
 
 from reflowbench.dense_math import assess_dense_math
-from reflowbench.reflow_controls import MATH, write_epub
+from reflowbench.reflow_controls import MATH, score_placements, write_epub
 
 
 LEFT = "The measured signal at this point uses "
@@ -69,3 +70,53 @@ class DenseMathTest(TestCase):
                             [f"<p>{LEFT}a, then b{RIGHT}</p>"], baseline)
         self.assertEqual(report["slots"], {"b": {"placement": True, "coverage": True, "structure": True}})
         self.assertEqual(baseline["a"], {"placement": True, "coverage": False, "structure": None})
+
+    def test_prose_language_and_renamed_identifiers_do_not_affect_verdicts(self):
+        def score(path, ids, left, separator, right):
+            anchor, first, second = ids
+            starts = (len(left), len(left + "a" + separator))
+            graph = {"nodes": [
+                {"id": anchor, "kind": "paragraph", "text": left + "a" + separator + "b" + right},
+                *({"id": slot, "kind": "inline-math", "anchor": anchor, "text": glyph,
+                   "offset": start, "end": start + 1, "mathml": MATH.format(f"<mi>{glyph}</mi>")}
+                  for slot, glyph, start in zip((first, second), "ab", starts, strict=True)),
+            ]}
+            baseline = score_placements(path, graph, objective=True, exact_prose_windows=True,
+                                        text_prose_windows=True)
+            additions = assess_dense_math(path, graph, baseline)["slots"]
+            return [baseline[slot] for slot in (first, second)], [additions.get(slot) for slot in (first, second)]
+
+        contexts = {
+            "en": (LEFT, ", then ", RIGHT),
+            "el": ("Η ομάδα μέτρησης στο εργαστήριο χρησιμοποίησε ", ", και μετά ",
+                   " κατά την επόμενη περίοδο παρατήρησης."),
+            "ar": ("استخدم فريق القياس في المختبر ", "، ثم ", " خلال فترة المراقبة التالية."),
+        }
+        passed = dict.fromkeys(("placement", "coverage", "structure"), True)
+        failed = {**passed, "coverage": False, "structure": False}
+        unknown = dict.fromkeys(passed)
+        for lang, (left, separator, right) in contexts.items():
+            attrs = f'lang="{lang}"' + (' dir="rtl"' if lang == "ar" else "")
+            for split in (False, True):
+                for observed, verdict in (("b", passed), ("c", failed)):
+                    with self.subTest(lang=lang, split=split, observed=observed):
+                        original = self.directory / "original.epub"
+                        renamed = self.directory / "renamed.epub"
+                        boundary = (f'{separator.rstrip()}</p><p id="second" {attrs}>'
+                                    if split else separator)
+                        write_epub(original, f'<p id="first" {attrs}>{left}a{boundary}{observed}{right}</p>')
+                        with ZipFile(original) as source, ZipFile(renamed, "w") as target:
+                            for name in source.namelist():
+                                data = source.read(name)
+                                if name in {"book.opf", "nav.xhtml"}:
+                                    data = data.replace(b"content.xhtml", b"alternate.xhtml")
+                                if name == "content.xhtml":
+                                    name = "alternate.xhtml"
+                                    data = data.replace(b'id="first"', b'id="entry-8"').replace(
+                                        b'id="second"', b'id="entry-12"')
+                                target.writestr(name, data)
+                        before = score(original, ("p", "a", "b"), left, separator, right)
+                        after = score(renamed, ("reference-8", "item-17", "item-29"), left, separator, right)
+                        expected = [passed, verdict]
+                        self.assertEqual(before, after)
+                        self.assertEqual(after, ([unknown] * 2, expected) if split else (expected, [None] * 2))

@@ -142,7 +142,7 @@ def references(pdf, graph):
                        keep_pixels=True)
 
 
-def evidence(source, images):
+def evidence(source, images, *, include_padded=False):
     """Return high-confidence truncation leads and abstain on ambiguous geometry."""
     sources = {}
     for record, raster in source:
@@ -163,13 +163,22 @@ def evidence(source, images):
         if (bounds := _bounds(ink)) is None:
             continue
         complete_candidates.append(ink.crop(bounds))
-        for rotated, candidate in ((False, ink), (True, ink.transpose(Image.Transpose.TRANSPOSE))):
-            edges = _cut_edges(candidate)
-            if not edges:
-                continue
-            bounds = _bounds(candidate)
-            candidate = candidate.crop((bounds[0], 0, bounds[2], candidate.height))
-            candidates[rotated].append((image["image_id"], candidate, edges))
+        axes = ((False, ink), (True, ink.transpose(Image.Transpose.TRANSPOSE)))
+        edges_by_axis = [(rotated, candidate, edges) for rotated, candidate in axes
+                        if (edges := _cut_edges(candidate))]
+        if include_padded and not edges_by_axis:
+            # White outer rows can hide cuts. Check the inferred edge only if
+            # there is no physical-edge evidence in either orientation.
+            for rotated, candidate in axes:
+                _, top, _, bottom = _bounds(candidate)
+                if bottom - top >= 12 and (top >= 2 or candidate.height - bottom >= 2):
+                    window = candidate.crop((0, top, candidate.width, bottom))
+                    if edges := _cut_edges(window):
+                        edges_by_axis.append((rotated, window, edges))
+        for rotated, candidate, edges in edges_by_axis:
+            left, _, right, _ = _bounds(candidate)
+            trimmed = candidate.crop((left, 0, right, candidate.height))
+            candidates[rotated].append((image["image_id"], trimmed, edges))
     matches_by_image = defaultdict(dict)
     for rotated, assets in candidates.items():
         if not assets:
@@ -193,10 +202,10 @@ def evidence(source, images):
             if not _has_complete_copy(sources[identifier], complete_candidates)}
 
 
-def score(epub, source, obligations):
+def score(epub, source, obligations, *, include_padded=False):
     """Report aggregate coverage and IDs for leads without retaining image data."""
     images, issues = spine_images(epub, keep_pixels=True) if source else ([], [])
-    flagged = evidence(source, images)
+    flagged = evidence(source, images, include_padded=include_padded)
     return {"obligations": obligations, "reviewed_crops": len(source),
             "spine_rasters_examined": len(images), "extraction_issues": len(issues),
             "possible_severe_crop": len(flagged), "flagged_equations": flagged}

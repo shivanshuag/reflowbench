@@ -6,6 +6,9 @@ paired scoring, a corpus registry, a converter runner, and synthetic
 controls. The synthetic cases check that the scorer detects deliberate
 damage. They provide no ranking of converters.
 
+The [cross-publisher check](docs/transfer.md) tests the frozen math scorer
+on two new papers and records both successful detections and false alarms.
+
 The [dense math comparison](docs/dense-math.md) follows adjacent formulas
 through all three converters and shows where scripts and operators moved.
 

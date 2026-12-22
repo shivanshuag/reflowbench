@@ -9,7 +9,7 @@ from reflowbench.semantic_reference import digest, require
 from scripts.calibration_pilot import BUNDLE_PIN
 
 
-def run(root, identifier=None, candidate=None):
+def run(root, identifier=None, candidate=None, *, include_padded=False):
     ids, archive = bundle.verified_archive(root / "work/doclang5", BUNDLE_PIN)
     reader = bundle.load_json(archive[bundle.READER_LOCK])
     require(set(ids) == reader["artifacts"].keys(), "Display crop cohort differs")
@@ -30,10 +30,13 @@ def run(root, identifier=None, candidate=None):
             epub = candidate or root / "work/rerun5" / tool / f"{doc}.epub"
             artifact = digest(epub)
             require(candidate is not None or artifact == binding["epub_sha256"], "Unexpected EPUB bytes")
-            result = display_crop.score(epub, source, obligations)
+            result = display_crop.score(epub, source, obligations, include_padded=include_padded)
             require(digest(epub) == artifact, "EPUB changed during comparison")
             results[tool] = {"status": "compared", **result}
-    return {"version": 1, "official": False, "bundle_sha256": BUNDLE_PIN, "documents": documents}
+    report = {"version": 1, "official": False, "bundle_sha256": BUNDLE_PIN, "documents": documents}
+    if include_padded:
+        report["include_padded"] = True
+    return report
 
 
 def main(argv=None):
@@ -42,10 +45,12 @@ def main(argv=None):
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--id")
     parser.add_argument("--epub", type=Path)
+    parser.add_argument("--include-padded", action="store_true",
+                        help="Also look for severe crops surrounded by a white border")
     args = parser.parse_args(argv)
     if (args.id is None) != (args.epub is None):
         parser.error("supply --id and --epub together")
-    args.out.write_bytes(encoded(run(args.root, args.id, args.epub)))
+    args.out.write_bytes(encoded(run(args.root, args.id, args.epub, include_padded=args.include_padded)))
 
 
 if __name__ == "__main__":
