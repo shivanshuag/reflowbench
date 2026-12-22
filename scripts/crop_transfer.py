@@ -190,7 +190,7 @@ def _epub(images):
     return stream
 
 
-def _cases(document, font):
+def _cases(document, font, *, include_positions=False):
     source = _render(document.expression, document.source_style, 2)
     distractor = _render(_DISTRACTOR, "", 2)
     foreign = _render(_FOREIGN, "", 2)
@@ -225,20 +225,27 @@ def _cases(document, font):
         ("wrong_formula", "replacement", (foreign, distractor)),
         ("wrong_formula_repeated", "replacement", (distractor, foreign, foreign)),
     ]
+    if include_positions:
+        # Fixture construction supplies the corresponding formula location.
+        # Displacement and repeated crops without a unique location have no anchor.
+        positions = (0, 0, 0, 0, 0, None, None, None, 0, 0, 0, 1, None, 0, 0, 1)
+        cases = [(*case, position) for case, position in zip(cases, positions, strict=True)]
     return references, cases, retained
 
 
-def _assess(document, font):
-    references, cases, retained = _cases(document, font)
+def _assess(document, font, *, wrong_images=False):
+    references, cases, retained = _cases(document, font, include_positions=wrong_images)
+    if wrong_images:
+        from reflowbench.equation_images import diagnose
     rows = []
-    for variant, expected, rasters in cases:
+    for variant, expected, rasters, *position in cases:
         images, issues = visual_match.spine_images(_epub(rasters), keep_pixels=True)
         if issues or len(images) != len(rasters):
             raise ValueError(f"Invalid synthetic EPUB: {issues}")
         compared = {row["id"]: row for row in visual_match.match(references, images)}
         baseline = display_crop.evidence(references, images)
         padded = display_crop.evidence(references, images, include_padded=True)
-        rows.append({
+        row = {
             "variant": variant,
             "expected": expected,
             "legacy_crop_flags": sorted(baseline),
@@ -249,7 +256,22 @@ def _assess(document, font):
                                         if row["reason"] == "possible_clipping_or_resizing"),
             "visual_content_flags": sorted(key for key, row in compared.items()
                                            if row["reason"] == "possible_local_content_change"),
-        })
+        }
+        if wrong_images:
+            anchored = position[0] is not None
+            anchors = {"formula": images[position[0]][0]["image_id"]} if anchored else {}
+            unanchored_leads = diagnose(references, images)
+            anchored_leads = ({key: evidence for key, evidence in
+                               diagnose(references, images, anchors=anchors).items()
+                               if evidence["position"] == "anchored"} if anchored else {})
+            row.update(
+                image_position_evidence=anchors,
+                wrong_image_unanchored=unanchored_leads,
+                wrong_image_anchored=anchored_leads,
+                wrong_image_unanchored_flags=sorted(unanchored_leads),
+                wrong_image_anchored_flags=sorted(anchored_leads),
+            )
+        rows.append(row)
     return {"id": document.name, "clip_axis": ["rows", "columns"][document.axis],
             "clip_ink_interval": [document.start, round(document.start + 0.30, 2)],
             "clip_retained_ink": retained, "cases": rows}
@@ -260,12 +282,16 @@ def _counts(documents):
     summaries = {}
     for document in documents:
         expectations.update(row["expected"] for row in document["cases"])
-    for output, positive in (
+    diagnostics = [
         ("legacy_crop_flags", "crop"),
         ("padded_crop_flags", "crop"),
         ("visual_crop_flags", "crop"),
         ("visual_content_flags", "replacement"),
-    ):
+    ]
+    if documents and "wrong_image_anchored" in documents[0]["cases"][0]:
+        diagnostics.extend((f"wrong_image_{mode}_flags", "replacement")
+                           for mode in ("unanchored", "anchored"))
+    for output, positive in diagnostics:
         counts = Counter({"true_flags": 0, "false_flags": 0, "missed_defects": 0,
                           "faithful_false_flags": 0, "wrong_obligation_flags": 0})
         for document in documents:
@@ -281,12 +307,12 @@ def _counts(documents):
     return {"cases_by_expectation": dict(expectations), "diagnostics": summaries}
 
 
-def run(font=_FONT):
+def run(font=_FONT, *, wrong_images=False, documents=None):
     if not font.is_file():
         raise ValueError(f"Supply a DejaVu Math TeX Gyre font file: {font}")
     splits = {}
-    for split, document in _documents():
-        splits.setdefault(split, []).append(_assess(document, font))
+    for split, document in _documents() if documents is None else documents:
+        splits.setdefault(split, []).append(_assess(document, font, wrong_images=wrong_images))
     return {"version": 1, "official": False,
             "scope": "Synthetic equation rasters in EPUB spine order",
             "rendering": {"typst": typst.__version__, "pymupdf": pymupdf.VersionBind,
@@ -300,8 +326,17 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--font", type=Path, default=_FONT)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--wrong-images", action="store_true",
+                        help="Evaluate opt-in close substitutions and anchored replacements")
+    parser.add_argument("--documents", type=Path,
+                        help="Read synthetic Document constructor arguments from a JSON list")
     args = parser.parse_args(argv)
-    args.output.write_text(json.dumps(run(args.font), indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    documents = None
+    if args.documents is not None:
+        documents = [("external", Document(*row)) for row in
+                     json.loads(args.documents.read_text(encoding="utf-8"))]
+    result = run(args.font, wrong_images=args.wrong_images, documents=documents)
+    args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
