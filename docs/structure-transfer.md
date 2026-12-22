@@ -15,7 +15,7 @@ and their PDFs. The same evidence was checked against all three tools.
 These are development results on archived outputs. ReflowBench and Vermicell
 share a maintainer.
 
-| Source | Tables with PDF evidence | Figures with isolated PDF artwork |
+| Source | Tables with PDF evidence | Isolated raster candidates |
 | --- | ---: | ---: |
 | 15 article bodies | 53 of 71 | 49 of 98 |
 | Four books | 55 of 81 | 3 of 3 HTML figure tags |
@@ -114,7 +114,11 @@ unassessed and retains the text and structure differences. This avoids
 mistaking generated list markers for changed data. The trade-off is that
 numbers inside lists need separate review. In the final run, 397 aligned
 Vermicell cells had comparable numeric token sequences, including cells
-without numbers. None differed. One list cell remained unassessed.
+without numbers. None differed under the literal ASCII-digit check. One
+list cell remained unassessed. Another 117 source cells could not be
+compared even within the 19 mapped tables. The 36 remaining eligible
+book tables lacked a confident mapping. The zero applies only to the
+aligned, comparable subset.
 
 ## Reproduce
 

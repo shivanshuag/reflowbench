@@ -41,3 +41,32 @@ If a rule introduces a wrong decision, retain the first result, narrow the
 rule or withhold that change, and add a counterexample before rerunning.
 Continue with the largest unresolved source of misleading scores. Periodically
 recheck whether the results explain the experience of reading the EPUB.
+
+## Round 55 · Reconcile the reports
+
+An independent recount verified the 95 resolved unknowns in the newer cohort
+and five in the earlier cohort. Thirty-four failures became passes in the
+newer cohort. These changes are separate from the 95. The review also
+identified 117 uncompared source cells within mapped book tables.
+Report unsupported cells as well as unsupported tables. A preserved sequence
+of numeric rows does not establish their absolute positions when nonnumeric
+rows intervene.
+
+## Round 56 · Test on unused editions
+
+Freeze the diagnostic code at `f5542e7` for the first evaluation. Select
+previously unused editions from source evidence alone. Check normalized
+identifiers, publisher links, DOI and PDF hashes against prior selections.
+Include different scripts, dense inline notation, multi-column layouts,
+multi-level table headers and similar neighboring tables. Record the publisher,
+reference method, exclusions and source digests before running any converter.
+Keep the first outcomes even if the coverage is low.
+
+Within each axis, draw one example per populated before/after verdict pair
+across tools, including unchanged verdicts. Use the lowest SHA-256 of
+`rb56|axis|tool|document_id|obligation_id` in UTF-8. For tables and figures
+use the source object ID and group by the final diagnostic status, including
+abstentions. Record script, publisher and layout coverage of the draw.
+Report empty groups and do not replace hard examples. Do not show tool
+names or scores to reviewers until their labels are recorded. Keep source
+pixels and converter outputs local and report disagreements before tuning.

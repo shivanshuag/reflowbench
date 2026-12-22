@@ -1,8 +1,8 @@
 # When text survives but the score says it failed
 
 **The two reviewed false alarms now pass.** Across the [25 PDFs](fresh25.md),
-the revised check resolved 95 of 620 unknowns. It found 49 preserved passages
-and 46 damaged passages or formulas. The converters and EPUBs stayed the same.
+the revised check resolved 95 of 620 unknowns. It classified 49 as preserved
+and 46 as damaged. The converters and EPUBs stayed the same.
 
 ## Round 51 · Recover evidence
 
@@ -44,7 +44,7 @@ interleaved columns. This is a regression set.
 ## Round 52 · Check transfer
 
 We verified the hashes of 124 archived EPUBs across the two cohorts.
-The earlier 20-document prose and dense-math baselines reproduced byte
+Both cohorts have been used in development. The earlier 20-document prose and dense-math baselines reproduced byte
 for byte. The revised check retained every original pass. It abstained
 where evidence remained insufficient.
 
