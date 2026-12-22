@@ -1,0 +1,10 @@
+[
+ ["double-sum","T = sum_(i=2)^9 sum_(j=1)^8 (4 i + 7 j)^3", "7 j", "9 j", 0, 0.29],
+ ["radical-chain","f(y) = sqrt(5 + sqrt(7 + sqrt(11 + y)))", "11 + y", "11 - y", 1, 0.17],
+ ["block-array","A = mat(7, 2, 0; -5, 31, 3; 0, 17, 22)", "31", "13", 1, 0.41],
+ ["polynomial-integral","J = integral_0^4 (3 w^4 + 7 w - 3) dif w", "w^4", "w^5", 0, 0.26],
+ ["comparison","abs(c + 5) <= 23 - cos(x) <= 32", "23 -", "23 +", 0, 0.32],
+ ["inverse","L = frac(1, 4 + frac(5, 1 + x^7))", "x^7", "x^2", 1, 0.39],
+ ["limit","lim_(x -> 0) frac(sin(11 x), 5 x) = frac(11, 5)", "sin", "cos", 1, 0.31],
+ ["sequence","B_n = 3 B_(n-1) + 5 B_(n-2) - 11", "n-2", "n-3", 0, 0.23]
+]
