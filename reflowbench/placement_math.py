@@ -140,23 +140,41 @@ def _atomic(parts):
     return bool(parts) and all(isinstance(part, str) and part.isdecimal() for part in parts)
 
 
-def _linear_fractions(parts):
+def _differential_quotient(numerator, denominator):
+    """Identify a bare derivative operator with matching explicit orders."""
+    match numerator, denominator:
+        case ((Script((marker,), (), (order,)),),
+              (denominator_marker, Script((variable,), (), (denominator_order,)))):
+            return (marker in {"d", "∂"} and marker == denominator_marker
+                    and isinstance(variable, str) and variable.isalpha()
+                    and isinstance(order, str) and order.isalnum()
+                    and order == denominator_order)
+        case _:
+            return False
+
+
+def _linear_fractions(parts, *, derivative_slash=False):
     """Spell a fraction with slash and explicit fences around compound operands."""
     converted = []
     for i, part in enumerate(parts):
         if isinstance(part, Fraction) and part.thickness is None:
-            numerator = _linear_fractions(part.numerator)
-            denominator = _linear_fractions(part.denominator)
-            left = numerator if _atomic(part.numerator) else ("(", *numerator, ")")
-            right = denominator if _atomic(part.denominator) else ("(", *denominator, ")")
+            numerator = _linear_fractions(part.numerator, derivative_slash=derivative_slash)
+            denominator = _linear_fractions(part.denominator, derivative_slash=derivative_slash)
             neighbors = parts[max(0, i - 1):i] + parts[i + 1:i + 2]
+            differential = (derivative_slash and "/" not in neighbors
+                            and _differential_quotient(part.numerator, part.denominator))
+            left = numerator if differential or _atomic(part.numerator) else ("(", *numerator, ")")
+            right = denominator if differential or _atomic(part.denominator) else ("(", *denominator, ")")
             if any(not isinstance(neighbor, str) or neighbor.isalnum() or neighbor in ".("
                    or neighbor in FENCES for neighbor in neighbors):
                 converted.extend(("(", *left, "/", *right, ")"))
             else:
                 converted.extend((*left, "/", *right))
         elif isinstance(part, Script):
-            converted.append(Script(*map(_linear_fractions, (part.base, part.sub, part.sup))))
+            converted.append(Script(*(
+                _linear_fractions(group, derivative_slash=derivative_slash)
+                for group in (part.base, part.sub, part.sup)
+            )))
         else:
             converted.append(part)
     return tuple(converted)
@@ -216,6 +234,7 @@ def compare_slot(tokens, source):
     variants = (observed, _minus(observed))
     structure = bool(expected) and any(
         variant == expected or variant == _linear_fractions(expected)
+        or variant == _linear_fractions(expected, derivative_slash=True)
         or expected == _linear_fractions(variant) for variant in variants
     )
     coverage = structure or (bool(expected) and any(

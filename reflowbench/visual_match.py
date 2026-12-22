@@ -27,9 +27,10 @@ class Raster:
     trimmed_size: tuple
     normalized: Image.Image
     thumb: Image.Image
+    flat: Image.Image | None = None
 
 
-def raster(image):
+def raster(image, *, keep_pixels=False):
     """Composite transparency against white and trim nearly white outer margins."""
     image = ImageOps.exif_transpose(image).convert("RGBA")
     flat = Image.alpha_composite(Image.new("RGBA", image.size, "white"), image).convert("RGB")
@@ -40,10 +41,10 @@ def raster(image):
     digest = hashlib.sha256(image.tobytes()).hexdigest()
     normalized = trimmed.resize((_GRID, _GRID), Image.Resampling.LANCZOS)
     thumb = normalized.resize((32, 32), Image.Resampling.BOX)
-    return Raster(flat.size, digest, trimmed.size, normalized, thumb)
+    return Raster(flat.size, digest, trimmed.size, normalized, thumb, flat if keep_pixels else None)
 
 
-def spine_images(path):
+def spine_images(path, *, keep_pixels=False):
     """Return image occurrences in spine order plus extraction diagnostics."""
     images, issues = [], []
     with ZipFile(path) as archive:
@@ -61,7 +62,8 @@ def spine_images(path):
             if body is None:
                 issues.append({"chapter": chapter, "reason": "missing_body"})
                 continue
-            adaptive = {node for picture in body.iter("{*}picture") for node in picture.iter("{*}img")}
+            adaptive = {node for picture in body.iterfind(".//{*}picture")
+                        for node in picture.iterfind(".//{*}img")}
             for index, node in enumerate(_visible(body), 1):
                 if _tag(node) != "img":
                     continue
@@ -75,7 +77,8 @@ def spine_images(path):
                 if member not in cache:
                     try:
                         with Image.open(io.BytesIO(archive.read(member))) as image:
-                            cache[member] = None if getattr(image, "is_animated", False) else raster(image)
+                            cache[member] = (None if getattr(image, "is_animated", False)
+                                             else raster(image, keep_pixels=keep_pixels))
                     except (KeyError, OSError, ValueError, Image.DecompressionBombError):
                         cache[member] = None
                 record = {**occurrence, "member": member, "alt": node.get("alt", "")}

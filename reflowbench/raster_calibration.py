@@ -32,7 +32,7 @@ def _reviewed_bbox(node):
     return None
 
 
-def _references(pdf, nodes):
+def _references(pdf, nodes, *, keep_pixels=False):
     import pymupdf
     from PIL import Image
 
@@ -54,7 +54,7 @@ def _references(pdf, nodes):
             if embedded:
                 try:
                     with Image.open(io.BytesIO(embedded)) as image:
-                        reference = raster(image)
+                        reference = raster(image, keep_pixels=keep_pixels)
                 except (OSError, ValueError, Image.DecompressionBombError):
                     pass
             if reference is not None:
@@ -63,7 +63,8 @@ def _references(pdf, nodes):
                 pixels = page.get_pixmap(matrix=pymupdf.Matrix(2, 2), clip=clip, colorspace=pymupdf.csRGB)
                 if pixels.width < 4 or pixels.height < 4:
                     continue
-                reference = raster(Image.frombytes("RGB", (pixels.width, pixels.height), pixels.samples))
+                reference = raster(Image.frombytes("RGB", (pixels.width, pixels.height), pixels.samples),
+                                   keep_pixels=keep_pixels)
                 basis = "rendered_crop"
             refs.append(({"id": node["id"], "kind": node["kind"], "basis": basis}, reference))
     return refs
@@ -88,7 +89,7 @@ def _standalone_image(page, clip, doc):
     return None
 
 
-def _label_claims(epub, graph, images):
+def _label_claims(epub, graph, images, *, direct_captions=False):
     nodes = {n["id"]: n for n in graph["nodes"]}
     figures = {
         node["id"]: {_caption_key(value) for value in (
@@ -110,7 +111,8 @@ def _label_claims(epub, graph, images):
         if item is None:
             continue
         owner = _owner(item, spine)
-        linked = _caption_links(owner, item, spine, {})
+        linked = _caption_links(owner, item, spine,
+                                [node for node in owner if node in spine.path] if direct_captions else {})
         if not linked:
             if owner is item and (parent := spine.parent[item]) is not None and not _value(parent):
                 owner = parent

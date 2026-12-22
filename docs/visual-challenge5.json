@@ -1,0 +1,1470 @@
+{
+  "bundle_sha256": "0d267983b81c80d07e0ce35e9dd8e5f754c49d280a0b0dbd226cf60833e8cb83",
+  "documents": {
+    "civic-qld-banana": {
+      "calibre": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 14,
+            "pixels": {
+              "unassessed": 12
+            },
+            "reviewed": 12
+          }
+        },
+        "epub_sha256": "2560e602ad74dc3a322b6c83aabaaf479f4d954aff0ad81229346df2858c6ac9",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "case-1-site",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r012",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r014",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-15",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-16",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-17",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "case-2-site",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r024",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-27",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "case-3-site",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r036",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-37",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 25,
+        "status": "compared"
+      },
+      "pymupdf": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 14,
+            "pixels": {
+              "unassessed": 12
+            },
+            "reviewed": 12
+          }
+        },
+        "epub_sha256": "067b0fbd93f0f76b0863ab904560357164f7e5044c55fde10f9466887acdf3a5",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "case-1-site",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r012",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r014",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-15",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-16",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-17",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "case-2-site",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r024",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-27",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "case-3-site",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r036",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-37",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 0,
+        "status": "compared"
+      },
+      "vermicell": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 14,
+            "pixels": {
+              "unassessed": 12
+            },
+            "reviewed": 12
+          }
+        },
+        "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "case-1-site",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r012",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r014",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-15",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-16",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-17",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "case-2-site",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r024",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-27",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "case-3-site",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r036",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "photo-37",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 12,
+        "status": "compared"
+      }
+    },
+    "civic-wmde-cc-guide": {
+      "calibre": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 1,
+            "pixels": {
+              "unassessed": 1
+            },
+            "reviewed": 1
+          }
+        },
+        "epub_sha256": "9741d20264bcb0b0efc757b6df68012d5250f9e3faa82c0e0d9b753ea70278c0",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "publisher-mark",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 12,
+        "status": "compared"
+      },
+      "pymupdf": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 1,
+            "pixels": {
+              "unassessed": 1
+            },
+            "reviewed": 1
+          }
+        },
+        "epub_sha256": "eb50ba214eb2b7649f99a28a473b7b1cd5de4ace98f6290160d5e19390eeb0f0",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "publisher-mark",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 0,
+        "status": "compared"
+      },
+      "vermicell": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 1,
+            "pixels": {
+              "unassessed": 1
+            },
+            "reviewed": 1
+          }
+        },
+        "epub_sha256": "d24ce5e64823f9b36705d3c1c9aa82ee6d4064ff1663c198c1ad87d852d62353",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "publisher-mark",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 2,
+        "status": "compared"
+      }
+    },
+    "hal-licenses-slides-fr": {
+      "calibre": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 1,
+            "pixels": {
+              "unassessed": 1
+            },
+            "reviewed": 1
+          }
+        },
+        "epub_sha256": "fb09fa5a66cc0744961ae39dcc71d3292d3edab4b85f07b211ca040249ccc802",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "cc-symbol-key",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 3,
+        "status": "compared"
+      },
+      "pymupdf": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 1,
+            "pixels": {
+              "unassessed": 1
+            },
+            "reviewed": 1
+          }
+        },
+        "epub_sha256": "2d2e538f777c7b93808105e62726e5c139dfde4e26835d3e01a3d0150a21251b",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "cc-symbol-key",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 0,
+        "status": "compared"
+      },
+      "vermicell": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 1,
+            "pixels": {
+              "unassessed": 1
+            },
+            "reviewed": 1
+          }
+        },
+        "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "cc-symbol-key",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 6,
+        "status": "compared"
+      }
+    },
+    "plos-one-0337884": {
+      "calibre": {
+        "counts": {
+          "display-math": {
+            "obligations": 23,
+            "pixels": {
+              "unassessed": 23
+            },
+            "reviewed": 23
+          },
+          "figure": {
+            "obligations": 7,
+            "pixels": {
+              "exact_pixels": 7
+            },
+            "reviewed": 7
+          }
+        },
+        "epub_sha256": "b78641334c1a94da30381fba3ffe45040a5be9e04af2d75b324ee46a394c9ec3",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e001",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e002",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e008",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e015",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e016",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e025",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e027",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e035",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e037",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e038",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e044",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e045",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e046",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e047",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e054",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e055",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e057",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e058",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e059",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [
+              "pone.0337884.g001"
+            ],
+            "id": "pone.0337884.g001",
+            "image_id": "2:1114",
+            "kind": "figure",
+            "label": "agrees",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [
+              "pone.0337884.g002"
+            ],
+            "id": "pone.0337884.g002",
+            "image_id": "2:1305",
+            "kind": "figure",
+            "label": "agrees",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e139",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [
+              "pone.0337884.g003"
+            ],
+            "id": "pone.0337884.g003",
+            "image_id": "2:1401",
+            "kind": "figure",
+            "label": "agrees",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e143",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [
+              "pone.0337884.g004"
+            ],
+            "id": "pone.0337884.g004",
+            "image_id": "2:1429",
+            "kind": "figure",
+            "label": "agrees",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e147",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [
+              "pone.0337884.g005"
+            ],
+            "id": "pone.0337884.g005",
+            "image_id": "2:1567",
+            "kind": "figure",
+            "label": "agrees",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e184",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [
+              "pone.0337884.g006"
+            ],
+            "id": "pone.0337884.g006",
+            "image_id": "2:1787",
+            "kind": "figure",
+            "label": "agrees",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [
+              "pone.0337884.g007"
+            ],
+            "id": "pone.0337884.g007",
+            "image_id": "2:2061",
+            "kind": "figure",
+            "label": "agrees",
+            "pixels": "exact_pixels"
+          }
+        ],
+        "spine_rasters": 9,
+        "status": "compared"
+      },
+      "pymupdf": {
+        "counts": {
+          "display-math": {
+            "obligations": 23,
+            "pixels": {
+              "unassessed": 23
+            },
+            "reviewed": 23
+          },
+          "figure": {
+            "obligations": 7,
+            "pixels": {
+              "unassessed": 7
+            },
+            "reviewed": 7
+          }
+        },
+        "epub_sha256": "457be7862fdc73720de89db9255e01cecf0d2005f0915de5f2297af125e3562a",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e001",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e002",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e008",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e015",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e016",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e025",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e027",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e035",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e037",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e038",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e044",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e045",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e046",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e047",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e054",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e055",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e057",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e058",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e059",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g002",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e139",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g003",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e143",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g004",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e147",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g005",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e184",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g006",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g007",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 0,
+        "status": "compared"
+      },
+      "vermicell": {
+        "counts": {
+          "display-math": {
+            "obligations": 23,
+            "pixels": {
+              "unassessed": 23
+            },
+            "reviewed": 23
+          },
+          "figure": {
+            "obligations": 7,
+            "pixels": {
+              "unassessed": 7
+            },
+            "reviewed": 7
+          }
+        },
+        "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e001",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e002",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e008",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e015",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e016",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e025",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e027",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e035",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e037",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e038",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e044",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e045",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e046",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e047",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e054",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e055",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e057",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e058",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e059",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g002",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e139",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g003",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e143",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g004",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e147",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g005",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "pone.0337884.e184",
+            "kind": "display-math",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g006",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "pone.0337884.g007",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 30,
+        "status": "compared"
+      }
+    },
+    "sbc-0087-ar-en": {
+      "calibre": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 12,
+            "pixels": {
+              "ambiguous": 2,
+              "exact_pixels": 7,
+              "unassessed": 3
+            },
+            "reviewed": 12
+          }
+        },
+        "epub_sha256": "d785bf7a566012ddcab0072d397525fbc0b0683289952fa467763c576742fc58",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "source_image",
+            "id": "p001-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "ambiguous"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r005",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "p002-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "ambiguous"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [],
+            "id": "p003-r001",
+            "image_id": "1:36",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [],
+            "id": "p004-r001",
+            "image_id": "1:42",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [],
+            "id": "p005-r001",
+            "image_id": "1:48",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [],
+            "id": "p006-r001",
+            "image_id": "1:54",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [],
+            "id": "p007-r001",
+            "image_id": "1:61",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [],
+            "id": "p008-r001",
+            "image_id": "1:67",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "source_image",
+            "claimed_ids": [],
+            "id": "p009-r001",
+            "image_id": "1:74",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "exact_pixels"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p010-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p010-r008",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 17,
+        "status": "compared"
+      },
+      "pymupdf": {
+        "counts": {
+          "display-math": {
+            "obligations": 0,
+            "pixels": {},
+            "reviewed": 0
+          },
+          "figure": {
+            "obligations": 12,
+            "pixels": {
+              "unassessed": 12
+            },
+            "reviewed": 12
+          }
+        },
+        "epub_sha256": "72ea0e5b9435bec7792f63908c4c9c3ff62c3071de01360931057f26b316889d",
+        "extraction_issues": [],
+        "results": [
+          {
+            "basis": "source_image",
+            "id": "p001-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p001-r005",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "p002-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "p003-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "p004-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "p005-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "p006-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "p007-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "p008-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "source_image",
+            "id": "p009-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p010-r001",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          },
+          {
+            "basis": "rendered_crop",
+            "id": "p010-r008",
+            "kind": "figure",
+            "label": "unassessed",
+            "pixels": "unassessed"
+          }
+        ],
+        "spine_rasters": 0,
+        "status": "compared"
+      },
+      "vermicell": {
+        "status": "refused"
+      }
+    }
+  },
+  "official": false,
+  "version": 1
+}

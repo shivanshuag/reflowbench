@@ -89,6 +89,83 @@ class ReflowControlsTest(unittest.TestCase):
             rows = score_placements(epub, graph, objective=True).values()
             self.assertEqual([row["structure"] for row in rows], [None, None])
 
+    def test_flattened_rows_require_independent_headers_and_row_keys(self):
+        def cell(text, role="cell"):
+            return {"text": text, "role": role, "rowspan": 1, "colspan": 1}
+
+        caption = "Table 1. Recorded maximum at x."
+        doi = "https://doi.org/10.1371/example"
+        graph = {"nodes": [
+            {"id": "t", "kind": "table", "captions": ["c"], "rows": [
+                [cell(text, "column-header") for text in ("Row", "Start", "End")],
+                [cell("A"), cell("x2"), cell("8")],
+                [cell("B"), cell("4"), cell("6")],
+            ]},
+            {"id": "c", "kind": "caption", "text": caption + "\n" + doi},
+            {"id": "in-caption", "kind": "inline-math", "anchor": "c", "text": "x",
+             "offset": caption.index("x."), "end": caption.index("x.") + 1,
+             "mathml": MATH.format("<mi>x</mi>")},
+            {"id": "in-table", "kind": "inline-math", "anchor": "t", "text": "x2", "offset": 0,
+             "end": 2, "cell": {"row": 1, "col": 1, "offset": 0, "end": 2},
+             "mathml": MATH.format("<msup><mi>x</mi><mn>2</mn></msup>")},
+        ]}
+        rendered = f"<p>{caption} Row</p><p>Start End</p><p>A x<sup>2</sup> 8 B 4 6</p><p>{doi}</p>"
+        with TemporaryDirectory() as folder:
+            epub = Path(folder) / "math.epub"
+            for markup, expected in (
+                (rendered, (True, True)),
+                (rendered.replace("8 B", "8</p><p>B"), (True, True)),
+                (rendered.replace("sup", "sub"), (True, False)),
+                (rendered.replace("A x<sup>2</sup> 8", "A 8 x<sup>2</sup>"), (True, False)),
+                (rendered.replace("A x<sup>2</sup> 8", "A 8"), (True, None)),
+                (rendered.replace("x<sup>2</sup>", "<span hidden='hidden'>x2</span>"), (True, None)),
+                (rendered.replace("Start End", "End Start"), (True, None)),
+                (rendered.replace("<p>Start End", "<p hidden='hidden'>Start End"), (None, None)),
+                (rendered.replace(" B 4 6", " A 4 6"), (True, None)),
+                (rendered.replace("at x.", "at y."), (False, True)),
+                (rendered.replace("<p>Start End</p>", "<p>Elsewhere Start End</p>"), (True, True)),
+                (rendered + f"<p>{doi}</p>", (None, None)),
+                (f"<p>{caption} Row</p>" + rendered, (None, None)),
+            ):
+                with self.subTest(markup=markup):
+                    write_epub(epub, markup)
+                    rows = score_placements(epub, graph, objective=True)
+                    self.assertEqual(tuple(row["structure"] for row in rows.values()), expected)
+
+            graph["nodes"][0]["rows"].append([cell("C"), cell("7")])
+            write_epub(epub, rendered)
+            rows = score_placements(epub, graph, objective=True)
+            self.assertEqual(tuple(row["structure"] for row in rows.values()), (True, None))
+
+    def test_adjacent_caption_math_uses_a_terminal_mathml_text_word(self):
+        prefix = "Figure 1. Computed parameters at "
+        caption = prefix + "B=1 for t∈[0,1]."
+        left = "B=1 for"
+        start = len(prefix)
+        right = start + len(left) + 1
+        graph = {"nodes": [
+            {"id": "c", "kind": "caption", "text": caption},
+            {"id": "left", "kind": "inline-math", "anchor": "c", "text": left,
+             "offset": start, "end": start + len(left),
+             "mathml": MATH.format("<mrow><mi>B</mi><mo>=</mo><mn>1</mn><mtext>for</mtext></mrow>")},
+            {"id": "right", "kind": "inline-math", "anchor": "c", "text": "t∈[0,1]",
+             "offset": right, "end": len(caption) - 1,
+             "mathml": MATH.format("<mrow><mi>t</mi><mo>∈</mo><mo>[</mo><mn>0</mn>"
+                                   "<mo>,</mo><mn>1</mn><mo>]</mo></mrow>")},
+        ]}
+        with TemporaryDirectory() as folder:
+            epub = Path(folder) / "math.epub"
+            for suffix, expected in (
+                ("B=1 for t∈[0,1].", (True, True)),
+                ("B=2 <em>for</em><br/> q∈[0,1].", (False, False)),
+                ("B=1 for for t∈[0,1].", (None, None)),
+                ("B=1 fort∈[0,1].", (None, None)),
+            ):
+                with self.subTest(suffix=suffix):
+                    write_epub(epub, f"<figcaption>{prefix}{suffix}</figcaption>")
+                    rows = score_placements(epub, graph, objective=True)
+                    self.assertEqual(tuple(row["structure"] for row in rows.values()), expected)
+
     def test_caption_math_ignores_only_unreferenced_separate_doi_line(self):
         prefix, suffix = "Figure 1. Local maximum at ", " in the observed series."
         caption, doi = prefix + "x" + suffix, "https://doi.org/10.1371/example"

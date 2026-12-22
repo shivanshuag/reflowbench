@@ -201,13 +201,19 @@ def editorial_ordered(target, text):
             "bounded": False}
 
 
-def measure_document(args, record, ledgers):
+def reviewed_document(args, record):
     identifier = record["id"]
     actual, data, plan = load_bundle(args, identifier)
     require(actual == record, f"Frozen source bundle differs for {identifier}")
     _, elements, order = load_plan(data["reference"], plan, data["pdf"])
     evidence = read_json(data["evidence"])
     routed = set(evidence_axes(evidence, None)["excluded_ids"])
+    return data, elements, order, routed
+
+
+def measure_document(args, record, ledgers, *, tracks=TRACKS, reviewed=None):
+    identifier = record["id"]
+    _, elements, order, routed = reviewed_document(args, record) if reviewed is None else reviewed
     units = [{"id": key, "text": elements[key]["phrase"]} for key in order if key not in routed]
     retained = [elements[key]["phrase"] for key in order]
     excluded = {row["phrase"] for row in elements.values() if row["disposition"] == "exclude"}
@@ -225,7 +231,7 @@ def measure_document(args, record, ledgers):
                                                 for key in ("edits", "ref_chars", "bounded")}}
         alignments[name] = details
     pairs, common_units = {}, {}
-    for track, names in TRACKS.items():
+    for track, names in tracks.items():
         common_units[track] = track_intersection(units, names, alignments)
         for left, right in combinations(names, 2):
             common = intersection(units, {"baseline": alignments[left], "candidate": alignments[right]})

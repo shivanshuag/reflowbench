@@ -97,6 +97,159 @@ def _caption_slots(titles, equations, element):
     return align_slots(titles[-1], equations, None, objective=True, tokens=tokens)
 
 
+def _flat_words(tokens):
+    words = []
+    word = []
+    for char, roles in tokens:
+        if char.isspace() or isinstance(char, _Opaque) and _tag(char.node) == "br":
+            if word:
+                words.append(word)
+                word = []
+        else:
+            word.append((char, roles))
+    if word:
+        words.append(word)
+    return words
+
+
+def _flat_key(tokens):
+    return unicodedata.normalize("NFKC", "".join(char for char, _ in tokens))
+
+
+def _flat_rows(source, content):
+    """Locate whitespace-delimited cells using a column header and distinct row keys."""
+    rows = source["rows"]
+    first = next((index for index, row in enumerate(rows)
+                  if len(row) >= 2 and all(cell.get("role") == "cell" for cell in row[1:])), len(rows))
+    data = rows[first:]
+    if first == 0 or len(data) < 2:
+        return {}
+    width = len(data[0])
+    if any(len(row) != width or any(cell.get("colspan", 1) != 1 or cell.get("rowspan", 1) != 1
+                                    for cell in row) for row in data):
+        return {}
+    headers = rows[first - 1]
+    if len(headers) not in (width, width - 1):
+        return {}
+    column_keys = [unicodedata.normalize("NFKC", cell["text"]) for cell in headers[-(width - 1):]]
+    row_keys = [unicodedata.normalize("NFKC", row[0]["text"]) for row in data]
+    if (len(set(column_keys)) != len(column_keys) or len(set(row_keys)) != len(row_keys)
+        or any(not key or len(key.split()) != 1 for key in column_keys + row_keys)):
+        return {}
+    words = [_flat_words(tokens) for tokens in content]
+    keys = [list(map(_flat_key, line)) for line in words]
+    positions = defaultdict(list)
+    for line_no, line in enumerate(keys):
+        for index, key in enumerate(line):
+            if key in row_keys:
+                positions[key].append((line_no, index))
+    if any(len(positions[key]) > 1 for key in row_keys):
+        return {}
+    located = [(i, positions[key][0]) for i, key in enumerate(row_keys) if positions[key]]
+    ordered = [position for _, position in located]
+    if len(ordered) < 2 or ordered != sorted(ordered):
+        return {}
+    header_end, within = ordered[0]
+    heading = [*keys[:header_end], keys[header_end][:within]]
+    if sum(line[i:i + len(column_keys)] == column_keys
+           for line in heading for i in range(len(line))) != 1:
+        return {}
+    result = {}
+    for i, (row_index, (line_no, start)) in enumerate(located):
+        stop = len(keys[line_no])
+        if i + 1 < len(ordered) and ordered[i + 1][0] == line_no:
+            stop = ordered[i + 1][1]
+        # Within a whitespace-delimited run, score rows whose source cells
+        # can each occupy one field without treating internal spaces as cuts.
+        row = words[line_no][start:stop]
+        if (len(row) != width or any(len(cell["text"].split()) != 1 for cell in data[row_index])
+            or any(char == BARRIER and (len(field) != 1 or not isinstance(char, _Opaque)
+                                        or char.node.tag != MATHML + "math")
+                   for field in row for char, _ in field)):
+            continue
+        for col, tokens in enumerate(row):
+            result[first + row_index, col] = tokens
+    return result
+
+
+def _flattened_tables(nodes, grouped, roots, parents):
+    """Find paragraph tables between a unique numbered caption and its DOI marker."""
+    candidates, markers = defaultdict(list), defaultdict(list)
+    numbered = re.compile(r"^((?:Table|Fig(?:ure)?)\s+\d+\.)\s")
+    for paragraph in roots["p"]:
+        value = _value(paragraph)
+        if match := numbered.match(value):
+            candidates[match[1]].append(paragraph)
+        elif value.startswith("https://doi.org/"):
+            markers[value].append(paragraph)
+    cells, captions = {}, {}
+    for source in nodes.values():
+        if (source["kind"] != "table" or not source.get("rows") or len(source.get("captions", ())) != 1
+            or any(not isinstance(row, list) or not row or
+                   any(not isinstance(cell, dict) or not isinstance(cell.get("text"), str) for cell in row)
+                   for row in source["rows"])):
+            continue
+        caption_id = source["captions"][0]
+        caption = nodes.get(caption_id)
+        if caption is None or not isinstance(caption.get("text"), str):
+            continue
+        equations = sorted(grouped.get((caption_id, None), ()), key=interval)
+        titles = _caption_texts(caption["text"], equations)
+        label = numbered.match(titles[-1])
+        if len(titles) != 2 or label is None:
+            continue
+        choices = candidates[label[1]]
+        links = markers[titles[0][len(titles[-1]):].strip()]
+        if len(choices) != 1 or len(links) != 1:
+            continue
+        start, end = choices[0], links[0]
+        parent = parents.get(start)
+        if parent is None or parents.get(end) is not parent:
+            continue
+        ancestor = parent
+        while ancestor is not None and _tag(ancestor) not in {"table", "figure"} and ancestor.get("role") not in {"table", "figure"}:
+            ancestor = parents.get(ancestor)
+        if ancestor is not None:
+            continue
+        siblings = list(parent)
+        region = siblings[siblings.index(start) + 1:siblings.index(end)]
+        if not region or any(_hidden(node) or _tag(node) != "p" or numbered.match(_value(node))
+                             or _value(node).startswith("https://") for node in region):
+            continue
+        if any(_tag(child) in {"img", "svg", "table", "figure"} for node in (start, *region) for child in node.iter()):
+            continue
+        tokens = list(_stream(start, identify=True))
+        matches = []
+        header_prefixes = set()
+        running = ""
+        for cell in source["rows"][0]:
+            running += compact(unicodedata.normalize("NFKC", cell["text"]))
+            if len(running) >= 2:
+                header_prefixes.add(running)
+        cuts = [len(tokens)]
+        suffix = ""
+        longest = max(map(len, header_prefixes), default=0)
+        for cut in range(len(tokens) - 1, 0, -1):
+            char = tokens[cut][0]
+            if char.isspace() or isinstance(char, _Opaque) and _tag(char.node) == "br":
+                if not tokens[cut - 1][0].isspace() and unicodedata.normalize("NFKC", suffix) in header_prefixes:
+                    cuts.append(cut)
+            else:
+                suffix = char + suffix
+                if len(suffix) > longest:
+                    break
+        for cut in cuts:
+            match = align_slots(titles[-1], equations, None, objective=True, tokens=tokens[:cut])
+            if match is not None:
+                matches.append((match, tokens[cut:]))
+        if len(matches) == 1:
+            match, trailer = matches[0]
+            captions[caption_id] = match
+            content = [trailer, *(list(_stream(node, identify=True)) for node in region)]
+            cells[source["id"]] = _flat_rows(source, content)
+    return cells, captions
+
+
 def _top_level_commas(tokens):
     closers = {"(": ")", "[": "]", "{": "}"}
     stack, commas = [], 0
@@ -118,15 +271,22 @@ def _top_level_commas(tokens):
 def align_slots(text, equations, element, *, objective=False, tokens=None):
     """Resolve constrained gaps while preserving source span and DOM positions."""
     if tokens is None:
-        tokens = _stream(element, identify=True)
-    stream = [(char, roles) for char, roles in tokens if not char.isspace() and not (isinstance(char, _Opaque) and _tag(char.node) == "br")]
+        tokens = list(_stream(element, identify=True))
+    stream = []
+    word_breaks = {0}
+    for char, roles in tokens:
+        if char.isspace() or isinstance(char, _Opaque) and _tag(char.node) == "br":
+            word_breaks.add(len(stream))
+        else:
+            stream.append((char, roles))
+    word_breaks.add(len(stream))
     observed = "".join(char for char, _ in stream)
     measure = compare_slot if objective else math_axes
     native_positions = {position for position, (char, _) in enumerate(stream)
                         if isinstance(char, _Opaque) and char.node.tag == MATHML + "math"}
     explicit_slots = objective and len(native_positions) == len(equations)
     pieces = _prose_pieces(text, equations)
-    comma_counts = {}
+    comma_counts, trailing_words = {}, {}
     if objective and not explicit_slots:
         for i, equation in enumerate(equations):
             if ((i > 0 and not pieces[i]) or (i + 1 < len(equations) and not pieces[i + 1])):
@@ -134,6 +294,12 @@ def align_slots(text, equations, element, *, objective=False, tokens=None):
                 literal = compact(text[start:end])
                 if literal.endswith(",") and (count := _top_level_commas((c, ()) for c in literal)):
                     comma_counts[i] = count
+                if i + 1 < len(equations) and not pieces[i + 1]:
+                    word = re.search(r"\s+([^\W\d_]{2,})\Z", text[start:end])
+                    if word:
+                        leaves = [item for item in ET.fromstring(equation["mathml"]).iter() if not len(item)]
+                        if leaves and leaves[-1].tag == MATHML + "mtext" and leaves[-1].text == word[1]:
+                            trailing_words[i] = word[1]
 
     @lru_cache(maxsize=None)
     def match(slot, cursor):
@@ -155,6 +321,11 @@ def align_slots(text, equations, element, *, objective=False, tokens=None):
                 or _top_level_commas(stream[cursor:stop]) != comma_counts[slot]
             ):
                 continue
+            if slot in trailing_words:
+                word = trailing_words[slot]
+                if (stop - len(word) < cursor or stop - len(word) not in word_breaks or stop not in word_breaks
+                    or observed[stop - len(word):stop] != word or any(roles for _, roles in stream[stop - len(word):stop])):
+                    continue
             if any(char == BARRIER and not isinstance(char, _Opaque) for char, _ in stream[cursor:stop]):
                 continue
             score, tails = match(slot + 1, stop)
@@ -513,6 +684,10 @@ def score_placements(epub_path, effective_graph, *, objective=False):
         spine = semantic_spine()
         return linear_tables.locate(spine, effective_graph) if spine is not None else {}
 
+    @lru_cache(maxsize=None)
+    def flattened():
+        return _flattened_tables(nodes, grouped, roots, parents)
+
     def profile(anchor, equations):
         return (anchor["text"], tuple((*interval(eq), notation_key(eq["mathml"])) for eq in equations))
 
@@ -555,6 +730,9 @@ def score_placements(epub_path, effective_graph, *, objective=False):
                 titles = titles[:1]
             matches = [matched for element in candidates
                        if (matched := _caption_slots(titles, equations, element)) is not None]
+            if not matches and caption_contexts[context] == 1:
+                if (matched := flattened()[1].get(anchor_id)) is not None:
+                    matches = [matched]
         else:
             matches = [matched for element in candidates
                        if (matched := align_slots(title, equations, element, objective=objective)) is not None]
@@ -570,6 +748,11 @@ def score_placements(epub_path, effective_graph, *, objective=False):
                     candidates = [segments[0]]
                     matched = align_slots(title, equations, segments[0], objective=True)
                     matches = [matched] if matched is not None else []
+                elif not segments:
+                    tokens = flattened()[0].get(anchor_id, {}).get(cell)
+                    if tokens is not None:
+                        matched = align_slots(title, equations, None, objective=True, tokens=tokens)
+                        matches = [matched] if matched is not None else []
         fallback = {"placement": None, "coverage": None, "structure": None}
         if not matches and cell is not None and candidates:
             fallback = dict.fromkeys(fallback, False)
