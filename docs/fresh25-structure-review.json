@@ -1,0 +1,41 @@
+{
+  "scope": "diagnostic spot checks of pinned PDFs and archived EPUB spines",
+  "items": [
+    {
+      "id": "pmc12704617",
+      "tool": "vermicell",
+      "source_node": 5921,
+      "pdf_page": 35,
+      "object": "Table 11",
+      "observation": "The PDF shows a two-level header with data below. Vermicell retained the cell texts and spans in the mapped table. Three cells in the second header row changed from th to td and the second header row moved out of the header group."
+    },
+    {
+      "id": "pmc12704617",
+      "tool": "vermicell",
+      "source_node": 3829,
+      "pdf_page": 16,
+      "observation": "The figure screenshot, including the three annotations and their labels, agrees visually with the exact decoded raster match."
+    },
+    {
+      "id": "pmc12852775",
+      "tool": "calibre",
+      "source_node": 519,
+      "pdf_page": 8,
+      "observation": "The 3D surface and color scale agree visually with the exact decoded raster match."
+    },
+    {
+      "id": "pmc12646748",
+      "tool": "vermicell",
+      "source_node": 1097,
+      "pdf_page": 7,
+      "observation": "The line chart is recognizable in both artifacts. The size and local annotation appearance differ in the comparison, so this remains a similarity review."
+    },
+    {
+      "id": "pmc12852775",
+      "tool": "vermicell",
+      "source_node": 392,
+      "pdf_page": 4,
+      "observation": "The same diagram is recognizable in both artifacts. Differences in scale and spacing leave this as a similarity review."
+    }
+  ]
+}
