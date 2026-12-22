@@ -42,6 +42,31 @@ class ReflowControlsTest(unittest.TestCase):
             write_epub(epub, f"<p>{prefix}xy{suffix}</p>")
             self.assertTrue(all(row["placement"] is None for row in score_placements(epub, graph, objective=True).values()))
 
+    def test_adjacent_text_equations_use_balanced_top_level_commas(self):
+        prefix, suffix = "These measurements produced ", " in the final experiment."
+        literals = ("f(x,y),", "g(z),", "h(t)")
+        graph = {"nodes": [
+            {"id": "p", "kind": "paragraph", "text": prefix + " ".join(literals) + suffix},
+        ]}
+        offset = len(prefix)
+        for i, literal in enumerate(literals):
+            graph["nodes"].append({"id": str(i), "kind": "inline-math", "anchor": "p",
+                                   "text": literal, "offset": offset, "end": offset + len(literal),
+                                   "mathml": MATH.format(f"<mtext>{literal}</mtext>")})
+            offset += len(literal) + 1
+        with TemporaryDirectory() as folder:
+            epub = Path(folder) / "math.epub"
+            for rendering, expected in (
+                ("f(x,y), g(z), h(t)", [True] * 3),
+                ("f(x,y), q(z), h(t)", [True, False, True]),
+                ("f(x,y) g(z), h(t)", [None] * 3),
+                ("f(x,y, g(z), h(t)", [None] * 3),
+            ):
+                with self.subTest(rendering=rendering):
+                    write_epub(epub, f"<p>{prefix}{rendering}{suffix}</p>")
+                    rows = score_placements(epub, graph, objective=True)
+                    self.assertEqual([row["structure"] for row in rows.values()], expected)
+
     def test_repeated_source_paragraphs_require_full_output_multiplicity(self):
         prefix, suffix = "These measurements produced ", " in the final experiment."
         native = MATH.format("<mi>x</mi>")
@@ -63,6 +88,61 @@ class ReflowControlsTest(unittest.TestCase):
             write_epub(epub, paragraph + paragraph.replace(native, "y"))
             rows = score_placements(epub, graph, objective=True).values()
             self.assertEqual([row["structure"] for row in rows], [None, None])
+
+    def test_caption_math_ignores_only_unreferenced_separate_doi_line(self):
+        prefix, suffix = "Figure 1. Local maximum at ", " in the observed series."
+        caption, doi = prefix + "x" + suffix, "https://doi.org/10.1371/example"
+        formula = MATH.format("<mi>x</mi>")
+        graph = {"nodes": [
+            {"id": "c", "kind": "caption", "text": caption + "\n" + doi},
+            {"id": "e", "kind": "inline-math", "anchor": "c", "text": "x", "offset": len(prefix),
+             "end": len(prefix) + 1, "mathml": formula},
+        ]}
+        short = f"<figcaption>{caption}</figcaption>"
+        full = f"<figcaption>{caption}<br/>{doi}</figcaption>"
+        with TemporaryDirectory() as folder:
+            epub = Path(folder) / "math.epub"
+            scenarios = (
+                (short + f'<p><a href="{doi}">{doi}</a></p>', True),
+                (short, True),
+                (full, True),
+                (f"<figcaption>{prefix}y{suffix}</figcaption>", False),
+                (short + full, None),
+                (short + short, None),
+            )
+            for markup, expected in scenarios:
+                with self.subTest(markup=markup):
+                    write_epub(epub, markup)
+                    self.assertIs(score_placements(epub, graph, objective=True)["e"]["structure"], expected)
+            write_epub(epub, short)
+            self.assertIsNone(score_placements(epub, graph)["e"]["structure"])
+            graph["nodes"][0]["text"] = caption + " " + doi
+            self.assertIsNone(score_placements(epub, graph, objective=True)["e"]["structure"])
+            graph["nodes"][0]["text"] = caption + "\n" + doi
+            offset = len(caption) + 1 + doi.index("example")
+            graph["nodes"].append({"id": "d", "kind": "inline-math", "anchor": "c",
+                                   "text": "example", "offset": offset, "end": offset + len("example"),
+                                   "mathml": MATH.format("<mi>example</mi>")})
+            rows = score_placements(epub, graph, objective=True)
+            self.assertEqual([row["structure"] for row in rows.values()], [None, None])
+
+    def test_formula_at_caption_end_has_one_match_when_doi_stays_in_element(self):
+        prefix = "Figure 1. The chosen parameter is "
+        doi, wrong = "https://doi.org/10.1371/real", "https://doi.org/10.1371/wrong"
+        graph = {"nodes": [
+            {"id": "c", "kind": "caption", "text": prefix + "x\n" + doi},
+            {"id": "e", "kind": "inline-math", "anchor": "c", "text": "x", "offset": len(prefix),
+             "end": len(prefix) + 1, "mathml": MATH.format("<mi>x</mi>")},
+        ]}
+        with TemporaryDirectory() as folder:
+            epub = Path(folder) / "math.epub"
+            for markup, expected in (
+                (f"x<br/>{doi}", True), (f"x<br/>{wrong}", True),
+                (f"y<br/>{wrong}", False), (f"x {wrong}", None),
+            ):
+                with self.subTest(markup=markup):
+                    write_epub(epub, f"<figcaption>{prefix}{markup}</figcaption>")
+                    self.assertIs(score_placements(epub, graph, objective=True)["e"]["structure"], expected)
 
     def test_card_values_keep_column_identity_and_script_markup(self):
         def cell(text, role="cell"):
@@ -88,6 +168,38 @@ class ReflowControlsTest(unittest.TestCase):
             ):
                 write_epub(epub, markup)
                 self.assertIs(score_placements(epub, graph, objective=True)["e"]["structure"], expected)
+
+    def test_linear_table_uses_unique_cell_boundaries_and_preserves_script_markup(self):
+        def cell(text, role="cell"):
+            return {"text": text, "role": role, "rowspan": 1, "colspan": 1}
+
+        caption, doi = "Table 1. Experiment outcomes.", "https://doi.org/10.1371/example"
+        graph = {"nodes": [
+            {"id": "t", "kind": "table", "captions": ["c"], "rows": [
+                [cell(text, "column-header") for text in ("Series", "Outcome")],
+                [cell("A"), cell("x2")],
+            ]},
+            {"id": "c", "kind": "caption", "text": caption + "\n" + doi, "links": [{"href": doi}]},
+            {"id": "e", "kind": "inline-math", "anchor": "t", "text": "x2", "offset": 0, "end": 2,
+             "cell": {"row": 1, "col": 1, "offset": 0, "end": 2},
+             "mathml": MATH.format("<msup><mi>x</mi><mn>2</mn></msup>")},
+        ]}
+        html = f"<p>{caption}</p><p>Series</p><p>Outcome</p><p>A</p><p>x<sup>2</sup></p><p>{doi}</p>"
+        with TemporaryDirectory() as folder:
+            epub = Path(folder) / "math.epub"
+            for markup, expected in (
+                (html, (True, True, True)),
+                (html.replace("sup", "sub"), (True, True, False)),
+                (html.replace("x<sup>", "y<sup>"), (True, False, False)),
+                (html.replace("<p>A</p>", ""), (None, None, None)),
+                (html + f"<p>{doi}</p>", (None, None, None)),
+            ):
+                with self.subTest(markup=markup):
+                    write_epub(epub, markup)
+                    row = score_placements(epub, graph, objective=True)["e"]
+                    self.assertEqual(tuple(row[axis] for axis in ("placement", "coverage", "structure")), expected)
+            write_epub(epub, html)
+            self.assertIsNone(score_placements(epub, graph)["e"]["placement"])
 
     def test_table_divider_does_not_shift_math_cell_coordinates(self):
         def cell(text, role="cell", width=1):

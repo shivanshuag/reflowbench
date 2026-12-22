@@ -44,6 +44,20 @@
           "splits": 3,
           "unknown": 3
         },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
+        },
         "main_order": {
           "accuracy": 1.0,
           "comparable": 3,
@@ -431,6 +445,20 @@
           "splits": 6,
           "unknown": 0
         },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
+        },
         "main_order": {
           "accuracy": null,
           "comparable": 0,
@@ -817,6 +845,20 @@
           "passed": 0,
           "splits": 0,
           "unknown": 9
+        },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
         },
         "main_order": {
           "accuracy": null,
@@ -1207,6 +1249,20 @@
           "splits": 2,
           "unknown": 24
         },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
+        },
         "main_order": {
           "accuracy": 1.0,
           "comparable": 39,
@@ -1589,6 +1645,20 @@
           "splits": 73,
           "unknown": 0
         },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
+        },
         "main_order": {
           "accuracy": 1.0,
           "comparable": 78,
@@ -1970,6 +2040,20 @@
           "passed": 58,
           "splits": 1,
           "unknown": 19
+        },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
         },
         "main_order": {
           "accuracy": 1.0,
@@ -2355,6 +2439,20 @@
           "splits": 5,
           "unknown": 0
         },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
+        },
         "main_order": {
           "accuracy": 1.0,
           "comparable": 6,
@@ -2738,6 +2836,20 @@
           "splits": 4,
           "unknown": 0
         },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
+        },
         "main_order": {
           "accuracy": 1.0,
           "comparable": 2,
@@ -3120,6 +3232,20 @@
           "passed": 6,
           "splits": 0,
           "unknown": 1
+        },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
         },
         "main_order": {
           "accuracy": 1.0,
@@ -3514,33 +3640,125 @@
             "running_text": {
               "dimensions": {
                 "coverage": {
-                  "denominator": 30,
-                  "fail": 10,
+                  "denominator": 42,
+                  "fail": 16,
                   "not_applicable": 0,
-                  "pass": 20,
-                  "unassessed": 52
+                  "pass": 26,
+                  "unassessed": 40
                 },
                 "joint": {
-                  "denominator": 30,
-                  "fail": 11,
+                  "denominator": 42,
+                  "fail": 17,
                   "not_applicable": 0,
-                  "pass": 19,
-                  "unassessed": 52
+                  "pass": 25,
+                  "unassessed": 40
                 },
                 "placement": {
-                  "denominator": 30,
+                  "denominator": 42,
                   "fail": 0,
                   "not_applicable": 0,
-                  "pass": 30,
-                  "unassessed": 52
+                  "pass": 42,
+                  "unassessed": 40
                 },
                 "structure": {
-                  "denominator": 30,
-                  "fail": 11,
+                  "denominator": 42,
+                  "fail": 17,
                   "not_applicable": 0,
-                  "pass": 19,
-                  "unassessed": 52
+                  "pass": 25,
+                  "unassessed": 40
                 }
+              },
+              "formula_ids_by_verdict": {
+                "placement=pass, coverage=fail, structure=fail": [
+                  "pone.0337884.e007",
+                  "pone.0337884.e030",
+                  "pone.0337884.e031",
+                  "pone.0337884.e033",
+                  "pone.0337884.e036",
+                  "pone.0337884.e039",
+                  "pone.0337884.e043",
+                  "pone.0337884.e053",
+                  "pone.0337884.e056",
+                  "pone.0337884.e067",
+                  "pone.0337884.e136",
+                  "pone.0337884.e148",
+                  "pone.0337884.e149",
+                  "pone.0337884.e192",
+                  "pone.0337884.e226",
+                  "pone.0337884.e240"
+                ],
+                "placement=pass, coverage=pass, structure=fail": [
+                  "pone.0337884.e021"
+                ],
+                "placement=pass, coverage=pass, structure=pass": [
+                  "pone.0337884.e010",
+                  "pone.0337884.e011",
+                  "pone.0337884.e024",
+                  "pone.0337884.e026",
+                  "pone.0337884.e028",
+                  "pone.0337884.e032",
+                  "pone.0337884.e034",
+                  "pone.0337884.e040",
+                  "pone.0337884.e041",
+                  "pone.0337884.e042",
+                  "pone.0337884.e048",
+                  "pone.0337884.e049",
+                  "pone.0337884.e051",
+                  "pone.0337884.e060",
+                  "pone.0337884.e061",
+                  "pone.0337884.e062",
+                  "pone.0337884.e068",
+                  "pone.0337884.e135",
+                  "pone.0337884.e150",
+                  "pone.0337884.e185",
+                  "pone.0337884.e186",
+                  "pone.0337884.e187",
+                  "pone.0337884.e188",
+                  "pone.0337884.e227",
+                  "pone.0337884.e241"
+                ],
+                "placement=unassessed, coverage=unassessed, structure=unassessed": [
+                  "pone.0337884.e003",
+                  "pone.0337884.e004",
+                  "pone.0337884.e005",
+                  "pone.0337884.e006",
+                  "pone.0337884.e009",
+                  "pone.0337884.e012",
+                  "pone.0337884.e013",
+                  "pone.0337884.e014",
+                  "pone.0337884.e017",
+                  "pone.0337884.e018",
+                  "pone.0337884.e019",
+                  "pone.0337884.e020",
+                  "pone.0337884.e022",
+                  "pone.0337884.e023",
+                  "pone.0337884.e029",
+                  "pone.0337884.e050",
+                  "pone.0337884.e052",
+                  "pone.0337884.e063",
+                  "pone.0337884.e064",
+                  "pone.0337884.e065",
+                  "pone.0337884.e066",
+                  "pone.0337884.e101",
+                  "pone.0337884.e102",
+                  "pone.0337884.e137",
+                  "pone.0337884.e138",
+                  "pone.0337884.e140",
+                  "pone.0337884.e141",
+                  "pone.0337884.e142",
+                  "pone.0337884.e144",
+                  "pone.0337884.e145",
+                  "pone.0337884.e146",
+                  "pone.0337884.e151",
+                  "pone.0337884.e152",
+                  "pone.0337884.e181",
+                  "pone.0337884.e182",
+                  "pone.0337884.e183",
+                  "pone.0337884.e189",
+                  "pone.0337884.e190",
+                  "pone.0337884.e191",
+                  "pone.0337884.e225"
+                ]
               },
               "obligations": 82
             },
@@ -3574,6 +3792,146 @@
                   "pass": 0,
                   "unassessed": 136
                 }
+              },
+              "formula_ids_by_verdict": {
+                "placement=unassessed, coverage=unassessed, structure=unassessed": [
+                  "pone.0337884.e069",
+                  "pone.0337884.e070",
+                  "pone.0337884.e071",
+                  "pone.0337884.e072",
+                  "pone.0337884.e073",
+                  "pone.0337884.e074",
+                  "pone.0337884.e075",
+                  "pone.0337884.e076",
+                  "pone.0337884.e077",
+                  "pone.0337884.e078",
+                  "pone.0337884.e079",
+                  "pone.0337884.e080",
+                  "pone.0337884.e081",
+                  "pone.0337884.e082",
+                  "pone.0337884.e083",
+                  "pone.0337884.e084",
+                  "pone.0337884.e085",
+                  "pone.0337884.e086",
+                  "pone.0337884.e087",
+                  "pone.0337884.e088",
+                  "pone.0337884.e089",
+                  "pone.0337884.e090",
+                  "pone.0337884.e091",
+                  "pone.0337884.e092",
+                  "pone.0337884.e093",
+                  "pone.0337884.e094",
+                  "pone.0337884.e095",
+                  "pone.0337884.e096",
+                  "pone.0337884.e097",
+                  "pone.0337884.e098",
+                  "pone.0337884.e099",
+                  "pone.0337884.e100",
+                  "pone.0337884.e103",
+                  "pone.0337884.e104",
+                  "pone.0337884.e105",
+                  "pone.0337884.e106",
+                  "pone.0337884.e107",
+                  "pone.0337884.e108",
+                  "pone.0337884.e109",
+                  "pone.0337884.e110",
+                  "pone.0337884.e111",
+                  "pone.0337884.e112",
+                  "pone.0337884.e113",
+                  "pone.0337884.e114",
+                  "pone.0337884.e115",
+                  "pone.0337884.e116",
+                  "pone.0337884.e117",
+                  "pone.0337884.e118",
+                  "pone.0337884.e119",
+                  "pone.0337884.e120",
+                  "pone.0337884.e121",
+                  "pone.0337884.e122",
+                  "pone.0337884.e123",
+                  "pone.0337884.e124",
+                  "pone.0337884.e125",
+                  "pone.0337884.e126",
+                  "pone.0337884.e127",
+                  "pone.0337884.e128",
+                  "pone.0337884.e129",
+                  "pone.0337884.e130",
+                  "pone.0337884.e131",
+                  "pone.0337884.e132",
+                  "pone.0337884.e133",
+                  "pone.0337884.e134",
+                  "pone.0337884.e153",
+                  "pone.0337884.e154",
+                  "pone.0337884.e155",
+                  "pone.0337884.e156",
+                  "pone.0337884.e157",
+                  "pone.0337884.e158",
+                  "pone.0337884.e159",
+                  "pone.0337884.e160",
+                  "pone.0337884.e161",
+                  "pone.0337884.e162",
+                  "pone.0337884.e163",
+                  "pone.0337884.e164",
+                  "pone.0337884.e165",
+                  "pone.0337884.e166",
+                  "pone.0337884.e167",
+                  "pone.0337884.e168",
+                  "pone.0337884.e169",
+                  "pone.0337884.e170",
+                  "pone.0337884.e171",
+                  "pone.0337884.e172",
+                  "pone.0337884.e173",
+                  "pone.0337884.e174",
+                  "pone.0337884.e175",
+                  "pone.0337884.e176",
+                  "pone.0337884.e177",
+                  "pone.0337884.e178",
+                  "pone.0337884.e179",
+                  "pone.0337884.e180",
+                  "pone.0337884.e193",
+                  "pone.0337884.e194",
+                  "pone.0337884.e195",
+                  "pone.0337884.e196",
+                  "pone.0337884.e197",
+                  "pone.0337884.e198",
+                  "pone.0337884.e199",
+                  "pone.0337884.e200",
+                  "pone.0337884.e201",
+                  "pone.0337884.e202",
+                  "pone.0337884.e203",
+                  "pone.0337884.e204",
+                  "pone.0337884.e205",
+                  "pone.0337884.e206",
+                  "pone.0337884.e207",
+                  "pone.0337884.e208",
+                  "pone.0337884.e209",
+                  "pone.0337884.e210",
+                  "pone.0337884.e211",
+                  "pone.0337884.e212",
+                  "pone.0337884.e213",
+                  "pone.0337884.e214",
+                  "pone.0337884.e215",
+                  "pone.0337884.e216",
+                  "pone.0337884.e217",
+                  "pone.0337884.e218",
+                  "pone.0337884.e219",
+                  "pone.0337884.e220",
+                  "pone.0337884.e221",
+                  "pone.0337884.e222",
+                  "pone.0337884.e223",
+                  "pone.0337884.e224",
+                  "pone.0337884.e228",
+                  "pone.0337884.e229",
+                  "pone.0337884.e230",
+                  "pone.0337884.e231",
+                  "pone.0337884.e232",
+                  "pone.0337884.e233",
+                  "pone.0337884.e234",
+                  "pone.0337884.e235",
+                  "pone.0337884.e236",
+                  "pone.0337884.e237",
+                  "pone.0337884.e238",
+                  "pone.0337884.e239"
+                ]
               },
               "obligations": 136
             }
@@ -3646,6 +4004,20 @@
               "obligations": 136
             }
           }
+        },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 5
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 168
+          },
+          "split_corner_cells": 0,
+          "version": 1
         },
         "main_order": {
           "accuracy": 1.0,
@@ -4056,66 +4428,304 @@
             "running_text": {
               "dimensions": {
                 "coverage": {
-                  "denominator": 29,
-                  "fail": 5,
+                  "denominator": 43,
+                  "fail": 12,
                   "not_applicable": 0,
-                  "pass": 24,
-                  "unassessed": 53
+                  "pass": 31,
+                  "unassessed": 39
                 },
                 "joint": {
-                  "denominator": 29,
-                  "fail": 10,
+                  "denominator": 43,
+                  "fail": 17,
                   "not_applicable": 0,
-                  "pass": 19,
-                  "unassessed": 53
+                  "pass": 26,
+                  "unassessed": 39
                 },
                 "placement": {
-                  "denominator": 29,
+                  "denominator": 43,
                   "fail": 0,
                   "not_applicable": 0,
-                  "pass": 29,
-                  "unassessed": 53
+                  "pass": 43,
+                  "unassessed": 39
                 },
                 "structure": {
-                  "denominator": 29,
-                  "fail": 10,
+                  "denominator": 43,
+                  "fail": 17,
                   "not_applicable": 0,
-                  "pass": 19,
-                  "unassessed": 53
+                  "pass": 26,
+                  "unassessed": 39
                 }
+              },
+              "formula_ids_by_verdict": {
+                "placement=pass, coverage=fail, structure=fail": [
+                  "pone.0337884.e006",
+                  "pone.0337884.e007",
+                  "pone.0337884.e050",
+                  "pone.0337884.e056",
+                  "pone.0337884.e067",
+                  "pone.0337884.e101",
+                  "pone.0337884.e136",
+                  "pone.0337884.e148",
+                  "pone.0337884.e149",
+                  "pone.0337884.e151",
+                  "pone.0337884.e192",
+                  "pone.0337884.e240"
+                ],
+                "placement=pass, coverage=pass, structure=fail": [
+                  "pone.0337884.e021",
+                  "pone.0337884.e031",
+                  "pone.0337884.e036",
+                  "pone.0337884.e043",
+                  "pone.0337884.e053"
+                ],
+                "placement=pass, coverage=pass, structure=pass": [
+                  "pone.0337884.e010",
+                  "pone.0337884.e011",
+                  "pone.0337884.e024",
+                  "pone.0337884.e026",
+                  "pone.0337884.e028",
+                  "pone.0337884.e030",
+                  "pone.0337884.e032",
+                  "pone.0337884.e033",
+                  "pone.0337884.e034",
+                  "pone.0337884.e042",
+                  "pone.0337884.e048",
+                  "pone.0337884.e049",
+                  "pone.0337884.e051",
+                  "pone.0337884.e060",
+                  "pone.0337884.e061",
+                  "pone.0337884.e062",
+                  "pone.0337884.e068",
+                  "pone.0337884.e102",
+                  "pone.0337884.e135",
+                  "pone.0337884.e150",
+                  "pone.0337884.e152",
+                  "pone.0337884.e185",
+                  "pone.0337884.e186",
+                  "pone.0337884.e187",
+                  "pone.0337884.e188",
+                  "pone.0337884.e241"
+                ],
+                "placement=unassessed, coverage=unassessed, structure=unassessed": [
+                  "pone.0337884.e003",
+                  "pone.0337884.e004",
+                  "pone.0337884.e005",
+                  "pone.0337884.e009",
+                  "pone.0337884.e012",
+                  "pone.0337884.e013",
+                  "pone.0337884.e014",
+                  "pone.0337884.e017",
+                  "pone.0337884.e018",
+                  "pone.0337884.e019",
+                  "pone.0337884.e020",
+                  "pone.0337884.e022",
+                  "pone.0337884.e023",
+                  "pone.0337884.e029",
+                  "pone.0337884.e039",
+                  "pone.0337884.e040",
+                  "pone.0337884.e041",
+                  "pone.0337884.e052",
+                  "pone.0337884.e063",
+                  "pone.0337884.e064",
+                  "pone.0337884.e065",
+                  "pone.0337884.e066",
+                  "pone.0337884.e137",
+                  "pone.0337884.e138",
+                  "pone.0337884.e140",
+                  "pone.0337884.e141",
+                  "pone.0337884.e142",
+                  "pone.0337884.e144",
+                  "pone.0337884.e145",
+                  "pone.0337884.e146",
+                  "pone.0337884.e181",
+                  "pone.0337884.e182",
+                  "pone.0337884.e183",
+                  "pone.0337884.e189",
+                  "pone.0337884.e190",
+                  "pone.0337884.e191",
+                  "pone.0337884.e225",
+                  "pone.0337884.e226",
+                  "pone.0337884.e227"
+                ]
               },
               "obligations": 82
             },
             "table_cells": {
               "dimensions": {
                 "coverage": {
-                  "denominator": 0,
-                  "fail": 0,
+                  "denominator": 132,
+                  "fail": 3,
                   "not_applicable": 0,
-                  "pass": 0,
-                  "unassessed": 136
+                  "pass": 129,
+                  "unassessed": 4
                 },
                 "joint": {
-                  "denominator": 0,
-                  "fail": 0,
+                  "denominator": 132,
+                  "fail": 76,
                   "not_applicable": 0,
-                  "pass": 0,
-                  "unassessed": 136
+                  "pass": 56,
+                  "unassessed": 4
                 },
                 "placement": {
-                  "denominator": 0,
+                  "denominator": 132,
                   "fail": 0,
                   "not_applicable": 0,
-                  "pass": 0,
-                  "unassessed": 136
+                  "pass": 132,
+                  "unassessed": 4
                 },
                 "structure": {
-                  "denominator": 0,
-                  "fail": 0,
+                  "denominator": 132,
+                  "fail": 76,
                   "not_applicable": 0,
-                  "pass": 0,
-                  "unassessed": 136
+                  "pass": 56,
+                  "unassessed": 4
                 }
+              },
+              "formula_ids_by_verdict": {
+                "placement=pass, coverage=fail, structure=fail": [
+                  "pone.0337884.e153",
+                  "pone.0337884.e167",
+                  "pone.0337884.e228"
+                ],
+                "placement=pass, coverage=pass, structure=fail": [
+                  "pone.0337884.e071",
+                  "pone.0337884.e076",
+                  "pone.0337884.e081",
+                  "pone.0337884.e086",
+                  "pone.0337884.e091",
+                  "pone.0337884.e096",
+                  "pone.0337884.e097",
+                  "pone.0337884.e098",
+                  "pone.0337884.e103",
+                  "pone.0337884.e105",
+                  "pone.0337884.e110",
+                  "pone.0337884.e115",
+                  "pone.0337884.e120",
+                  "pone.0337884.e125",
+                  "pone.0337884.e130",
+                  "pone.0337884.e131",
+                  "pone.0337884.e155",
+                  "pone.0337884.e156",
+                  "pone.0337884.e157",
+                  "pone.0337884.e158",
+                  "pone.0337884.e159",
+                  "pone.0337884.e160",
+                  "pone.0337884.e161",
+                  "pone.0337884.e162",
+                  "pone.0337884.e163",
+                  "pone.0337884.e164",
+                  "pone.0337884.e165",
+                  "pone.0337884.e166",
+                  "pone.0337884.e169",
+                  "pone.0337884.e170",
+                  "pone.0337884.e171",
+                  "pone.0337884.e172",
+                  "pone.0337884.e173",
+                  "pone.0337884.e174",
+                  "pone.0337884.e175",
+                  "pone.0337884.e176",
+                  "pone.0337884.e177",
+                  "pone.0337884.e178",
+                  "pone.0337884.e179",
+                  "pone.0337884.e180",
+                  "pone.0337884.e195",
+                  "pone.0337884.e201",
+                  "pone.0337884.e202",
+                  "pone.0337884.e203",
+                  "pone.0337884.e204",
+                  "pone.0337884.e205",
+                  "pone.0337884.e206",
+                  "pone.0337884.e207",
+                  "pone.0337884.e208",
+                  "pone.0337884.e209",
+                  "pone.0337884.e210",
+                  "pone.0337884.e211",
+                  "pone.0337884.e212",
+                  "pone.0337884.e213",
+                  "pone.0337884.e214",
+                  "pone.0337884.e215",
+                  "pone.0337884.e216",
+                  "pone.0337884.e219",
+                  "pone.0337884.e220",
+                  "pone.0337884.e221",
+                  "pone.0337884.e222",
+                  "pone.0337884.e223",
+                  "pone.0337884.e224",
+                  "pone.0337884.e230",
+                  "pone.0337884.e231",
+                  "pone.0337884.e232",
+                  "pone.0337884.e233",
+                  "pone.0337884.e234",
+                  "pone.0337884.e235",
+                  "pone.0337884.e236",
+                  "pone.0337884.e237",
+                  "pone.0337884.e238",
+                  "pone.0337884.e239"
+                ],
+                "placement=pass, coverage=pass, structure=pass": [
+                  "pone.0337884.e072",
+                  "pone.0337884.e073",
+                  "pone.0337884.e074",
+                  "pone.0337884.e075",
+                  "pone.0337884.e077",
+                  "pone.0337884.e078",
+                  "pone.0337884.e079",
+                  "pone.0337884.e080",
+                  "pone.0337884.e082",
+                  "pone.0337884.e083",
+                  "pone.0337884.e084",
+                  "pone.0337884.e085",
+                  "pone.0337884.e087",
+                  "pone.0337884.e088",
+                  "pone.0337884.e089",
+                  "pone.0337884.e090",
+                  "pone.0337884.e092",
+                  "pone.0337884.e093",
+                  "pone.0337884.e094",
+                  "pone.0337884.e095",
+                  "pone.0337884.e099",
+                  "pone.0337884.e100",
+                  "pone.0337884.e104",
+                  "pone.0337884.e106",
+                  "pone.0337884.e107",
+                  "pone.0337884.e108",
+                  "pone.0337884.e109",
+                  "pone.0337884.e111",
+                  "pone.0337884.e112",
+                  "pone.0337884.e113",
+                  "pone.0337884.e114",
+                  "pone.0337884.e116",
+                  "pone.0337884.e117",
+                  "pone.0337884.e118",
+                  "pone.0337884.e119",
+                  "pone.0337884.e121",
+                  "pone.0337884.e122",
+                  "pone.0337884.e123",
+                  "pone.0337884.e124",
+                  "pone.0337884.e126",
+                  "pone.0337884.e127",
+                  "pone.0337884.e128",
+                  "pone.0337884.e129",
+                  "pone.0337884.e132",
+                  "pone.0337884.e133",
+                  "pone.0337884.e134",
+                  "pone.0337884.e154",
+                  "pone.0337884.e168",
+                  "pone.0337884.e196",
+                  "pone.0337884.e197",
+                  "pone.0337884.e198",
+                  "pone.0337884.e199",
+                  "pone.0337884.e200",
+                  "pone.0337884.e217",
+                  "pone.0337884.e218",
+                  "pone.0337884.e229"
+                ],
+                "placement=unassessed, coverage=unassessed, structure=unassessed": [
+                  "pone.0337884.e069",
+                  "pone.0337884.e070",
+                  "pone.0337884.e193",
+                  "pone.0337884.e194"
+                ]
               },
               "obligations": 136
             }
@@ -4188,6 +4798,20 @@
               "obligations": 136
             }
           }
+        },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 5,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 168,
+            "unassessed": 0
+          },
+          "split_corner_cells": 2,
+          "version": 1
         },
         "main_order": {
           "accuracy": 1.0,
@@ -4593,33 +5217,123 @@
             "running_text": {
               "dimensions": {
                 "coverage": {
-                  "denominator": 54,
+                  "denominator": 71,
                   "fail": 0,
                   "not_applicable": 0,
-                  "pass": 54,
-                  "unassessed": 28
+                  "pass": 71,
+                  "unassessed": 11
                 },
                 "joint": {
-                  "denominator": 54,
+                  "denominator": 71,
                   "fail": 2,
                   "not_applicable": 0,
-                  "pass": 52,
-                  "unassessed": 28
+                  "pass": 69,
+                  "unassessed": 11
                 },
                 "placement": {
-                  "denominator": 54,
+                  "denominator": 71,
                   "fail": 0,
                   "not_applicable": 0,
-                  "pass": 54,
-                  "unassessed": 28
+                  "pass": 71,
+                  "unassessed": 11
                 },
                 "structure": {
-                  "denominator": 54,
+                  "denominator": 71,
                   "fail": 2,
                   "not_applicable": 0,
-                  "pass": 52,
-                  "unassessed": 28
+                  "pass": 69,
+                  "unassessed": 11
                 }
+              },
+              "formula_ids_by_verdict": {
+                "placement=pass, coverage=pass, structure=fail": [
+                  "pone.0337884.e006",
+                  "pone.0337884.e013"
+                ],
+                "placement=pass, coverage=pass, structure=pass": [
+                  "pone.0337884.e003",
+                  "pone.0337884.e004",
+                  "pone.0337884.e005",
+                  "pone.0337884.e007",
+                  "pone.0337884.e009",
+                  "pone.0337884.e010",
+                  "pone.0337884.e011",
+                  "pone.0337884.e012",
+                  "pone.0337884.e014",
+                  "pone.0337884.e017",
+                  "pone.0337884.e018",
+                  "pone.0337884.e019",
+                  "pone.0337884.e020",
+                  "pone.0337884.e021",
+                  "pone.0337884.e022",
+                  "pone.0337884.e023",
+                  "pone.0337884.e024",
+                  "pone.0337884.e026",
+                  "pone.0337884.e028",
+                  "pone.0337884.e029",
+                  "pone.0337884.e030",
+                  "pone.0337884.e031",
+                  "pone.0337884.e032",
+                  "pone.0337884.e033",
+                  "pone.0337884.e034",
+                  "pone.0337884.e036",
+                  "pone.0337884.e039",
+                  "pone.0337884.e040",
+                  "pone.0337884.e041",
+                  "pone.0337884.e042",
+                  "pone.0337884.e043",
+                  "pone.0337884.e048",
+                  "pone.0337884.e049",
+                  "pone.0337884.e050",
+                  "pone.0337884.e051",
+                  "pone.0337884.e052",
+                  "pone.0337884.e053",
+                  "pone.0337884.e056",
+                  "pone.0337884.e060",
+                  "pone.0337884.e061",
+                  "pone.0337884.e062",
+                  "pone.0337884.e063",
+                  "pone.0337884.e064",
+                  "pone.0337884.e065",
+                  "pone.0337884.e066",
+                  "pone.0337884.e067",
+                  "pone.0337884.e068",
+                  "pone.0337884.e135",
+                  "pone.0337884.e136",
+                  "pone.0337884.e137",
+                  "pone.0337884.e138",
+                  "pone.0337884.e148",
+                  "pone.0337884.e149",
+                  "pone.0337884.e150",
+                  "pone.0337884.e151",
+                  "pone.0337884.e152",
+                  "pone.0337884.e185",
+                  "pone.0337884.e186",
+                  "pone.0337884.e187",
+                  "pone.0337884.e188",
+                  "pone.0337884.e189",
+                  "pone.0337884.e190",
+                  "pone.0337884.e191",
+                  "pone.0337884.e192",
+                  "pone.0337884.e225",
+                  "pone.0337884.e226",
+                  "pone.0337884.e227",
+                  "pone.0337884.e240",
+                  "pone.0337884.e241"
+                ],
+                "placement=unassessed, coverage=unassessed, structure=unassessed": [
+                  "pone.0337884.e101",
+                  "pone.0337884.e102",
+                  "pone.0337884.e140",
+                  "pone.0337884.e141",
+                  "pone.0337884.e142",
+                  "pone.0337884.e144",
+                  "pone.0337884.e145",
+                  "pone.0337884.e146",
+                  "pone.0337884.e181",
+                  "pone.0337884.e182",
+                  "pone.0337884.e183"
+                ]
               },
               "obligations": 82
             },
@@ -4653,6 +5367,152 @@
                   "pass": 123,
                   "unassessed": 11
                 }
+              },
+              "formula_ids_by_verdict": {
+                "placement=fail, coverage=fail, structure=fail": [
+                  "pone.0337884.e193",
+                  "pone.0337884.e194"
+                ],
+                "placement=fail, coverage=pass, structure=pass": [
+                  "pone.0337884.e228",
+                  "pone.0337884.e229"
+                ],
+                "placement=pass, coverage=pass, structure=pass": [
+                  "pone.0337884.e071",
+                  "pone.0337884.e073",
+                  "pone.0337884.e074",
+                  "pone.0337884.e075",
+                  "pone.0337884.e076",
+                  "pone.0337884.e078",
+                  "pone.0337884.e079",
+                  "pone.0337884.e080",
+                  "pone.0337884.e081",
+                  "pone.0337884.e083",
+                  "pone.0337884.e084",
+                  "pone.0337884.e085",
+                  "pone.0337884.e086",
+                  "pone.0337884.e088",
+                  "pone.0337884.e089",
+                  "pone.0337884.e090",
+                  "pone.0337884.e091",
+                  "pone.0337884.e093",
+                  "pone.0337884.e094",
+                  "pone.0337884.e095",
+                  "pone.0337884.e096",
+                  "pone.0337884.e098",
+                  "pone.0337884.e099",
+                  "pone.0337884.e100",
+                  "pone.0337884.e105",
+                  "pone.0337884.e106",
+                  "pone.0337884.e107",
+                  "pone.0337884.e108",
+                  "pone.0337884.e109",
+                  "pone.0337884.e110",
+                  "pone.0337884.e111",
+                  "pone.0337884.e112",
+                  "pone.0337884.e113",
+                  "pone.0337884.e114",
+                  "pone.0337884.e115",
+                  "pone.0337884.e116",
+                  "pone.0337884.e117",
+                  "pone.0337884.e118",
+                  "pone.0337884.e119",
+                  "pone.0337884.e120",
+                  "pone.0337884.e121",
+                  "pone.0337884.e122",
+                  "pone.0337884.e123",
+                  "pone.0337884.e124",
+                  "pone.0337884.e125",
+                  "pone.0337884.e126",
+                  "pone.0337884.e127",
+                  "pone.0337884.e128",
+                  "pone.0337884.e129",
+                  "pone.0337884.e130",
+                  "pone.0337884.e131",
+                  "pone.0337884.e132",
+                  "pone.0337884.e133",
+                  "pone.0337884.e134",
+                  "pone.0337884.e154",
+                  "pone.0337884.e155",
+                  "pone.0337884.e156",
+                  "pone.0337884.e157",
+                  "pone.0337884.e158",
+                  "pone.0337884.e159",
+                  "pone.0337884.e160",
+                  "pone.0337884.e161",
+                  "pone.0337884.e162",
+                  "pone.0337884.e163",
+                  "pone.0337884.e164",
+                  "pone.0337884.e165",
+                  "pone.0337884.e166",
+                  "pone.0337884.e167",
+                  "pone.0337884.e168",
+                  "pone.0337884.e169",
+                  "pone.0337884.e170",
+                  "pone.0337884.e171",
+                  "pone.0337884.e172",
+                  "pone.0337884.e173",
+                  "pone.0337884.e174",
+                  "pone.0337884.e175",
+                  "pone.0337884.e176",
+                  "pone.0337884.e177",
+                  "pone.0337884.e178",
+                  "pone.0337884.e179",
+                  "pone.0337884.e180",
+                  "pone.0337884.e195",
+                  "pone.0337884.e196",
+                  "pone.0337884.e197",
+                  "pone.0337884.e198",
+                  "pone.0337884.e199",
+                  "pone.0337884.e200",
+                  "pone.0337884.e201",
+                  "pone.0337884.e202",
+                  "pone.0337884.e203",
+                  "pone.0337884.e204",
+                  "pone.0337884.e205",
+                  "pone.0337884.e206",
+                  "pone.0337884.e207",
+                  "pone.0337884.e208",
+                  "pone.0337884.e209",
+                  "pone.0337884.e210",
+                  "pone.0337884.e211",
+                  "pone.0337884.e212",
+                  "pone.0337884.e213",
+                  "pone.0337884.e214",
+                  "pone.0337884.e215",
+                  "pone.0337884.e216",
+                  "pone.0337884.e217",
+                  "pone.0337884.e218",
+                  "pone.0337884.e219",
+                  "pone.0337884.e220",
+                  "pone.0337884.e221",
+                  "pone.0337884.e222",
+                  "pone.0337884.e223",
+                  "pone.0337884.e224",
+                  "pone.0337884.e230",
+                  "pone.0337884.e231",
+                  "pone.0337884.e232",
+                  "pone.0337884.e233",
+                  "pone.0337884.e234",
+                  "pone.0337884.e235",
+                  "pone.0337884.e236",
+                  "pone.0337884.e237",
+                  "pone.0337884.e238",
+                  "pone.0337884.e239"
+                ],
+                "placement=unassessed, coverage=unassessed, structure=unassessed": [
+                  "pone.0337884.e069",
+                  "pone.0337884.e070",
+                  "pone.0337884.e072",
+                  "pone.0337884.e077",
+                  "pone.0337884.e082",
+                  "pone.0337884.e087",
+                  "pone.0337884.e092",
+                  "pone.0337884.e097",
+                  "pone.0337884.e103",
+                  "pone.0337884.e104",
+                  "pone.0337884.e153"
+                ]
               },
               "obligations": 136
             }
@@ -4725,6 +5585,20 @@
               "obligations": 136
             }
           }
+        },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 5
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 168
+          },
+          "split_corner_cells": 0,
+          "version": 1
         },
         "main_order": {
           "accuracy": 1.0,
@@ -5126,6 +6000,20 @@
           "splits": 3,
           "unknown": 8
         },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
+        },
         "main_order": {
           "accuracy": null,
           "comparable": 0,
@@ -5495,6 +6383,20 @@
           "passed": 5,
           "splits": 3,
           "unknown": 8
+        },
+        "linear_tables": {
+          "fixed_sequence_tables": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "ordered_cell_values": {
+            "fail": 0,
+            "pass": 0,
+            "unassessed": 0
+          },
+          "split_corner_cells": 0,
+          "version": 1
         },
         "main_order": {
           "accuracy": 1.0,
@@ -5942,6 +6844,52 @@
     }
   },
   "math_corrections_sha256": "eaab43b78d9250cc7ef09439ff741c627d6afbafc18c50c97f8f3e9494eb3f84",
+  "math_mutations": {
+    "plos-one-0337884": {
+      "fraction_order": {
+        "changed": {
+          "expected": 2,
+          "failed": 2,
+          "passed": 0,
+          "unassessed": 0
+        },
+        "unchanged": {
+          "expected": 216,
+          "failed": 0,
+          "passed": 216,
+          "unassessed": 0
+        }
+      },
+      "operator": {
+        "changed": {
+          "expected": 122,
+          "failed": 122,
+          "passed": 0,
+          "unassessed": 0
+        },
+        "unchanged": {
+          "expected": 96,
+          "failed": 0,
+          "passed": 96,
+          "unassessed": 0
+        }
+      },
+      "script_role": {
+        "changed": {
+          "expected": 87,
+          "failed": 87,
+          "passed": 0,
+          "unassessed": 0
+        },
+        "unchanged": {
+          "expected": 131,
+          "failed": 0,
+          "passed": 131,
+          "unassessed": 0
+        }
+      }
+    }
+  },
   "official": false,
   "placement_baseline_sha256": "aad5961aa370ebcc29d7fb0d02bdf317be9567dbb446caf1c0c4e7b9cb1b652a",
   "placement_rules_sha256": "29287fedf03159951e0c30bba8d2c3aa7e32aa11b7c3097ea58e618e37058f0b",

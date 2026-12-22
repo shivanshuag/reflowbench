@@ -19,17 +19,21 @@ Each calibrated cell shows **confirmed / failed a check / unassessed**. Confirma
 
 | Converter | Earlier joint passes out of 218 | Running text | Table cells |
 | --- | ---: | ---: | ---: |
-| Calibre | 5 | 19 / 11 / 52 | 0 / 0 / 136 |
-| PyMuPDF | 1 | 19 / 10 / 53 | 0 / 0 / 136 |
-| Vermicell | 47 | 52 / 2 / 28 | 121 / 4 / 11 |
+| Calibre | 5 | 25 / 17 / 40 | 0 / 0 / 136 |
+| PyMuPDF | 1 | 26 / 17 / 39 | 56 / 76 / 4 |
+| Vermicell | 47 | 69 / 2 / 11 | 121 / 4 / 11 |
 
-Vermicell preserves the structure of 175 formulas. Two share a merged header in Table 5, so only **173 of 218** pass all three checks. The six failed checks cover two missing Table 4 labels, the two merged Table 5 labels and two derivatives written with a slash and no explicit denominator grouping. See [VM-024, VM-040 and VM-041](vermicell-findings.md). The remaining 39 need stronger evidence.
+Vermicell preserves the structure of 192 formulas. Two share a merged header in Table 5, so only **190 of 218** pass all three checks. The six failed checks cover two missing Table 4 labels, the two merged Table 5 labels and two derivatives written with a slash and no explicit denominator grouping. See [VM-024, VM-040 and VM-041](vermicell-findings.md). The remaining 22 comprise 11 caption and 11 table formulas with uncertain boundaries or locations.
 
-Calibre and PyMuPDF have no matched table-cell structure in this paper. Their unassessed counts matter. An expression somewhere in extracted prose cannot establish that it belongs to the right row and column. The [notation controls](reflow-controls.md) exercise script bases, fractions, changed operators, repeated occurrences and local context across broken lines.
+PyMuPDF preserves all 168 table cell values as a sequence of paragraphs under the value normalization rules. The math check still fails 76 of the 136 table formulas. For example, e097 has the right digits, but the exponent in `−7.72881801 × 10⁻⁹` appears on the baseline as `–7.72881801 × 10–9`. Four formulas in split corner cells stay unassessed. The sequence alone earns no credit for accessible headers or native table structure.
+
+Calibre sometimes groups numbers together and separates them from their exponents. There is no reliable cell mapping for this paper. Its 136 table formulas remain unassessed. A matching expression elsewhere in the text cannot prove it belongs to a particular cell. The [notation controls](reflow-controls.md) exercise repeated occurrences and local context across broken lines.
 
 ### Checkpoint 1 — Can the scorer recognize a faithful reference?
 
 A generated EPUB uses the reviewed native MathML in every original prose, caption and table slot. The first check missed four formulas because the same sentence appeared twice. The calibrated scorer requires the expected number of matching occurrences and consistent outcomes. For adjacent native equations it uses explicit element boundaries. The final control accepted 218 of 218 intact formulas and rejected 218 of 218 numeric substitutions. All five intact tables passed the relationship checks. The substitutions change captions as well as cells, so the damaged fixture cannot isolate caption accuracy. Separate unit tests swap labels, values and images.
+
+A second set of controls makes smaller changes. In three separate EPUBs the scorer caught all 87 subscript/superscript swaps, all 122 operator changes and both reversed fractions. The 443 unchanged comparisons across those same EPUBs all passed. These counts include repeated tests of the same formula across different mutations. The [data](calibration5.json) lists source formula IDs by verdict under `inline_math.after`, so two runs with matching totals can be checked for different failures.
 
 One [reviewed correction](math-corrections5.json) extends the PDF box and MathML for e011 on page 3. The final parenthesis of `x(t)` is visible and has its own glyph bounds. The original transcription span included it while the MathML ended early. The correction requires the matching PDF, graph, old MathML and source text. The original bundle still reproduces earlier results. This change gives all three outputs credit for that occurrence.
 
@@ -45,6 +49,12 @@ Vermicell's two card-style tables retain all 60 values in position, including ro
 - **Navigation.** The scorer checks EPUB 3 contents, including navigation hidden from the page, and falls back to the declared EPUB 2 NCX when appropriate. Calibre has 12 entries in the paper, with zero correct heading-label and destination pairs. Across the cohort, correct contents pairs total 0/30 for Calibre, 0/30 for PyMuPDF and 13/30 for Vermicell. External label and URI pairs total 17/23, 0/23 and 12/23 respectively. The story contributes no expected entries to those denominators. External pairing is publication-wide. No network requests check destination availability.
 - **Figures.** Calibre preserves the seven paper figures pixel for pixel, with agreeing caption labels. That establishes asset identity. The [reader observations](reading5.md) still matter for usability. An alt string copied from a caption supplies evidence of a markup association alone. The raster check uses a standalone PDF bitmap only when the reviewed region contains that bitmap alone. Other regions use rendered crops. Two disputed poster observations are excluded.
 - **Display math.** The raster check finds four weaker review candidates among Vermicell's 23 displays. Similarity is a review lead. It cannot certify a denominator, identify every composite image or prove an equation missing. The [documented failures](vermicell-findings.md) in equations (20)–(22) still require visual evidence.
+
+### Checkpoint 4 — What was hiding in the unassessed cases?
+
+The [first calibration](https://github.com/shivanshuag/reflowbench/blob/ad0f593/docs/calibration5.md) confirmed 19, 19 and 173 equations for Calibre, PyMuPDF and Vermicell respectively. Checking caption text separately from a trailing DOI, identifying comma-delimited formulas and recognizing fixed sequences of table cells resolved another 12, 146 and 17 cases. Every previously determined placement, coverage and structure verdict stayed unchanged. The converters produced the same files throughout.
+
+The linear table check requires a unique caption and closing URL, one paragraph per value in source order and the expected length. A separately transcribed corner can occupy two blocks. The scorer never moves a number to where it would match. Native tables and cards have their own checks. A zero count in the linear probe is meaningful only alongside those other results.
 
 ## Reproduce or check a new conversion
 

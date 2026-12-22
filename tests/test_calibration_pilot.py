@@ -1,5 +1,6 @@
 """Guard public calibration denominators and the private-input replay contract."""
 
+from collections import Counter
 import json
 from pathlib import Path
 import unittest
@@ -7,7 +8,7 @@ from unittest.mock import patch
 
 from reflowbench.semantic_reference import ReferenceError, digest
 from scripts import calibration_pilot as pilot
-from scripts.calibration_controls import math_control
+from scripts.calibration_controls import math_control, subtle_controls
 
 DOCS = Path(__file__).resolve().parents[1] / "docs"
 
@@ -49,6 +50,35 @@ class CalibrationTest(unittest.TestCase):
         self.assertEqual(control["intact"]["passed"], 1)
         self.assertEqual(control["substituted"]["failed"], 1)
 
+    def test_subtle_controls_reject_one_change_and_preserve_neighbors(self):
+        cases = (
+            ("x2", "<msup><mi>x</mi><mn>2</mn></msup>"),
+            ("y1", "<msub><mi>y</mi><mn>1</mn></msub>"),
+            ("a−b", "<mi>a</mi><mo>−</mo><mi>b</mi>"),
+            ("p=q", "<mi>p</mi><mo>=</mo><mi>q</mi>"),
+            ("rs", "<mfrac><mi>r</mi><mi>s</mi></mfrac>"),
+            ("tt", "<mfrac><mi>t</mi><mi>t</mi></mfrac>"),
+            ("u", "<mi>u</mi>"),
+        )
+        paragraph = {"id": "p", "kind": "paragraph", "text": "The recorded expressions are "}
+        nodes = [paragraph]
+        for index, (text, markup) in enumerate(cases):
+            offset = len(paragraph["text"])
+            paragraph["text"] += text + f" for observation {index}; "
+            mathml = f'<math xmlns="http://www.w3.org/1998/Math/MathML">{markup}</math>'
+            nodes.append({"id": str(index), "kind": "inline-math", "anchor": "p", "text": text,
+                          "offset": offset, "end": offset + len(text), "mathml": mathml})
+        graph = {"nodes": nodes}
+        self.assertEqual(math_control(graph)["intact"]["passed"], len(cases))
+        controls = subtle_controls(graph)
+        for kind, changed in (("script_role", 2), ("operator", 2), ("fraction_order", 1)):
+            with self.subTest(kind=kind):
+                self.assertEqual(controls[kind]["changed"],
+                                 {"expected": changed, "passed": 0, "failed": changed, "unassessed": 0})
+                unchanged = len(cases) - changed
+                self.assertEqual(controls[kind]["unchanged"],
+                                 {"expected": unchanged, "passed": unchanged, "failed": 0, "unassessed": 0})
+
     def test_joint_math_confirmation_requires_all_three_axes(self):
         identifiers = ("intact", "fused", "unknown", "failed_unknown", "missing")
         graph = {"nodes": [{"id": "prose", "kind": "inline-math"}] + [
@@ -67,6 +97,25 @@ class CalibrationTest(unittest.TestCase):
         })
         self.assertEqual(counts["table_cells"]["dimensions"]["structure"]["pass"], 2)
         self.assertEqual(counts["running_text"]["dimensions"]["joint"]["unassessed"], 1)
+        for section in counts.values():
+            self.check_formula_audit(section)
+
+    def test_formula_audit_exposes_a_replacement_pass_with_equal_totals(self):
+        graph = {"nodes": [{"id": key, "kind": "inline-math"} for key in ("first", "second")]}
+        passed = dict.fromkeys(pilot.MATH_AXES, True)
+        with patch.object(pilot, "score_placements", side_effect=[{"first": passed}, {"second": passed}]):
+            original = pilot.math_counts(None, graph, objective=True)["running_text"]
+            changed = pilot.math_counts(None, graph, objective=True)["running_text"]
+        self.assertEqual(original["dimensions"], changed["dimensions"])
+        key = "placement=pass, coverage=pass, structure=pass"
+        self.assertEqual(original["formula_ids_by_verdict"][key], ["first"])
+        self.assertEqual(changed["formula_ids_by_verdict"][key], ["second"])
+        for values in (original, changed):
+            self.check_formula_audit(values)
+        with patch.object(pilot, "score_placements", return_value={"first": passed}):
+            legacy = pilot.math_counts(None, graph, objective=False)
+        self.assertNotIn("formula_ids_by_verdict", legacy["running_text"])
+        self.assertNotIn("formula_ids_by_verdict", legacy["table_cells"])
 
     def test_published_calibration(self):
         result = json.loads((DOCS / "calibration5.json").read_bytes())
@@ -93,12 +142,24 @@ class CalibrationTest(unittest.TestCase):
                     self.assertLessEqual(category["reviewed_crops"], category["obligations"])
                 for kind in ("tables", "figures"):
                     self.check_counts(row["objects"][kind])
-                for sample in row.get("inline_math", {}).values():
+                for version, sample in row.get("inline_math", {}).items():
                     for values in sample.values():
                         self.check_counts(values)
+                        if version == "after":
+                            self.check_formula_audit(values)
                     self.assertEqual(sum(v["obligations"] for v in sample.values()),
                                      result["math_controls"][doc]["intact"]["expected"])
-        for controls in result["math_controls"].values():
+        self.assertEqual(result["math_controls"].keys(), result["math_mutations"].keys())
+        for doc, controls in result["math_controls"].items():
+            mutations = result["math_mutations"][doc]
+            self.assertEqual(set(mutations), {"script_role", "operator", "fraction_order"})
+            for trial in mutations.values():
+                changed, untouched = trial["changed"], trial["unchanged"]
+                self.assertEqual(changed["expected"] + untouched["expected"], controls["intact"]["expected"])
+                self.assertEqual(changed["expected"], changed["failed"])
+                self.assertEqual(untouched["expected"], untouched["passed"])
+                for bucket in (changed, untouched):
+                    self.assertEqual(bucket["expected"], bucket["passed"] + bucket["failed"] + bucket["unassessed"])
             self.assertEqual(controls["intact"]["passed"], controls["intact"]["expected"])
             self.assertEqual(controls["substituted"]["failed"], controls["substituted"]["expected"])
             self.assertEqual(controls["intact"]["failed"], 0)
@@ -112,3 +173,26 @@ class CalibrationTest(unittest.TestCase):
             self.assertEqual(axis["denominator"], axis["pass"] + axis["fail"])
             self.assertEqual(values["obligations"],
                              axis["denominator"] + axis["unassessed"] + axis["not_applicable"])
+
+    def check_formula_audit(self, values):
+        observed = {axis: Counter() for axis in (*pilot.MATH_AXES, "joint")}
+        identifiers = []
+        for key, formulas in values["formula_ids_by_verdict"].items():
+            verdicts = dict(part.split("=") for part in key.split(", "))
+            self.assertEqual(tuple(verdicts), pilot.MATH_AXES)
+            self.assertTrue(formulas)
+            self.assertEqual(formulas, sorted(formulas))
+            identifiers.extend(formulas)
+            for axis, verdict in verdicts.items():
+                observed[axis][verdict] += len(formulas)
+            verdict = pilot.joint_math_verdict({
+                axis: {"pass": True, "fail": False}.get(value) for axis, value in verdicts.items()
+            })
+            observed["joint"][pilot.layer_objects.OUTCOMES[verdict]] += len(formulas)
+        self.assertEqual(len(set(identifiers)), len(identifiers))
+        self.assertEqual(len(identifiers), values["obligations"])
+        for axis, counts in observed.items():
+            expected = values["dimensions"][axis]
+            self.assertTrue(counts.keys() <= expected.keys() - {"denominator"})
+            for verdict in ("pass", "fail", "unassessed", "not_applicable"):
+                self.assertEqual(counts[verdict], expected[verdict])

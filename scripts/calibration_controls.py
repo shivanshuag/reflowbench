@@ -4,8 +4,11 @@ from collections import defaultdict
 from html import escape
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from xml.etree import ElementTree as ET
 
 from reflowbench import object_calibration
+from reflowbench.inline_math import MATHML
+from reflowbench.math_quality import _tree
 from reflowbench.reflow_controls import render_intervals, score_placements, write_epub
 
 
@@ -21,7 +24,7 @@ def joint_math_verdict(slot):
     return None
 
 
-def math_surface(graph, *, damaged=False):
+def math_surface(graph, *, damaged=False, replacements=None):
     """Emit every reviewed inline span in its own source paragraph, caption or table."""
     slots = defaultdict(list)
     for item in graph["nodes"]:
@@ -31,6 +34,8 @@ def math_surface(graph, *, damaged=False):
         key = (item["anchor"], cell.get("row"), cell.get("col"))
         if damaged:
             item = dict(item, mathml='<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>987654321</mn></math>')
+        elif replacements and item["id"] in replacements:
+            item = dict(item, mathml=replacements[item["id"]])
         slots[key].append(item)
 
     def content(node, row=None, col=None):
@@ -79,3 +84,57 @@ def math_control(graph):
                 "tables": object_calibration.score(path, graph)["tables"],
             }
     return result
+
+
+def _math_elements(node):
+    if (not node.tag.startswith(MATHML) or "hidden" in node.attrib
+            or node.tag in {MATHML + "annotation", MATHML + "annotation-xml"}):
+        return
+    yield node
+    for child in node:
+        yield from _math_elements(child)
+
+
+def _subtle_mutation(mathml, kind):
+    root = ET.fromstring(mathml)
+    if root.tag != MATHML + "math":
+        return None
+    scripts = {MATHML + "msub": MATHML + "msup", MATHML + "msup": MATHML + "msub"}
+    operators = {"−": "+", "-": "+", "=": "≠"}
+    for element in _math_elements(root):
+        operator = (element.text or "").strip() if element.tag == MATHML + "mo" else ""
+        if kind == "script_role" and element.tag in scripts and len(element) == 2:
+            element.tag = scripts[element.tag]
+        elif kind == "operator" and operator in operators:
+            element.text = element.text.replace(operator, operators[operator], 1)
+        elif (kind == "fraction_order" and element.tag == MATHML + "mfrac" and len(element) == 2
+              and _tree(element[0]) != _tree(element[1])):
+            first, second = element
+            first.tail, second.tail = second.tail, first.tail
+            element[:] = [second, first]
+        else:
+            continue
+        return ET.tostring(root, encoding="unicode")
+    return None
+
+
+def subtle_controls(graph):
+    """Compare single native MathML changes with unchanged slots in whole-source EPUBs."""
+    source = {node["id"]: node["mathml"] for node in graph["nodes"] if node["kind"] == "inline-math"}
+    results = {}
+    with TemporaryDirectory() as folder:
+        for kind in ("script_role", "operator", "fraction_order"):
+            replacements = {key: updated for key, mathml in source.items()
+                            if (updated := _subtle_mutation(mathml, kind)) is not None}
+            path = Path(folder) / f"{kind}.epub"
+            write_epub(path, "".join(math_surface(graph, replacements=replacements)))
+            slots = score_placements(path, graph, objective=True)
+            if slots.keys() != source.keys():
+                raise ValueError("Control omitted an inline equation")
+            results[kind] = {}
+            groups = (("changed", replacements.keys()), ("unchanged", source.keys() - replacements.keys()))
+            for label, identifiers in groups:
+                verdicts = [joint_math_verdict(slots[key]) for key in identifiers]
+                results[kind][label] = {"expected": len(verdicts), "passed": verdicts.count(True),
+                                        "failed": verdicts.count(False), "unassessed": verdicts.count(None)}
+    return results

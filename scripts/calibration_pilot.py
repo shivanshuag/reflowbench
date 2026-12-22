@@ -1,17 +1,18 @@
 """Evaluate the pinned five-document cohort from its reviewed DocLang bundle."""
 
 import argparse
+from collections import defaultdict
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from reflowbench import doclang_bundle as bundle
-from reflowbench import layer_objects, object_calibration, raster_calibration, semantic_score
+from reflowbench import layer_objects, linear_tables, object_calibration, raster_calibration, semantic_score
 from reflowbench.element_review import encoded
 from reflowbench.reading_flow import score_flow
 from reflowbench.reading_text import score_text
 from reflowbench.reflow_controls import score_placements
 from reflowbench.semantic_reference import digest, require
-from scripts.calibration_controls import MATH_AXES, joint_math_verdict, math_control
+from scripts.calibration_controls import MATH_AXES, joint_math_verdict, math_control, subtle_controls
 from scripts.reading_pilot import counts
 from scripts.placement_pilot import BASELINE_PIN, load_policy
 from scripts.semantic_pilot import checked_json
@@ -86,11 +87,18 @@ def math_counts(epub, graph, objective):
         if node["kind"] != "inline-math":
             continue
         slot = slots.get(node["id"], {})
-        rows["cell" in node].append({**slot, "joint": joint_math_verdict(slot)})
-    return {
-        name: layer_objects.tally(rows[cell], (*MATH_AXES, "joint"))
-        for name, cell in (("running_text", False), ("table_cells", True))
-    }
+        rows["cell" in node].append((node["id"], {**slot, "joint": joint_math_verdict(slot)}))
+    result = {}
+    for name, cell in (("running_text", False), ("table_cells", True)):
+        section = layer_objects.tally([slot for _, slot in rows[cell]], (*MATH_AXES, "joint"))
+        if objective:
+            audit = defaultdict(list)
+            for identifier, slot in rows[cell]:
+                combination = ", ".join(f"{axis}={layer_objects.OUTCOMES[slot.get(axis)]}" for axis in MATH_AXES)
+                audit[combination].append(identifier)
+            section["formula_ids_by_verdict"] = {key: sorted(identifiers) for key, identifiers in audit.items()}
+        result[name] = section
+    return result
 
 
 def evaluate(epub, pdf, graph, overlay, rules, breaks, original=None):
@@ -107,6 +115,7 @@ def evaluate(epub, pdf, graph, overlay, rules, breaks, original=None):
         "placements": {"after": placement}, "main_order": semantic["main_order"],
         "rasters": raster_calibration.score(epub, graph, pdf),
         "navigation": {key: semantic[key] for key in ("headings", "toc", "notes", "external_links")},
+        "linear_tables": linear_tables.score(epub, graph),
         "objects": object_calibration.score(epub, graph),
         "callouts": layer_objects.score_callouts(epub, graph, overlay["relations"]),
     }
@@ -128,10 +137,11 @@ def candidate(root, identifier, epub):
 
 
 def run(root):
-    documents, controls = {}, {}
+    documents, controls, mutations = {}, {}, {}
     for doc, tool, graph, overlay, rules, breaks, baseline, old, original in inputs(root):
         if doc not in controls and any(node["kind"] == "inline-math" for node in graph["nodes"]):
             controls[doc] = math_control(graph)
+            mutations[doc] = subtle_controls(graph)
         status = baseline["artifact"]["status"]
         row = documents.setdefault(doc, {})[tool] = {"status": status}
         if status != "refused":
@@ -147,7 +157,8 @@ def run(root):
             row["screen_fit"] = baseline["screen_fit"]
     return {"version": 1, "official": False, "bundle_sha256": BUNDLE_PIN, "math_corrections_sha256": CORRECTION_PIN,
             "placement_rules_sha256": RULES_PIN, "placement_baseline_sha256": PLACEMENT_PIN,
-            "reading_baseline_sha256": BASELINE_PIN, "math_controls": controls, "documents": documents}
+            "reading_baseline_sha256": BASELINE_PIN, "math_controls": controls,
+            "math_mutations": mutations, "documents": documents}
 
 
 if __name__ == "__main__":

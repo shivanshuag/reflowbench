@@ -13,7 +13,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
-from . import layer_content, layer_objects, object_calibration, semantic_score
+from . import layer_content, layer_objects, linear_tables, object_calibration, semantic_score
 from .epub import _hidden, _row_cells, _tag, _value
 from .fixtures import _write_epub
 from .inline_math import BARRIER, MATHML, UnsupportedMath, _Opaque, _epub_bodies, _math, _stream
@@ -69,6 +69,52 @@ def _prose_pieces(text, equations):
     return (*pieces, compact(text[cursor:]))
 
 
+def _caption_texts(text, equations):
+    """Keep equation offsets while allowing a separate terminal DOI line."""
+    footer = re.search(r"\r?\n[ \t]*https://(?:dx\.)?doi\.org/10\.\d{4,9}/[^\s<>]+[ \t]*(?:\r?\n)?\Z",
+                       text)
+    if footer is not None and all(interval(eq)[1] <= footer.start() for eq in equations):
+        return text, text[:footer.start()]
+    return (text,)
+
+
+def _caption_slots(titles, equations, element):
+    match = align_slots(titles[0], equations, element, objective=True)
+    if match is not None or len(titles) == 1:
+        return match
+    tokens = list(_stream(element, identify=True))
+    value = "".join(char for char, _ in tokens)
+    link = re.search(r"https?://[^\s<>\ufffc]+\s*\Z", value)
+    if link is not None:
+        end = link.start()
+        preceding = value[:end]
+        boundary = len(preceding.rstrip())
+        if ("\n" not in preceding[boundary:] and
+            (not boundary or not isinstance(tokens[boundary - 1][0], _Opaque)
+             or _tag(tokens[boundary - 1][0].node) != "br")):
+            return None
+        tokens = tokens[:boundary]
+    return align_slots(titles[-1], equations, None, objective=True, tokens=tokens)
+
+
+def _top_level_commas(tokens):
+    closers = {"(": ")", "[": "]", "{": "}"}
+    stack, commas = [], 0
+    for char, roles in tokens:
+        if char == BARRIER:
+            return None
+        if roles:
+            continue
+        if char in closers:
+            stack.append(closers[char])
+        elif char in closers.values():
+            if not stack or stack.pop() != char:
+                return None
+        elif char == "," and not stack:
+            commas += 1
+    return commas if not stack else None
+
+
 def align_slots(text, equations, element, *, objective=False, tokens=None):
     """Resolve constrained gaps while preserving source span and DOM positions."""
     if tokens is None:
@@ -80,6 +126,14 @@ def align_slots(text, equations, element, *, objective=False, tokens=None):
                         if isinstance(char, _Opaque) and char.node.tag == MATHML + "math"}
     explicit_slots = objective and len(native_positions) == len(equations)
     pieces = _prose_pieces(text, equations)
+    comma_counts = {}
+    if objective and not explicit_slots:
+        for i, equation in enumerate(equations):
+            if ((i > 0 and not pieces[i]) or (i + 1 < len(equations) and not pieces[i + 1])):
+                start, end = interval(equation)
+                literal = compact(text[start:end])
+                if literal.endswith(",") and (count := _top_level_commas((c, ()) for c in literal)):
+                    comma_counts[i] = count
 
     @lru_cache(maxsize=None)
     def match(slot, cursor):
@@ -95,6 +149,11 @@ def align_slots(text, equations, element, *, objective=False, tokens=None):
             if explicit_slots and (stop != cursor + 1 or cursor not in native_positions):
                 continue
             if not observed.startswith(pieces[slot + 1], stop):
+                continue
+            if slot in comma_counts and (
+                stop == cursor or stream[stop - 1] != (",", ())
+                or _top_level_commas(stream[cursor:stop]) != comma_counts[slot]
+            ):
                 continue
             if any(char == BARRIER and not isinstance(char, _Opaque) for char, _ in stream[cursor:stop]):
                 continue
@@ -440,21 +499,37 @@ def score_placements(epub_path, effective_graph, *, objective=False):
         return _merged_cell_scores(nodes[anchor_id], table_rows(anchor_id), grouped)
 
     @lru_cache(maxsize=None)
-    def card_cells():
+    def semantic_spine():
         roots_by_path = dict(chapters)
-        return (_card_cells(semantic_score.Spine(roots_by_path), nodes)
-                if len(roots_by_path) == len(chapters) else {})
+        return semantic_score.Spine(roots_by_path) if len(roots_by_path) == len(chapters) else None
+
+    @lru_cache(maxsize=None)
+    def card_cells():
+        spine = semantic_spine()
+        return _card_cells(spine, nodes) if spine is not None else {}
+
+    @lru_cache(maxsize=None)
+    def linear_cells():
+        spine = semantic_spine()
+        return linear_tables.locate(spine, effective_graph) if spine is not None else {}
 
     def profile(anchor, equations):
         return (anchor["text"], tuple((*interval(eq), notation_key(eq["mathml"])) for eq in equations))
 
-    repetitions, contexts_by_prose = Counter(), Counter()
+    repetitions, contexts_by_prose, caption_contexts = Counter(), Counter(), Counter()
+    caption_titles = {}
     if objective:
         for (anchor_id, cell), equations in grouped.items():
             if cell is None and nodes[anchor_id]["kind"] == "paragraph":
                 equations.sort(key=interval)
                 repetitions[profile(nodes[anchor_id], equations)] += 1
                 contexts_by_prose[_prose_pieces(nodes[anchor_id]["text"], equations)] += 1
+            elif cell is None and nodes[anchor_id]["kind"] == "caption":
+                equations.sort(key=interval)
+                titles = _caption_texts(nodes[anchor_id]["text"], equations)
+                context = _prose_pieces(titles[-1], equations)
+                caption_titles[anchor_id] = titles, context
+                caption_contexts[context] += 1
 
     results = {}
     pending = set()
@@ -474,13 +549,27 @@ def score_placements(epub_path, effective_graph, *, objective=False):
                 candidates = [rows[cell]] if rows is not None and cell in rows else []
             else:
                 candidates = [rows[row][col]] if rows is not None else []
-        matches = [matched for element in candidates if (matched := align_slots(title, equations, element, objective=objective)) is not None]
+        if anchor_id in caption_titles:
+            titles, context = caption_titles[anchor_id]
+            if caption_contexts[context] > 1:
+                titles = titles[:1]
+            matches = [matched for element in candidates
+                       if (matched := _caption_slots(titles, equations, element)) is not None]
+        else:
+            matches = [matched for element in candidates
+                       if (matched := align_slots(title, equations, element, objective=objective)) is not None]
         if objective and cell is not None and rows is None:
             tokens = card_cells().get(anchor_id, {}).get(cell)
             if tokens is not None:
                 candidates = [None]
                 matched = align_slots(title, equations, None, objective=True, tokens=tokens)
                 matches = [matched] if matched is not None else []
+            else:
+                segments = linear_cells().get(anchor_id, {}).get(cell, ())
+                if len(segments) == 1:
+                    candidates = [segments[0]]
+                    matched = align_slots(title, equations, segments[0], objective=True)
+                    matches = [matched] if matched is not None else []
         fallback = {"placement": None, "coverage": None, "structure": None}
         if not matches and cell is not None and candidates:
             fallback = dict.fromkeys(fallback, False)
