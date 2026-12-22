@@ -9,6 +9,9 @@ damage. They provide no ranking of converters.
 The [five-document reading pilot](docs/reading5.md) compares selectable text,
 prose flow, screen fit, and task-level checks on the same conversions.
 
+The [DocLang extension](docs/doclang.md) packages the five corrected references
+with their EPUB reflow rules, evidence links, and sealed review history.
+
 ## Quickstart
 
 Use Python 3.12 or newer. Fixture generation requires the fonts listed in
