@@ -14,6 +14,9 @@ The [25-document comparison](docs/fresh25.md) shows how often prose, paragraph
 flow and inline math survived in three converters. It reports refusals and
 unknowns alongside an independent sample of PDF and EPUB checks.
 
+The [round 56 transfer check](docs/round56.md) catalogs 25 unused editions
+with sources in ten languages and records the procedure for replaying the diagnostics.
+
 The [cross-publisher check](docs/transfer.md) tests the frozen math scorer
 on two new papers and records both successful detections and false alarms.
 

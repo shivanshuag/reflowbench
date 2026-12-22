@@ -67,33 +67,33 @@ verdict was used to select an edition.
 
 ## Sources and counts
 
-| Publisher record | Languages | Pages | Prose | Math |
-| --- | --- | ---: | ---: | ---: |
-| [الذهاب إلى النرويج](https://lidastories.net/uk/stories/ar/0029/) | ar, en | 10 | 16 | 0 |
-| [सोने जाना](https://lidastories.net/canada/stories/hi/0007/) | hi, en | 13 | 17 | 0 |
-| [পরিবার সম্পর্কে কথাবার্তা](https://lidastories.net/canada/stories/bn/0025/) | bn, en | 11 | 18 | 0 |
-| [我屋企人](https://lidastories.net/canada/stories/yue/0019/) | yue, en | 9 | 14 | 0 |
-| [Їжа](https://lidastories.net/uk/stories/uk/0018/) | uk, en | 9 | 14 | 0 |
-| [ልብስ መግዛት](https://lidastories.net/canada/stories/am/0021/) | am, en | 9 | 14 | 0 |
-| [Anyiköl Malik](https://lidastories.net/uk/stories/din/0014/) | din, en | 11 | 18 | 0 |
-| [ᐊᐢᑭᐤ ᒣᐢᑯᒋᐸᔪᐏᓇ](https://indigenousstorybooks.ca/stories/crk/0004/) | crk | 27 | 25 | 0 |
-| [A new Landslide Investigation and Simulation Archive through downscaled landslide experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC12540751/) | en | 15 | 33 | 0 |
-| [Hybridizing deep learning algorithms and geostatistical approaches for improved crop yield disaggregation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965609/) | en | 30 | 96 | 1 |
-| [Diversity, ecology and distribution of benthic diatoms in thermo-mineral springs in Auvergne (France) and Sardinia (Italy)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6637927/) | en | 27 | 29 | 0 |
-| [Simulating soil salinity dynamics, cotton yield and evapotranspiration under drip irrigation by ensemble machine learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC10282761/) | en | 15 | 15 | 0 |
-| [Energy security for socio-economic and environmental sustainability in Pakistan](https://pmc.ncbi.nlm.nih.gov/articles/PMC6197421/) | en | 21 | 21 | 0 |
-| [Impact of Voxel Grid Size and Statistical Uncertainty on Surface Depth Dose Via Various Planning Techniques and Immobilization Devices Using Monte Carlo Algorithm](https://pmc.ncbi.nlm.nih.gov/articles/PMC13010009/) | en | 13 | 8 | 0 |
-| [Postpancreatectomy diarrhoea: prospective, single-centre longitudinal analysis of incidence, risk factors, management, and impact on quality of life.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13010069/) | en | 11 | 21 | 0 |
-| [Measuring electric-acoustic heterodyning in piezoelectric materials](https://pmc.ncbi.nlm.nih.gov/articles/PMC12823382/) | en | 6 | 4 | 41 |
-| [Symmetry breaking and avalanche shapes in modular neural networks](https://pmc.ncbi.nlm.nih.gov/articles/PMC12894368/) | en | 13 | 20 | 33 |
-| [Stochastic Reaction Networks Within Interacting Compartments with Content-Dependent Fragmentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13243320/) | en | 34 | 14 | 102 |
-| [Solving the cooling flow problem with combined jet-wind AGN feedback](https://pmc.ncbi.nlm.nih.gov/articles/PMC13330858/) | en | 11 | 27 | 65 |
-| [Extended Kalman Filters, Least Squares Methods, and Successive Linear Estimator for Inverse Problems in Groundwater Flow](https://pmc.ncbi.nlm.nih.gov/articles/PMC13703052/) | en | 34 | 21 | 81 |
-| [Social learning undermines performance and increases inequality when decision outcomes depend on prior success](https://pmc.ncbi.nlm.nih.gov/articles/PMC13873406/) | en | 22 | 11 | 47 |
-| [Human Anatomy Lab Manual](https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/576) | en | 240 | 178 | 0 |
-| [Introduction aux méthodes statistiques en ingénierie](https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/2185) | fr | 662 | 1378 | 0 |
-| [Introduction to French (2nd ed.)](https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/1604) | en, fr | 211 | 187 | 0 |
-| [Naming the Unnameable : An Approach to Poetry for New Generations](https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/510) | en | 147 | 1059 | 0 |
+| Title | Publisher | Files | Languages | Pages | Prose | Math |
+| --- | --- | --- | --- | ---: | ---: | ---: |
+| [الذهاب إلى النرويج](https://lidastories.net/uk/stories/ar/0029/) | LIDA Stories | [PDF](https://lidastories.net/media/editions/bilingual/ar-en/0029_norway-bilingual_ar-en.pdf) · [HTML](https://lidastories.net/uk/stories/ar/0029/) | ar, en | 10 | 16 | 0 |
+| [सोने जाना](https://lidastories.net/canada/stories/hi/0007/) | LIDA Stories Canada | [PDF](https://lidastories.net/media/editions/bilingual/hi-en/0007_bed-bilingual_hi-en.pdf) · [HTML](https://lidastories.net/canada/stories/hi/0007/) | hi, en | 13 | 17 | 0 |
+| [পরিবার সম্পর্কে কথাবার্তা](https://lidastories.net/canada/stories/bn/0025/) | LIDA Stories Canada | [PDF](https://lidastories.net/media/editions/bilingual/bn-en/0025_talkfamily-bilingual_bn-en.pdf) · [HTML](https://lidastories.net/canada/stories/bn/0025/) | bn, en | 11 | 18 | 0 |
+| [我屋企人](https://lidastories.net/canada/stories/yue/0019/) | LIDA Stories Canada | [PDF](https://lidastories.net/media/editions/bilingual/yue-en/0019_family-bilingual_yue-en.pdf) · [HTML](https://lidastories.net/canada/stories/yue/0019/) | yue, en | 9 | 14 | 0 |
+| [Їжа](https://lidastories.net/uk/stories/uk/0018/) | LIDA Stories | [PDF](https://lidastories.net/media/editions/bilingual/uk-en/0018_food-bilingual_uk-en.pdf) · [HTML](https://lidastories.net/uk/stories/uk/0018/) | uk, en | 9 | 14 | 0 |
+| [ልብስ መግዛት](https://lidastories.net/canada/stories/am/0021/) | LIDA Stories Canada | [PDF](https://lidastories.net/media/editions/bilingual/am-en/0021_clothes-bilingual_am-en.pdf) · [HTML](https://lidastories.net/canada/stories/am/0021/) | am, en | 9 | 14 | 0 |
+| [Anyiköl Malik](https://lidastories.net/uk/stories/din/0014/) | LIDA Stories | [PDF](https://lidastories.net/media/editions/bilingual/din-en/0014_malik-bilingual_din-en.pdf) · [HTML](https://lidastories.net/uk/stories/din/0014/) | din, en | 11 | 18 | 0 |
+| [ᐊᐢᑭᐤ ᒣᐢᑯᒋᐸᔪᐏᓇ](https://indigenousstorybooks.ca/stories/crk/0004/) | Indigenous Storybooks | [PDF](https://indigenousstorybooks.ca/pdf/crk/crk-0004_seasons.pdf) · [HTML](https://indigenousstorybooks.ca/stories/crk/0004/) | crk | 27 | 25 | 0 |
+| [A new Landslide Investigation and Simulation Archive through downscaled landslide experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC12540751/) | Nature Publishing Group | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12540751.1/PMC12540751.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC12540751.1/PMC12540751.1.xml) | en | 15 | 33 | 0 |
+| [Hybridizing deep learning algorithms and geostatistical approaches for improved crop yield disaggregation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965609/) | PLOS | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12965609.1/PMC12965609.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC12965609.1/PMC12965609.1.xml) | en | 30 | 96 | 1 |
+| [Diversity, ecology and distribution of benthic diatoms in thermo-mineral springs in Auvergne (France) and Sardinia (Italy)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6637927/) | PeerJ, Inc | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC6637927.1/PMC6637927.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC6637927.1/PMC6637927.1.xml) | en | 27 | 29 | 0 |
+| [Simulating soil salinity dynamics, cotton yield and evapotranspiration under drip irrigation by ensemble machine learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC10282761/) | Frontiers Media SA | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC10282761.1/PMC10282761.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC10282761.1/PMC10282761.1.xml) | en | 15 | 15 | 0 |
+| [Energy security for socio-economic and environmental sustainability in Pakistan](https://pmc.ncbi.nlm.nih.gov/articles/PMC6197421/) | Elsevier | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC6197421.1/PMC6197421.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC6197421.1/PMC6197421.1.xml) | en | 21 | 21 | 0 |
+| [Impact of Voxel Grid Size and Statistical Uncertainty on Surface Depth Dose Via Various Planning Techniques and Immobilization Devices Using Monte Carlo Algorithm](https://pmc.ncbi.nlm.nih.gov/articles/PMC13010009/) | SAGE Publications | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13010009.1/PMC13010009.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC13010009.1/PMC13010009.1.xml) | en | 13 | 8 | 0 |
+| [Postpancreatectomy diarrhoea: prospective, single-centre longitudinal analysis of incidence, risk factors, management, and impact on quality of life.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13010069/) | Oxford University Press | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13010069.1/PMC13010069.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC13010069.1/PMC13010069.1.xml) | en | 11 | 21 | 0 |
+| [Measuring electric-acoustic heterodyning in piezoelectric materials](https://pmc.ncbi.nlm.nih.gov/articles/PMC12823382/) | Nature Portfolio | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12823382.1/PMC12823382.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC12823382.1/PMC12823382.1.xml) | en | 6 | 4 | 41 |
+| [Symmetry breaking and avalanche shapes in modular neural networks](https://pmc.ncbi.nlm.nih.gov/articles/PMC12894368/) | Frontiers Media SA | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12894368.1/PMC12894368.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC12894368.1/PMC12894368.1.xml) | en | 13 | 20 | 33 |
+| [Stochastic Reaction Networks Within Interacting Compartments with Content-Dependent Fragmentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13243320/) | Springer Nature | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13243320.1/PMC13243320.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC13243320.1/PMC13243320.1.xml) | en | 34 | 14 | 102 |
+| [Solving the cooling flow problem with combined jet-wind AGN feedback](https://pmc.ncbi.nlm.nih.gov/articles/PMC13330858/) | American Association for the Advancement of Science | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13330858.1/PMC13330858.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC13330858.1/PMC13330858.1.xml) | en | 11 | 27 | 65 |
+| [Extended Kalman Filters, Least Squares Methods, and Successive Linear Estimator for Inverse Problems in Groundwater Flow](https://pmc.ncbi.nlm.nih.gov/articles/PMC13703052/) | MDPI | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13703052.1/PMC13703052.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC13703052.1/PMC13703052.1.xml) | en | 34 | 21 | 81 |
+| [Social learning undermines performance and increases inequality when decision outcomes depend on prior success](https://pmc.ncbi.nlm.nih.gov/articles/PMC13873406/) | The Royal Society | [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13873406.1/PMC13873406.1.pdf) · [JATS](https://pmc-oa-opendata.s3.amazonaws.com/PMC13873406.1/PMC13873406.1.xml) | en | 22 | 11 | 47 |
+| [Human Anatomy Lab Manual](https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/576) | Mavs Open Press, University of Texas at Arlington | [PDF](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/576/4/Human-Anatomy-Lab-Manual-1556287630.pdf) · [HTML](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/576/7/Human-Anatomy-Lab-Manual-1535056941.html) | en | 240 | 178 | 0 |
+| [Introduction aux méthodes statistiques en ingénierie](https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/2185) | eCampusOntario | [PDF](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2185/2/Introductionauxmethodesstatistiqueseningenierie-PDF.pdf) · [HTML](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2185/3/Introductionauxmethodesstatistiqueseningenierie-HTMLBook.-htmlbook.html) | fr | 662 | 1378 | 0 |
+| [Introduction to French (2nd ed.)](https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/1604) | Conestoga College | [PDF](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1604/6/Introduction-to-French-2nd-ed-1646065550.pdf) · [HTML](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1604/5/Introduction-to-French-2nd-ed-1646065540.-htmlbook.html) | en, fr | 211 | 187 | 0 |
+| [Naming the Unnameable : An Approach to Poetry for New Generations](https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/510) | Open SUNY Textbooks | [PDF](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/510/1/Naming-the-Unnameable-An-Approach-to-Poetry-for-New-Generations-1539353542.pdf) · [HTML](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/510/6/Naming-the-Unnameable-An-Approach-to-Poetry-for-New-Generations-1539353513.html) | en | 147 | 1059 | 0 |
 
 ## Rebuild the references
 
@@ -112,6 +112,36 @@ python -m scripts.fresh25 --selection docs/round56-selection.json \
 cmp docs/round56-lock.json "$ROOT/lock.json"
 ```
 
-The lock includes the legacy runner's default audit settings. For this
-experiment use the round 56 sample, including unchanged verdicts and structure
-abstentions, instead of the default sample.
+## Reproduce the transfer check
+
+Set `CALIBRE` to the pinned ebook-convert executable and `VERMICELL` to
+the pinned converter checkout. Use the rebuilt sources and lock from the
+previous step.
+
+```sh
+selection=docs/round56-selection.json
+lock="$ROOT/lock.json"
+pin=$(sha256sum "$lock" | cut -d ' ' -f 1)
+python -m scripts.fresh25 --selection "$selection" --root "$ROOT/sources" convert \
+  --runs "$ROOT/runs" --lock "$lock" --lock-sha256 "$pin" \
+  --calibre "$CALIBRE" --vermicell-repo "$VERMICELL"
+python -m scripts.fresh25 --selection "$selection" --root "$ROOT/sources" score \
+  --runs "$ROOT/runs" --lock "$lock" --lock-sha256 "$pin" \
+  --out "$ROOT/strict.json" --audit-out "$ROOT/legacy-sample.json"
+
+set -- --selection "$selection" --lock "$lock" --sources "$ROOT/sources" \
+  --runs "$ROOT/runs" --archive "$ROOT/strict.json"
+python -m scripts.fresh_structure "$@" --output "$ROOT/articles.json"
+python -m scripts.book_structure "$@" --output "$ROOT/books.json"
+python -m scripts.table_alignment "$@" --baseline "$ROOT/articles.json" \
+  --output "$ROOT/alignment.json"
+python -m scripts.transfer56 "$@" --articles "$ROOT/articles.json" \
+  --books "$ROOT/books.json" --alignment "$ROOT/alignment.json" \
+  --output "$ROOT/transfer56.json"
+```
+
+Use the sample in `transfer56.json` for review preparation. It includes
+unchanged verdicts and structure abstentions. Each draw reports the scripts
+observed in the source passage or document and the document's layout class.
+Keep tool names and verdicts from the transfer report hidden from reviewers
+until they record their labels. Keep the EPUBs and source pixels local.
