@@ -1,0 +1,4278 @@
+{
+  "aggregate": {
+    "guarded_embedded_figure_references": 18,
+    "native_cell_changes": {
+      "calibre": {},
+      "pymupdf": {},
+      "vermicell": {
+        "tag": 1
+      }
+    },
+    "source_coverage": {
+      "figures": {
+        "pdf_crop_proposed": 65,
+        "uncovered": 15
+      },
+      "tables": {
+        "pdf_attested": 28,
+        "uncovered": 19
+      }
+    },
+    "source_inventory": {
+      "html_figures": 0,
+      "html_tables": 193,
+      "jats_figures": 80,
+      "jats_tables": 47,
+      "outside_jats_body_tables": 1
+    },
+    "tool_outcomes": {
+      "calibre": {
+        "figures": {
+          "exact_embedded_raster": 17,
+          "no_plausible_raster": 1,
+          "review": 47
+        },
+        "tables": {
+          "no_native_table": 28
+        }
+      },
+      "pymupdf": {
+        "figures": {
+          "no_plausible_raster": 65
+        },
+        "tables": {
+          "no_native_table": 28
+        }
+      },
+      "vermicell": {
+        "figures": {
+          "exact_embedded_raster": 1,
+          "no_plausible_raster": 29,
+          "review": 35
+        },
+        "tables": {
+          "native_structure_match": 3,
+          "native_structure_mismatch": 1,
+          "no_native_table": 1,
+          "unresolved_native_mapping": 23
+        }
+      }
+    }
+  },
+  "archive_sha256": "357ec98db4a720e48c4039bcaf14e59e39bacb137a3a7daf90e2d9bf87691504",
+  "archive_tools": {
+    "calibre": {
+      "ledger_sha256": "7ff15594f2110aa4c4f048e4c58b9bff9324735be686069df50e3d443372e43e",
+      "version": "9.18.0"
+    },
+    "pymupdf": {
+      "ledger_sha256": "c5ffbbaafdae4cb9944ea0694dda746301a699807a00f6758d76077474eca872",
+      "version": "2.3"
+    },
+    "vermicell": {
+      "ledger_sha256": "99ff31dea3069e3f26ea8538f25ebecef6cb4565ca0038b132360e0a254d30bb",
+      "version": "1053a24"
+    }
+  },
+  "diagnostic_sha256": "1d7b9817aefb6f7fba6253bc9c57281fbc6545805100c687e176170499d4a2f8",
+  "documents": [
+    {
+      "id": "lida-0029-ar-en",
+      "source_inventory": {},
+      "source_kind": "story",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "refused",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "lida-0007-hi-en",
+      "source_inventory": {},
+      "source_kind": "story",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "lida-0025-bn-en",
+      "source_inventory": {},
+      "source_kind": "story",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "refused",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "lida-0019-yue-en",
+      "source_inventory": {},
+      "source_kind": "story",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "lida-0018-uk-en",
+      "source_inventory": {},
+      "source_kind": "story",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "lida-0021-am-en",
+      "source_inventory": {},
+      "source_kind": "story",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "lida-0014-din-en",
+      "source_inventory": {},
+      "source_kind": "story",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "indigenous-0004-crk",
+      "source_inventory": {},
+      "source_kind": "story",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "pmc12540751",
+      "source_inventory": {
+        "jats_figures": 21,
+        "jats_tables": 9
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "bbox_pt": [
+              155.638,
+              46.5,
+              551.638,
+              316.86
+            ],
+            "caption_page": 2,
+            "guarded_embedded_raster": true,
+            "node": 262,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              46.5,
+              551.638,
+              266.46
+            ],
+            "caption_page": 3,
+            "guarded_embedded_raster": true,
+            "node": 279,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              98.638,
+              46.5,
+              554.638,
+              238.98
+            ],
+            "caption_page": 4,
+            "guarded_embedded_raster": true,
+            "node": 367,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              288.01,
+              551.638,
+              492.37
+            ],
+            "caption_page": 4,
+            "guarded_embedded_raster": true,
+            "node": 378,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              46.5,
+              383.638,
+              215.58
+            ],
+            "caption_page": 5,
+            "guarded_embedded_raster": false,
+            "node": 385,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              259.591,
+              383.638,
+              391.471
+            ],
+            "caption_page": 5,
+            "guarded_embedded_raster": true,
+            "node": 395,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              447.806,
+              479.638,
+              611.126
+            ],
+            "caption_page": 5,
+            "guarded_embedded_raster": false,
+            "node": 400,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              98.638,
+              46.5,
+              554.638,
+              264.9
+            ],
+            "caption_page": 7,
+            "guarded_embedded_raster": false,
+            "node": 473,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              98.638,
+              306.542,
+              554.638,
+              526.982
+            ],
+            "caption_page": 7,
+            "guarded_embedded_raster": false,
+            "node": 478,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              98.638,
+              46.5,
+              554.638,
+              265.98
+            ],
+            "caption_page": 8,
+            "guarded_embedded_raster": false,
+            "node": 483,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              98.638,
+              306.708,
+              554.638,
+              527.868
+            ],
+            "caption_page": 8,
+            "guarded_embedded_raster": false,
+            "node": 488,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              46.5,
+              383.638,
+              164.58
+            ],
+            "caption_page": 9,
+            "guarded_embedded_raster": false,
+            "node": 533,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              226.866,
+              551.638,
+              336.426
+            ],
+            "caption_page": 9,
+            "guarded_embedded_raster": false,
+            "node": 549,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              387.257,
+              479.638,
+              488.537
+            ],
+            "caption_page": 9,
+            "guarded_embedded_raster": false,
+            "node": 562,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              541.181,
+              479.638,
+              635.861
+            ],
+            "caption_page": 9,
+            "guarded_embedded_raster": true,
+            "node": 573,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              46.5,
+              479.638,
+              137.82
+            ],
+            "caption_page": 10,
+            "guarded_embedded_raster": false,
+            "node": 583,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              192.305,
+              383.638,
+              355.385
+            ],
+            "caption_page": 10,
+            "guarded_embedded_raster": false,
+            "node": 593,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              398.146,
+              479.638,
+              582.106
+            ],
+            "caption_page": 10,
+            "guarded_embedded_raster": true,
+            "node": 605,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              46.5,
+              479.638,
+              261.18
+            ],
+            "caption_page": 11,
+            "guarded_embedded_raster": true,
+            "node": 619,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              155.638,
+              316.488,
+              383.638,
+              594.288
+            ],
+            "caption_page": 11,
+            "guarded_embedded_raster": false,
+            "node": 635,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              98.638,
+              46.5,
+              554.638,
+              268.74
+            ],
+            "caption_page": 12,
+            "guarded_embedded_raster": true,
+            "node": 666,
+            "status": "pdf_crop_proposed"
+          }
+        ],
+        "tables": [
+          {
+            "caption_page": 3,
+            "cells": 48,
+            "node": 291,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 8,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 6,
+            "cells": 35,
+            "node": 423,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 5,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 8,
+            "cells": 20,
+            "node": 497,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 5,
+            "status": "uncovered"
+          },
+          {
+            "cells": 14,
+            "node": 675,
+            "reason": "no_unique_pdf_caption",
+            "rows": 9,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 12,
+            "cells": 15,
+            "node": 724,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 3,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 12,
+            "cells": 17,
+            "node": 770,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 4,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 13,
+            "cells": 17,
+            "node": 806,
+            "pdf_row_witnesses": 1,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 4,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 13,
+            "cells": 29,
+            "node": 842,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 8,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 13,
+            "cells": 44,
+            "node": 908,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 11,
+            "status": "uncovered"
+          }
+        ]
+      },
+      "tools": {
+        "calibre": {
+          "figures": {
+            "262": {
+              "aspect_factor": 0.998495,
+              "difference": 0.016627,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.052355,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.974051,
+              "selected_image_id": "1:164",
+              "status": "exact_embedded_raster"
+            },
+            "279": {
+              "aspect_factor": 0.99823,
+              "difference": 0.046243,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.103226,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.936613,
+              "selected_image_id": "1:253",
+              "status": "exact_embedded_raster"
+            },
+            "367": {
+              "aspect_factor": 0.996539,
+              "difference": 0.045513,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.214968,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.91905,
+              "selected_image_id": "1:386",
+              "status": "exact_embedded_raster"
+            },
+            "378": {
+              "aspect_factor": 0.99808,
+              "difference": 0.015031,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.062527,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.973717,
+              "selected_image_id": "1:393",
+              "status": "exact_embedded_raster"
+            },
+            "385": {
+              "aspect_factor": 0.996097,
+              "difference": 0.179461,
+              "max_tile_difference": 0.444682,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.750894,
+              "selected_image_id": "1:437",
+              "status": "review"
+            },
+            "395": {
+              "aspect_factor": 0.997391,
+              "difference": 0.042701,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.315091,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.907661,
+              "selected_image_id": "1:450",
+              "status": "exact_embedded_raster"
+            },
+            "400": {
+              "aspect_factor": 0.999655,
+              "difference": 0.069013,
+              "max_tile_difference": 0.260963,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.891535,
+              "selected_image_id": "1:445",
+              "status": "review"
+            },
+            "473": {
+              "aspect_factor": 0.997947,
+              "difference": 0.139169,
+              "max_tile_difference": 0.414523,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.797012,
+              "selected_image_id": "1:622",
+              "status": "review"
+            },
+            "478": {
+              "aspect_factor": 0.997288,
+              "difference": 0.111072,
+              "max_tile_difference": 0.258876,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.847791,
+              "selected_image_id": "1:627",
+              "status": "review"
+            },
+            "483": {
+              "aspect_factor": 0.998882,
+              "difference": 0.102452,
+              "max_tile_difference": 0.181647,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.869327,
+              "selected_image_id": "1:658",
+              "status": "review"
+            },
+            "488": {
+              "aspect_factor": 0.999896,
+              "difference": 0.125004,
+              "max_tile_difference": 0.214883,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.842676,
+              "selected_image_id": "1:663",
+              "status": "review"
+            },
+            "533": {
+              "aspect_factor": 0.997779,
+              "difference": 0.056961,
+              "max_tile_difference": 0.363327,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.886567,
+              "selected_image_id": "1:723",
+              "status": "review"
+            },
+            "549": {
+              "aspect_factor": 0.993256,
+              "difference": 0.061709,
+              "max_tile_difference": 0.32692,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.883256,
+              "selected_image_id": "1:728",
+              "status": "review"
+            },
+            "562": {
+              "aspect_factor": 0.998787,
+              "difference": 0.073726,
+              "max_tile_difference": 0.308128,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.878988,
+              "selected_image_id": "1:736",
+              "status": "review"
+            },
+            "573": {
+              "aspect_factor": 0.999928,
+              "difference": 0.043007,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.179965,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.929931,
+              "selected_image_id": "1:744",
+              "status": "exact_embedded_raster"
+            },
+            "583": {
+              "aspect_factor": 0.99789,
+              "difference": 0.060099,
+              "max_tile_difference": 0.361595,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.883793,
+              "selected_image_id": "1:771",
+              "status": "review"
+            },
+            "593": {
+              "aspect_factor": 0.997295,
+              "difference": 0.130547,
+              "max_tile_difference": 0.256018,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.828802,
+              "selected_image_id": "1:778",
+              "status": "review"
+            },
+            "605": {
+              "aspect_factor": 0.999454,
+              "difference": 0.017116,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.039998,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.976351,
+              "selected_image_id": "1:783",
+              "status": "exact_embedded_raster"
+            },
+            "619": {
+              "aspect_factor": 0.998967,
+              "difference": 0.027177,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.146568,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.949856,
+              "selected_image_id": "1:828",
+              "status": "exact_embedded_raster"
+            },
+            "635": {
+              "aspect_factor": 0.999733,
+              "difference": 0.166376,
+              "max_tile_difference": 0.22907,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.799051,
+              "selected_image_id": "1:835",
+              "status": "review"
+            },
+            "666": {
+              "aspect_factor": 0.995678,
+              "difference": 0.040068,
+              "embedded_exact_occurrences": 0,
+              "max_tile_difference": 0.172519,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.930017,
+              "selected_image_id": "1:866",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 22
+          },
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {
+            "262": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "279": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "367": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "378": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "385": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "395": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "400": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "473": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "478": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "483": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "488": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "533": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "549": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "562": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "573": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "583": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "593": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "605": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "619": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "635": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "666": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 0
+          },
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {
+            "262": {
+              "aspect_factor": 0.999463,
+              "difference": 0.029179,
+              "embedded_exact_occurrences": 0,
+              "max_tile_difference": 0.07512,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.959037,
+              "selected_image_id": "3:73",
+              "status": "review"
+            },
+            "279": {
+              "aspect_factor": 0.999944,
+              "difference": 0.061381,
+              "embedded_exact_occurrences": 0,
+              "max_tile_difference": 0.145412,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.916756,
+              "selected_image_id": "4:38",
+              "status": "review"
+            },
+            "367": {
+              "aspect_factor": 0.996539,
+              "difference": 0.045582,
+              "embedded_exact_occurrences": 0,
+              "max_tile_difference": 0.213498,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.919201,
+              "selected_image_id": "6:8",
+              "status": "review"
+            },
+            "378": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "385": {
+              "aspect_factor": 0.996097,
+              "difference": 0.178444,
+              "max_tile_difference": 0.444631,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.751915,
+              "selected_image_id": "6:40",
+              "status": "review"
+            },
+            "395": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "400": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "473": {
+              "aspect_factor": 0.997947,
+              "difference": 0.139169,
+              "max_tile_difference": 0.414523,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.797012,
+              "selected_image_id": "10:8",
+              "status": "review"
+            },
+            "478": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "483": {
+              "aspect_factor": 0.999733,
+              "difference": 0.09904,
+              "max_tile_difference": 0.137826,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.880051,
+              "selected_image_id": "11:8",
+              "status": "review"
+            },
+            "488": {
+              "aspect_factor": 0.999896,
+              "difference": 0.125004,
+              "max_tile_difference": 0.214883,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.842676,
+              "selected_image_id": "11:12",
+              "status": "review"
+            },
+            "533": {
+              "aspect_factor": 0.997779,
+              "difference": 0.056961,
+              "max_tile_difference": 0.363327,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.886567,
+              "selected_image_id": "11:23",
+              "status": "review"
+            },
+            "549": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "562": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "573": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "583": {
+              "aspect_factor": 0.996784,
+              "difference": 0.100335,
+              "max_tile_difference": 0.609417,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.805653,
+              "selected_image_id": "11:46",
+              "status": "review"
+            },
+            "593": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "605": {
+              "aspect_factor": 0.999287,
+              "difference": 0.015672,
+              "embedded_exact_occurrences": 0,
+              "max_tile_difference": 0.036528,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.978151,
+              "selected_image_id": "11:56",
+              "status": "review"
+            },
+            "619": {
+              "aspect_factor": 0.999911,
+              "difference": 0.038378,
+              "embedded_exact_occurrences": 0,
+              "max_tile_difference": 0.150479,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.938966,
+              "selected_image_id": "11:76",
+              "status": "review"
+            },
+            "635": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "666": {
+              "aspect_factor": 0.995678,
+              "difference": 0.040053,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.172519,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.930032,
+              "selected_image_id": "12:9",
+              "status": "exact_embedded_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 24
+          },
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "pmc12965609",
+      "source_inventory": {
+        "jats_figures": 13,
+        "jats_tables": 11
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              458.476,
+              363.615
+            ],
+            "caption_page": 3,
+            "guarded_embedded_raster": false,
+            "node": 386,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              566.418,
+              339.766
+            ],
+            "caption_page": 5,
+            "guarded_embedded_raster": false,
+            "node": 524,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              470.469,
+              403.227
+            ],
+            "caption_page": 7,
+            "guarded_embedded_raster": false,
+            "node": 626,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              398.306,
+              503.454
+            ],
+            "caption_page": 9,
+            "guarded_embedded_raster": false,
+            "node": 816,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              338.194,
+              483.044
+            ],
+            "caption_page": 11,
+            "guarded_embedded_raster": false,
+            "node": 1157,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              566.437,
+              413.952
+            ],
+            "caption_page": 16,
+            "guarded_embedded_raster": false,
+            "node": 2551,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              518.305,
+              285.757
+            ],
+            "caption_page": 17,
+            "guarded_embedded_raster": false,
+            "node": 2675,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              518.305,
+              285.757
+            ],
+            "caption_page": 18,
+            "guarded_embedded_raster": false,
+            "node": 2727,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              344.0,
+              518.406,
+              544.216
+            ],
+            "caption_page": 18,
+            "guarded_embedded_raster": false,
+            "node": 2740,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              337.67,
+              566.55,
+              667.745
+            ],
+            "caption_page": 19,
+            "guarded_embedded_raster": false,
+            "node": 2765,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              566.325,
+              383.98
+            ],
+            "caption_page": 20,
+            "guarded_embedded_raster": false,
+            "node": 2780,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              566.477,
+              386.259
+            ],
+            "caption_page": 22,
+            "guarded_embedded_raster": false,
+            "node": 2972,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              36.0,
+              97.33,
+              566.55,
+              386.455
+            ],
+            "caption_page": 23,
+            "guarded_embedded_raster": false,
+            "node": 3144,
+            "status": "pdf_crop_proposed"
+          }
+        ],
+        "tables": [
+          {
+            "caption_page": 4,
+            "cells": 66,
+            "node": 435,
+            "pdf_row_witnesses": 11,
+            "rows": 11,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 6,
+            "cells": 40,
+            "node": 546,
+            "pdf_row_witnesses": 7,
+            "rows": 8,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 7,
+            "cells": 48,
+            "node": 654,
+            "pdf_row_witnesses": 8,
+            "rows": 8,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 8,
+            "cells": 43,
+            "node": 735,
+            "pdf_row_witnesses": 12,
+            "rows": 14,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 12,
+            "cells": 30,
+            "node": 1536,
+            "pdf_row_witnesses": 13,
+            "rows": 13,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 16,
+            "cells": 56,
+            "node": 2583,
+            "pdf_row_witnesses": 8,
+            "rows": 8,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 21,
+            "cells": 136,
+            "node": 2801,
+            "pdf_row_witnesses": 17,
+            "rows": 17,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 22,
+            "cells": 119,
+            "node": 2989,
+            "pdf_row_witnesses": 16,
+            "rows": 17,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 24,
+            "cells": 84,
+            "node": 3163,
+            "pdf_row_witnesses": 10,
+            "rows": 10,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 25,
+            "cells": 198,
+            "node": 3330,
+            "pdf_row_witnesses": 19,
+            "rows": 20,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 26,
+            "cells": 198,
+            "node": 3604,
+            "pdf_row_witnesses": 19,
+            "rows": 20,
+            "status": "pdf_attested"
+          }
+        ]
+      },
+      "tools": {
+        "calibre": {
+          "figures": {
+            "386": {
+              "aspect_factor": 0.99524,
+              "difference": 0.037132,
+              "max_tile_difference": 0.131929,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.93859,
+              "selected_image_id": "2:362",
+              "status": "review"
+            },
+            "524": {
+              "aspect_factor": 0.99687,
+              "difference": 0.031966,
+              "max_tile_difference": 0.167601,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.939943,
+              "selected_image_id": "2:568",
+              "status": "review"
+            },
+            "626": {
+              "aspect_factor": 0.996745,
+              "difference": 0.095292,
+              "max_tile_difference": 0.463631,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.832445,
+              "selected_image_id": "2:772",
+              "status": "review"
+            },
+            "816": {
+              "aspect_factor": 0.999701,
+              "difference": 0.044328,
+              "max_tile_difference": 0.077305,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.943794,
+              "selected_image_id": "2:969",
+              "status": "review"
+            },
+            "1157": {
+              "aspect_factor": 0.998486,
+              "difference": 0.064886,
+              "max_tile_difference": 0.395082,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.874526,
+              "selected_image_id": "2:1313",
+              "status": "review"
+            },
+            "2551": {
+              "aspect_factor": 0.998359,
+              "difference": 0.024394,
+              "max_tile_difference": 0.096638,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.959533,
+              "selected_image_id": "2:2464",
+              "status": "review"
+            },
+            "2675": {
+              "aspect_factor": 0.996344,
+              "difference": 0.098546,
+              "max_tile_difference": 0.16218,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.87392,
+              "selected_image_id": "2:2529",
+              "status": "review"
+            },
+            "2727": {
+              "aspect_factor": 0.996344,
+              "difference": 0.091476,
+              "max_tile_difference": 0.177615,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.878658,
+              "selected_image_id": "2:2641",
+              "status": "review"
+            },
+            "2740": {
+              "aspect_factor": 0.998602,
+              "difference": 0.143095,
+              "max_tile_difference": 0.28207,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.813455,
+              "selected_image_id": "2:2647",
+              "status": "review"
+            },
+            "2765": {
+              "aspect_factor": 0.99784,
+              "difference": 0.124738,
+              "max_tile_difference": 0.29766,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.828819,
+              "selected_image_id": "2:2743",
+              "status": "review"
+            },
+            "2780": {
+              "aspect_factor": 0.996323,
+              "difference": 0.148712,
+              "max_tile_difference": 0.426497,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.784419,
+              "selected_image_id": "2:2750",
+              "status": "review"
+            },
+            "2972": {
+              "aspect_factor": 0.997897,
+              "difference": 0.182935,
+              "max_tile_difference": 0.431744,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.750722,
+              "selected_image_id": "2:2896",
+              "status": "review"
+            },
+            "3144": {
+              "aspect_factor": 0.99554,
+              "difference": 0.202162,
+              "max_tile_difference": 0.541489,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.713418,
+              "selected_image_id": "2:2922",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 15
+          },
+          "status": "returned",
+          "tables": {
+            "435": {
+              "selectable_row_witnesses": 11,
+              "status": "no_native_table"
+            },
+            "546": {
+              "selectable_row_witnesses": 4,
+              "status": "no_native_table"
+            },
+            "654": {
+              "selectable_row_witnesses": 8,
+              "status": "no_native_table"
+            },
+            "735": {
+              "selectable_row_witnesses": 7,
+              "status": "no_native_table"
+            },
+            "1536": {
+              "selectable_row_witnesses": 11,
+              "status": "no_native_table"
+            },
+            "2583": {
+              "selectable_row_witnesses": 8,
+              "status": "no_native_table"
+            },
+            "2801": {
+              "selectable_row_witnesses": 17,
+              "status": "no_native_table"
+            },
+            "2989": {
+              "selectable_row_witnesses": 16,
+              "status": "no_native_table"
+            },
+            "3163": {
+              "selectable_row_witnesses": 10,
+              "status": "no_native_table"
+            },
+            "3330": {
+              "selectable_row_witnesses": 19,
+              "status": "no_native_table"
+            },
+            "3604": {
+              "selectable_row_witnesses": 19,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "pymupdf": {
+          "figures": {
+            "386": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "524": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "626": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "816": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "1157": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2551": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2675": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2727": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2740": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2765": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2780": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2972": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "3144": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 0
+          },
+          "status": "returned",
+          "tables": {
+            "435": {
+              "selectable_row_witnesses": 11,
+              "status": "no_native_table"
+            },
+            "546": {
+              "selectable_row_witnesses": 7,
+              "status": "no_native_table"
+            },
+            "654": {
+              "selectable_row_witnesses": 8,
+              "status": "no_native_table"
+            },
+            "735": {
+              "selectable_row_witnesses": 12,
+              "status": "no_native_table"
+            },
+            "1536": {
+              "selectable_row_witnesses": 13,
+              "status": "no_native_table"
+            },
+            "2583": {
+              "selectable_row_witnesses": 8,
+              "status": "no_native_table"
+            },
+            "2801": {
+              "selectable_row_witnesses": 17,
+              "status": "no_native_table"
+            },
+            "2989": {
+              "selectable_row_witnesses": 16,
+              "status": "no_native_table"
+            },
+            "3163": {
+              "selectable_row_witnesses": 10,
+              "status": "no_native_table"
+            },
+            "3330": {
+              "selectable_row_witnesses": 19,
+              "status": "no_native_table"
+            },
+            "3604": {
+              "selectable_row_witnesses": 19,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "vermicell": {
+          "figures": {
+            "386": {
+              "aspect_factor": 0.99425,
+              "difference": 0.046959,
+              "max_tile_difference": 0.134501,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.927501,
+              "selected_image_id": "3:37",
+              "status": "review"
+            },
+            "524": {
+              "aspect_factor": 0.997753,
+              "difference": 0.026582,
+              "max_tile_difference": 0.133384,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.951268,
+              "selected_image_id": "3:173",
+              "status": "review"
+            },
+            "626": {
+              "aspect_factor": 0.996891,
+              "difference": 0.099925,
+              "max_tile_difference": 0.468533,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.827215,
+              "selected_image_id": "4:43",
+              "status": "review"
+            },
+            "816": {
+              "aspect_factor": 0.999629,
+              "difference": 0.062707,
+              "max_tile_difference": 0.141774,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.915687,
+              "selected_image_id": "4:99",
+              "status": "review"
+            },
+            "1157": {
+              "aspect_factor": 0.998142,
+              "difference": 0.037372,
+              "max_tile_difference": 0.159727,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.936926,
+              "selected_image_id": "5:66",
+              "status": "review"
+            },
+            "2551": {
+              "aspect_factor": 0.997776,
+              "difference": 0.037685,
+              "max_tile_difference": 0.270722,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.919656,
+              "selected_image_id": "6:67",
+              "status": "review"
+            },
+            "2675": {
+              "aspect_factor": 0.996711,
+              "difference": 0.171222,
+              "max_tile_difference": 0.406006,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.765352,
+              "selected_image_id": "6:90",
+              "status": "review"
+            },
+            "2727": {
+              "aspect_factor": 0.996807,
+              "difference": 0.122724,
+              "max_tile_difference": 0.238879,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.838758,
+              "selected_image_id": "6:125",
+              "status": "review"
+            },
+            "2740": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2765": {
+              "aspect_factor": 0.998772,
+              "difference": 0.077922,
+              "max_tile_difference": 0.142349,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.89962,
+              "selected_image_id": "6:158",
+              "status": "review"
+            },
+            "2780": {
+              "aspect_factor": 0.997575,
+              "difference": 0.17895,
+              "max_tile_difference": 0.359079,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.765327,
+              "selected_image_id": "6:166",
+              "status": "review"
+            },
+            "2972": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "3144": {
+              "aspect_factor": 0.998696,
+              "difference": 0.112721,
+              "max_tile_difference": 0.236059,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.850759,
+              "selected_image_id": "6:737",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 45
+          },
+          "status": "returned",
+          "tables": {
+            "435": {
+              "selectable_row_witnesses": 11,
+              "status": "unresolved_native_mapping"
+            },
+            "546": {
+              "selectable_row_witnesses": 0,
+              "status": "unresolved_native_mapping"
+            },
+            "654": {
+              "selectable_row_witnesses": 1,
+              "status": "unresolved_native_mapping"
+            },
+            "735": {
+              "selectable_row_witnesses": 1,
+              "status": "unresolved_native_mapping"
+            },
+            "1536": {
+              "selectable_row_witnesses": 11,
+              "status": "unresolved_native_mapping"
+            },
+            "2583": {
+              "selectable_row_witnesses": 1,
+              "status": "unresolved_native_mapping"
+            },
+            "2801": {
+              "selectable_row_witnesses": 0,
+              "status": "unresolved_native_mapping"
+            },
+            "2989": {
+              "selectable_row_witnesses": 16,
+              "status": "unresolved_native_mapping"
+            },
+            "3163": {
+              "selectable_row_witnesses": 10,
+              "status": "unresolved_native_mapping"
+            },
+            "3330": {
+              "selectable_row_witnesses": 0,
+              "status": "unresolved_native_mapping"
+            },
+            "3604": {
+              "selectable_row_witnesses": 0,
+              "status": "unresolved_native_mapping"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc6637927",
+      "source_inventory": {
+        "jats_figures": 6,
+        "jats_tables": 5
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "node": 264,
+            "reason": "no_unique_pdf_caption",
+            "status": "uncovered"
+          },
+          {
+            "node": 1062,
+            "reason": "no_unique_pdf_caption",
+            "status": "uncovered"
+          },
+          {
+            "node": 2081,
+            "reason": "no_unique_pdf_caption",
+            "status": "uncovered"
+          },
+          {
+            "node": 2228,
+            "reason": "no_unique_pdf_caption",
+            "status": "uncovered"
+          },
+          {
+            "node": 2387,
+            "reason": "no_unique_pdf_caption",
+            "status": "uncovered"
+          },
+          {
+            "node": 2395,
+            "reason": "no_unique_pdf_caption",
+            "status": "uncovered"
+          }
+        ],
+        "tables": [
+          {
+            "cells": 133,
+            "node": 277,
+            "reason": "no_unique_pdf_caption",
+            "rows": 19,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 7,
+            "cells": 326,
+            "node": 570,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 20,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 10,
+            "cells": 822,
+            "node": 1080,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 38,
+            "status": "uncovered"
+          },
+          {
+            "cells": 76,
+            "node": 2106,
+            "reason": "no_unique_pdf_caption",
+            "rows": 19,
+            "status": "uncovered"
+          },
+          {
+            "cells": 63,
+            "node": 2243,
+            "reason": "no_unique_pdf_caption",
+            "rows": 21,
+            "status": "uncovered"
+          }
+        ]
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "pmc10282761",
+      "source_inventory": {
+        "jats_figures": 6,
+        "jats_tables": 4
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "caption_page": 4,
+            "node": 735,
+            "reason": "no_unique_isolated_above_caption_raster",
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 7,
+            "node": 1127,
+            "reason": "no_unique_isolated_above_caption_raster",
+            "status": "uncovered"
+          },
+          {
+            "bbox_pt": [
+              63.95,
+              88.838,
+              531.609,
+              519.25
+            ],
+            "caption_page": 8,
+            "guarded_embedded_raster": false,
+            "node": 1183,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              63.95,
+              88.838,
+              531.609,
+              519.25
+            ],
+            "caption_page": 11,
+            "guarded_embedded_raster": false,
+            "node": 1352,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "caption_page": 9,
+            "node": 1549,
+            "reason": "no_unique_isolated_above_caption_raster",
+            "status": "uncovered"
+          },
+          {
+            "bbox_pt": [
+              63.95,
+              88.838,
+              531.609,
+              534.331
+            ],
+            "caption_page": 12,
+            "guarded_embedded_raster": false,
+            "node": 1587,
+            "status": "pdf_crop_proposed"
+          }
+        ],
+        "tables": [
+          {
+            "cells": 119,
+            "node": 757,
+            "reason": "no_unique_pdf_caption",
+            "rows": 7,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 6,
+            "cells": 16,
+            "node": 900,
+            "pdf_row_witnesses": 4,
+            "rows": 4,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 9,
+            "cells": 86,
+            "node": 1217,
+            "pdf_row_witnesses": 11,
+            "rows": 12,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 10,
+            "cells": 123,
+            "node": 1387,
+            "pdf_row_witnesses": 16,
+            "rows": 17,
+            "status": "pdf_attested"
+          }
+        ]
+      },
+      "tools": {
+        "calibre": {
+          "figures": {
+            "1183": {
+              "aspect_factor": 0.9998,
+              "difference": 0.058775,
+              "max_tile_difference": 0.10332,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.925542,
+              "selected_image_id": "2:1204",
+              "status": "review"
+            },
+            "1352": {
+              "aspect_factor": 0.9998,
+              "difference": 0.06622,
+              "max_tile_difference": 0.107191,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.917518,
+              "selected_image_id": "2:1776",
+              "status": "review"
+            },
+            "1587": {
+              "aspect_factor": 0.998897,
+              "difference": 0.02108,
+              "max_tile_difference": 0.098415,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.963094,
+              "selected_image_id": "2:1874",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 7
+          },
+          "status": "returned",
+          "tables": {
+            "900": {
+              "selectable_row_witnesses": 0,
+              "status": "no_native_table"
+            },
+            "1217": {
+              "selectable_row_witnesses": 1,
+              "status": "no_native_table"
+            },
+            "1387": {
+              "selectable_row_witnesses": 2,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "pymupdf": {
+          "figures": {
+            "1183": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "1352": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "1587": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 0
+          },
+          "status": "returned",
+          "tables": {
+            "900": {
+              "selectable_row_witnesses": 4,
+              "status": "no_native_table"
+            },
+            "1217": {
+              "selectable_row_witnesses": 11,
+              "status": "no_native_table"
+            },
+            "1387": {
+              "selectable_row_witnesses": 16,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "vermicell": {
+          "figures": {
+            "1183": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "1352": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "1587": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 18
+          },
+          "status": "returned",
+          "tables": {
+            "900": {
+              "selectable_row_witnesses": 2,
+              "status": "unresolved_native_mapping"
+            },
+            "1217": {
+              "selectable_row_witnesses": 10,
+              "status": "unresolved_native_mapping"
+            },
+            "1387": {
+              "selectable_row_witnesses": 3,
+              "status": "unresolved_native_mapping"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc6197421",
+      "source_inventory": {
+        "jats_figures": 5,
+        "jats_tables": 7
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "bbox_pt": [
+              141.732,
+              278.759,
+              473.377,
+              359.49
+            ],
+            "caption_page": 5,
+            "guarded_embedded_raster": false,
+            "node": 231,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              141.732,
+              524.976,
+              473.377,
+              658.885
+            ],
+            "caption_page": 5,
+            "guarded_embedded_raster": true,
+            "node": 243,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              141.732,
+              280.63,
+              473.377,
+              392.372
+            ],
+            "caption_page": 7,
+            "guarded_embedded_raster": false,
+            "node": 325,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              141.732,
+              490.28,
+              473.377,
+              658.885
+            ],
+            "caption_page": 8,
+            "guarded_embedded_raster": false,
+            "node": 431,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              144.567,
+              56.976,
+              470.695,
+              461.31
+            ],
+            "caption_page": 9,
+            "guarded_embedded_raster": false,
+            "node": 439,
+            "status": "pdf_crop_proposed"
+          }
+        ],
+        "tables": [
+          {
+            "caption_page": 5,
+            "cells": 20,
+            "node": 195,
+            "pdf_row_witnesses": 5,
+            "rows": 10,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 6,
+            "cells": 49,
+            "node": 258,
+            "pdf_row_witnesses": 7,
+            "rows": 7,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 7,
+            "cells": 72,
+            "node": 336,
+            "pdf_row_witnesses": 11,
+            "rows": 12,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 15,
+            "cells": 93,
+            "node": 1354,
+            "pdf_row_witnesses": 31,
+            "rows": 31,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 16,
+            "cells": 23,
+            "node": 1505,
+            "pdf_row_witnesses": 2,
+            "rows": 9,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 16,
+            "cells": 43,
+            "node": 1560,
+            "pdf_row_witnesses": 5,
+            "rows": 13,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 17,
+            "cells": 32,
+            "node": 1641,
+            "pdf_row_witnesses": 6,
+            "rows": 11,
+            "status": "pdf_attested"
+          }
+        ]
+      },
+      "tools": {
+        "calibre": {
+          "figures": {
+            "231": {
+              "aspect_factor": 0.999846,
+              "difference": 0.228026,
+              "max_tile_difference": 0.398454,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.712096,
+              "selected_image_id": "1:225",
+              "status": "review"
+            },
+            "243": {
+              "aspect_factor": 0.996798,
+              "difference": 0.047343,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.119866,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.931684,
+              "selected_image_id": "1:234",
+              "status": "exact_embedded_raster"
+            },
+            "325": {
+              "aspect_factor": 0.999765,
+              "difference": 0.077499,
+              "max_tile_difference": 0.156408,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.898828,
+              "selected_image_id": "1:345",
+              "status": "review"
+            },
+            "431": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "439": {
+              "aspect_factor": 0.997408,
+              "difference": 0.180372,
+              "max_tile_difference": 0.353081,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.764679,
+              "selected_image_id": "1:494",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 27
+          },
+          "status": "returned",
+          "tables": {
+            "195": {
+              "selectable_row_witnesses": 5,
+              "status": "no_native_table"
+            },
+            "258": {
+              "selectable_row_witnesses": 7,
+              "status": "no_native_table"
+            },
+            "336": {
+              "selectable_row_witnesses": 11,
+              "status": "no_native_table"
+            },
+            "1354": {
+              "selectable_row_witnesses": 31,
+              "status": "no_native_table"
+            },
+            "1505": {
+              "selectable_row_witnesses": 1,
+              "status": "no_native_table"
+            },
+            "1560": {
+              "selectable_row_witnesses": 5,
+              "status": "no_native_table"
+            },
+            "1641": {
+              "selectable_row_witnesses": 6,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "pymupdf": {
+          "figures": {
+            "231": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "243": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "325": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "431": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "439": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 0
+          },
+          "status": "returned",
+          "tables": {
+            "195": {
+              "selectable_row_witnesses": 5,
+              "status": "no_native_table"
+            },
+            "258": {
+              "selectable_row_witnesses": 7,
+              "status": "no_native_table"
+            },
+            "336": {
+              "selectable_row_witnesses": 11,
+              "status": "no_native_table"
+            },
+            "1354": {
+              "selectable_row_witnesses": 31,
+              "status": "no_native_table"
+            },
+            "1505": {
+              "selectable_row_witnesses": 2,
+              "status": "no_native_table"
+            },
+            "1560": {
+              "selectable_row_witnesses": 5,
+              "status": "no_native_table"
+            },
+            "1641": {
+              "selectable_row_witnesses": 6,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "vermicell": {
+          "figures": {
+            "231": {
+              "aspect_factor": 0.997979,
+              "difference": 0.228315,
+              "max_tile_difference": 0.424693,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.706551,
+              "selected_image_id": "5:61",
+              "status": "review"
+            },
+            "243": {
+              "aspect_factor": 0.997886,
+              "difference": 0.056491,
+              "embedded_exact_occurrences": 0,
+              "max_tile_difference": 0.158406,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.917804,
+              "selected_image_id": "5:65",
+              "status": "review"
+            },
+            "325": {
+              "aspect_factor": 0.999685,
+              "difference": 0.081616,
+              "max_tile_difference": 0.148561,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.895818,
+              "selected_image_id": "5:151",
+              "status": "review"
+            },
+            "431": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "439": {
+              "aspect_factor": 0.997624,
+              "difference": 0.188426,
+              "max_tile_difference": 0.363082,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.755313,
+              "selected_image_id": "5:337",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 8
+          },
+          "status": "returned",
+          "tables": {
+            "195": {
+              "native_caption": "review",
+              "native_cell_changes": {},
+              "native_checks": {
+                "fail": {},
+                "pass": {
+                  "table_cell": 20,
+                  "table_cell_count": 10,
+                  "table_nesting": 1,
+                  "table_row_count": 1,
+                  "table_row_group": 10
+                },
+                "review": {}
+              },
+              "native_row_witnesses": 5,
+              "selectable_row_witnesses": 5,
+              "status": "native_structure_match"
+            },
+            "258": {
+              "native_caption": "review",
+              "native_cell_changes": {},
+              "native_checks": {
+                "fail": {},
+                "pass": {
+                  "table_cell": 49,
+                  "table_cell_count": 7,
+                  "table_nesting": 1,
+                  "table_row_count": 1,
+                  "table_row_group": 7
+                },
+                "review": {}
+              },
+              "native_row_witnesses": 7,
+              "selectable_row_witnesses": 7,
+              "status": "native_structure_match"
+            },
+            "336": {
+              "selectable_row_witnesses": 0,
+              "status": "unresolved_native_mapping"
+            },
+            "1354": {
+              "native_caption": "review",
+              "native_cell_changes": {},
+              "native_checks": {
+                "fail": {},
+                "pass": {
+                  "table_cell": 93,
+                  "table_cell_count": 31,
+                  "table_nesting": 1,
+                  "table_row_count": 1,
+                  "table_row_group": 31
+                },
+                "review": {}
+              },
+              "native_row_witnesses": 31,
+              "selectable_row_witnesses": 31,
+              "status": "native_structure_match"
+            },
+            "1505": {
+              "selectable_row_witnesses": 2,
+              "status": "unresolved_native_mapping"
+            },
+            "1560": {
+              "selectable_row_witnesses": 5,
+              "status": "unresolved_native_mapping"
+            },
+            "1641": {
+              "selectable_row_witnesses": 6,
+              "status": "unresolved_native_mapping"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc13010009",
+      "source_inventory": {
+        "jats_figures": 4,
+        "jats_tables": 5
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "bbox_pt": [
+              85.493,
+              77.67,
+              517.493,
+              244.177
+            ],
+            "caption_page": 3,
+            "guarded_embedded_raster": true,
+            "node": 286,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              85.493,
+              77.67,
+              517.493,
+              228.983
+            ],
+            "caption_page": 4,
+            "guarded_embedded_raster": true,
+            "node": 293,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              85.493,
+              292.026,
+              517.493,
+              431.774
+            ],
+            "caption_page": 4,
+            "guarded_embedded_raster": true,
+            "node": 300,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              85.493,
+              77.67,
+              517.493,
+              670.054
+            ],
+            "caption_page": 10,
+            "guarded_embedded_raster": true,
+            "node": 2704,
+            "status": "pdf_crop_proposed"
+          }
+        ],
+        "tables": [
+          {
+            "caption_page": 5,
+            "cells": 262,
+            "node": 313,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 14,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 6,
+            "cells": 262,
+            "node": 680,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 14,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 7,
+            "cells": 524,
+            "node": 991,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 28,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 8,
+            "cells": 524,
+            "node": 1582,
+            "pdf_row_witnesses": 0,
+            "reason": "insufficient_pdf_row_witnesses",
+            "rows": 28,
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 9,
+            "cells": 464,
+            "node": 2180,
+            "pdf_row_witnesses": 42,
+            "rows": 42,
+            "status": "pdf_attested"
+          }
+        ]
+      },
+      "tools": {
+        "calibre": {
+          "figures": {
+            "286": {
+              "aspect_factor": 0.998655,
+              "difference": 0.004908,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.009978,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.992258,
+              "selected_image_id": "1:427",
+              "status": "exact_embedded_raster"
+            },
+            "293": {
+              "aspect_factor": 0.997338,
+              "difference": 0.003257,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.019963,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.991103,
+              "selected_image_id": "1:595",
+              "status": "exact_embedded_raster"
+            },
+            "300": {
+              "aspect_factor": 0.99735,
+              "difference": 0.003345,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.012902,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.992083,
+              "selected_image_id": "1:599",
+              "status": "exact_embedded_raster"
+            },
+            "2704": {
+              "aspect_factor": 0.998753,
+              "difference": 0.053776,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.154624,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.92188,
+              "selected_image_id": "2:216",
+              "status": "exact_embedded_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 5
+          },
+          "status": "returned",
+          "tables": {
+            "2180": {
+              "selectable_row_witnesses": 2,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "pymupdf": {
+          "figures": {
+            "286": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "293": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "300": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2704": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 0
+          },
+          "status": "returned",
+          "tables": {
+            "2180": {
+              "selectable_row_witnesses": 42,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "vermicell": {
+          "figures": {
+            "286": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "293": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "300": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2704": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 6
+          },
+          "status": "returned",
+          "tables": {
+            "2180": {
+              "selectable_row_witnesses": 0,
+              "status": "no_native_table"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc13010069",
+      "source_inventory": {
+        "jats_figures": 3,
+        "jats_tables": 5
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "caption_page": 6,
+            "node": 565,
+            "reason": "no_unique_isolated_above_caption_raster",
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 6,
+            "node": 571,
+            "reason": "no_unique_isolated_above_caption_raster",
+            "status": "uncovered"
+          },
+          {
+            "caption_page": 7,
+            "node": 577,
+            "reason": "no_unique_isolated_above_caption_raster",
+            "status": "uncovered"
+          }
+        ],
+        "tables": [
+          {
+            "caption_page": 3,
+            "cells": 94,
+            "node": 376,
+            "pdf_row_witnesses": 45,
+            "rows": 47,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 4,
+            "cells": 170,
+            "node": 593,
+            "pdf_row_witnesses": 34,
+            "rows": 34,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 5,
+            "cells": 171,
+            "node": 830,
+            "pdf_row_witnesses": 35,
+            "rows": 35,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 5,
+            "cells": 81,
+            "node": 1069,
+            "pdf_row_witnesses": 17,
+            "rows": 17,
+            "status": "pdf_attested"
+          },
+          {
+            "caption_page": 7,
+            "cells": 92,
+            "node": 1232,
+            "pdf_row_witnesses": 19,
+            "rows": 19,
+            "status": "pdf_attested"
+          }
+        ]
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {
+            "376": {
+              "selectable_row_witnesses": 45,
+              "status": "no_native_table"
+            },
+            "593": {
+              "selectable_row_witnesses": 0,
+              "status": "no_native_table"
+            },
+            "830": {
+              "selectable_row_witnesses": 35,
+              "status": "no_native_table"
+            },
+            "1069": {
+              "selectable_row_witnesses": 17,
+              "status": "no_native_table"
+            },
+            "1232": {
+              "selectable_row_witnesses": 19,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {
+            "376": {
+              "selectable_row_witnesses": 45,
+              "status": "no_native_table"
+            },
+            "593": {
+              "selectable_row_witnesses": 34,
+              "status": "no_native_table"
+            },
+            "830": {
+              "selectable_row_witnesses": 35,
+              "status": "no_native_table"
+            },
+            "1069": {
+              "selectable_row_witnesses": 17,
+              "status": "no_native_table"
+            },
+            "1232": {
+              "selectable_row_witnesses": 19,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {
+            "376": {
+              "native_caption": "review",
+              "native_cell_changes": {
+                "tag": 1
+              },
+              "native_checks": {
+                "fail": {
+                  "table_cell": 1
+                },
+                "pass": {
+                  "table_cell": 93,
+                  "table_cell_count": 47,
+                  "table_nesting": 1,
+                  "table_row_count": 1,
+                  "table_row_group": 47
+                },
+                "review": {}
+              },
+              "native_row_witnesses": 45,
+              "selectable_row_witnesses": 45,
+              "status": "native_structure_mismatch"
+            },
+            "593": {
+              "selectable_row_witnesses": 0,
+              "status": "unresolved_native_mapping"
+            },
+            "830": {
+              "selectable_row_witnesses": 0,
+              "status": "unresolved_native_mapping"
+            },
+            "1069": {
+              "selectable_row_witnesses": 0,
+              "status": "unresolved_native_mapping"
+            },
+            "1232": {
+              "selectable_row_witnesses": 1,
+              "status": "unresolved_native_mapping"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc12823382",
+      "source_inventory": {
+        "jats_figures": 4,
+        "jats_tables": 0
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "bbox_pt": [
+              313.682,
+              49.72,
+              553.663,
+              559.559
+            ],
+            "caption_page": 2,
+            "guarded_embedded_raster": true,
+            "node": 631,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "node": 765,
+            "reason": "no_unique_pdf_caption",
+            "status": "uncovered"
+          },
+          {
+            "bbox_pt": [
+              313.682,
+              49.72,
+              553.663,
+              432.227
+            ],
+            "caption_page": 4,
+            "guarded_embedded_raster": false,
+            "node": 1111,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              47.225,
+              49.72,
+              287.206,
+              422.079
+            ],
+            "caption_page": 5,
+            "guarded_embedded_raster": false,
+            "node": 1503,
+            "status": "pdf_crop_proposed"
+          }
+        ],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {
+            "631": {
+              "aspect_factor": 0.998984,
+              "difference": 0.029891,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.133229,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.94916,
+              "selected_image_id": "1:185",
+              "status": "exact_embedded_raster"
+            },
+            "1111": {
+              "aspect_factor": 0.999436,
+              "difference": 0.145084,
+              "max_tile_difference": 0.414815,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.792246,
+              "selected_image_id": "1:539",
+              "status": "review"
+            },
+            "1503": {
+              "aspect_factor": 0.99928,
+              "difference": 0.092346,
+              "max_tile_difference": 0.159473,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.883096,
+              "selected_image_id": "1:830",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 6
+          },
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {
+            "631": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "1111": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "1503": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 0
+          },
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {
+            "631": {
+              "aspect_factor": 0.996347,
+              "difference": 0.035607,
+              "embedded_exact_occurrences": 0,
+              "max_tile_difference": 0.193454,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.931958,
+              "selected_image_id": "4:52",
+              "status": "review"
+            },
+            "1111": {
+              "aspect_factor": 0.999959,
+              "difference": 0.170619,
+              "max_tile_difference": 0.331566,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.779615,
+              "selected_image_id": "4:245",
+              "status": "review"
+            },
+            "1503": {
+              "aspect_factor": 0.998637,
+              "difference": 0.084492,
+              "max_tile_difference": 0.149193,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.891912,
+              "selected_image_id": "4:308",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 8
+          },
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "pmc12894368",
+      "source_inventory": {
+        "jats_figures": 8,
+        "jats_tables": 0
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "caption_page": 3,
+            "node": 1978,
+            "reason": "no_unique_isolated_above_caption_raster",
+            "status": "uncovered"
+          },
+          {
+            "bbox_pt": [
+              56.724,
+              96.547,
+              283.524,
+              266.467
+            ],
+            "caption_page": 5,
+            "guarded_embedded_raster": false,
+            "node": 2129,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              56.697,
+              96.79,
+              538.617,
+              326.47
+            ],
+            "caption_page": 6,
+            "guarded_embedded_raster": false,
+            "node": 2641,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              56.697,
+              96.31,
+              538.617,
+              326.47
+            ],
+            "caption_page": 7,
+            "guarded_embedded_raster": false,
+            "node": 2987,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              56.697,
+              96.31,
+              538.617,
+              326.47
+            ],
+            "caption_page": 8,
+            "guarded_embedded_raster": false,
+            "node": 3180,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              56.697,
+              96.274,
+              538.617,
+              439.474
+            ],
+            "caption_page": 9,
+            "guarded_embedded_raster": false,
+            "node": 3314,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              56.697,
+              96.712,
+              538.617,
+              324.472
+            ],
+            "caption_page": 10,
+            "guarded_embedded_raster": false,
+            "node": 3839,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "node": 3876,
+            "reason": "no_unique_pdf_caption",
+            "status": "uncovered"
+          }
+        ],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {
+            "2129": {
+              "aspect_factor": 0.998261,
+              "difference": 0.185253,
+              "max_tile_difference": 0.313827,
+              "plausible_count": 1,
+              "reason": "possible_local_content_change",
+              "score": 0.766338,
+              "selected_image_id": "2:1572",
+              "status": "review"
+            },
+            "2641": {
+              "aspect_factor": 0.999737,
+              "difference": 0.104668,
+              "max_tile_difference": 0.212116,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.863288,
+              "selected_image_id": "2:2000",
+              "status": "review"
+            },
+            "2987": {
+              "aspect_factor": 0.998672,
+              "difference": 0.069743,
+              "max_tile_difference": 0.163677,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.904502,
+              "selected_image_id": "2:2302",
+              "status": "review"
+            },
+            "3180": {
+              "aspect_factor": 0.998672,
+              "difference": 0.07097,
+              "max_tile_difference": 0.165289,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.903035,
+              "selected_image_id": "2:2625",
+              "status": "review"
+            },
+            "3314": {
+              "aspect_factor": 0.998779,
+              "difference": 0.127825,
+              "max_tile_difference": 0.23613,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.835734,
+              "selected_image_id": "2:2992",
+              "status": "review"
+            },
+            "3839": {
+              "aspect_factor": 0.999602,
+              "difference": 0.0701,
+              "max_tile_difference": 0.242643,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.893148,
+              "selected_image_id": "2:3206",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 22
+          },
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {
+            "2129": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2641": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2987": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "3180": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "3314": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "3839": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 0
+          },
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {
+            "2129": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "2641": {
+              "aspect_factor": 0.999737,
+              "difference": 0.104489,
+              "max_tile_difference": 0.211662,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.863535,
+              "selected_image_id": "6:265",
+              "status": "review"
+            },
+            "2987": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "3180": {
+              "aspect_factor": 0.998672,
+              "difference": 0.07114,
+              "max_tile_difference": 0.165682,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.902807,
+              "selected_image_id": "6:593",
+              "status": "review"
+            },
+            "3314": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "3839": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 23
+          },
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "pmc13243320",
+      "source_inventory": {
+        "jats_figures": 0,
+        "jats_tables": 0
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "pmc13330858",
+      "source_inventory": {
+        "jats_figures": 5,
+        "jats_tables": 0
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "bbox_pt": [
+              37.5,
+              60.0,
+              289.5,
+              312.0
+            ],
+            "caption_page": 2,
+            "guarded_embedded_raster": true,
+            "node": 525,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              117.0,
+              60.0,
+              477.0,
+              437.76
+            ],
+            "caption_page": 3,
+            "guarded_embedded_raster": false,
+            "node": 539,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              37.8,
+              60.0,
+              556.2,
+              264.72
+            ],
+            "caption_page": 4,
+            "guarded_embedded_raster": false,
+            "node": 624,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              37.8,
+              322.857,
+              556.2,
+              488.697
+            ],
+            "caption_page": 4,
+            "guarded_embedded_raster": false,
+            "node": 736,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              37.8,
+              514.014,
+              556.2,
+              689.814
+            ],
+            "caption_page": 5,
+            "guarded_embedded_raster": false,
+            "node": 960,
+            "status": "pdf_crop_proposed"
+          }
+        ],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {
+            "525": {
+              "aspect_factor": 1.0,
+              "difference": 0.014157,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.193857,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.956764,
+              "selected_image_id": "1:280",
+              "status": "exact_embedded_raster"
+            },
+            "539": {
+              "aspect_factor": 0.999103,
+              "difference": 0.081284,
+              "max_tile_difference": 0.188105,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.889701,
+              "selected_image_id": "1:406",
+              "status": "review"
+            },
+            "624": {
+              "aspect_factor": 0.999768,
+              "difference": 0.102418,
+              "max_tile_difference": 0.322733,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.848975,
+              "selected_image_id": "1:501",
+              "status": "review"
+            },
+            "736": {
+              "aspect_factor": 0.998368,
+              "difference": 0.074693,
+              "max_tile_difference": 0.207075,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.892786,
+              "selected_image_id": "1:537",
+              "status": "review"
+            },
+            "960": {
+              "aspect_factor": 0.999025,
+              "difference": 0.036072,
+              "max_tile_difference": 0.397189,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.903468,
+              "selected_image_id": "1:708",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 5
+          },
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {
+            "525": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "539": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "624": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "736": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "960": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 0
+          },
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {
+            "525": {
+              "aspect_factor": 1.0,
+              "difference": 0.009843,
+              "embedded_exact_occurrences": 0,
+              "max_tile_difference": 0.055546,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.981825,
+              "selected_image_id": "5:17",
+              "status": "review"
+            },
+            "539": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "624": {
+              "aspect_factor": 0.998724,
+              "difference": 0.071309,
+              "max_tile_difference": 0.268391,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.887299,
+              "selected_image_id": "5:126",
+              "status": "review"
+            },
+            "736": {
+              "aspect_factor": 0.99824,
+              "difference": 0.070272,
+              "max_tile_difference": 0.152574,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.905246,
+              "selected_image_id": "5:140",
+              "status": "review"
+            },
+            "960": {
+              "aspect_factor": 0.998777,
+              "difference": 0.033029,
+              "max_tile_difference": 0.208671,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.934525,
+              "selected_image_id": "7:26",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 24
+          },
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "pmc13703052",
+      "source_inventory": {
+        "jats_figures": 0,
+        "jats_tables": 0,
+        "outside_jats_body_tables": 1
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "pmc13873406",
+      "source_inventory": {
+        "jats_figures": 5,
+        "jats_tables": 1
+      },
+      "source_kind": "jats",
+      "source_scope": "jats_article_body",
+      "sources": {
+        "figures": [
+          {
+            "bbox_pt": [
+              58.049,
+              41.171,
+              460.049,
+              251.291
+            ],
+            "caption_page": 4,
+            "guarded_embedded_raster": false,
+            "node": 317,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              58.049,
+              41.171,
+              460.049,
+              373.811
+            ],
+            "caption_page": 5,
+            "guarded_embedded_raster": true,
+            "node": 439,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              58.049,
+              41.171,
+              460.049,
+              268.691
+            ],
+            "caption_page": 7,
+            "guarded_embedded_raster": true,
+            "node": 562,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              58.049,
+              41.171,
+              460.049,
+              305.891
+            ],
+            "caption_page": 9,
+            "guarded_embedded_raster": false,
+            "node": 826,
+            "status": "pdf_crop_proposed"
+          },
+          {
+            "bbox_pt": [
+              58.049,
+              41.171,
+              460.049,
+              306.491
+            ],
+            "caption_page": 10,
+            "guarded_embedded_raster": false,
+            "node": 860,
+            "status": "pdf_crop_proposed"
+          }
+        ],
+        "tables": [
+          {
+            "caption_page": 14,
+            "cells": 33,
+            "node": 1100,
+            "pdf_row_witnesses": 9,
+            "rows": 11,
+            "status": "pdf_attested"
+          }
+        ]
+      },
+      "tools": {
+        "calibre": {
+          "figures": {
+            "317": {
+              "aspect_factor": 0.99901,
+              "difference": 0.073428,
+              "max_tile_difference": 0.325376,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.876897,
+              "selected_image_id": "1:609",
+              "status": "review"
+            },
+            "439": {
+              "aspect_factor": 0.999392,
+              "difference": 0.029213,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.14245,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.948842,
+              "selected_image_id": "1:983",
+              "status": "exact_embedded_raster"
+            },
+            "562": {
+              "aspect_factor": 0.99698,
+              "difference": 0.029146,
+              "embedded_exact_occurrences": 1,
+              "max_tile_difference": 0.161137,
+              "plausible_count": 1,
+              "reason": "unique_guarded_embedded_pixels",
+              "rendered_status": "review",
+              "score": 0.943825,
+              "selected_image_id": "1:1491",
+              "status": "exact_embedded_raster"
+            },
+            "826": {
+              "aspect_factor": 0.999789,
+              "difference": 0.099587,
+              "max_tile_difference": 0.180961,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.873084,
+              "selected_image_id": "1:1955",
+              "status": "review"
+            },
+            "860": {
+              "aspect_factor": 0.998707,
+              "difference": 0.080603,
+              "max_tile_difference": 0.256893,
+              "plausible_count": 1,
+              "reason": "scale_margin_or_rendering_difference",
+              "score": 0.879724,
+              "selected_image_id": "1:2165",
+              "status": "review"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 6
+          },
+          "status": "returned",
+          "tables": {
+            "1100": {
+              "selectable_row_witnesses": 6,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "pymupdf": {
+          "figures": {
+            "317": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "439": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "562": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "826": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "860": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 0
+          },
+          "status": "returned",
+          "tables": {
+            "1100": {
+              "selectable_row_witnesses": 9,
+              "status": "no_native_table"
+            }
+          }
+        },
+        "vermicell": {
+          "figures": {
+            "317": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "439": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "562": {
+              "embedded_exact_occurrences": 0,
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "826": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            },
+            "860": {
+              "plausible_count": 0,
+              "reason": "image_missing_or_dissimilar",
+              "selected_image_id": null,
+              "status": "no_plausible_raster"
+            }
+          },
+          "raster_inventory": {
+            "raster_extraction_issues": {},
+            "readable_raster_occurrences": 26
+          },
+          "status": "returned",
+          "tables": {
+            "1100": {
+              "selectable_row_witnesses": 10,
+              "status": "unresolved_native_mapping"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "openlibrary-576",
+      "source_inventory": {
+        "html_figures": 0,
+        "html_tables": 127
+      },
+      "source_kind": "html",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "openlibrary-2185",
+      "source_inventory": {
+        "html_figures": 0,
+        "html_tables": 16
+      },
+      "source_kind": "html",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "openlibrary-1604",
+      "source_inventory": {
+        "html_figures": 0,
+        "html_tables": 46
+      },
+      "source_kind": "html",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    },
+    {
+      "id": "openlibrary-510",
+      "source_inventory": {
+        "html_figures": 0,
+        "html_tables": 4
+      },
+      "source_kind": "html",
+      "source_scope": "outside_source_scope",
+      "sources": {
+        "figures": [],
+        "tables": []
+      },
+      "tools": {
+        "calibre": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "pymupdf": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        },
+        "vermicell": {
+          "figures": {},
+          "status": "returned",
+          "tables": {}
+        }
+      }
+    }
+  ],
+  "limitations": {
+    "figure_output": "Standalone spine raster occurrences only. Exact rendered pixels or exact decoded embedded rasters with guarded PDF appearance can verify pixels. Similarity requires review. Captions, placement and visual omission are outside scope.",
+    "figure_source": "A unique PDF caption prefix and one nearby, isolated embedded raster. Multi-graphic, vector, remote, and uncertain crops are uncovered.",
+    "source_scope": "JATS tables and figures in article bodies. Other sources and JATS material outside the body are uncovered.",
+    "table_fields": "Numeric token differences compare aligned cells returned by the structure checker. Missing or shifted rows and cells can cause positional differences. Caption coverage is reported separately.",
+    "table_output": "Spine DOM structure and exact source row witnesses. Repeated rows do not count as selectable text witnesses. CSS, rendering, and images of tables are outside scope.",
+    "table_source": "A unique caption prefix and exact distinct row text below it on the same page attest a table. Remaining markup comes from JATS."
+  },
+  "official": false,
+  "pdf_library_version": "2.3",
+  "reference_lock_sha256": "c8eab0b289c4090235c9934a5bf3f70af573747c4b100f6e401ec54ee404ee3b",
+  "scope": "exploratory fresh25 structure diagnostic",
+  "selection_sha256": "d28cb40f426bb8700fa45aa7e1b04e4f5e745dcb65b8bbf03ae88d4770bd4e03",
+  "version": 1
+}

@@ -1,0 +1,382 @@
+{
+  "cases": [
+    {
+      "axis": "figure",
+      "document_id": "pmc12540751",
+      "layout": "no-multicolumn-evidence",
+      "obligation_id": "279",
+      "page": 3,
+      "publisher": "Nature Publishing Group",
+      "reason": "Both simulator photos retain their panel labels and all three dimension annotations. The caption appears under the adjacent table image.",
+      "review": "preserved",
+      "scripts": [
+        "Grek",
+        "Latn"
+      ],
+      "sha256": "005c5a173523cc9303a14be79775fbe9accb90473a422be9a8db0da1a9017ead",
+      "status": "review",
+      "tool": "vermicell"
+    },
+    {
+      "axis": "figure",
+      "document_id": "pmc13873406",
+      "layout": "multicolumn",
+      "obligation_id": "826",
+      "page": 9,
+      "publisher": "The Royal Society",
+      "reason": "All six panels retain their plotted series, shaded intervals, axes, panel labels, and shared legend.",
+      "review": "preserved",
+      "scripts": [
+        "Grek",
+        "Latn"
+      ],
+      "sha256": "01d628ec8c030a1850524f39fafec152e827748424050a50dc18ac1e36203906",
+      "status": "no_plausible_raster",
+      "tool": "vermicell"
+    },
+    {
+      "axis": "figure",
+      "document_id": "pmc12540751",
+      "layout": "no-multicolumn-evidence",
+      "obligation_id": "605",
+      "page": 10,
+      "publisher": "Nature Publishing Group",
+      "reason": "All three photographs survive with their panel labels, original arrangement, and matching caption.",
+      "review": "preserved",
+      "scripts": [
+        "Grek",
+        "Latn"
+      ],
+      "sha256": "063206c75343171c9c0b434a48e82be1635c657a8e6f982c7a5210e343f865eb",
+      "status": "exact_embedded_raster",
+      "tool": "calibre"
+    },
+    {
+      "axis": "figure",
+      "document_id": "pmc13010069",
+      "layout": "multicolumn",
+      "obligation_id": "577",
+      "page": 7,
+      "publisher": "Oxford University Press",
+      "reason": "The caption and scattered chart labels survive as text, but all five plotted panels and their bar values are missing.",
+      "review": "damaged",
+      "scripts": [
+        "Grek",
+        "Latn"
+      ],
+      "sha256": "1374cf408f13fc2482070d033c49ce8373d6faaf669dd69c93bbdaf0f0c1daa0",
+      "status": "uncovered",
+      "tool": "pymupdf"
+    },
+    {
+      "after": "passed",
+      "axis": "inline_math",
+      "before": "passed",
+      "document_id": "pmc12823382",
+      "layout": "multicolumn",
+      "obligation_id": "paragraph-15-math-3",
+      "page": 4,
+      "publisher": "Nature Portfolio",
+      "reason": "The marked acoustic frequency stays in its original clause with the letter a correctly subscripted.",
+      "review": "preserved",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "000a81ecc72937622acd1889350f40023a688e6a44319e69798d3377f1ce7596",
+      "tool": "vermicell"
+    },
+    {
+      "after": "unknown",
+      "axis": "inline_math",
+      "before": "unknown",
+      "document_id": "pmc13330858",
+      "layout": "multicolumn",
+      "obligation_id": "paragraph-45-math-12",
+      "page": 8,
+      "publisher": "American Association for the Advancement of Science",
+      "reason": "The marked angle remains in the list, but a white bullet replaces its degree sign.",
+      "review": "damaged",
+      "scripts": [
+        "Grek",
+        "Latn"
+      ],
+      "sha256": "00c5dcfdc7abdb0dee51355bfdcbdc1a96f2eca289e91168403ec6fe46a8cf47",
+      "tool": "calibre"
+    },
+    {
+      "after": "failed",
+      "axis": "inline_math",
+      "before": "failed",
+      "document_id": "pmc13703052",
+      "layout": "no-multicolumn-evidence",
+      "obligation_id": "paragraph-80-math-6",
+      "page": 22,
+      "publisher": "MDPI",
+      "reason": "The vector remains in the mapping clause but loses both its bold vector styling and its subscript.",
+      "review": "damaged",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "01f5551c25682d86fff0339a56fabc64661da9b0ed6911dc85d2b20accefa445",
+      "tool": "pymupdf"
+    },
+    {
+      "after": "failed",
+      "axis": "inline_math",
+      "before": "unknown",
+      "document_id": "pmc13330858",
+      "layout": "multicolumn",
+      "obligation_id": "paragraph-14-math-1",
+      "page": 3,
+      "publisher": "American Association for the Advancement of Science",
+      "reason": "The black hole mass symbol is in place, but the EPUB flattens its subscript into baseline letters.",
+      "review": "damaged",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "0cce567bde7d1293d546a6c91b7c70cff2fb3e6f36fec4f28553bc175faa7fba",
+      "tool": "pymupdf"
+    },
+    {
+      "after": "passed",
+      "axis": "inline_math",
+      "before": "unknown",
+      "document_id": "pmc13330858",
+      "layout": "multicolumn",
+      "obligation_id": "paragraph-20-math-5",
+      "page": 5,
+      "publisher": "American Association for the Advancement of Science",
+      "reason": "The marked radiation flux variable stays readable at the same point in its defining clause.",
+      "review": "preserved",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "70a1028a2f52f882f77372be4f2a1c50c20757256ed6f13087df222a4266cd3d",
+      "tool": "pymupdf"
+    },
+    {
+      "after": "unknown",
+      "axis": "prose",
+      "before": "unknown",
+      "document_id": "openlibrary-2185",
+      "layout": "open-book",
+      "obligation_id": "paragraph-1892",
+      "page": 471,
+      "paragraph_split": null,
+      "publisher": "eCampusOntario",
+      "reason": "The complete correlation example appears as an image, so its prose cannot be selected.",
+      "review": "damaged",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "000847a4e3673f3e66f7e4dcebc66d5441dc00cb169db7e1d0789bd75e3e3803",
+      "tool": "vermicell"
+    },
+    {
+      "after": "passed",
+      "axis": "prose",
+      "before": "passed",
+      "document_id": "pmc12965609",
+      "layout": "no-multicolumn-evidence",
+      "obligation_id": "paragraph-104",
+      "page": 25,
+      "paragraph_split": true,
+      "publisher": "PLOS",
+      "reason": "The complete research paragraph is selectable and in order across five separate line blocks.",
+      "review": "preserved",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "0014b71ee43152cb164e0f696a103ad4dc644d6d7dbf58e2e4cdec56859b6d55",
+      "tool": "pymupdf"
+    },
+    {
+      "after": "passed",
+      "axis": "prose",
+      "before": "failed",
+      "document_id": "pmc13243320",
+      "layout": "no-multicolumn-evidence",
+      "obligation_id": "paragraph-95",
+      "page": 27,
+      "paragraph_split": true,
+      "publisher": "Springer Nature",
+      "reason": "Both sentences remain selectable and in order across three separate line blocks.",
+      "review": "preserved",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "004c938e1ed06df7296c4826fee3ee0b1361ef0cd0b4e71d755c2005a7ccdcfe",
+      "tool": "pymupdf"
+    },
+    {
+      "after": "failed",
+      "axis": "prose",
+      "before": "failed",
+      "document_id": "openlibrary-2185",
+      "layout": "open-book",
+      "obligation_id": "paragraph-862",
+      "page": 249,
+      "paragraph_split": null,
+      "publisher": "eCampusOntario",
+      "reason": "The numbered definition heading appears in an image and cannot be selected as text.",
+      "review": "damaged",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "02e40ec7ea96d6189f56bdb99e1426ca8098ef86ed064699c971cfbd7e5904f2",
+      "tool": "vermicell"
+    },
+    {
+      "after": "passed",
+      "axis": "prose",
+      "before": "unknown",
+      "document_id": "pmc6197421",
+      "layout": "no-multicolumn-evidence",
+      "obligation_id": "paragraph-13",
+      "page": 6,
+      "paragraph_split": true,
+      "publisher": "Elsevier",
+      "reason": "The full energy policy paragraph is selectable and in order across nine separate line blocks.",
+      "review": "preserved",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "06ce5ffa8a459e477af5bba2399a00a77844dbb0527cc123b5e6155d6c3e265a",
+      "tool": "pymupdf"
+    },
+    {
+      "after": "failed",
+      "axis": "prose",
+      "before": "unknown",
+      "document_id": "pmc13330858",
+      "layout": "multicolumn",
+      "obligation_id": "paragraph-15",
+      "page": 3,
+      "paragraph_split": true,
+      "publisher": "American Association for the Advancement of Science",
+      "reason": "The selectable paragraph is broken into line blocks interleaved with unrelated text from the other column.",
+      "review": "damaged",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "10a5bce14a8975025ba8a1ef23a89d082faff9685f7ce3123b7e70f1e3a58b50",
+      "tool": "calibre"
+    },
+    {
+      "axis": "table",
+      "document_id": "openlibrary-576",
+      "layout": "open-book",
+      "obligation_id": "table-52",
+      "page": 93,
+      "publisher": "Mavs Open Press, University of Texas at Arlington",
+      "reason": "All four taste and smell tables retain their headings, three-column structure, numbered entries, and intentional blank cells.",
+      "review": "preserved",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "0025f91c8e3461e86c091d422f077ea0be4055ea61b96eaeff8c2db904eb727f",
+      "status": "native_structure_mismatch",
+      "tool": "vermicell"
+    },
+    {
+      "axis": "table",
+      "document_id": "openlibrary-576",
+      "layout": "open-book",
+      "obligation_id": "table-9",
+      "page": 44,
+      "publisher": "Mavs Open Press, University of Texas at Arlington",
+      "reason": "The numbered skull entries survive in reading order, but both skull tables are flattened into paragraphs without rows or columns.",
+      "review": "damaged",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "00414682125084dba3af50b5551dad83851f0efeb8b23745d69a4c41311cce5b",
+      "status": "no_native_table",
+      "tool": "pymupdf"
+    },
+    {
+      "axis": "table",
+      "document_id": "openlibrary-1604",
+      "layout": "open-book",
+      "obligation_id": "table-3",
+      "page": 24,
+      "publisher": "Conestoga College",
+      "reason": "The vocabulary and audio references survive as sequential text. The audio, French, and English columns and their row groupings are flattened.",
+      "review": "damaged",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "005a2514e49e8180e0d9174e56033834edccbea396dbf70b879f3a78f1b7d8b9",
+      "status": "uncovered",
+      "tool": "pymupdf"
+    },
+    {
+      "axis": "table",
+      "document_id": "pmc12965609",
+      "layout": "no-multicolumn-evidence",
+      "obligation_id": "2989",
+      "page": 22,
+      "publisher": "PLOS",
+      "reason": "The seven columns and all 16 data rows retain their headers, district and model associations, values, and negative signs.",
+      "review": "preserved",
+      "scripts": [
+        "Grek",
+        "Latn"
+      ],
+      "sha256": "009add89b2c546cb4aca4cb337a89ec4f8bfc6cb77a5689f1fdeefe6134370d0",
+      "status": "unresolved_native_mapping",
+      "tool": "vermicell"
+    },
+    {
+      "axis": "table",
+      "document_id": "pmc10282761",
+      "layout": "multicolumn",
+      "obligation_id": "1217",
+      "page": 9,
+      "publisher": "Frontiers Media SA",
+      "reason": "The numeric cells survive, but the Training and Testing headers are detached from their column groups, leaving two identically labeled sets of model columns.",
+      "review": "damaged",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "4444fae5fd9bcfc77efe72323c694b39dc584bab8430dabfa9e468aeaa67619f",
+      "status": "paired_by_ordered_rows",
+      "tool": "vermicell"
+    },
+    {
+      "axis": "table",
+      "document_id": "pmc6197421",
+      "layout": "no-multicolumn-evidence",
+      "obligation_id": "195",
+      "page": 5,
+      "publisher": "Elsevier",
+      "reason": "The two headers and all nine energy sources retain their corresponding percentages, and the source note survives.",
+      "review": "preserved",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "506cd6ec539d7fc92c260af21fcf6094f27b72089401b4f50d51cd411789a508",
+      "status": "native_structure_match",
+      "tool": "vermicell"
+    },
+    {
+      "axis": "table",
+      "document_id": "openlibrary-576",
+      "layout": "open-book",
+      "obligation_id": "table-84",
+      "page": 132,
+      "publisher": "Mavs Open Press, University of Texas at Arlington",
+      "reason": "The venous circulation grid survives, but its upper-left cell is empty where the source lists the ascending lumbar veins as item 19.",
+      "review": "damaged",
+      "scripts": [
+        "Latn"
+      ],
+      "sha256": "da0b4d94c4095c3409a179d2aed5b1e6da93d1298b2d45bfbfa0097f153f42fa",
+      "status": "native_structure_review",
+      "tool": "vermicell"
+    }
+  ],
+  "method": "Tool-blinded model review of source pages and sanitized EPUB content. Paragraph breaks were checked separately from prose text. Object review used neutral formatting and did not test reader-specific rendering.",
+  "paired_sha256": "2d39beb5ccf4c5d9bd8db86ac9248a7d2de2e5c0166efa5a0ff58e4ea18c917c",
+  "version": 1
+}
