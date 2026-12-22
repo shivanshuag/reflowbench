@@ -3,6 +3,7 @@ import { spawn } from 'node:child_process';
 import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { setTimeout as delay } from 'node:timers/promises';
 
 const configurations = [[360, 1], [360, 2], [800, 1], [800, 2]];
 const height = 900;
@@ -10,31 +11,33 @@ const chunks = [];
 for await (const chunk of process.stdin) chunks.push(chunk);
 const config = JSON.parse(Buffer.concat(chunks));
 const profile = await mkdtemp(join(tmpdir(), 'rb-render-'));
-const chrome = spawn(config.chrome, [
-  '--headless=new', '--remote-debugging-port=0', '--no-first-run',
-  '--disable-background-networking', '--disable-extensions', '--disable-sync',
-  '--disable-component-update', '--proxy-server=http://127.0.0.1:1',
-  '--proxy-bypass-list=<-loopback>;' + new URL(config.origin).host,
-  '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1',
-  '--disable-dev-shm-usage', '--user-data-dir=' + profile, 'about:blank',
-], { stdio: 'ignore' });
-const exited = new Promise(resolve => chrome.once('exit', resolve));
-chrome.once('error', () => {});
-let ws;
+const startupTimeout = 45000;
+const startupTimeoutMessage = 'Chromium sandboxed startup timed out after 45 seconds';
+let chrome, closed, ws;
 
-async function startup() {
-  for (let attempt = 0; attempt < 100; attempt++) {
+async function startup(signal, deadline) {
+  while (performance.now() < deadline) {
     try {
-      const [port] = (await readFile(join(profile, 'DevToolsActivePort'), 'utf8')).split('\n');
+      const contents = await readFile(join(profile, 'DevToolsActivePort'), { encoding: 'utf8', signal });
+      const [port] = contents.split('\n');
       const host = 'http://127.0.0.1:' + port;
-      const page = (await (await fetch(host + '/json/list')).json()).find(row => row.type === 'page');
-      if (page) return { host, page };
+      const page = (await (await fetch(host + '/json/list', { signal })).json()).find(row => row.type === 'page');
+      if (page) {
+        const browser = await (await fetch(host + '/json/version', { signal })).json();
+        return { browser, page };
+      }
     } catch (error) {
-      if (!['ENOENT', 'ECONNREFUSED'].includes(error.code) && !(error instanceof TypeError)) throw error;
+      signal.throwIfAborted();
+      if (error.code !== 'ENOENT' && !(error instanceof TypeError) && !(error instanceof SyntaxError)) throw error;
     }
-    await new Promise(resolve => setTimeout(resolve, 100));
+    try {
+      await delay(Math.min(100, Math.max(0, deadline - performance.now())), undefined, { signal });
+    } catch (error) {
+      signal.throwIfAborted();
+      throw error;
+    }
   }
-  throw new Error('Chromium could not start with its sandbox enabled');
+  throw new Error(startupTimeoutMessage);
 }
 
 function observe(scale) {
@@ -196,14 +199,50 @@ function observe(scale) {
   return observations;
 }
 
-try {
-  const { host, page } = await startup();
-  const browser = await (await fetch(host + '/json/version')).json();
+async function connect(signal, deadline) {
+  const { browser, page } = await startup(signal, deadline);
+  signal.throwIfAborted();
   ws = new WebSocket(page.webSocketDebuggerUrl);
   await new Promise((resolve, reject) => {
-    ws.onopen = resolve;
-    ws.onerror = reject;
+    const abort = () => reject(signal.reason);
+    signal.addEventListener('abort', abort, { once: true });
+    ws.onopen = () => {
+      signal.removeEventListener('abort', abort);
+      resolve();
+    };
+    ws.onerror = () => {
+      signal.removeEventListener('abort', abort);
+      reject(new Error('Chromium DevTools connection failed'));
+    };
   });
+  signal.throwIfAborted();
+  if (performance.now() >= deadline) throw new Error(startupTimeoutMessage);
+  return browser;
+}
+
+const controller = new AbortController();
+const deadline = performance.now() + startupTimeout;
+const startupTimer = setTimeout(() => {
+  controller.abort(new Error(startupTimeoutMessage));
+}, startupTimeout);
+try {
+  chrome = spawn(config.chrome, [
+    '--headless=new', '--remote-debugging-port=0', '--no-first-run',
+    '--disable-background-networking', '--disable-extensions', '--disable-sync',
+    '--disable-component-update', '--proxy-server=http://127.0.0.1:1',
+    '--proxy-bypass-list=<-loopback>;' + new URL(config.origin).host,
+    '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1',
+    '--disable-dev-shm-usage', '--user-data-dir=' + profile, 'about:blank',
+  ], { stdio: 'ignore' });
+  closed = new Promise(resolve => chrome.once('close', resolve));
+  chrome.on('error', error => {
+    controller.abort(new Error('Chromium could not launch (' + (error.code || 'unknown error') + ')'));
+  });
+  chrome.once('exit', (code, signal) => {
+    controller.abort(new Error('Chromium exited during sandboxed startup (' + (signal || 'exit code ' + code) + ')'));
+  });
+  const browser = await connect(controller.signal, deadline);
+  clearTimeout(startupTimer);
   let sequence = 0;
   const pending = new Map();
   let navigation;
@@ -310,9 +349,16 @@ try {
   }
   console.log(JSON.stringify(result));
 } finally {
+  clearTimeout(startupTimer);
   ws?.close();
-  chrome.kill('SIGTERM');
-  await Promise.race([exited, new Promise(resolve => setTimeout(resolve, 2000))]);
+  if (chrome?.pid && chrome.exitCode === null && chrome.signalCode === null) {
+    chrome.kill('SIGTERM');
+    await Promise.race([closed, delay(2000, undefined, { ref: false })]);
+    if (chrome.exitCode === null && chrome.signalCode === null) {
+      chrome.kill('SIGKILL');
+      await closed;
+    }
+  }
   // Chromium helpers may finish writing profile files after the main process exits.
   await rm(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
 }

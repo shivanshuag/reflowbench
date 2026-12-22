@@ -1,8 +1,10 @@
 """Synthetic browser controls for the rendered EPUB probe."""
 
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import json
 import os
 from pathlib import Path
+import subprocess
 import tempfile
 from threading import Thread
 import unittest
@@ -32,6 +34,25 @@ class RenderProbeTests(unittest.TestCase):
                 archive.writestr("../escape", "unused")
             with ZipFile(path) as archive, self.assertRaisesRegex(ValueError, "Unsafe"):
                 package(archive)
+
+    @unittest.skipUnless(os.environ.get("REFLOWBENCH_BROWSER_TESTS"), "opt-in Chromium control")
+    def test_browser_reports_launch_errors_and_cleans_the_profile(self):
+        probe = Path(__file__).resolve().parents[1] / "scripts" / "render_probe.mjs"
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for executable, message in ((root / "missing-browser", "could not launch (ENOENT)"),
+                                        (Path("/bin/false"), "exited during sandboxed startup (exit code 1)")):
+                with self.subTest(message=message):
+                    result = subprocess.run(
+                        ["node", str(probe)],
+                        input=json.dumps({"origin": "http://127.0.0.1:12345", "books": [],
+                                          "chrome": str(executable)}),
+                        env={**os.environ, "TMPDIR": directory}, capture_output=True, text=True, timeout=10,
+                    )
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertIn(message, result.stderr)
+                    self.assertNotIn(str(executable), result.stderr)
+                    self.assertEqual(list(root.glob("rb-render-*")), [])
 
     @unittest.skipUnless(os.environ.get("REFLOWBENCH_BROWSER_TESTS"), "opt-in Chromium control")
     def test_browser_asset_isolation(self):
