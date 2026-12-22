@@ -33,6 +33,8 @@ We inspected the seven newly flagged Vermicell formulas. They show why additiona
 
 The table retains those first results. The checks above are a targeted review of one converter’s new failures. They cannot estimate precision across all verdicts. Any future tuning on these examples makes them development data.
 
+The [notation diagnostic](math-typography.md) separates the four typography cases from the three character errors and retains all 435 strict verdicts.
+
 ## Keeping examples out of scoring
 
 The [methodology](../METHODOLOGY.md#testing-whether-a-scoring-rule-generalizes) distinguishes source annotations, regression examples and runtime scoring. Historical examples that refer to particular documents now live in `reviewed_controls.py`. They run only when a control corpus is requested. All 40 checks in the five-document control run (28 synthetic and 12 based on corrected references) reproduced byte for byte after the move.
@@ -41,7 +43,9 @@ A [regression test](../tests/test_dense_math.py) repeats the same formula pair w
 
 ## Where the checks still struggle
 
-**Displaced fragments.** The [diagnostic](math-displacement20.json) looks for a missing contiguous run of glyphs in one formula and an exact corresponding insertion nearby. It keeps script roles and records ambiguous or duplicated fragments separately. Generated controls cover deliberate moves, deletion and duplication. In 47 candidate groups per tool on the earlier sample, there were zero uniquely attributed moves or duplicates. The [known displaced k](dense-math.md) remains undetected. Its location and script role both changed. The diagnostic does not award credit or change a score.
+**Displaced fragments.** The [standard diagnostic](math-displacement20.json) looks for a missing contiguous run of glyphs in one formula and a matching insertion nearby. It keeps script roles and records ambiguous or duplicated fragments separately. Generated controls cover deliberate moves, deletion and duplication. In 47 candidate groups per tool on the earlier sample, there were zero uniquely attributed moves or duplicates.
+
+An [opt-in extension](script-relocation20.json) checks for a lost script and a matching glyph attached to a prose word with the opposite script role. It requires uniquely anchored prose and checks that the neighboring formula survives intact. For a damaged fenced fraction, it verifies the surrounding formula and accounts for the full inventory of interior glyphs. The archived 20-paper run yielded one candidate in Vermicell, the [known displaced k](dense-math.md). The other two converters yielded no candidates. A candidate links the two observations and leaves the formula scores unchanged. The case informed the extension and cannot measure detection on unseen papers.
 
 **Cropped formula images.** The [first synthetic validation](crop-transfer-initial.json) exposed a regression. Letting a second search ignore white margins recovered two severely cropped images and lost five earlier matches. Detection fell from 8 to 5 out of 30. This partition became development evidence. The final opt-in check tries the inferred edge only when no physical edge was detected. The original method remains the default.
 
@@ -63,8 +67,10 @@ python -m scripts.math_transfer --root "$root" fetch
 python -m scripts.math_transfer --root "$root" convert --runs "$root/runs" \
   --calibre "$CALIBRE" --vermicell-repo "$VERMICELL"
 python -m scripts.math_transfer --root "$root" score --runs "$root/runs" --out "$root/report.json"
+python -m scripts.math_transfer --root "$root" score --runs "$root/runs" --meaning-diagnostics --out "$root/notation-report.json"
 python -m scripts.crop_transfer --output "$root/crop-transfer.json"
 python -m scripts.math_displacement --out "$root/math-displacement20.json"
+python -m scripts.math_displacement --script-relocation --out "$root/script-relocation20.json"
 ```
 
 The crop controls require the fixtures and display-crop extras and DejaVu Math TeX Gyre. The displacement replay uses the archived 20-document inputs. The first PyMuPDF subprocess launch failed to import its adapter from an isolated working directory. The rerun succeeded with the checkout on the Python path. The replay command now invokes the same adapter by absolute path.

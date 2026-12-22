@@ -1,8 +1,9 @@
 from pathlib import Path
+from random import Random
 from tempfile import TemporaryDirectory
 from unittest import TestCase
 
-from reflowbench.math_displacement import assess_math_displacement
+from reflowbench.math_displacement import assess_math_displacement, assess_script_relocation
 from reflowbench.reflow_controls import MATH, write_epub
 
 
@@ -95,3 +96,66 @@ class MathDisplacementTest(TestCase):
         result = self.assess(formulas, f"{LEFT}ab{BETWEEN}k++3{RIGHT}")
         self.assertEqual(result[0]["status"], "ambiguous_fragment")
         self.assertEqual(result[0]["candidate_count"], 2)
+
+    def test_opposite_role_requires_independent_loss_and_intact_neighbor(self):
+        rng = Random(99341)
+        contexts = (
+            ("We checked the reliability of", "during calibration. The team estimated the final value", RIGHT),
+            ("Η ομάδα έλεγξε την αξιοπιστία", "κατά τη μέτρηση. Η ομάδα υπολόγισε την τελική τιμή",
+             " πριν από το τέλος της εργαστηριακής μέτρησης."),
+            ("تحقق الفريق من دقة", "أثناء القياس. حسب الفريق القيمة النهائية",
+             " خلال المرحلة الأخيرة من تجربة المراقبة."),
+        )
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "role-change.epub"
+            for left, middle, right in contexts:
+                for role, other in (("sup", "sub"), ("sub", "sup")):
+                    base, char, neighbor, replacement = rng.sample("abcdemnpqrvwxyz", 4)
+                    donor = f"<m{role}><mi>{base}</mi><mi>{char}</mi></m{role}>"
+                    plain = base + char
+                    start = len(left + " " + neighbor + " " + middle + " ")
+                    nodes = [
+                        {"id": "paragraph", "kind": "paragraph",
+                         "text": f"{left} {neighbor} {middle} {plain}{right}"},
+                        {"id": "neighbor", "kind": "inline-math", "anchor": "paragraph",
+                         "text": neighbor, "offset": len(left) + 1, "end": len(left) + 2,
+                         "mathml": MATH.format(f"<mi>{neighbor}</mi>")},
+                        {"id": "donor", "kind": "inline-math", "anchor": "paragraph",
+                         "text": plain, "offset": start, "end": start + len(plain), "mathml": MATH.format(donor)},
+                    ]
+                    inserted = f"<{other}>{char}</{other}>"
+                    for change, (prose, adjacent, old) in {
+                        "move": (left + inserted, neighbor, base),
+                        "split_move": (left + inserted, neighbor, "</p><p>" + base),
+                        "deletion": (left, neighbor, base),
+                        "duplication": (left + inserted, neighbor, f"{base}<{role}>{char}</{role}>"),
+                        "tampered_neighbor": (left + inserted, replacement, base),
+                        "different_glyph": (left + f"<{other}>{replacement}</{other}>", neighbor, base),
+                        "same_role": (left + f"<{role}>{char}</{role}>", neighbor, base),
+                        "unattached": (left + " " + inserted, neighbor, base),
+                    }.items():
+                        with self.subTest(language=left, role=role, change=change):
+                            write_epub(path, f"<p>{prose} {adjacent} {middle} {old}{right}</p>")
+                            result = assess_script_relocation(path, {"nodes": nodes})
+                            if change in {"move", "split_move"}:
+                                self.assertEqual(result, [{
+                                    "anchor_id": "paragraph", "candidate_count": 1, "donor_slot_ids": ["donor"],
+                                    "neighbor_slot_ids": ["neighbor"], "status": "candidate_role_change",
+                                    "source_role": role, "observed_role": other, "donor_evidence": "exact_remainder",
+                                }])
+                            else:
+                                self.assertEqual(result, [])
+
+    def test_fraction_shell_requires_full_glyph_inventory_and_absent_exponent(self):
+        from reflowbench.math_displacement import _script_losses
+
+        equation = {"mathml": MATH.format(
+            "<mi>y</mi><mo>=</mo><msup><mrow><mo>(</mo>"
+            "<mfrac><mi>x</mi><mrow><mi>v</mi><mo>+</mo><mi>z</mi></mrow></mfrac>"
+            "<mo>)</mo></mrow><mi>m</mi></msup>"
+        )}
+        intact_inventory = tuple((char, ()) for char in "y=(v+zx)")
+        self.assertEqual(list(_script_losses(equation, intact_inventory)),
+                         [("m", ("sup",), "fenced_fraction_inventory")])
+        self.assertEqual(list(_script_losses(equation, intact_inventory[:-2] + ((")", ()),))), [])
+        self.assertEqual(list(_script_losses(equation, intact_inventory + (("m", ("sup",)),))), [])

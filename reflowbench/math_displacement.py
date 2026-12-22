@@ -4,14 +4,16 @@ from collections import Counter, defaultdict
 import re
 from xml.etree import ElementTree as ET
 
-from .dense_math import _locations, _source_groups, _units, _windows
+from .dense_math import _components, _locations, _ranges, _source_groups, _units, _windows
 from .inline_math import BARRIER, UnsupportedMath, _glyphs
 from .math_styles import compare_styled_slot
-from .placement_math import Fraction, Script, _native
+from .placement_math import FENCES, Fraction, Script, _native, notation_key
 from .reflow_controls import compact
 
 
 MAX_FRAGMENT = 12
+MAX_SCRIPT_DISTANCE = 160
+SCRIPT_ROLES = {("sub",), ("sup",)}
 
 
 def _source_key(equation):
@@ -269,3 +271,127 @@ def assess_math_displacement(epub_path, effective_graph):
             status = "ambiguous_anchor" if location is None and alternate else "unresolved"
         evidence.append({**row, "status": status})
     return evidence
+
+
+def _script_losses(equation, observed):
+    source = _source_key(equation)
+    for fragment in set(_fragments(source, observed)):
+        if len(fragment) == 1 and fragment[0][0].isalnum() and fragment[0][1] in SCRIPT_ROLES:
+            char, roles = fragment[0]
+            yield char, roles, "exact_remainder"
+
+    # A closing fence identifies the outer script position independently of
+    # damage inside a fraction. Require the precise shell and full inventory
+    # of interior glyphs, allowing the fraction bar to be absent in linear text.
+    notation = notation_key(equation["mathml"])
+    if not isinstance(notation, tuple) or not notation or not isinstance(notation[-1], Script):
+        return
+    outer = notation[-1]
+    if outer.sub or len(outer.sup) != 1 or not isinstance(outer.sup[0], str) or not outer.sup[0].isalnum():
+        return
+    match outer.base:
+        case (str(opening), Fraction(numerator, denominator, None), str(closing)) if FENCES.get(closing) == opening:
+            prefix = tuple(_notation_glyphs((*notation[:-1], opening)))
+            if not observed or observed[:len(prefix)] != prefix or observed[-1] != (closing, ()):
+                return
+            expected = Counter(char for char, _ in _notation_glyphs(numerator + denominator))
+            actual = Counter(char for char, _ in observed[len(prefix):-1])
+            if actual == expected or actual == expected + Counter("/"):
+                if tuple(_notation_glyphs((*notation[:-1], *outer.base))) != observed:
+                    yield outer.sup[0], ("sup",), "fenced_fraction_inventory"
+
+
+def _role_change_destinations(windows, groups, index, low, high, glyph, roles):
+    recovered = defaultdict(set)
+    for window, (chapter, text, tokens) in enumerate(windows):
+        for position, token in enumerate(tokens[1:-1], 1):
+            if _glyph_key([token]) != ((glyph, roles),):
+                continue
+            before, before_roles = tokens[position - 1]
+            if not before.isalpha() or before_roles or not tokens[position + 1][0].isspace():
+                continue
+            cleaned = tokens[:position] + tokens[position + 1:]
+            edited = windows.copy()
+            edited[window] = chapter, text[:position] + text[position + 1:], cleaned
+            for (recipient, left, right), limit in groups:
+                location, _ = _locations(edited, left, right, limit)
+                if location is None:
+                    continue
+                found, start, end = location
+                if found != window or start != position:
+                    continue
+                components = _components(cleaned[start:end], 1)
+                if components is not None and _intact(components[0], recipient):
+                    recovered[recipient["id"]].add((window, position))
+    for recipient, positions in recovered.items():
+        if len(positions) == 1:
+            (window, position), = positions
+            if window == index and (low - MAX_SCRIPT_DISTANCE <= position < low
+                                    or high <= position < high + MAX_SCRIPT_DISTANCE):
+                yield recipient, position
+
+
+def assess_script_relocation(epub_path, effective_graph):
+    """Report candidates with an independently anchored loss and a changed role in nearby prose."""
+    source_counts = Counter()
+    recipient_groups = defaultdict(list)
+    bounded = []
+    for anchor, equations, left, right, pieces in _source_groups(effective_graph["nodes"]):
+        source_counts[left, right] += 1
+        limit = max(40, 3 * (sum(len(compact(eq["text"])) for eq in equations) + sum(map(len, pieces))))
+        bounded.append((anchor, equations, left, right, pieces, limit))
+        if len(equations) == 1:
+            recipient_groups[anchor].append(((equations[0], left, right), limit))
+    if not recipient_groups:
+        return []
+    windows = list(_windows(epub_path))
+    script_counts = defaultdict(Counter)
+    for equation in effective_graph["nodes"]:
+        if equation["kind"] == "inline-math" and equation.get("cell") is None:
+            script_counts[equation.get("anchor")].update(pair for pair in _source_key(equation) or ()
+                                                         if pair[1] in SCRIPT_ROLES)
+    candidates = defaultdict(list)
+    for anchor, equations, left, right, pieces, limit in bounded:
+        if source_counts[left, right] != 1 or not recipient_groups[anchor]:
+            continue
+        location, _ = _locations(windows, left, right, limit)
+        if location is None:
+            continue
+        index, start, end = location
+        _, text, tokens = windows[index]
+        units, literals = _units(equations, pieces)
+        ranges = _ranges(text, tokens, start, end, literals)
+        if ranges is None:
+            continue
+        for unit, span in zip(units, ranges, strict=True):
+            if len(unit) != 1 or span is None or not unit[0].get("mathml"):
+                continue
+            donor = unit[0]
+            low, high = span
+            observed = _glyph_key(tokens[low:high])
+            if not observed or _intact(tokens[low:high], donor):
+                continue
+            for char, roles, basis in _script_losses(donor, observed):
+                if script_counts[anchor][char, roles] != 1:
+                    continue
+                other_roles, = SCRIPT_ROLES - {roles}
+                recipients = [group for group in recipient_groups[anchor] if source_counts[group[0][1:]] == 1
+                              and group[0][0] is not donor
+                              and abs(group[0][0]["offset"] - donor["offset"]) <= MAX_SCRIPT_DISTANCE]
+                for recipient, position in _role_change_destinations(windows, recipients, index, low, high,
+                                                                      char, other_roles):
+                    candidates[anchor].append((donor["id"], recipient, roles[0], other_roles[0], basis, position))
+    rows = []
+    for anchor, matches in candidates.items():
+        matches = set(matches)
+        row = {"anchor_id": anchor, "candidate_count": len(matches),
+               "donor_slot_ids": sorted({donor for donor, *_ in matches}),
+               "neighbor_slot_ids": sorted({recipient for _, recipient, *_ in matches})}
+        if len(matches) == 1:
+            _, _, source_role, observed_role, basis, _ = next(iter(matches))
+            row.update(status="candidate_role_change", source_role=source_role, observed_role=observed_role,
+                       donor_evidence=basis)
+        else:
+            row["status"] = "ambiguous_role_change"
+        rows.append(row)
+    return rows

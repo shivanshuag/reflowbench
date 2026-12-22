@@ -1,0 +1,4382 @@
+{
+  "official": false,
+  "rendering": {
+    "alternate_math_font": "DejaVu Math TeX Gyre",
+    "alternate_math_font_sha256": "75a6cb527b0175f9d13af29c33a6915ae38645016c6fe9881653155cd1f62485",
+    "pymupdf": "2.3",
+    "source_math_font": "New Computer Modern Math",
+    "typst": "0.15.2"
+  },
+  "scope": "Synthetic equation rasters in EPUB spine order",
+  "splits": {
+    "development": {
+      "cases_by_expectation": {
+        "crop": 15,
+        "faithful": 24,
+        "replacement": 9
+      },
+      "diagnostics": {
+        "legacy_crop_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 6,
+          "true_flags": 9,
+          "wrong_obligation_flags": 0
+        },
+        "padded_crop_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 0,
+          "true_flags": 15,
+          "wrong_obligation_flags": 0
+        },
+        "visual_content_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 7,
+          "true_flags": 2,
+          "wrong_obligation_flags": 0
+        },
+        "visual_crop_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 15,
+          "true_flags": 0,
+          "wrong_obligation_flags": 0
+        },
+        "wrong_image_anchored_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 0,
+          "true_flags": 9,
+          "wrong_obligation_flags": 0
+        },
+        "wrong_image_unanchored_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 6,
+          "true_flags": 3,
+          "wrong_obligation_flags": 0
+        }
+      },
+      "documents": [
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.002427,
+                  "image_id": "1:3",
+                  "ink_difference": 0.011707,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.002427,
+                  "image_id": "1:3",
+                  "ink_difference": 0.011707,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.297734
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.297734
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "rows",
+          "clip_ink_interval": [
+            0.17,
+            0.47
+          ],
+          "clip_retained_ink": 0.310138,
+          "id": "aligned-chain"
+        },
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.014494,
+                  "image_id": "1:3",
+                  "ink_difference": 0.060006,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.014494,
+                  "image_id": "1:3",
+                  "ink_difference": 0.060006,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.347485
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.347485
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "columns",
+          "clip_ink_interval": [
+            0.26,
+            0.56
+          ],
+          "clip_retained_ink": 0.30677,
+          "id": "coefficient-matrix"
+        },
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.002586,
+                  "image_id": "1:3",
+                  "ink_difference": 0.010264,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.002586,
+                  "image_id": "1:3",
+                  "ink_difference": 0.010264,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.263208
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.263208
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "rows",
+          "clip_ink_interval": [
+            0.39,
+            0.69
+          ],
+          "clip_retained_ink": 0.305338,
+          "id": "piecewise-rate"
+        }
+      ]
+    },
+    "holdout": {
+      "cases_by_expectation": {
+        "crop": 20,
+        "faithful": 32,
+        "replacement": 12
+      },
+      "diagnostics": {
+        "legacy_crop_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 11,
+          "true_flags": 9,
+          "wrong_obligation_flags": 0
+        },
+        "padded_crop_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 5,
+          "true_flags": 15,
+          "wrong_obligation_flags": 0
+        },
+        "visual_content_flags": {
+          "faithful_false_flags": 4,
+          "false_flags": 4,
+          "missed_defects": 10,
+          "true_flags": 2,
+          "wrong_obligation_flags": 0
+        },
+        "visual_crop_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 20,
+          "true_flags": 0,
+          "wrong_obligation_flags": 0
+        },
+        "wrong_image_anchored_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 2,
+          "true_flags": 10,
+          "wrong_obligation_flags": 0
+        },
+        "wrong_image_unanchored_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 8,
+          "true_flags": 4,
+          "wrong_obligation_flags": 0
+        }
+      },
+      "documents": [
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.01156,
+                  "image_id": "1:3",
+                  "ink_difference": 0.018436,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.01156,
+                  "image_id": "1:3",
+                  "ink_difference": 0.018436,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "rows",
+          "clip_ink_interval": [
+            0.33,
+            0.63
+          ],
+          "clip_retained_ink": 0.221117,
+          "id": "weighted-quotient"
+        },
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.02276,
+                  "image_id": "1:3",
+                  "ink_difference": 0.043973,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.02276,
+                  "image_id": "1:3",
+                  "ink_difference": 0.043973,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.192335
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.192335
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "columns",
+          "clip_ink_interval": [
+            0.29,
+            0.59
+          ],
+          "clip_retained_ink": 0.301425,
+          "id": "mixed-norm-bound"
+        },
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.003906,
+                  "image_id": "1:3",
+                  "ink_difference": 0.011446,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.003906,
+                  "image_id": "1:3",
+                  "ink_difference": 0.011446,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.321048
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.321048
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "rows",
+          "clip_ink_interval": [
+            0.24,
+            0.54
+          ],
+          "clip_retained_ink": 0.302841,
+          "id": "two-branch-transform"
+        },
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.012134,
+                  "image_id": "1:3",
+                  "ink_difference": 0.038254,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.012134,
+                  "image_id": "1:3",
+                  "ink_difference": 0.038254,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.372686
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.372686
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "columns",
+          "clip_ink_interval": [
+            0.52,
+            0.82
+          ],
+          "clip_retained_ink": 0.299109,
+          "id": "derivative-with-limits"
+        }
+      ]
+    },
+    "validation": {
+      "cases_by_expectation": {
+        "crop": 30,
+        "faithful": 48,
+        "replacement": 18
+      },
+      "diagnostics": {
+        "legacy_crop_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 22,
+          "true_flags": 8,
+          "wrong_obligation_flags": 0
+        },
+        "padded_crop_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 20,
+          "true_flags": 10,
+          "wrong_obligation_flags": 0
+        },
+        "visual_content_flags": {
+          "faithful_false_flags": 3,
+          "false_flags": 3,
+          "missed_defects": 16,
+          "true_flags": 2,
+          "wrong_obligation_flags": 0
+        },
+        "visual_crop_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 30,
+          "true_flags": 0,
+          "wrong_obligation_flags": 0
+        },
+        "wrong_image_anchored_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 0,
+          "true_flags": 18,
+          "wrong_obligation_flags": 0
+        },
+        "wrong_image_unanchored_flags": {
+          "faithful_false_flags": 0,
+          "false_flags": 0,
+          "missed_defects": 12,
+          "true_flags": 6,
+          "wrong_obligation_flags": 0
+        }
+      },
+      "documents": [
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.002268,
+                  "image_id": "1:3",
+                  "ink_difference": 0.005928,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.002268,
+                  "image_id": "1:3",
+                  "ink_difference": 0.005928,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.365972
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.365972
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "rows",
+          "clip_ink_interval": [
+            0.31,
+            0.61
+          ],
+          "clip_retained_ink": 0.316568,
+          "id": "nested-fraction"
+        },
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.023914,
+                  "image_id": "1:3",
+                  "ink_difference": 0.062483,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.023914,
+                  "image_id": "1:3",
+                  "ink_difference": 0.062483,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.370322
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.370322
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "columns",
+          "clip_ink_interval": [
+            0.17,
+            0.47
+          ],
+          "clip_retained_ink": 0.302458,
+          "id": "annotated-identity"
+        },
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.003173,
+                  "image_id": "1:3",
+                  "ink_difference": 0.011423,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.003173,
+                  "image_id": "1:3",
+                  "ink_difference": 0.011423,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.328675
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.328675
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "rows",
+          "clip_ink_interval": [
+            0.57,
+            0.87
+          ],
+          "clip_retained_ink": 0.318031,
+          "id": "summation-series"
+        },
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.016807,
+                  "image_id": "1:3",
+                  "ink_difference": 0.105886,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.016807,
+                  "image_id": "1:3",
+                  "ink_difference": 0.105886,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.197417
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.197417
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "columns",
+          "clip_ink_interval": [
+            0.37,
+            0.67
+          ],
+          "clip_retained_ink": 0.298402,
+          "id": "diagonal-operator"
+        },
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [
+                "formula"
+              ],
+              "padded_crop_flags": [
+                "formula"
+              ],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.00339,
+                  "image_id": "1:3",
+                  "ink_difference": 0.011041,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.00339,
+                  "image_id": "1:3",
+                  "ink_difference": 0.011041,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.158632
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.158632
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "rows",
+          "clip_ink_interval": [
+            0.27,
+            0.57
+          ],
+          "clip_retained_ink": 0.302713,
+          "id": "vector-field"
+        },
+        {
+          "cases": [
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "unchanged",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "unique_exact_pixels",
+              "visual_match_status": "exact_pixels",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "tight_asymmetric_padding",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_scale",
+              "visual_content_flags": [
+                "formula"
+              ],
+              "visual_crop_flags": [],
+              "visual_match_reason": "possible_local_content_change",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_spacing",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "changed_font",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "multiple_plausible_images",
+              "visual_match_status": "ambiguous",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "faithful",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "complete_and_clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_scaled_padded",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "crop",
+              "image_position_evidence": {},
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "clipped_repeated_displaced",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {},
+              "wrong_image_anchored_flags": [],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "local_substitution",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "scale_margin_or_rendering_difference",
+              "visual_match_status": "review",
+              "wrong_image_anchored": {
+                "formula": {
+                  "change_region_fraction": 0.00626,
+                  "image_id": "1:3",
+                  "ink_difference": 0.014398,
+                  "kind": "possible_close_substitution",
+                  "position": "anchored"
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {
+                "formula": {
+                  "change_region_fraction": 0.00626,
+                  "image_id": "1:3",
+                  "ink_difference": 0.014398,
+                  "kind": "possible_close_substitution",
+                  "position": "unanchored"
+                }
+              },
+              "wrong_image_unanchored_flags": [
+                "formula"
+              ]
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:3"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:3",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.250575
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            },
+            {
+              "expected": "replacement",
+              "image_position_evidence": {
+                "formula": "1:5"
+              },
+              "legacy_crop_flags": [],
+              "padded_crop_flags": [],
+              "variant": "wrong_formula_repeated",
+              "visual_content_flags": [],
+              "visual_crop_flags": [],
+              "visual_match_reason": "image_missing_or_dissimilar",
+              "visual_match_status": "no_plausible_raster",
+              "wrong_image_anchored": {
+                "formula": {
+                  "image_id": "1:5",
+                  "kind": "possible_wholesale_replacement",
+                  "position": "anchored",
+                  "thumbnail_ink_difference": 1.250575
+                }
+              },
+              "wrong_image_anchored_flags": [
+                "formula"
+              ],
+              "wrong_image_unanchored": {},
+              "wrong_image_unanchored_flags": []
+            }
+          ],
+          "clip_axis": "columns",
+          "clip_ink_interval": [
+            0.44,
+            0.74
+          ],
+          "clip_retained_ink": 0.300221,
+          "id": "long-polynomial"
+        }
+      ]
+    }
+  },
+  "version": 1
+}
