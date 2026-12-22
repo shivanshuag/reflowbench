@@ -6,6 +6,10 @@ paired scoring, a corpus registry, a converter runner, and synthetic
 controls. The synthetic cases check that the scorer detects deliberate
 damage. They provide no ranking of converters.
 
+The [revised checks](docs/reassessment.md) revisit two false alarms and
+unknowns across 45 PDFs. The [table and figure audit](docs/structure-transfer.md)
+separates surviving text, native table structure and verified image copies.
+
 The [25-document comparison](docs/fresh25.md) shows how often prose, paragraph
 flow and inline math survived in three converters. It reports refusals and
 unknowns alongside an independent sample of PDF and EPUB checks.

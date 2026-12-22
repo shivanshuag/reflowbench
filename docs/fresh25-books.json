@@ -26,6 +26,11 @@
           "rows": 0,
           "tables": 0
         },
+        "numeric_comparison": {
+          "compared_cells": 0,
+          "unassessed_cells": 0,
+          "unassessed_reasons": {}
+        },
         "table_evidence": {
           "matching_cell_text": 0,
           "matching_shape": 0,
@@ -46,6 +51,11 @@
           "rows": 0,
           "tables": 0
         },
+        "numeric_comparison": {
+          "compared_cells": 0,
+          "unassessed_cells": 0,
+          "unassessed_reasons": {}
+        },
         "table_evidence": {
           "matching_cell_text": 0,
           "matching_shape": 0,
@@ -61,7 +71,6 @@
           "review": 3
         },
         "native_changes": {
-          "numeric_token_sequence": 1,
           "row_count": 16,
           "row_group": 6,
           "scope": 68,
@@ -72,6 +81,13 @@
           "cells": 668,
           "rows": 213,
           "tables": 26
+        },
+        "numeric_comparison": {
+          "compared_cells": 397,
+          "unassessed_cells": 1,
+          "unassessed_reasons": {
+            "possible_generated_list_numbering": 1
+          }
         },
         "table_evidence": {
           "matching_cell_text": 3,
@@ -767,7 +783,6 @@
               },
               "cell_text_matches": false,
               "changes": {
-                "numeric_token_sequence": 1,
                 "row_count": 1,
                 "row_group": 1,
                 "tag": 2,
@@ -787,6 +802,13 @@
                 5
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 9,
+                "unassessed_cells": 1,
+                "unassessed_reasons": {
+                  "possible_generated_list_numbering": 1
+                }
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -830,6 +852,11 @@
                 3
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 20,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -866,6 +893,11 @@
                 7
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 35,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -917,6 +949,11 @@
                 8
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 16,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -4575,6 +4612,11 @@
                 3
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 9,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [
                 4,
                 5,
@@ -4620,6 +4662,11 @@
                 3
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 9,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [
                 4,
                 5,
@@ -4731,6 +4778,11 @@
                 10
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 16,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [
                 2,
                 11
@@ -4770,6 +4822,11 @@
                 8
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 32,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -4811,6 +4868,11 @@
                 6
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 12,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [
                 7,
                 8,
@@ -4855,6 +4917,11 @@
                 4
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 10,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [
                 6,
                 7,
@@ -4894,6 +4961,11 @@
                 3
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 9,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -4924,6 +4996,11 @@
                 3
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 9,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -5013,6 +5090,11 @@
                 21
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 80,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [
                 22
               ],
@@ -5115,6 +5197,11 @@
                 3
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 9,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [
                 4,
                 5,
@@ -5170,6 +5257,11 @@
                 15
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 26,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -5222,6 +5314,11 @@
                 3
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 9,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [
                 4,
                 5,
@@ -5310,6 +5407,11 @@
                 4
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 8,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -5728,6 +5830,11 @@
                 23
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 63,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -5761,6 +5868,11 @@
                 4
               ],
               "nested_markup": false,
+              "numeric_comparison": {
+                "compared_cells": 16,
+                "unassessed_cells": 0,
+                "unassessed_reasons": {}
+              },
               "selectable_rows": [],
               "shape_matches": false,
               "status": "native_structure_mismatch"
@@ -5773,6 +5885,7 @@
   "limitations": {
     "figure_comparison": "Standalone EPUB raster occurrences only. Exact pixel evidence applies to the PDF raster. Similarity requires review. Placement, accessibility, captions, and other illustrations remain unassessed.",
     "figure_reference": "The HTML provides a caption and remote image metadata. A uniquely captioned, proportionally consistent, isolated PDF raster supplies pixel evidence. The remote HTML assets were not fetched.",
+    "numeric_comparison": "Compares literal numeric token sequences in aligned cells. Cells containing list markup or inline marker or counter styles are unassessed because DOM text omits generated numbering. Cells with image, math, or nested-table content are also unassessed for numeric tokens. These flags are separate from raw text and structure differences.",
     "scope": "Exploratory diagnosis of four HTML companion editions. Markup includes examples and layout tables. The inventory of figure tags does not enumerate all illustrations.",
     "selectable_text": "Full-row witnesses in DOM text with headings, captions and figures excluded. A witness can occur in flattened or table text and does not establish table semantics.",
     "table_comparison": "Checks row order, row groups, and row and cell counts. Cell fields are compared only in equal-width rows aligned by complete text or unique unchanged leading cell. Nested tables are flagged for review. Image cells, explicit headers/ID associations, appearance, and CSS behavior are outside scope.",

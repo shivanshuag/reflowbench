@@ -26,12 +26,15 @@ from scripts.semantic_pilot import bind_output
 VOID = set("area base br col embed hr img input link meta param source track wbr".split())
 IGNORED_WITNESS_TEXT = _SKIP | {"caption", "figure", "figcaption", "h1", "h2", "h3", "h4", "h5", "h6"}
 GROUPS = {"thead", "tbody", "tfoot"}
+NUMERIC_NON_TEXT = {"svg", "math", "img", "object", "embed", "table"}
+NUMERIC_GENERATED_STYLE = re.compile(r"counter-(?:increment|reset|set)\s*:|display\s*:\s*list-item\b", re.I)
 FIGURE_CAPTION = re.compile(r"(Fig(?:ure)?\.?\s+\d+(?:\.\d+)*[a-z]?)[.:]?\s+(.+)", re.I)
 LIMITATIONS = {
     "scope": "Exploratory diagnosis of four HTML companion editions. Markup includes examples and layout tables. The inventory of figure tags does not enumerate all illustrations.",
     "table_reference": "One PDF page must contain two distinct full-row witnesses or one full row for a single-row table. At least one witness must come from a multi-cell data row. Witnesses are unique in the HTML row inventory and in each applicable PDF extraction order. Edition changes, wrapping, and multi-page tables can reduce coverage.",
     "table_mapping": "Unique reciprocal matching requires sufficient row witnesses inside native table rows. Captions and headings cannot establish a mapping. Unresolved native mapping can include partially preserved, altered, or unrelated native tables.",
     "table_comparison": "Checks row order, row groups, and row and cell counts. Cell fields are compared only in equal-width rows aligned by complete text or unique unchanged leading cell. Nested tables are flagged for review. Image cells, explicit headers/ID associations, appearance, and CSS behavior are outside scope.",
+    "numeric_comparison": "Compares literal numeric token sequences in aligned cells. Cells containing list markup or inline marker or counter styles are unassessed because DOM text omits generated numbering. Cells with image, math, or nested-table content are also unassessed for numeric tokens. These flags are separate from raw text and structure differences.",
     "selectable_text": "Full-row witnesses in DOM text with headings, captions and figures excluded. A witness can occur in flattened or table text and does not establish table semantics.",
     "figure_reference": "The HTML provides a caption and remote image metadata. A uniquely captioned, proportionally consistent, isolated PDF raster supplies pixel evidence. The remote HTML assets were not fetched.",
     "figure_comparison": "Standalone EPUB raster occurrences only. Exact pixel evidence applies to the PDF raster. Similarity requires review. Placement, accessibility, captions, and other illustrations remain unassessed.",
@@ -79,6 +82,7 @@ class Cell:
     rowspan: str
     scope: str
     witness: str
+    numeric_flags: frozenset[str]
 
 
 def span(node, field):
@@ -98,6 +102,18 @@ def selectable_text(node):
     return f" {text} " if _tag(node) in _BLOCK else text
 
 
+def numeric_flags(node):
+    tag = _tag(node)
+    if "hidden" in node.attrib or tag in _SKIP - {"svg"}:
+        return frozenset()
+    if tag in NUMERIC_NON_TEXT:
+        return frozenset({"unsupported_cell_content"})
+    flags = set().union(*(numeric_flags(child) for child in node))
+    if tag in {"ol", "ul", "li"} or NUMERIC_GENERATED_STYLE.search(node.get("style", "")):
+        flags.add("possible_generated_list_numbering")
+    return frozenset(flags)
+
+
 def rows(table, group="tbody"):
     for node in table:
         tag = _tag(node)
@@ -110,7 +126,7 @@ def rows(table, group="tbody"):
                 Cell(_tag(cell), _label("".join(_text(cell, skip_tables=True))), span(cell, "colspan"),
                      span(cell, "rowspan"), cell.get("scope", "").strip().lower(),
                      _label(selectable_text(cell)) if not any(_tag(child) == "table" for child in cell.iter())
-                     else "")
+                     else "", numeric_flags(cell))
                 for cell in node if _tag(cell) in {"th", "td"} and "hidden" not in cell.attrib
             )
 
@@ -202,6 +218,7 @@ def structure_changes(source, actual):
     aligned = align_rows(source, actual)
     compared_cells = 0
     changes = Counter()
+    numeric = {"compared_cells": 0, "unassessed_cells": 0, "unassessed_reasons": Counter()}
     if len(source) != len(actual):
         changes["row_count"] += 1
     if [aligned[index] for index in sorted(aligned)] != sorted(aligned.values()):
@@ -219,13 +236,19 @@ def structure_changes(source, actual):
             for field in ("text", "tag", "colspan", "rowspan", "scope"):
                 if getattr(left, field) != getattr(right, field):
                     changes[field] += 1
-            if fresh_structure.NUMBER.findall(left.text) != fresh_structure.NUMBER.findall(right.text):
-                changes["numeric_token_sequence"] += 1
+            flags = left.numeric_flags | right.numeric_flags
+            if flags:
+                numeric["unassessed_cells"] += 1
+                numeric["unassessed_reasons"].update(flags)
+            else:
+                numeric["compared_cells"] += 1
+                if fresh_structure.NUMBER.findall(left.text) != fresh_structure.NUMBER.findall(right.text):
+                    changes["numeric_token_sequence"] += 1
     return changes, {"aligned_rows": len(aligned), "compared_cells": compared_cells,
                      "unaligned_source_rows": len(source) - len(aligned),
                      "unaligned_native_rows": len(actual) - len(aligned),
                      "uncompared_source_cells": sum(len(cells) for _, cells in source) - compared_cells,
-                     "uncompared_native_cells": sum(len(cells) for _, cells in actual) - compared_cells}
+                     "uncompared_native_cells": sum(len(cells) for _, cells in actual) - compared_cells}, numeric
 
 
 def has_nested(node):
@@ -264,7 +287,7 @@ def check_tables(epub, elements, source_tables, sources, all_keys):
                   "selectable_rows": [row for row, (key, _, _) in keys.items()
                                       if any(f" {key} " in chapter for chapter in text)]}
         if candidate is not None and claims[candidate] == 1:
-            changes, alignment = structure_changes(source_tables[index], actual_tables[candidate])
+            changes, alignment, numeric = structure_changes(source_tables[index], actual_tables[candidate])
             nested = has_nested(elements[index]) or has_nested(native[candidate])
             incomplete = nested or alignment["unaligned_source_rows"] or alignment["unaligned_native_rows"]
             shape_changes = changes.keys() - {"text", "numeric_token_sequence"}
@@ -273,7 +296,7 @@ def check_tables(epub, elements, source_tables, sources, all_keys):
                                   "native_structure_review" if incomplete else "native_structure_match"),
                           native_table=candidate + 1, native_witness_rows=matches[index][candidate],
                           compared_native_inventory=table_inventory([actual_tables[candidate]]),
-                          changes=changes, nested_markup=nested, alignment=alignment,
+                          changes=changes, nested_markup=nested, alignment=alignment, numeric_comparison=numeric,
                           shape_matches=False if shape_changes else None if incomplete else True,
                           cell_text_matches=False if content_changes else None if incomplete else True)
         results[source["id"]] = result
@@ -330,7 +353,9 @@ def figure_references(document, figures):
 def summarize(documents, tools):
     inventory, table_sources, figure_sources = Counter(), Counter(), Counter()
     outcomes = {tool: {"tables": Counter(), "figures": Counter(), "native_changes": Counter(),
-                       "native_inventory": Counter(), "table_evidence": Counter()}
+                       "native_inventory": Counter(), "table_evidence": Counter(),
+                       "numeric_comparison": {"compared_cells": 0, "unassessed_cells": 0,
+                                              "unassessed_reasons": Counter()}}
                 for tool in tools}
     for document in documents:
         inventory.update(document["html_inventory"])
@@ -349,6 +374,11 @@ def summarize(documents, tools):
             summary["native_inventory"].update(result.get("native_inventory", {}))
             for table in result["tables"].values():
                 summary["native_changes"].update(table.get("changes", {}))
+                if "numeric_comparison" in table:
+                    numeric = table["numeric_comparison"]
+                    for field in ("compared_cells", "unassessed_cells"):
+                        summary["numeric_comparison"][field] += numeric[field]
+                    summary["numeric_comparison"]["unassessed_reasons"].update(numeric["unassessed_reasons"])
                 summary["table_evidence"]["with_selectable_rows"] += bool(table.get("selectable_rows"))
                 summary["table_evidence"]["uniquely_mapped"] += "native_table" in table
                 summary["table_evidence"]["matching_shape"] += table.get("shape_matches") is True

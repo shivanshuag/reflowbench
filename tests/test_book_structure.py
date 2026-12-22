@@ -39,9 +39,11 @@ class BookStructureTest(unittest.TestCase):
             witnesses = pdf_witnesses(document, self.keys)
         return corroborate(self.tables[0], self.keys[0], witnesses)
 
-    def assess_epub(self, markup):
+    def assess_epub(self, markup, *, reference=TABLE):
+        elements = parse(reference, "table")
+        tables = [list(rows(table)) for table in elements]
         sources = [{"id": "table-1", "status": "pdf_attested"}]
-        return check_tables(spine(markup), self.elements, self.tables, sources, self.keys)["tables"]["table-1"]
+        return check_tables(spine(markup), elements, tables, sources, source_keys(tables))["tables"]["table-1"]
 
     def test_pdf_requires_unique_rows_on_one_page(self):
         first, second = "Exposure group 123.5", "Control group 721.4"
@@ -67,6 +69,28 @@ class BookStructureTest(unittest.TestCase):
         self.assertTrue(altered["shape_matches"])
         self.assertFalse(altered["cell_text_matches"])
         self.assertEqual(altered["changes"], {"text": 1, "numeric_token_sequence": 1})
+        self.assertEqual(altered["numeric_comparison"]["unassessed_cells"], 0)
+
+    def test_implied_list_numbering_is_separate_from_raw_text_changes(self):
+        marked = TABLE.replace("844.9", '<ol start="7"><li>844.9</li></ol>')
+        flat = TABLE.replace("844.9", "7. 844.9")
+        for reference, actual in ((marked, flat), (flat, marked)):
+            with self.subTest(reference=reference):
+                result = self.assess_epub(actual, reference=reference)
+                self.assertEqual(result["changes"], {"text": 1})
+                self.assertFalse(result["cell_text_matches"])
+                self.assertTrue(result["shape_matches"])
+                self.assertEqual(result["numeric_comparison"], {
+                    "compared_cells": 6,
+                    "unassessed_cells": 1,
+                    "unassessed_reasons": {"possible_generated_list_numbering": 1},
+                })
+
+    def test_image_cell_leaves_numeric_contents_unassessed(self):
+        actual = TABLE.replace("844.9", '<img src="value.png" alt="84.49"/>')
+        result = self.assess_epub(actual)
+        self.assertEqual(result["changes"], {"text": 1})
+        self.assertEqual(result["numeric_comparison"]["unassessed_reasons"], {"unsupported_cell_content": 1})
 
     def test_headings_and_captions_cannot_map_a_native_table(self):
         heading = self.assess_epub("<h2>Exposure group 123.5</h2><h3>Control group 721.4</h3>")

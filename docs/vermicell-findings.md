@@ -167,3 +167,41 @@ programmatic navigation. The cell values survive this comparison.
 Check grouped headings with several levels, blank corner cells and numeric
 data immediately below the header. Include tables with bold first data rows
 so that emphasis alone cannot classify a row as a heading.
+
+## A final table row becomes prose
+
+**VM-055 · Third-person forms leave the table.** In the
+[Spanish textbook](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/1603/5/Introduccion-al-Espanol-1646065549.pdf#page=114),
+Table 6.5 on PDF page 114 has three columns and three data rows. Publisher
+HTML table 29 agrees. In Vermicell 1053a24 the eleventh native table stops
+after the second-person row. The following block retains the third-person
+words, with the row label after the first Spanish and English pair. The words
+survive while the cell associations disappear. All three column headers also
+lose their explicit scope. Test multi-line final rows followed by another
+table, including cases where a real prose paragraph follows the grid.
+
+## Two neighboring headers merge
+
+**VM-056 · Six data columns under five header cells.** On PDF page 7 of the
+[DCPR paper](https://doi.org/10.1186/s12859-025-06363-2), Table 3 has six
+column headings. In Vermicell 1053a24 the headings “Total samples” and
+“Normal” share one cell. All three data rows preserve their six individual
+cells in order. Compare the widths and positions of header cells with the
+body columns and include genuine spanning headers as a negative control.
+
+## Wrapped cell content becomes a separate row
+
+**VM-057 · Cell fragments move to unlabeled rows.** In Vermicell 1053a24,
+five changed cells in three book tables retained the words across adjacent
+rows but broke the original associations. The [book inventory](fresh25-books.json)
+uses one-based HTML table positions. PDF page numbers below count from the
+first page of the file.
+
+| Edition | HTML table | PDF page | Observed EPUB behavior |
+| --- | ---: | ---: | --- |
+| BCcampus Self-Publishing Guide | 12 | 142 | The first two entries of a five-item ordered list precede the labeled row containing items 3–5. Literal numbers and breaks replace list markup. |
+| BCcampus Self-Publishing Guide | 16 | 175 | Change descriptions for versions 1.2 and 1.3 each start in a separate unlabeled row. |
+| Rebus Philosophy of Mind | 2 | 97 | The affected-pages header and the version 1.1 description each break across two rows. |
+
+Check the continuation of text within the same cell before creating a new
+row. Include genuine sparse rows and list-bearing cells in the controls.
