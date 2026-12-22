@@ -1,0 +1,115 @@
+{
+  "document": "plos-one-0337893",
+  "official": false,
+  "reference": {
+    "evidence": {
+      "body_paragraph_candidates": 61,
+      "pdf_confirmed_paragraphs": 44,
+      "pdf_context_confirmed_formulas": 40,
+      "unsupported_body_paragraphs": 1
+    },
+    "inline_math": 40,
+    "pdf_sha256": "2194fb90b261a6a9e667fd97d71bd92f7d6a26f37c251d0b076e5ede2e9eb2aa",
+    "prose": 44,
+    "reference_sha256": "00e9e182e5e14fa8cc226a2ead299ff91d94f9fcc36a26221c79db0f07770b7d",
+    "source_sha256": "621f9d48c4d591b181591f220ba8123d1ee488fb15383ff74bd795e73d0970d0"
+  },
+  "results_sha256": "0cfbc989407d16071e3c99c2301c00853d1ef7c21c63f7bbdd79d6494f263196",
+  "roles_sha256": "a7bf13fa0e12587f5535fdb1a9a2bd72f79febe6b4b57c42daf3067b98456247",
+  "tools": {
+    "calibre": {
+      "epub_sha256": "78aa8ff2c21da16e6daf1cc14ce26ec9473dfff1794ce98fa104eb608b6109ad",
+      "slots": {
+        "paragraph-13-math-1": {
+          "observed": "Deviance MI =",
+          "original": {
+            "coverage": false,
+            "placement": true,
+            "structure": false
+          },
+          "standard_at_location": {
+            "coverage": false,
+            "placement": true,
+            "structure": false
+          },
+          "status": "different"
+        },
+        "paragraph-15-math-3": {
+          "observed": "H (CEP SEP)",
+          "original": {
+            "coverage": false,
+            "placement": true,
+            "structure": false
+          },
+          "standard_at_location": {
+            "coverage": false,
+            "placement": true,
+            "structure": false
+          },
+          "status": "different"
+        }
+      }
+    },
+    "pymupdf": {
+      "epub_sha256": "ef911fce37af143884ca2a04bc58eabb0ec71ccff55f30b600a0bab81b92673d",
+      "slots": {
+        "paragraph-13-math-1": {
+          "original": {
+            "coverage": null,
+            "placement": null,
+            "structure": null
+          },
+          "status": "unlocated"
+        },
+        "paragraph-15-math-3": {
+          "observed": "H (CEP SEP)",
+          "original": {
+            "coverage": false,
+            "placement": true,
+            "structure": false
+          },
+          "standard_at_location": {
+            "coverage": false,
+            "placement": true,
+            "structure": false
+          },
+          "status": "different"
+        }
+      }
+    },
+    "vermicell": {
+      "epub_sha256": "66520a79c5b13dc6c1ab0946fbbbd08093bfa4ce759a30cf28197a439b708460",
+      "slots": {
+        "paragraph-13-math-1": {
+          "observed": "MI = Deviance/(2N)",
+          "original": {
+            "coverage": false,
+            "placement": true,
+            "structure": false
+          },
+          "standard_at_location": {
+            "coverage": false,
+            "placement": true,
+            "structure": false
+          },
+          "status": "recognized"
+        },
+        "paragraph-15-math-3": {
+          "observed": "H (CEP∣SEP)",
+          "original": {
+            "coverage": false,
+            "placement": true,
+            "structure": false
+          },
+          "standard_at_location": {
+            "coverage": false,
+            "placement": true,
+            "structure": false
+          },
+          "status": "recognized"
+        }
+      }
+    }
+  },
+  "version": 1
+}

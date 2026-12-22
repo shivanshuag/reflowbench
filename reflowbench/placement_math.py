@@ -245,6 +245,22 @@ def compare_slot(tokens, source):
     return {"coverage": coverage, "structure": structure}
 
 
+def _balanced_fences(parts):
+    opened = []
+    for part in parts:
+        if isinstance(part, Script):
+            if not all(map(_balanced_fences, (part.base, part.sub, part.sup))):
+                return False
+        elif isinstance(part, Fraction):
+            if not _balanced_fences(part.numerator) or not _balanced_fences(part.denominator):
+                return False
+        elif part in FENCES.values():
+            opened.append(part)
+        elif part in FENCES and (not opened or opened.pop() != FENCES[part]):
+            return False
+    return not opened
+
+
 def matches_experimental_notation(tokens, source, *, named_numerator=None, conditional_bar_at=None):
     """Check an alternate spelling using a manually reviewed source annotation.
 
@@ -254,27 +270,42 @@ def matches_experimental_notation(tokens, source, *, named_numerator=None, condi
     """
     if named_numerator is None and conditional_bar_at is None:
         return False
+    tokens = tuple(tokens)
+    if any(char == BARRIER or any(role not in {"sub", "sup"} for role in roles)
+           for char, roles in tokens):
+        return False
     try:
         expected = _native(ET.fromstring(source["mathml"]))
         observed = _linear(glyph for char, roles in tokens for glyph in _characters(char, roles))
     except UnsupportedMath:
         return False
 
+    raw = "".join(char for char, _ in tokens)
     if conditional_bar_at is not None:
-        if (not 0 <= conditional_bar_at < len(expected) or expected[conditional_bar_at] != "|"
+        if (type(conditional_bar_at) is not int or not 0 <= conditional_bar_at < len(expected)
+            or expected[conditional_bar_at] != "|"
             or not all(isinstance(part, str) and len(part) == 1 for part in expected)
-            or not re.fullmatch(r"[^\W\d_]+\([^\W\d_]+\|[^\W\d_]+\)", "".join(expected))
             or named_numerator is not None):
             return False
+        call = re.fullmatch(r"([^\W\d_]+)\(([^\W\d_]+)\|([^\W\d_]+)\)", "".join(expected))
+        if not call:
+            return False
         alternative = (*expected[:conditional_bar_at], "∣", *expected[conditional_bar_at + 1:])
-        return observed == alternative
+        callee, given, condition = map(re.escape, call.groups())
+        return observed == alternative and bool(re.fullmatch(
+            rf"\s*{callee}\s*\(\s*{given}\s*∣\s*{condition}\s*\)\s*", raw
+        ))
 
+    if not isinstance(named_numerator, (tuple, list)) or len(named_numerator) != 2:
+        return False
     index, name = named_numerator
-    if not 0 <= index < len(expected) or not name.isalpha() or len(name) < 2:
+    if (type(index) is not int or not 0 <= index < len(expected)
+        or not isinstance(name, str) or not name.isalpha() or len(name) < 2):
         return False
     fraction = expected[index]
     neighbors = expected[max(0, index - 1):index] + expected[index + 1:index + 2]
     if (not isinstance(fraction, Fraction) or fraction.thickness is not None
-        or fraction.numerator != tuple(name) or "/" in neighbors):
+        or fraction.numerator != tuple(name) or "/" in neighbors or not _balanced_fences(expected)):
         return False
-    return observed == _linear_fractions(expected, named_numerator_at=index)
+    return (observed == _linear_fractions(expected, named_numerator_at=index)
+            and raw.count(name) == "".join(_glyph_sequence(observed)).count(name))

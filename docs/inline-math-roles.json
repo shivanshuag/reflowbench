@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "document": "plos-one-0337893",
+  "source_sha256": "621f9d48c4d591b181591f220ba8123d1ee488fb15383ff74bd795e73d0970d0",
+  "reference_sha256": "00e9e182e5e14fa8cc226a2ead299ff91d94f9fcc36a26221c79db0f07770b7d",
+  "slots": {
+    "paragraph-13-math-1": {
+      "mathml_sha256": "ea4d68495bfe35f3a278ce1bdfb6f21a793a36e08b146f8c8681d7f09e71a499",
+      "named_numerator": [3, "Deviance"]
+    },
+    "paragraph-15-math-3": {
+      "mathml_sha256": "ce254211abcc7acc4d2d02e0a59201cff86738c396bf02258fca177dc01a9141",
+      "conditional_bar_at": 5
+    }
+  }
+}

@@ -2,6 +2,8 @@
 
 The [frozen comparison](prospective20.md) found a large difference in complete text matches. The new checks explain how much of that difference came from printed line breaks. All audits use the same archived files. This is follow-up analysis on known examples. It does not replace the prospective results.
 
+**The clearest difference was paragraph flow.** On shared titles, all three tools kept the words recoverable in at least 89% of sampled passages. The proportion with both recoverable words and confirmed flow was 87% for Vermicell, 12% for Calibre and 10% for PyMuPDF. This comparison excludes nine titles Vermicell declined. Screen fit and math need separate checks.
+
 ## Reading a paragraph
 
 The same 11 EPUB titles were available from all three tools. The other nine were refusals from Vermicell. Across 342 source passages in the shared titles, the following columns count different properties of the **same passages**.
@@ -32,6 +34,25 @@ The audit also checks plain text across adjacent paragraphs when the surrounding
 
 All 17 newly assessed cases were previously unknown. No previously scored case changed verdict. A joint pass requires the right location, characters and structure. A failure in any of the three is enough for a joint failure. The remaining unknowns include altered surrounding prose and textual formulas split across paragraphs. The controls exercise specific defects and cannot establish general mathematical equivalence.
 
+One paper accounts for **79 of the 93 unknowns**. Article 0337893 contains 40 of the 78 formulas. Across the three tools the check resolved 41 of its 120 outcomes, compared with 100 of 114 for the other papers. The missing evidence is concentrated enough that comparing only the assessed formulas can give a misleading impression.
+
+In that article, 67 of the 79 [unresolved cases](math-unknown-0337893.json) lack enough neighboring prose on both sides for local matching. Paragraph 31 contains 21 inline formulas and accounts for 53 unresolved outcomes across the three tools. Two neighboring formulas have only whitespace between them. The check cannot use that whitespace to identify where one ends and the next begins. A useful next test would treat adjacent formulas as a group and require a unique division before awarding credit to individual formulas.
+
+### When different notation is valid
+
+The window check preserves two [known false alarms](prospective20.md#what-did-the-failure-audit-find) among Vermicell’s 20 failures. A [separate replay](math-roles20.json) uses the same [two reviewed source annotations](inline-math-roles.json) for every tool. One identifies a named numerator, the other a conditional bar. Each is tied to the exact publisher source, reference and formula. The replay looks for a unique location before considering an alternative.
+
+| Reviewed expression | Calibre | PyMuPDF | Vermicell |
+| --- | --- | --- | --- |
+| MI equals Deviance divided by the product 2N | Reordered text, denominator absent at location | Location uncertain | Accepted `MI=Deviance/(2N)` |
+| H of CEP conditional on SEP | Missing bar at location | Missing bar at location | Accepted `H(CEP∣SEP)` |
+
+The replay checks text and script markup. It cannot verify arbitrary CSS styling or guarantee clean surrounding prose. For example, [VM-048](vermicell-findings.md#follow-up-reading-audit) records an extra bar outside a formula.
+
+The accepted fraction still needs the parentheses around `2N`. The second formula still needs a conditional bar between the same two arguments. With only these two corrections, Vermicell would have **36 passes, 18 failures and 24 unknowns**. Other failures may need review too. The annotations came from investigating these examples, so the replay cannot estimate the frequency of false alarms on new papers.
+
+## Reading an equation stored as a picture
+
 For [equation (22) in the development article](https://doi.org/10.1371/journal.pone.0337884), two [blind readers](reader-challenge.md) saw a clipped expression. The old image comparison left it unassessed. The [crop diagnostic](display-crop5.json) now flags the stored strip in the Vermicell EPUB. The matching region contains **16.1% of the ink** in the reviewed PDF equation crop. This measures image coverage. It cannot estimate how much mathematical meaning survived.
 
 The check looks for strokes cut at an image boundary, aligns the image against reviewed display crops at two resolutions and requires a strong, distinct match with substantial loss outside the matching window. A strongly matching complete raster suppresses a partial match. The audit found one lead in the 14 saved EPUBs. Native equations, unsupported image layouts, crops that leave no cut strokes and ambiguous matches can go undetected. An unflagged image has no automatic fidelity guarantee.
@@ -61,6 +82,8 @@ pin=$(sha256sum docs/prospective20.json | cut -d' ' -f1)
 fit=$(sha256sum docs/prospective20-fit.json | cut -d' ' -f1)
 python -m scripts.passage_audit --out "$out/passage-audit20.json"
 python -m scripts.display_crop --out "$out/display-crop5.json"
+python -m scripts.math_roles --results-sha256 "$pin" --out "$out/math-roles20.json"
+python -m scripts.math_unknowns --id plos-one-0337893 --out "$out/math-unknown-0337893.json"
 python -m scripts.math_windows --text-prose-windows --results docs/prospective20.json --results-sha256 "$pin" \
   --out "$out/math-windows20.json"
 REFLOWBENCH_CHROME_STARTUP_SECONDS=300 python -m scripts.viewport_audit \

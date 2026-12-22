@@ -80,3 +80,10 @@ the caller has verified that the numerator of the fraction at index 3 in
 conditional operator. This recognizes `H(CEP∣SEP)`. A false result means
 the experimental equivalence did not apply. Benchmark scorers do not call
 this helper.
+
+The [reviewed replay](reading-audit.md#when-different-notation-is-valid)
+runs this helper separately on three archived EPUBs. Preserve spaces inside
+the located expression when passing tokens. They distinguish a named quantity
+from several separate identifiers. The [role manifest](inline-math-roles.json)
+binds the annotation to the document, the source and reference hashes, the
+formula ID and its exact MathML hash.

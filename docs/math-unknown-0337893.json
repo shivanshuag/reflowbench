@@ -1,0 +1,295 @@
+{
+  "document_id": "plos-one-0337893",
+  "epub_sha256": {
+    "calibre": "78aa8ff2c21da16e6daf1cc14ce26ec9473dfff1794ce98fa104eb608b6109ad",
+    "pymupdf": "ef911fce37af143884ca2a04bc58eabb0ec71ccff55f30b600a0bab81b92673d",
+    "vermicell": "66520a79c5b13dc6c1ab0946fbbbd08093bfa4ce759a30cf28197a439b708460"
+  },
+  "frozen_results_sha256": "0cfbc989407d16071e3c99c2301c00853d1ef7c21c63f7bbdd79d6494f263196",
+  "math_windows_report_sha256": "3a22502eab60efd2e0eca841a254e1c9bf4266fcdaae383c2c71e6ecba33529c",
+  "paragraphs": {
+    "paragraph-11": {
+      "source_slot_count": 5,
+      "tools": {
+        "calibre": {
+          "unknown_slot_ids": [
+            "paragraph-11-math-1",
+            "paragraph-11-math-2",
+            "paragraph-11-math-4",
+            "paragraph-11-math-5"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": [
+            "paragraph-11-math-1",
+            "paragraph-11-math-2",
+            "paragraph-11-math-4",
+            "paragraph-11-math-5"
+          ]
+        },
+        "pymupdf": {
+          "unknown_slot_ids": [
+            "paragraph-11-math-1",
+            "paragraph-11-math-2",
+            "paragraph-11-math-4",
+            "paragraph-11-math-5"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": [
+            "paragraph-11-math-1",
+            "paragraph-11-math-2",
+            "paragraph-11-math-4",
+            "paragraph-11-math-5"
+          ]
+        },
+        "vermicell": {
+          "unknown_slot_ids": [],
+          "unknown_slot_ids_without_two_sided_local_prose": []
+        }
+      },
+      "whole_paragraph_text_window_eligible": true
+    },
+    "paragraph-13": {
+      "source_slot_count": 1,
+      "tools": {
+        "calibre": {
+          "unknown_slot_ids": [],
+          "unknown_slot_ids_without_two_sided_local_prose": []
+        },
+        "pymupdf": {
+          "unknown_slot_ids": [
+            "paragraph-13-math-1"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": []
+        },
+        "vermicell": {
+          "unknown_slot_ids": [],
+          "unknown_slot_ids_without_two_sided_local_prose": []
+        }
+      },
+      "whole_paragraph_text_window_eligible": true
+    },
+    "paragraph-15": {
+      "source_slot_count": 7,
+      "tools": {
+        "calibre": {
+          "unknown_slot_ids": [
+            "paragraph-15-math-1",
+            "paragraph-15-math-2",
+            "paragraph-15-math-5",
+            "paragraph-15-math-6"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": [
+            "paragraph-15-math-1",
+            "paragraph-15-math-2",
+            "paragraph-15-math-5",
+            "paragraph-15-math-6"
+          ]
+        },
+        "pymupdf": {
+          "unknown_slot_ids": [
+            "paragraph-15-math-1",
+            "paragraph-15-math-2",
+            "paragraph-15-math-5",
+            "paragraph-15-math-6"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": [
+            "paragraph-15-math-1",
+            "paragraph-15-math-2",
+            "paragraph-15-math-5",
+            "paragraph-15-math-6"
+          ]
+        },
+        "vermicell": {
+          "unknown_slot_ids": [
+            "paragraph-15-math-1",
+            "paragraph-15-math-2",
+            "paragraph-15-math-4",
+            "paragraph-15-math-5",
+            "paragraph-15-math-6"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": [
+            "paragraph-15-math-1",
+            "paragraph-15-math-2",
+            "paragraph-15-math-5",
+            "paragraph-15-math-6"
+          ]
+        }
+      },
+      "whole_paragraph_text_window_eligible": true
+    },
+    "paragraph-31": {
+      "source_slot_count": 21,
+      "tools": {
+        "calibre": {
+          "unknown_slot_ids": [
+            "paragraph-31-math-2",
+            "paragraph-31-math-3",
+            "paragraph-31-math-4",
+            "paragraph-31-math-5",
+            "paragraph-31-math-6",
+            "paragraph-31-math-7",
+            "paragraph-31-math-8",
+            "paragraph-31-math-9",
+            "paragraph-31-math-11",
+            "paragraph-31-math-12",
+            "paragraph-31-math-13",
+            "paragraph-31-math-14",
+            "paragraph-31-math-15",
+            "paragraph-31-math-16",
+            "paragraph-31-math-17",
+            "paragraph-31-math-18",
+            "paragraph-31-math-19",
+            "paragraph-31-math-20",
+            "paragraph-31-math-21"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": [
+            "paragraph-31-math-3",
+            "paragraph-31-math-4",
+            "paragraph-31-math-5",
+            "paragraph-31-math-6",
+            "paragraph-31-math-7",
+            "paragraph-31-math-8",
+            "paragraph-31-math-9",
+            "paragraph-31-math-12",
+            "paragraph-31-math-13",
+            "paragraph-31-math-14",
+            "paragraph-31-math-15",
+            "paragraph-31-math-16",
+            "paragraph-31-math-17",
+            "paragraph-31-math-18",
+            "paragraph-31-math-19"
+          ]
+        },
+        "pymupdf": {
+          "unknown_slot_ids": [
+            "paragraph-31-math-2",
+            "paragraph-31-math-3",
+            "paragraph-31-math-4",
+            "paragraph-31-math-5",
+            "paragraph-31-math-6",
+            "paragraph-31-math-7",
+            "paragraph-31-math-8",
+            "paragraph-31-math-9",
+            "paragraph-31-math-12",
+            "paragraph-31-math-13",
+            "paragraph-31-math-14",
+            "paragraph-31-math-15",
+            "paragraph-31-math-16",
+            "paragraph-31-math-17",
+            "paragraph-31-math-18",
+            "paragraph-31-math-19",
+            "paragraph-31-math-20"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": [
+            "paragraph-31-math-3",
+            "paragraph-31-math-4",
+            "paragraph-31-math-5",
+            "paragraph-31-math-6",
+            "paragraph-31-math-7",
+            "paragraph-31-math-8",
+            "paragraph-31-math-9",
+            "paragraph-31-math-12",
+            "paragraph-31-math-13",
+            "paragraph-31-math-14",
+            "paragraph-31-math-15",
+            "paragraph-31-math-16",
+            "paragraph-31-math-17",
+            "paragraph-31-math-18",
+            "paragraph-31-math-19"
+          ]
+        },
+        "vermicell": {
+          "unknown_slot_ids": [
+            "paragraph-31-math-3",
+            "paragraph-31-math-4",
+            "paragraph-31-math-5",
+            "paragraph-31-math-6",
+            "paragraph-31-math-7",
+            "paragraph-31-math-8",
+            "paragraph-31-math-9",
+            "paragraph-31-math-10",
+            "paragraph-31-math-11",
+            "paragraph-31-math-12",
+            "paragraph-31-math-13",
+            "paragraph-31-math-14",
+            "paragraph-31-math-15",
+            "paragraph-31-math-16",
+            "paragraph-31-math-17",
+            "paragraph-31-math-18",
+            "paragraph-31-math-19"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": [
+            "paragraph-31-math-3",
+            "paragraph-31-math-4",
+            "paragraph-31-math-5",
+            "paragraph-31-math-6",
+            "paragraph-31-math-7",
+            "paragraph-31-math-8",
+            "paragraph-31-math-9",
+            "paragraph-31-math-12",
+            "paragraph-31-math-13",
+            "paragraph-31-math-14",
+            "paragraph-31-math-15",
+            "paragraph-31-math-16",
+            "paragraph-31-math-17",
+            "paragraph-31-math-18",
+            "paragraph-31-math-19"
+          ]
+        }
+      },
+      "whole_paragraph_text_window_eligible": false
+    },
+    "paragraph-40": {
+      "source_slot_count": 2,
+      "tools": {
+        "calibre": {
+          "unknown_slot_ids": [],
+          "unknown_slot_ids_without_two_sided_local_prose": []
+        },
+        "pymupdf": {
+          "unknown_slot_ids": [
+            "paragraph-40-math-1"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": []
+        },
+        "vermicell": {
+          "unknown_slot_ids": [],
+          "unknown_slot_ids_without_two_sided_local_prose": []
+        }
+      },
+      "whole_paragraph_text_window_eligible": true
+    },
+    "paragraph-9": {
+      "source_slot_count": 3,
+      "tools": {
+        "calibre": {
+          "unknown_slot_ids": [
+            "paragraph-9-math-1",
+            "paragraph-9-math-2",
+            "paragraph-9-math-3"
+          ],
+          "unknown_slot_ids_without_two_sided_local_prose": [
+            "paragraph-9-math-2",
+            "paragraph-9-math-3"
+          ]
+        },
+        "pymupdf": {
+          "unknown_slot_ids": [],
+          "unknown_slot_ids_without_two_sided_local_prose": []
+        },
+        "vermicell": {
+          "unknown_slot_ids": [],
+          "unknown_slot_ids_without_two_sided_local_prose": []
+        }
+      },
+      "whole_paragraph_text_window_eligible": true
+    }
+  },
+  "reference_sha256": "00e9e182e5e14fa8cc226a2ead299ff91d94f9fcc36a26221c79db0f07770b7d",
+  "source_pdf_sha256": "2194fb90b261a6a9e667fd97d71bd92f7d6a26f37c251d0b076e5ede2e9eb2aa",
+  "source_xml_sha256": "621f9d48c4d591b181591f220ba8123d1ee488fb15383ff74bd795e73d0970d0",
+  "unknown_joint_outcomes": {
+    "calibre": 30,
+    "pymupdf": 27,
+    "vermicell": 22
+  },
+  "version": 1
+}

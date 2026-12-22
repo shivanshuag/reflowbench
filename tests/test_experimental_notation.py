@@ -36,6 +36,9 @@ class ExperimentalNotationTest(unittest.TestCase):
         for source, candidate in (
             (DEVIANCE, "MI=Deviance/(2M)"),
             (DEVIANCE, "MI=Deviance/2N"),
+            (DEVIANCE, "MI=D eviance/(2N)"),
+            (DEVIANCE, "MI=Devіance/(2N)"),
+            (DEVIANCE, "MI=Deviance/(2N]"),
             (DEVIANCE, "MI=Deviance/(2<sup>N</sup>)"),
             (DEVIANCE, "MI=Deviance/(2N)<sup>2</sup>"),
             (DEVIANCE.replace("Deviance", "abc"), "MI=abc/(2N)"),
@@ -46,6 +49,7 @@ class ExperimentalNotationTest(unittest.TestCase):
     def test_conditional_bar_requires_the_complete_entropy_call(self):
         for source, candidate, index in (
             (ENTROPY, "H(CEP∣SES)", 5),
+            (ENTROPY, "H(C E P∣SEP)", 5),
             (ENTROPY, "H(CEP<sup>∣</sup>SEP)", 5),
             (ENTROPY, "H(CEP‖SEP)", 5),
             (ENTROPY, "H(CEP∣SEP)", 4),
@@ -54,3 +58,25 @@ class ExperimentalNotationTest(unittest.TestCase):
         ):
             with self.subTest(candidate=candidate):
                 self.assertFalse(self.matches(source, candidate, conditional_bar_at=index))
+
+    def test_unbalanced_fraction_operand_abstains(self):
+        source = DEVIANCE.replace("<mn>2</mn>", "<mo>(</mo><mn>2</mn>")
+        self.assertFalse(self.matches(source, "MI=Deviance/((2N)",
+                                      named_numerator=(3, "Deviance")))
+
+    def test_annotated_fraction_preserves_script_roles(self):
+        source = DEVIANCE.replace("<mn>2</mn>", "<msup><mn>2</mn><mn>3</mn></msup>")
+        self.assertTrue(self.matches(source, "MI = Deviance / (2<sup>3</sup>N)",
+                                     named_numerator=(3, "Deviance")))
+        self.assertFalse(self.matches(source, "MI = Deviance / (2<sub>3</sub>N)",
+                                      named_numerator=(3, "Deviance")))
+        tokens = [(char, ("unknown",) if char == "3" else ()) for char in "MI=Deviance/(23N)"]
+        self.assertFalse(matches_experimental_notation(
+            tokens, {"mathml": MATH.format(source)}, named_numerator=(3, "Deviance")
+        ))
+
+    def test_unsupported_annotations_and_math_variants_abstain(self):
+        self.assertFalse(self.matches(DEVIANCE, "MI=Deviance/(2N)", named_numerator=(3,)))
+        self.assertFalse(self.matches(ENTROPY, "H(CEP∣SEP)", conditional_bar_at="5"))
+        styled = ENTROPY.replace("<mi>CEP</mi>", '<mi mathvariant="bold">CEP</mi>')
+        self.assertFalse(self.matches(styled, "H(CEP∣SEP)", conditional_bar_at=5))
