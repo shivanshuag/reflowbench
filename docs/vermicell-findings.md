@@ -220,3 +220,52 @@ the surrounding XHTML omits them. [Machined parts example](https://openlibrary-r
 Check that the example heading and paragraphs remain selectable and in
 reading order. Preserve the data table or equation separately, and include
 both a boxed example with a table and one with equations in the check.
+
+## Lost table content and header associations
+
+**VM-059 · A numbered anatomy entry disappears from its grid.** In
+Vermicell `1053a24`, the top-left cell of the Venous Circulation table is
+empty on PDF page 132 (printed page 116). The PDF and companion HTML put
+item #19, ascending lumbar veins, in that cell. The other 18 populated
+cells and the intentional bottom-right blank survive. A separate glossary
+entry names the veins, so test the numbered label and its position in the
+grid. Use the intentional blank as a control. [Human Anatomy Lab Manual, PDF p. 132](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/576/4/Human-Anatomy-Lab-Manual-1556287630.pdf#page=132)
+
+**VM-060 · Training and Testing lose their column groups.** Table 3 on
+PDF page 9 labels two groups of four model columns. Vermicell `1053a24`
+puts “Training”, “Testing” and “Periods” on separate lines above the table.
+The table begins with two identical sets of four model headings, and the
+values stay in source order. Check that each group label is associated
+with all four of its columns while keeping the individual model headers.
+Include a single-level table such as the energy-source table on PDF page 5
+as a control. [Model comparison, Table 3](https://doi.org/10.3389/fpls.2023.1143462) · [Energy sources, Table 1](https://doi.org/10.1016/j.heliyon.2018.e00854)
+
+**VM-061 · Anatomy entries become column headings.** The four Taste and
+Smell grids on PDF page 93 (printed page 77) have only ordinary data cells
+in the companion HTML. Vermicell `1053a24` turns the three first-row
+entries of each grid into headers. In the Taste Pathway grid, for example,
+the facial nerve, vagus nerve and primary gustatory area become headers
+for the row below. Across the four grids, all 30 numbered entries and
+three intentional blanks retain their positions. Check that all four
+grids retain their data-cell roles. Use a table with genuine column
+headings as a control. [Human Anatomy Lab Manual, PDF p. 93](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/576/4/Human-Anatomy-Lab-Manual-1556287630.pdf#page=93)
+
+## Figure captions and crop boundaries
+
+**VM-062 · Simulator caption attaches to the adjacent table.** On PDF
+page 3, both simulator photographs, their panel labels and all three
+dimension annotations survive in a single image. Vermicell `1053a24`
+leaves that image without a caption and puts the Figure 2 label and side
+view description on the Table 1 image as its caption and alternative
+text. The front view description becomes a separate list item with a
+duplicated “(b)” marker. Check that the two panels share their full caption
+and Table 1 retains its own caption. Figure 1 on PDF page 2 retains its
+own image and caption and can serve as a control. [Landslide simulator, Figures 1–2 and Table 1](https://doi.org/10.1038/s41597-025-05948-z)
+
+**VM-063 · Rotated page furniture enters a figure image.** Figure 4 on
+PDF page 9 keeps all six panels, their axes and shared legend in Vermicell
+`1053a24`. The EPUB crop also includes the rotated publisher sidebar and
+page number. The image links to the journal homepage. Check that the
+crop excludes the sidebar and page number while retaining the right-hand
+panel labels and the complete legend. Use a figure with labels close to
+the crop boundary to guard against trimming chart text. [Social learning, Figure 4](https://doi.org/10.1098/rsos.261578)
