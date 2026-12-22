@@ -7,6 +7,9 @@ content, exclusions within documents and converter versions. This is a
 purposeful challenge set. The passages are unevenly distributed across books
 and papers, so pooled scores will favor long works.
 
+The [results](round56-results.md) report both weightings, coverage and
+abstentions across the checks, and what the blinded model review found.
+
 | Source group | PDFs | Pages | Prose passages | Inline formulas |
 | --- | ---: | ---: | ---: | ---: |
 | Illustrated stories | 8 | 99 | 136 | 0 |

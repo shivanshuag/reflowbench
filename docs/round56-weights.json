@@ -1,0 +1,414 @@
+{
+  "axes": {
+    "flow": {
+      "strict": {
+        "eligible_passages": 3224,
+        "n": 23,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 1460,
+              "passed": 1649,
+              "unknown": 115
+            },
+            "equal_document_pass_rate": 0.39316565241671114,
+            "pooled_pass_rate": 0.5114764267990074
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 2203,
+              "passed": 1006,
+              "unknown": 15
+            },
+            "equal_document_pass_rate": 0.25446128947365704,
+            "pooled_pass_rate": 0.31203473945409427
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 375,
+              "passed": 2466,
+              "unknown": 383
+            },
+            "equal_document_pass_rate": 0.9167535864828753,
+            "pooled_pass_rate": 0.7648883374689827
+          }
+        }
+      }
+    },
+    "inline_math_coverage": {
+      "after": {
+        "eligible_passages": 370,
+        "n": 7,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 104,
+              "passed": 89,
+              "unknown": 177
+            },
+            "equal_document_pass_rate": 0.3089139230769521,
+            "pooled_pass_rate": 0.24054054054054055
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 129,
+              "passed": 162,
+              "unknown": 79
+            },
+            "equal_document_pass_rate": 0.48048768523040225,
+            "pooled_pass_rate": 0.43783783783783786
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 82,
+              "passed": 277,
+              "unknown": 11
+            },
+            "equal_document_pass_rate": 0.7955113027327279,
+            "pooled_pass_rate": 0.7486486486486487
+          }
+        }
+      },
+      "before": {
+        "eligible_passages": 370,
+        "n": 7,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 104,
+              "passed": 89,
+              "unknown": 177
+            },
+            "equal_document_pass_rate": 0.3089139230769521,
+            "pooled_pass_rate": 0.24054054054054055
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 129,
+              "passed": 156,
+              "unknown": 85
+            },
+            "equal_document_pass_rate": 0.4668932943310468,
+            "pooled_pass_rate": 0.42162162162162165
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 82,
+              "passed": 277,
+              "unknown": 11
+            },
+            "equal_document_pass_rate": 0.7955113027327279,
+            "pooled_pass_rate": 0.7486486486486487
+          }
+        }
+      }
+    },
+    "inline_math_joint": {
+      "after": {
+        "eligible_passages": 370,
+        "n": 7,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 156,
+              "passed": 37,
+              "unknown": 177
+            },
+            "equal_document_pass_rate": 0.07627960197839213,
+            "pooled_pass_rate": 0.1
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 228,
+              "passed": 63,
+              "unknown": 79
+            },
+            "equal_document_pass_rate": 0.1339634453526819,
+            "pooled_pass_rate": 0.17027027027027028
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 95,
+              "passed": 267,
+              "unknown": 8
+            },
+            "equal_document_pass_rate": 0.6238124133867797,
+            "pooled_pass_rate": 0.7216216216216216
+          }
+        }
+      },
+      "before": {
+        "eligible_passages": 370,
+        "n": 7,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 156,
+              "passed": 37,
+              "unknown": 177
+            },
+            "equal_document_pass_rate": 0.07627960197839213,
+            "pooled_pass_rate": 0.1
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 224,
+              "passed": 61,
+              "unknown": 85
+            },
+            "equal_document_pass_rate": 0.12872612947706816,
+            "pooled_pass_rate": 0.16486486486486487
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 95,
+              "passed": 267,
+              "unknown": 8
+            },
+            "equal_document_pass_rate": 0.6238124133867797,
+            "pooled_pass_rate": 0.7216216216216216
+          }
+        }
+      }
+    },
+    "inline_math_placement": {
+      "after": {
+        "eligible_passages": 370,
+        "n": 7,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 1,
+              "passed": 192,
+              "unknown": 177
+            },
+            "equal_document_pass_rate": 0.530742932043338,
+            "pooled_pass_rate": 0.518918918918919
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 0,
+              "passed": 291,
+              "unknown": 79
+            },
+            "equal_document_pass_rate": 0.780160675713043,
+            "pooled_pass_rate": 0.7864864864864864
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 1,
+              "passed": 361,
+              "unknown": 8
+            },
+            "equal_document_pass_rate": 0.981885289728427,
+            "pooled_pass_rate": 0.9756756756756757
+          }
+        }
+      },
+      "before": {
+        "eligible_passages": 370,
+        "n": 7,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 1,
+              "passed": 192,
+              "unknown": 177
+            },
+            "equal_document_pass_rate": 0.530742932043338,
+            "pooled_pass_rate": 0.518918918918919
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 0,
+              "passed": 285,
+              "unknown": 85
+            },
+            "equal_document_pass_rate": 0.7665662848136876,
+            "pooled_pass_rate": 0.7702702702702703
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 1,
+              "passed": 361,
+              "unknown": 8
+            },
+            "equal_document_pass_rate": 0.981885289728427,
+            "pooled_pass_rate": 0.9756756756756757
+          }
+        }
+      }
+    },
+    "inline_math_structure": {
+      "after": {
+        "eligible_passages": 370,
+        "n": 7,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 156,
+              "passed": 37,
+              "unknown": 177
+            },
+            "equal_document_pass_rate": 0.07627960197839213,
+            "pooled_pass_rate": 0.1
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 228,
+              "passed": 63,
+              "unknown": 79
+            },
+            "equal_document_pass_rate": 0.1339634453526819,
+            "pooled_pass_rate": 0.17027027027027028
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 95,
+              "passed": 267,
+              "unknown": 8
+            },
+            "equal_document_pass_rate": 0.6238124133867797,
+            "pooled_pass_rate": 0.7216216216216216
+          }
+        }
+      },
+      "before": {
+        "eligible_passages": 370,
+        "n": 7,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 156,
+              "passed": 37,
+              "unknown": 177
+            },
+            "equal_document_pass_rate": 0.07627960197839213,
+            "pooled_pass_rate": 0.1
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 224,
+              "passed": 61,
+              "unknown": 85
+            },
+            "equal_document_pass_rate": 0.12872612947706816,
+            "pooled_pass_rate": 0.16486486486486487
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 95,
+              "passed": 267,
+              "unknown": 8
+            },
+            "equal_document_pass_rate": 0.6238124133867797,
+            "pooled_pass_rate": 0.7216216216216216
+          }
+        }
+      }
+    },
+    "prose": {
+      "after": {
+        "eligible_passages": 3224,
+        "n": 23,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 36,
+              "passed": 2809,
+              "unknown": 379
+            },
+            "equal_document_pass_rate": 0.7216958010960672,
+            "pooled_pass_rate": 0.8712779156327544
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 2,
+              "passed": 3096,
+              "unknown": 126
+            },
+            "equal_document_pass_rate": 0.8527247881804516,
+            "pooled_pass_rate": 0.9602977667493796
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 84,
+              "passed": 2874,
+              "unknown": 266
+            },
+            "equal_document_pass_rate": 0.9116538364426383,
+            "pooled_pass_rate": 0.891439205955335
+          }
+        }
+      },
+      "before": {
+        "eligible_passages": 3224,
+        "n": 23,
+        "tools": {
+          "calibre": {
+            "counts": {
+              "failed": 57,
+              "passed": 2763,
+              "unknown": 404
+            },
+            "equal_document_pass_rate": 0.7202444222861978,
+            "pooled_pass_rate": 0.8570099255583127
+          },
+          "pymupdf": {
+            "counts": {
+              "failed": 58,
+              "passed": 2992,
+              "unknown": 174
+            },
+            "equal_document_pass_rate": 0.7278591834543054,
+            "pooled_pass_rate": 0.9280397022332506
+          },
+          "vermicell": {
+            "counts": {
+              "failed": 119,
+              "passed": 2820,
+              "unknown": 285
+            },
+            "equal_document_pass_rate": 0.9099500439267046,
+            "pooled_pass_rate": 0.8746898263027295
+          }
+        }
+      }
+    }
+  },
+  "cohort": "rb56",
+  "common": {
+    "ids": [
+      "lida-0007-hi-en",
+      "lida-0019-yue-en",
+      "lida-0018-uk-en",
+      "lida-0021-am-en",
+      "lida-0014-din-en",
+      "indigenous-0004-crk",
+      "pmc12540751",
+      "pmc12965609",
+      "pmc6637927",
+      "pmc10282761",
+      "pmc6197421",
+      "pmc13010009",
+      "pmc13010069",
+      "pmc12823382",
+      "pmc12894368",
+      "pmc13243320",
+      "pmc13330858",
+      "pmc13703052",
+      "pmc13873406",
+      "openlibrary-576",
+      "openlibrary-2185",
+      "openlibrary-1604",
+      "openlibrary-510"
+    ],
+    "n": 23
+  },
+  "input_sha256": {
+    "archive": "357ec98db4a720e48c4039bcaf14e59e39bacb137a3a7daf90e2d9bf87691504",
+    "paired": "2d39beb5ccf4c5d9bd8db86ac9248a7d2de2e5c0166efa5a0ff58e4ea18c917c"
+  },
+  "official": false,
+  "version": 1
+}

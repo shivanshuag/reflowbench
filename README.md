@@ -15,7 +15,9 @@ flow and inline math survived in three converters. It reports refusals and
 unknowns alongside an independent sample of PDF and EPUB checks.
 
 The [round 56 transfer check](docs/round56.md) catalogs 25 unused editions
-with sources in ten languages and records the procedure for replaying the diagnostics.
+with sources in ten languages. The [results](docs/round56-results.md) show how
+document and passage weights change the prose comparison and report the
+blinded review of text, tables and figures.
 
 The [cross-publisher check](docs/transfer.md) tests the frozen math scorer
 on two new papers and records both successful detections and false alarms.
