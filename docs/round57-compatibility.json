@@ -1,0 +1,386 @@
+{
+  "all": {
+    "calibre": {
+      "after": {
+        "expected": 3258,
+        "failed": 36,
+        "passed": 2826,
+        "unknown": 396
+      },
+      "before": {
+        "expected": 3258,
+        "failed": 57,
+        "passed": 2780,
+        "unknown": 421
+      },
+      "same_reading_candidates": {
+        "failed": 0,
+        "unknown": 0
+      },
+      "unavailable": 0
+    },
+    "pymupdf": {
+      "after": {
+        "expected": 3258,
+        "failed": 2,
+        "passed": 3113,
+        "unknown": 143
+      },
+      "before": {
+        "expected": 3258,
+        "failed": 58,
+        "passed": 3009,
+        "unknown": 191
+      },
+      "same_reading_candidates": {
+        "failed": 0,
+        "unknown": 0
+      },
+      "unavailable": 0
+    },
+    "vermicell": {
+      "after": {
+        "expected": 3224,
+        "failed": 84,
+        "passed": 2874,
+        "unknown": 266
+      },
+      "before": {
+        "expected": 3224,
+        "failed": 119,
+        "passed": 2820,
+        "unknown": 285
+      },
+      "same_reading_candidates": {
+        "failed": 18,
+        "unknown": 12
+      },
+      "unavailable": 34
+    }
+  },
+  "candidates": [
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1079",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-1083",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1088",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-1095",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-1104",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1105",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-1119",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1122",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-1133",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-1134",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-1136",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1137",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1140",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1148",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1165",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1172",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1187",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1202",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1233",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1234",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-1390",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-1397",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-715",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-716",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-723",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-733",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "unknown",
+      "passage_id": "paragraph-824",
+      "revised": "unknown",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-918",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-919",
+      "revised": "failed",
+      "tool": "vermicell"
+    },
+    {
+      "document_id": "openlibrary-2185",
+      "evidence": "standalone-micro-sign-greek-mu",
+      "original": "failed",
+      "passage_id": "paragraph-928",
+      "revised": "failed",
+      "tool": "vermicell"
+    }
+  ],
+  "cohort": "rb56",
+  "common": {
+    "calibre": {
+      "after": {
+        "expected": 3224,
+        "failed": 36,
+        "passed": 2809,
+        "unknown": 379
+      },
+      "before": {
+        "expected": 3224,
+        "failed": 57,
+        "passed": 2763,
+        "unknown": 404
+      },
+      "same_reading_candidates": {
+        "failed": 0,
+        "unknown": 0
+      },
+      "unavailable": 0
+    },
+    "pymupdf": {
+      "after": {
+        "expected": 3224,
+        "failed": 2,
+        "passed": 3096,
+        "unknown": 126
+      },
+      "before": {
+        "expected": 3224,
+        "failed": 58,
+        "passed": 2992,
+        "unknown": 174
+      },
+      "same_reading_candidates": {
+        "failed": 0,
+        "unknown": 0
+      },
+      "unavailable": 0
+    },
+    "vermicell": {
+      "after": {
+        "expected": 3224,
+        "failed": 84,
+        "passed": 2874,
+        "unknown": 266
+      },
+      "before": {
+        "expected": 3224,
+        "failed": 119,
+        "passed": 2820,
+        "unknown": 285
+      },
+      "same_reading_candidates": {
+        "failed": 18,
+        "unknown": 12
+      },
+      "unavailable": 0
+    }
+  },
+  "common_documents": 23,
+  "documents": 25,
+  "input_sha256": {
+    "lock": "c8eab0b289c4090235c9934a5bf3f70af573747c4b100f6e401ec54ee404ee3b",
+    "paired": "2d39beb5ccf4c5d9bd8db86ac9248a7d2de2e5c0166efa5a0ff58e4ea18c917c",
+    "selection": "d28cb40f426bb8700fa45aa7e1b04e4f5e745dcb65b8bbf03ae88d4770bd4e03"
+  },
+  "ledger_sha256": {
+    "calibre": "7ff15594f2110aa4c4f048e4c58b9bff9324735be686069df50e3d443372e43e",
+    "pymupdf": "c5ffbbaafdae4cb9944ea0694dda746301a699807a00f6758d76077474eca872",
+    "vermicell": "99ff31dea3069e3f26ea8538f25ebecef6cb4565ca0038b132360e0a254d30bb"
+  },
+  "official": false,
+  "prose_replayed": [
+    "openlibrary-2185",
+    "pmc12965609"
+  ],
+  "supplement_code_sha256": {
+    "reflowbench.prose_compatibility": "68f7cb963fd7a0fe05a1aeb45101172238fd4aa160cb484c0fc349df2e9c601f",
+    "scripts.compatibility_replay": "5bcb967baea2ea2751eede79b23ebde46c4ff7c23bde5cfa143725679f0cdda9"
+  },
+  "verified_artifacts": 75,
+  "version": 1
+}
