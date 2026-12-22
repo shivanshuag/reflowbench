@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "documents": {
+    "plos-one-0337884": {
+      "effective_sha256": "cd24088c8403d3491796c8d293495a8ae8a3470aa36f96d7cd53c4aab399f5d2",
+      "pdf_sha256": "898ffac83e03fd5a239b12895c792212a8ebeb8bd7a158a5e12f82d2546787ec",
+      "corrections": [
+        {
+          "id": "pone.0337884.e011",
+          "page": 3,
+          "reason": "The page image and positioned glyphs include a closing parenthesis immediately after the variable. The original MathML and crop ended at the preceding glyph. The reviewed text span already includes the closing parenthesis.",
+          "previous_mathml_sha256": "7a8d73c2e1d5973bd297f1d87e0844654efd3caf353ee42c7aaf94e85581b012",
+          "bbox": [
+            0.6751144,
+            0.2603523,
+            0.7004273,
+            0.2752702
+          ],
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\" id=\"M11\"><mrow><mi>x</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow></math>"
+        }
+      ]
+    }
+  }
+}

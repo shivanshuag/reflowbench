@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import re
 import unicodedata
+from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 from zipfile import BadZipFile, ZipFile
 
@@ -40,7 +41,7 @@ def _href(path, node):
         return None
 
 
-def _read(path):
+def _read(path, *, navigation_evidence=False):
     roots, navigation = {}, []
     with ZipFile(path) as archive:
         container = ET.fromstring(archive.read("META-INF/container.xml"))
@@ -55,7 +56,10 @@ def _read(path):
             location, _ = _target(opf, item.attrib["href"])
             return location, ET.fromstring(archive.read(location))
 
-        for item in root.findall("./{*}spine/{*}itemref"):
+        spine = root.find("{*}spine")
+        if spine is None:
+            raise ValueError("EPUB spine missing")
+        for item in spine.findall("{*}itemref"):
             manifest = items[item.attrib["idref"]]
             if manifest.get("media-type") != "application/xhtml+xml":
                 continue
@@ -66,14 +70,51 @@ def _read(path):
             roots[location] = body
         if not roots:
             raise ValueError("No XHTML spine")
+        has_toc = False
         for item in items.values():
             if "nav" in item.get("properties", "").split():
-                location, html = load(item)
-                navigation.extend(_navigation(location, html))
+                if navigation_evidence:
+                    try:
+                        location, html = load(item)
+                    except (ET.ParseError, KeyError, TypeError, ValueError):
+                        continue
+                    toc = next((node for node in html.iterfind(".//{*}nav")
+                                if _meaning(node, {"toc"}, {"doc-toc"})), None)
+                    if toc is not None:
+                        navigation = _nav_entries(location, toc, strict=True)
+                        has_toc = True
+                        break
+                else:
+                    location, html = load(item)
+                    navigation.extend(_navigation(location, html))
+        if navigation_evidence and not has_toc:
+            ncx = items.get(spine.get("toc"))
+            if ncx is not None and ncx.get("media-type") == "application/x-dtbncx+xml":
+                try:
+                    location, toc = load(ncx)
+                except (ET.ParseError, KeyError, TypeError, ValueError):
+                    pass
+                else:
+                    navigation = _ncx_navigation(location, toc)
     return roots, navigation
 
 
-def _navigation(path, html):
+def _local_navigation_target(path, href):
+    if not href:
+        return None
+    try:
+        url = urlsplit(href)
+        if url.query or url.path.startswith("/") or "\\" in url.path:
+            return None
+        address = _target(path, href)
+        if address is not None and not address[0].startswith(("/", "../")) and address[0] != "..":
+            return address
+    except ValueError:
+        pass
+    return None
+
+
+def _nav_entries(path, toc, *, strict=False, offset=0):
     entries = []
 
     def visit(node, parent, depth):
@@ -83,16 +124,41 @@ def _navigation(path, html):
             label = next((child for child in node if _tag(child) in {"a", "span"}
                           and not _hidden(child)), None)
             if label is not None:
-                previous, parent = parent, len(entries)
-                entries.append((_value(label), _href(path, label), previous, depth))
+                previous, parent = parent, offset + len(entries)
+                address = _local_navigation_target(path, label.get("href")) if strict else _href(path, label)
+                entries.append((_value(label), address, previous, depth))
                 depth += 1
         for child in node:
             visit(child, parent, depth)
 
-    for node in html.iterfind(".//{*}nav"):
-        if _meaning(node, {"toc"}, {"doc-toc"}) and "hidden" not in node.attrib:
-            for child in node:
-                visit(child, None, 1)
+    for child in toc:
+        visit(child, None, 1)
+    return entries
+
+
+def _navigation(path, html):
+    entries = []
+    for toc in html.iterfind(".//{*}nav"):
+        if _meaning(toc, {"toc"}, {"doc-toc"}) and "hidden" not in toc.attrib:
+            entries.extend(_nav_entries(path, toc, offset=len(entries)))
+    return entries
+
+
+def _ncx_navigation(path, root):
+    entries = []
+
+    def visit(container, parent, depth):
+        for point in container.findall("{*}navPoint"):
+            label = point.find("./{*}navLabel/{*}text")
+            target = point.find("./{*}content")
+            address = _local_navigation_target(path, target.get("src")) if target is not None else None
+            index = len(entries)
+            entries.append((_value(label) if label is not None else "", address, parent, depth))
+            visit(point, index, depth + 1)
+
+    nav_map = root.find("{*}navMap")
+    if nav_map is not None:
+        visit(nav_map, None, 1)
     return entries
 
 
@@ -357,7 +423,7 @@ def _selectable_notes(spine, notes):
     return _rate(matched, len(notes))
 
 
-def _score_notes(spine, nodes, headings):
+def _score_notes(spine, nodes, headings, *, navigation_evidence=False):
     notes = {key: node for key, node in nodes.items() if node["kind"] == "note"}
     references = {key: nodes[note["marker"]] for key, note in notes.items()}
     labels = {_marker_label(node["text"]) for node in references.values()}
@@ -382,6 +448,7 @@ def _score_notes(spine, nodes, headings):
     prose = [i for i, (node, value) in enumerate(spine.events)
              if value.strip() and not any(spine.inside(node, omitted) for omitted in skip)]
     counts = Counter()
+    target_evidence = Counter()
     used_markers, used_bodies = set(), set()
     for key, note in notes.items():
         ref = references[key]
@@ -396,6 +463,17 @@ def _score_notes(spine, nodes, headings):
             marker = found[0]
             used_markers.add(marker)
             counts["marker"] += 1
+            if navigation_evidence:
+                destination = destinations.get(marker)
+                identities = {identity for candidate in routed.get(marker, ()) for identity in candidate.matches}
+                if destination is None:
+                    target_evidence["broken"] += 1
+                elif identities == {key}:
+                    target_evidence["correct"] += 1
+                elif len(identities) == 1:
+                    target_evidence["wrong"] += 1
+                else:
+                    target_evidence["unverified"] += 1
             linked = [body for body in routed.get(marker, ()) if body in bodies]
             if len(linked) == 1:
                 body = linked[0]
@@ -416,6 +494,18 @@ def _score_notes(spine, nodes, headings):
     result["internal_typed_round_trip"] = _rate(internal, len(typed_markers))
     result.update(actual_markers=len(markers), actual_bodies=len(candidates),
                   unanchored_markers=sum(ref["anchor"] not in spans for ref in references.values()))
+    if navigation_evidence:
+        typed_forward = sum(any(_note(body.container) for body in routed.get(marker, ()))
+                            for marker in typed_markers)
+        result["navigation"] = {
+            "typed_forward": _rate(typed_forward, len(typed_markers)),
+            "typed_round_trip": result["internal_typed_round_trip"],
+            "source_anchored_targets": {
+                **{kind: target_evidence[kind] for kind in ("correct", "wrong", "broken", "unverified")},
+                "unlocated": len(notes) - counts["marker"],
+                "expected": len(notes),
+            },
+        }
     return result, skip
 
 
@@ -494,7 +584,7 @@ def _heading_target(spine, address, headings, skip):
     return None
 
 
-def _score_toc(spine, navigation, headings, expected, matched, skip, edges):
+def _score_toc(spine, navigation, headings, expected, matched, skip, edges, *, navigation_evidence=False):
     visible = {key: node for key, node in expected.items() if node["toc"]}
     labels = {key: _label(node["text"]) for key, node in visible.items()}
     destinations = {node: key for key, node in matched.items() if key in visible}
@@ -505,7 +595,11 @@ def _score_toc(spine, navigation, headings, expected, matched, skip, edges):
             parent = expected[parent]["parent"]
         parents[key] = parent
     target_ids, paired, correct = [], [], {}
+    resolved, wrong = 0, 0
+    known_labels = set(labels.values())
     for index, (label, address, _, _) in enumerate(navigation):
+        if navigation_evidence:
+            resolved += spine.target(address) is not None
         heading = _heading_target(spine, address, headings, skip)
         key = destinations.get(heading)
         if key is not None:
@@ -513,6 +607,8 @@ def _score_toc(spine, navigation, headings, expected, matched, skip, edges):
             if label == labels[key]:
                 paired.append(key)
                 correct.setdefault(key, []).append(index)
+            elif navigation_evidence and label in known_labels:
+                wrong += 1
     hierarchy = 0
     for key, indices in correct.items():
         if len(indices) != 1:
@@ -526,7 +622,7 @@ def _score_toc(spine, navigation, headings, expected, matched, skip, edges):
     actual = len(navigation)
     total = len(visible)
     count_labels = (Counter(labels.values()) & Counter(row[0] for row in navigation)).total()
-    return {
+    result = {
         "labels": _rate(count_labels, total, actual),
         "targets": _rate(len(set(target_ids)), total, actual),
         "pairs": _rate(len(set(paired)), total, actual),
@@ -535,6 +631,39 @@ def _score_toc(spine, navigation, headings, expected, matched, skip, edges):
                                    {key: indices[0] for key, indices in correct.items()
                                     if len(indices) == 1}),
     }
+    if navigation_evidence:
+        result["link_evidence"] = {"resolved_entries": resolved, "unresolved_entries": actual - resolved,
+                                   "wrong_heading_targets": wrong}
+    return result
+
+
+def _external_links(spine, nodes):
+    def pair(text, href):
+        href = href.strip()
+        try:
+            uri = urlsplit(href)
+        except ValueError:
+            return None
+        if uri.scheme in {"http", "https"} and uri.hostname:
+            # HTTP sends an empty URL path as the root path.
+            return _label(text), uri._replace(path=uri.path or "/").geturl()
+        if uri.scheme == "ftp" and uri.hostname or uri.scheme in {"mailto", "tel"} and uri.path:
+            return _label(text), href
+        return None
+
+    expected = Counter(link for node in nodes.values() for source in node.get("links", ())
+                       if (link := pair(source["text"], source["href"])) is not None)
+    actual = Counter(link for node in spine.start if _tag(node) == "a" and node.get("href")
+                     if (link := pair(_value(node), node.get("href"))) is not None)
+    result = {"pairs": _rate((actual & expected).total(), expected.total(), actual.total())}
+    for index, key in enumerate(("labels", "uris")):
+        source, epub = Counter(), Counter()
+        for value, count in expected.items():
+            source[value[index]] += count
+        for value, count in actual.items():
+            epub[value[index]] += count
+        result[key] = _rate((source & epub).total(), expected.total(), actual.total())
+    return result
 
 
 def _unsegmented(char):
@@ -562,13 +691,13 @@ def _score_order(spine, nodes, edges, skip):
             "coverage": len(comparable) / len(eligible_edges) if eligible_edges else None}
 
 
-def placement_order(roots, graph, rules):
+def placement_order(roots, graph, rules, *, enhanced=False):
     blocks = placement.text_blocks(roots.values(), lambda node: _note(node) or _noteref(node))
-    return placement.resolve(graph, rules, blocks)
+    return placement.resolve(graph, rules, blocks, enhanced=enhanced)
 
 
 def score_epub(epub_path, graph, *, reference_state=None, status=None, exploratory=False,
-               placement_rules=None):
+               placement_rules=None, placement_evidence=False, navigation_evidence=False):
     """Return aggregate-only scoring for a validated graph and optional frozen state."""
     result = {"version": 1, "id": graph["id"]}
     pending = reference_state is not None and not reference_state["resolved"]
@@ -581,7 +710,7 @@ def score_epub(epub_path, graph, *, reference_state=None, status=None, explorato
             raise ValueError("Unknown conversion status")
         return dict(result, status=status)
     try:
-        roots, navigation = _read(epub_path)
+        roots, navigation = _read(epub_path, navigation_evidence=navigation_evidence)
     except FileNotFoundError:
         return dict(result, status="missing")
     except (BadZipFile, ET.ParseError, ValueError, TypeError, KeyError, OSError):
@@ -589,16 +718,20 @@ def score_epub(epub_path, graph, *, reference_state=None, status=None, explorato
     spine = Spine(roots)
     nodes = {node["id"]: node for node in graph["nodes"]}
     raw_headings = [node for node in spine.start if re.fullmatch(r"h[1-6]", _tag(node))]
-    notes, skip = _score_notes(spine, nodes, raw_headings)
+    notes, skip = _score_notes(spine, nodes, raw_headings, navigation_evidence=navigation_evidence)
     headings = [node for node in raw_headings if not any(spine.inside(node, item) for item in skip)]
     expected = {key: node for key, node in nodes.items() if node["kind"] == "heading"}
     edges = graph["order"]
     if placement_rules is not None:
-        edges, result["placement_order"] = placement_order(roots, graph, placement_rules)
+        edges, result["placement_order"] = placement_order(
+            roots, graph, placement_rules, enhanced=placement_evidence)
+    if navigation_evidence:
+        result["external_links"] = _external_links(spine, nodes)
     heading_scores, matched = _score_headings(spine, headings, expected, skip, graph["order"])
     return dict(result, status="exploratory" if pending else "scored",
                 notes=notes, headings=heading_scores,
-                toc=_score_toc(spine, navigation, headings, expected, matched, skip, graph["order"]),
+                toc=_score_toc(spine, navigation, headings, expected, matched, skip, graph["order"],
+                               navigation_evidence=navigation_evidence),
                 main_order=_score_order(spine, nodes, edges, skip))
 
 

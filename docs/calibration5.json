@@ -1,0 +1,5950 @@
+{
+  "bundle_sha256": "0d267983b81c80d07e0ce35e9dd8e5f754c49d280a0b0dbd226cf60833e8cb83",
+  "documents": {
+    "civic-qld-banana": {
+      "calibre": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 6
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 6
+            },
+            "source_and_label": {
+              "denominator": 6,
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 6
+            }
+          },
+          "obligations": 6
+        },
+        "epub_sha256": "2560e602ad74dc3a322b6c83aabaaf479f4d954aff0ad81229346df2858c6ac9",
+        "flow": {
+          "expected": 9,
+          "failed": 5,
+          "inversions": 0,
+          "merges": 1,
+          "passed": 1,
+          "splits": 3,
+          "unknown": 3
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 3,
+          "coverage": 0.25,
+          "eligible": 12,
+          "matched": 3,
+          "reference_edges": 45
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "uris": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 5,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 0,
+              "expected": 5,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "levels": {
+              "actual": 0,
+              "expected": 5,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "order": {
+              "eligible": 10,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "complete": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "forward": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 0,
+                "unlocated": 0,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "selectable_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unanchored_markers": 0
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 5,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "link_evidence": {
+              "resolved_entries": 1,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 10,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "targets": {
+              "actual": 1,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 14
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 3,
+                "pass": 0,
+                "unassessed": 11
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 3,
+                "pass": 0,
+                "unassessed": 11
+              },
+              "caption_text": {
+                "denominator": 11,
+                "fail": 11,
+                "not_applicable": 3,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 25,
+            "obligations": 14
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "obligations": 0,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "member_evidence": {
+                  "p001-r040": "duplicate_text",
+                  "p001-r041": "no_exact_text"
+                },
+                "reason": "unverified_members",
+                "status": "unresolved",
+                "unmatched_members": 2
+              }
+            ],
+            "unmatched_members": 2,
+            "unresolved": 1
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 1
+              }
+            ],
+            "unmatched_members": 1,
+            "unresolved": 1
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 14,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 11,
+                "other_review_candidate": 1,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 12,
+              "standalone_source_images": 0
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 25,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 2,
+          "passed": 2,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 44,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 23,
+          "surplus_candidates": 5,
+          "unknown": 21
+        }
+      },
+      "pymupdf": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 6
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 6
+            },
+            "source_and_label": {
+              "denominator": 6,
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 6
+            }
+          },
+          "obligations": 6
+        },
+        "epub_sha256": "067b0fbd93f0f76b0863ab904560357164f7e5044c55fde10f9466887acdf3a5",
+        "flow": {
+          "expected": 9,
+          "failed": 7,
+          "inversions": 1,
+          "merges": 0,
+          "passed": 2,
+          "splits": 6,
+          "unknown": 0
+        },
+        "main_order": {
+          "accuracy": null,
+          "comparable": 0,
+          "coverage": 0.0,
+          "eligible": 12,
+          "matched": 0,
+          "reference_edges": 45
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "uris": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 5,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 0,
+              "expected": 5,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "levels": {
+              "actual": 0,
+              "expected": 5,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "order": {
+              "eligible": 10,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "complete": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "forward": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 0,
+                "unlocated": 0,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "selectable_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unanchored_markers": 0
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 5,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "link_evidence": {
+              "resolved_entries": 1,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 10,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "targets": {
+              "actual": 1,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 14
+              },
+              "association": {
+                "denominator": 11,
+                "fail": 11,
+                "not_applicable": 3,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 3,
+                "pass": 0,
+                "unassessed": 11
+              },
+              "caption_text": {
+                "denominator": 11,
+                "fail": 8,
+                "not_applicable": 3,
+                "pass": 3,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 0,
+            "obligations": 14
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "obligations": 0,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "member_evidence": {
+                  "p001-r040": "duplicate_text",
+                  "p001-r041": "no_exact_text"
+                },
+                "reason": "unverified_members",
+                "status": "unresolved",
+                "unmatched_members": 2
+              }
+            ],
+            "unmatched_members": 2,
+            "unresolved": 1
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 1
+              }
+            ],
+            "unmatched_members": 1,
+            "unresolved": 1
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 14,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 12,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 12,
+              "standalone_source_images": 0
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 0,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 44,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 36,
+          "surplus_candidates": 2,
+          "unknown": 8
+        }
+      },
+      "vermicell": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 6
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 6
+            },
+            "source_and_label": {
+              "denominator": 6,
+              "fail": 6,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 6
+            }
+          },
+          "obligations": 6
+        },
+        "epub_sha256": "2b6bf9ef11b05d451881ba7b1248cf3fd081025b59ae6efc2fccfca388b8c2aa",
+        "flow": {
+          "expected": 9,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 0,
+          "splits": 0,
+          "unknown": 9
+        },
+        "main_order": {
+          "accuracy": null,
+          "comparable": 0,
+          "coverage": 0.0,
+          "eligible": 12,
+          "matched": 0,
+          "reference_edges": 45
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "uris": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 5,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 24,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "levels": {
+              "actual": 24,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "order": {
+              "eligible": 10,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "complete": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "forward": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 0,
+                "unlocated": 0,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "selectable_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unanchored_markers": 0
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 5,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 24,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "link_evidence": {
+              "resolved_entries": 24,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 10,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 24,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "targets": {
+              "actual": 24,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 14
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 3,
+                "pass": 0,
+                "unassessed": 11
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 3,
+                "pass": 0,
+                "unassessed": 11
+              },
+              "caption_text": {
+                "denominator": 11,
+                "fail": 3,
+                "not_applicable": 3,
+                "pass": 8,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 12,
+            "obligations": 14
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "obligations": 0,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "member_evidence": {
+                  "p001-r040": "duplicate_text",
+                  "p001-r041": "no_exact_text"
+                },
+                "reason": "unverified_members",
+                "status": "unresolved",
+                "unmatched_members": 2
+              }
+            ],
+            "unmatched_members": 2,
+            "unresolved": 1
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 1
+              }
+            ],
+            "unmatched_members": 1,
+            "unresolved": 1
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 14,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 12,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 12,
+              "standalone_source_images": 0
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 12,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 44,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 29,
+          "surplus_candidates": 30,
+          "unknown": 15
+        }
+      }
+    },
+    "civic-wmde-cc-guide": {
+      "calibre": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 9
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 9
+            },
+            "source_and_label": {
+              "denominator": 9,
+              "fail": 9,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 9
+            }
+          },
+          "obligations": 9
+        },
+        "epub_sha256": "9741d20264bcb0b0efc757b6df68012d5250f9e3faa82c0e0d9b753ea70278c0",
+        "flow": {
+          "expected": 78,
+          "failed": 2,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 52,
+          "splits": 2,
+          "unknown": 24
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 39,
+          "coverage": 0.4875,
+          "eligible": 80,
+          "matched": 39,
+          "reference_edges": 100
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 7,
+              "expected": 6,
+              "matched": 1,
+              "precision": 0.14285714285714285,
+              "recall": 0.16666666666666666
+            },
+            "pairs": {
+              "actual": 7,
+              "expected": 6,
+              "matched": 1,
+              "precision": 0.14285714285714285,
+              "recall": 0.16666666666666666
+            },
+            "uris": {
+              "actual": 7,
+              "expected": 6,
+              "matched": 1,
+              "precision": 0.14285714285714285,
+              "recall": 0.16666666666666666
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 10,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 0,
+              "expected": 10,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "levels": {
+              "actual": 0,
+              "expected": 10,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "order": {
+              "eligible": 45,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "complete": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "forward": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 8,
+                "unlocated": 8,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "round_trip": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "selectable_text": {
+              "expected": 8,
+              "matched": 8,
+              "recall": 1.0
+            },
+            "unanchored_markers": 8
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 10,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 10,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "link_evidence": {
+              "resolved_entries": 1,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 45,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 10,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "targets": {
+              "actual": 1,
+              "expected": 10,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 12,
+            "obligations": 1
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "obligations": 0,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 1,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "canonical",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 0,
+            "unresolved": 0
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 0,
+            "unresolved": 1
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 1,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 1,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 1,
+              "standalone_source_images": 0
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 12,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 110,
+          "failed": 14,
+          "furniture_candidates": 0,
+          "passed": 84,
+          "surplus_candidates": 0,
+          "unknown": 12
+        }
+      },
+      "pymupdf": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 9
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 9
+            },
+            "source_and_label": {
+              "denominator": 9,
+              "fail": 9,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 9
+            }
+          },
+          "obligations": 9
+        },
+        "epub_sha256": "eb50ba214eb2b7649f99a28a473b7b1cd5de4ace98f6290160d5e19390eeb0f0",
+        "flow": {
+          "expected": 78,
+          "failed": 73,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 73,
+          "unknown": 0
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 78,
+          "coverage": 0.975,
+          "eligible": 80,
+          "matched": 78,
+          "reference_edges": 100
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 0,
+              "expected": 6,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "pairs": {
+              "actual": 0,
+              "expected": 6,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "uris": {
+              "actual": 0,
+              "expected": 6,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 10,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 0,
+              "expected": 10,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "levels": {
+              "actual": 0,
+              "expected": 10,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "order": {
+              "eligible": 45,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "complete": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "forward": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 8,
+                "unlocated": 8,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "round_trip": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "selectable_text": {
+              "expected": 8,
+              "matched": 8,
+              "recall": 1.0
+            },
+            "unanchored_markers": 0
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 10,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 10,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "link_evidence": {
+              "resolved_entries": 1,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 45,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 10,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "targets": {
+              "actual": 1,
+              "expected": 10,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 0,
+            "obligations": 1
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "obligations": 0,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 1,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "canonical",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 0,
+            "unresolved": 0
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 1,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "canonical",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 0,
+            "unresolved": 0
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 1,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 1,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 1,
+              "standalone_source_images": 0
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 0,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 110,
+          "failed": 0,
+          "furniture_candidates": 19,
+          "passed": 109,
+          "surplus_candidates": 0,
+          "unknown": 1
+        }
+      },
+      "vermicell": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 1,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 8
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 1,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 1,
+              "unassessed": 8
+            },
+            "source_and_label": {
+              "denominator": 9,
+              "fail": 8,
+              "not_applicable": 0,
+              "pass": 1,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 9
+            }
+          },
+          "obligations": 9
+        },
+        "epub_sha256": "d24ce5e64823f9b36705d3c1c9aa82ee6d4064ff1663c198c1ad87d852d62353",
+        "flow": {
+          "expected": 78,
+          "failed": 1,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 58,
+          "splits": 1,
+          "unknown": 19
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 47,
+          "coverage": 0.5875,
+          "eligible": 80,
+          "matched": 47,
+          "reference_edges": 100
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 3,
+              "expected": 6,
+              "matched": 1,
+              "precision": 0.3333333333333333,
+              "recall": 0.16666666666666666
+            },
+            "pairs": {
+              "actual": 3,
+              "expected": 6,
+              "matched": 1,
+              "precision": 0.3333333333333333,
+              "recall": 0.16666666666666666
+            },
+            "uris": {
+              "actual": 3,
+              "expected": 6,
+              "matched": 1,
+              "precision": 0.3333333333333333,
+              "recall": 0.16666666666666666
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 10,
+              "matched": 2,
+              "recall": 0.2
+            },
+            "labels": {
+              "actual": 9,
+              "expected": 10,
+              "matched": 5,
+              "precision": 0.5555555555555556,
+              "recall": 0.5
+            },
+            "levels": {
+              "actual": 9,
+              "expected": 10,
+              "matched": 2,
+              "precision": 0.2222222222222222,
+              "recall": 0.2
+            },
+            "order": {
+              "eligible": 45,
+              "expected": 10,
+              "matched": 10,
+              "recall": 1.0
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 7,
+            "actual_markers": 7,
+            "body_text": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "complete": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "forward": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "internal_typed_round_trip": {
+              "expected": 7,
+              "matched": 7,
+              "recall": 1.0
+            },
+            "marker": {
+              "expected": 8,
+              "matched": 5,
+              "recall": 0.625
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 8,
+                "unlocated": 3,
+                "unverified": 5,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 7,
+                "matched": 7,
+                "recall": 1.0
+              },
+              "typed_round_trip": {
+                "expected": 7,
+                "matched": 7,
+                "recall": 1.0
+              }
+            },
+            "placement": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "round_trip": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "selectable_text": {
+              "expected": 8,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "unanchored_markers": 2
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 10,
+              "matched": 2,
+              "recall": 0.2
+            },
+            "labels": {
+              "actual": 9,
+              "expected": 10,
+              "matched": 5,
+              "precision": 0.5555555555555556,
+              "recall": 0.5
+            },
+            "link_evidence": {
+              "resolved_entries": 9,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 45,
+              "expected": 10,
+              "matched": 10,
+              "recall": 1.0
+            },
+            "pairs": {
+              "actual": 9,
+              "expected": 10,
+              "matched": 5,
+              "precision": 0.5555555555555556,
+              "recall": 0.5
+            },
+            "targets": {
+              "actual": 9,
+              "expected": 10,
+              "matched": 5,
+              "precision": 0.5555555555555556,
+              "recall": 0.5
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 2,
+            "obligations": 1
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "obligations": 0,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 1,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "canonical",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 0,
+            "unresolved": 0
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 0,
+            "unresolved": 1
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 1
+              },
+              "obligations": 1,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 1
+              },
+              "reviewed_crops": 1,
+              "standalone_source_images": 0
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 2,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 110,
+          "failed": 9,
+          "furniture_candidates": 0,
+          "passed": 83,
+          "surplus_candidates": 0,
+          "unknown": 18
+        }
+      }
+    },
+    "hal-licenses-slides-fr": {
+      "calibre": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 0
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "source_and_label": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            }
+          },
+          "obligations": 0
+        },
+        "epub_sha256": "fb09fa5a66cc0744961ae39dcc71d3292d3edab4b85f07b211ca040249ccc802",
+        "flow": {
+          "expected": 7,
+          "failed": 5,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 2,
+          "splits": 5,
+          "unknown": 0
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 6,
+          "coverage": 0.6666666666666666,
+          "eligible": 9,
+          "matched": 6,
+          "reference_edges": 27
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 4,
+              "expected": 5,
+              "matched": 4,
+              "precision": 1.0,
+              "recall": 0.8
+            },
+            "pairs": {
+              "actual": 4,
+              "expected": 5,
+              "matched": 4,
+              "precision": 1.0,
+              "recall": 0.8
+            },
+            "uris": {
+              "actual": 4,
+              "expected": 5,
+              "matched": 4,
+              "precision": 1.0,
+              "recall": 0.8
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 6,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 0,
+              "expected": 6,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "levels": {
+              "actual": 0,
+              "expected": 6,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "order": {
+              "eligible": 9,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "complete": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "forward": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 0,
+                "unlocated": 0,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "selectable_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unanchored_markers": 0
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 6,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 6,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "link_evidence": {
+              "resolved_entries": 1,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 9,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 6,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "targets": {
+              "actual": 1,
+              "expected": 6,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 3,
+            "obligations": 1
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              }
+            },
+            "identified": 0,
+            "obligations": 1,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "reason": "member_boundary_inside_block",
+                "status": "unresolved",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 0,
+            "unresolved": 1
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 1
+              }
+            ],
+            "unmatched_members": 1,
+            "unresolved": 1
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 1,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 1,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 1,
+              "standalone_source_images": 0
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 3,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 2,
+          "passed": 2,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 25,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 20,
+          "surplus_candidates": 0,
+          "unknown": 5
+        }
+      },
+      "pymupdf": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 0
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "source_and_label": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            }
+          },
+          "obligations": 0
+        },
+        "epub_sha256": "2d2e538f777c7b93808105e62726e5c139dfde4e26835d3e01a3d0150a21251b",
+        "flow": {
+          "expected": 7,
+          "failed": 6,
+          "inversions": 2,
+          "merges": 0,
+          "passed": 1,
+          "splits": 4,
+          "unknown": 0
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 2,
+          "coverage": 0.2222222222222222,
+          "eligible": 9,
+          "matched": 2,
+          "reference_edges": 27
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 0,
+              "expected": 5,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "pairs": {
+              "actual": 0,
+              "expected": 5,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "uris": {
+              "actual": 0,
+              "expected": 5,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 6,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 0,
+              "expected": 6,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "levels": {
+              "actual": 0,
+              "expected": 6,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "order": {
+              "eligible": 9,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "complete": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "forward": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 0,
+                "unlocated": 0,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "selectable_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unanchored_markers": 0
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 6,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 6,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "link_evidence": {
+              "resolved_entries": 1,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 9,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 6,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "targets": {
+              "actual": 1,
+              "expected": 6,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 0,
+            "obligations": 1
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              }
+            },
+            "identified": 0,
+            "obligations": 1,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "reason": "member_boundary_inside_block",
+                "status": "unresolved",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 0,
+            "unresolved": 1
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 1
+              }
+            ],
+            "unmatched_members": 1,
+            "unresolved": 1
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 1,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 1,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 1,
+              "standalone_source_images": 0
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 0,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 0,
+          "passed": 4,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 25,
+          "failed": 1,
+          "furniture_candidates": 0,
+          "passed": 17,
+          "surplus_candidates": 1,
+          "unknown": 7
+        }
+      },
+      "vermicell": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 0
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "source_and_label": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            }
+          },
+          "obligations": 0
+        },
+        "epub_sha256": "a54f662204755ac8c4d09bd08c353cef8a45fdde402b524eed36da7da3531003",
+        "flow": {
+          "expected": 7,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 6,
+          "splits": 0,
+          "unknown": 1
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 7,
+          "coverage": 0.7777777777777778,
+          "eligible": 9,
+          "matched": 7,
+          "reference_edges": 27
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 1,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 5,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "uris": {
+              "actual": 1,
+              "expected": 5,
+              "matched": 1,
+              "precision": 1.0,
+              "recall": 0.2
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 6,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 0,
+              "expected": 6,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "levels": {
+              "actual": 0,
+              "expected": 6,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "order": {
+              "eligible": 9,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "complete": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "forward": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 0,
+                "unlocated": 0,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "selectable_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unanchored_markers": 0
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 6,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 6,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "link_evidence": {
+              "resolved_entries": 1,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 9,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 6,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "targets": {
+              "actual": 1,
+              "expected": 6,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 6,
+            "obligations": 1
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 1,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 1
+              }
+            },
+            "identified": 0,
+            "obligations": 1,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "member_evidence": {
+                  "p001-r001": "no_exact_text"
+                },
+                "reason": "unverified_members",
+                "status": "unresolved",
+                "unmatched_members": 1
+              }
+            ],
+            "unmatched_members": 1,
+            "unresolved": 1
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 1
+              }
+            ],
+            "unmatched_members": 1,
+            "unresolved": 1
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 1,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 1,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 1,
+              "standalone_source_images": 0
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 6,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 0,
+          "passed": 4,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 25,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 13,
+          "surplus_candidates": 0,
+          "unknown": 12
+        }
+      }
+    },
+    "plos-one-0337884": {
+      "calibre": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 6,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 60
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 7,
+              "fail": 1,
+              "not_applicable": 0,
+              "pass": 6,
+              "unassessed": 60
+            },
+            "source_and_label": {
+              "denominator": 67,
+              "fail": 60,
+              "not_applicable": 0,
+              "pass": 7,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 1,
+              "fail": 1,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 66
+            }
+          },
+          "obligations": 67
+        },
+        "epub_sha256": "b78641334c1a94da30381fba3ffe45040a5be9e04af2d75b324ee46a394c9ec3",
+        "flow": {
+          "expected": 55,
+          "failed": 21,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 18,
+          "splits": 21,
+          "unknown": 16
+        },
+        "inline_math": {
+          "after": {
+            "running_text": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 30,
+                  "fail": 10,
+                  "not_applicable": 0,
+                  "pass": 20,
+                  "unassessed": 52
+                },
+                "joint": {
+                  "denominator": 30,
+                  "fail": 11,
+                  "not_applicable": 0,
+                  "pass": 19,
+                  "unassessed": 52
+                },
+                "placement": {
+                  "denominator": 30,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 30,
+                  "unassessed": 52
+                },
+                "structure": {
+                  "denominator": 30,
+                  "fail": 11,
+                  "not_applicable": 0,
+                  "pass": 19,
+                  "unassessed": 52
+                }
+              },
+              "obligations": 82
+            },
+            "table_cells": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "joint": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "placement": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "structure": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                }
+              },
+              "obligations": 136
+            }
+          },
+          "before": {
+            "running_text": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 10,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 5,
+                  "unassessed": 72
+                },
+                "joint": {
+                  "denominator": 10,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 5,
+                  "unassessed": 72
+                },
+                "placement": {
+                  "denominator": 10,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 10,
+                  "unassessed": 72
+                },
+                "structure": {
+                  "denominator": 10,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 5,
+                  "unassessed": 72
+                }
+              },
+              "obligations": 82
+            },
+            "table_cells": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "joint": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "placement": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "structure": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                }
+              },
+              "obligations": 136
+            }
+          }
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 15,
+          "coverage": 0.2,
+          "eligible": 75,
+          "matched": 15,
+          "reference_edges": 120
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 32,
+              "expected": 12,
+              "matched": 12,
+              "precision": 0.375,
+              "recall": 1.0
+            },
+            "pairs": {
+              "actual": 32,
+              "expected": 12,
+              "matched": 12,
+              "precision": 0.375,
+              "recall": 1.0
+            },
+            "uris": {
+              "actual": 32,
+              "expected": 12,
+              "matched": 12,
+              "precision": 0.375,
+              "recall": 1.0
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 9,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 9,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "levels": {
+              "actual": 1,
+              "expected": 9,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "order": {
+              "eligible": 36,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "complete": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "forward": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 1,
+                "unlocated": 1,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "round_trip": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "selectable_text": {
+              "expected": 1,
+              "matched": 1,
+              "recall": 1.0
+            },
+            "unanchored_markers": 1
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 9,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 12,
+              "expected": 9,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "link_evidence": {
+              "resolved_entries": 12,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 36,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 12,
+              "expected": 9,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "targets": {
+              "actual": 12,
+              "expected": 9,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 7
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 7
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 7
+              },
+              "caption_text": {
+                "denominator": 7,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 7,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 9,
+            "obligations": 7
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 5
+              },
+              "caption_text": {
+                "denominator": 5,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 5,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 5
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 5
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 5
+              }
+            },
+            "identified": 0,
+            "obligations": 5,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "member_evidence": {
+                  "r008": "partial_text",
+                  "r011": "partial_text",
+                  "r012": "partial_text",
+                  "r013": "partial_text",
+                  "r014": "partial_text"
+                },
+                "reason": "unverified_members",
+                "status": "unresolved",
+                "unmatched_members": 5
+              },
+              {
+                "index": 1,
+                "member_evidence": {
+                  "coi001": "interrupted_text"
+                },
+                "reason": "unverified_members",
+                "status": "unresolved",
+                "unmatched_members": 1
+              }
+            ],
+            "unmatched_members": 6,
+            "unresolved": 2
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 5
+              },
+              {
+                "index": 1,
+                "status": "unresolved",
+                "unmatched_members": 1
+              }
+            ],
+            "unmatched_members": 6,
+            "unresolved": 2
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 23,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 23,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 23,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 7,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 7,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 7,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 7,
+              "standalone_source_images": 7
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 9,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 2,
+          "passed": 2,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 110,
+          "failed": 4,
+          "furniture_candidates": 0,
+          "passed": 56,
+          "surplus_candidates": 3,
+          "unknown": 50
+        }
+      },
+      "pymupdf": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 67
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 67
+            },
+            "source_and_label": {
+              "denominator": 67,
+              "fail": 67,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 67
+            }
+          },
+          "obligations": 67
+        },
+        "epub_sha256": "457be7862fdc73720de89db9255e01cecf0d2005f0915de5f2297af125e3562a",
+        "flow": {
+          "expected": 55,
+          "failed": 36,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 11,
+          "splits": 36,
+          "unknown": 8
+        },
+        "inline_math": {
+          "after": {
+            "running_text": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 29,
+                  "fail": 5,
+                  "not_applicable": 0,
+                  "pass": 24,
+                  "unassessed": 53
+                },
+                "joint": {
+                  "denominator": 29,
+                  "fail": 10,
+                  "not_applicable": 0,
+                  "pass": 19,
+                  "unassessed": 53
+                },
+                "placement": {
+                  "denominator": 29,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 29,
+                  "unassessed": 53
+                },
+                "structure": {
+                  "denominator": 29,
+                  "fail": 10,
+                  "not_applicable": 0,
+                  "pass": 19,
+                  "unassessed": 53
+                }
+              },
+              "obligations": 82
+            },
+            "table_cells": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "joint": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "placement": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "structure": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                }
+              },
+              "obligations": 136
+            }
+          },
+          "before": {
+            "running_text": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 4,
+                  "fail": 2,
+                  "not_applicable": 0,
+                  "pass": 2,
+                  "unassessed": 78
+                },
+                "joint": {
+                  "denominator": 4,
+                  "fail": 3,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 78
+                },
+                "placement": {
+                  "denominator": 4,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 4,
+                  "unassessed": 78
+                },
+                "structure": {
+                  "denominator": 4,
+                  "fail": 3,
+                  "not_applicable": 0,
+                  "pass": 1,
+                  "unassessed": 78
+                }
+              },
+              "obligations": 82
+            },
+            "table_cells": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "joint": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "placement": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                },
+                "structure": {
+                  "denominator": 0,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 0,
+                  "unassessed": 136
+                }
+              },
+              "obligations": 136
+            }
+          }
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 17,
+          "coverage": 0.22666666666666666,
+          "eligible": 75,
+          "matched": 17,
+          "reference_edges": 120
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 0,
+              "expected": 12,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "pairs": {
+              "actual": 0,
+              "expected": 12,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "uris": {
+              "actual": 0,
+              "expected": 12,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 9,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 0,
+              "expected": 9,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "levels": {
+              "actual": 0,
+              "expected": 9,
+              "matched": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "order": {
+              "eligible": 36,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "complete": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "forward": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 1,
+                "unlocated": 1,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "round_trip": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "selectable_text": {
+              "expected": 1,
+              "matched": 1,
+              "recall": 1.0
+            },
+            "unanchored_markers": 1
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 9,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 9,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "link_evidence": {
+              "resolved_entries": 1,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 36,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 9,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "targets": {
+              "actual": 1,
+              "expected": 9,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 7
+              },
+              "association": {
+                "denominator": 7,
+                "fail": 7,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 7
+              },
+              "caption_text": {
+                "denominator": 7,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 7,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 0,
+            "obligations": 7
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 5
+              },
+              "caption_text": {
+                "denominator": 5,
+                "fail": 1,
+                "not_applicable": 0,
+                "pass": 4,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 5
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 5
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 5
+              }
+            },
+            "identified": 0,
+            "obligations": 5,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 1,
+            "rules": [
+              {
+                "index": 0,
+                "member_evidence": {
+                  "r008": "partial_text",
+                  "r011": "partial_text",
+                  "r012": "interrupted_text"
+                },
+                "reason": "unverified_members",
+                "status": "unresolved",
+                "unmatched_members": 3
+              },
+              {
+                "index": 1,
+                "reason": "outside_reviewed_slot",
+                "status": "invalid",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 3,
+            "unresolved": 1
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 1,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 3
+              },
+              {
+                "index": 1,
+                "status": "invalid",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 3,
+            "unresolved": 1
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 23,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 23,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 23,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 7,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 7,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 7,
+              "standalone_source_images": 7
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 0,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 110,
+          "failed": 3,
+          "furniture_candidates": 0,
+          "passed": 71,
+          "surplus_candidates": 2,
+          "unknown": 36
+        }
+      },
+      "vermicell": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 30,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 30
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 37,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 37,
+              "unassessed": 30
+            },
+            "source_and_label": {
+              "denominator": 67,
+              "fail": 30,
+              "not_applicable": 0,
+              "pass": 37,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 7,
+              "fail": 5,
+              "not_applicable": 0,
+              "pass": 2,
+              "unassessed": 60
+            }
+          },
+          "obligations": 67
+        },
+        "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+        "flow": {
+          "expected": 55,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 43,
+          "splits": 0,
+          "unknown": 12
+        },
+        "inline_math": {
+          "after": {
+            "running_text": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 54,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 54,
+                  "unassessed": 28
+                },
+                "joint": {
+                  "denominator": 54,
+                  "fail": 2,
+                  "not_applicable": 0,
+                  "pass": 52,
+                  "unassessed": 28
+                },
+                "placement": {
+                  "denominator": 54,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 54,
+                  "unassessed": 28
+                },
+                "structure": {
+                  "denominator": 54,
+                  "fail": 2,
+                  "not_applicable": 0,
+                  "pass": 52,
+                  "unassessed": 28
+                }
+              },
+              "obligations": 82
+            },
+            "table_cells": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 125,
+                  "fail": 2,
+                  "not_applicable": 0,
+                  "pass": 123,
+                  "unassessed": 11
+                },
+                "joint": {
+                  "denominator": 125,
+                  "fail": 4,
+                  "not_applicable": 0,
+                  "pass": 121,
+                  "unassessed": 11
+                },
+                "placement": {
+                  "denominator": 125,
+                  "fail": 4,
+                  "not_applicable": 0,
+                  "pass": 121,
+                  "unassessed": 11
+                },
+                "structure": {
+                  "denominator": 125,
+                  "fail": 2,
+                  "not_applicable": 0,
+                  "pass": 123,
+                  "unassessed": 11
+                }
+              },
+              "obligations": 136
+            }
+          },
+          "before": {
+            "running_text": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 50,
+                  "fail": 9,
+                  "not_applicable": 0,
+                  "pass": 41,
+                  "unassessed": 32
+                },
+                "joint": {
+                  "denominator": 50,
+                  "fail": 9,
+                  "not_applicable": 0,
+                  "pass": 41,
+                  "unassessed": 32
+                },
+                "placement": {
+                  "denominator": 53,
+                  "fail": 0,
+                  "not_applicable": 0,
+                  "pass": 53,
+                  "unassessed": 29
+                },
+                "structure": {
+                  "denominator": 50,
+                  "fail": 9,
+                  "not_applicable": 0,
+                  "pass": 41,
+                  "unassessed": 32
+                }
+              },
+              "obligations": 82
+            },
+            "table_cells": {
+              "dimensions": {
+                "coverage": {
+                  "denominator": 14,
+                  "fail": 8,
+                  "not_applicable": 0,
+                  "pass": 6,
+                  "unassessed": 122
+                },
+                "joint": {
+                  "denominator": 14,
+                  "fail": 8,
+                  "not_applicable": 0,
+                  "pass": 6,
+                  "unassessed": 122
+                },
+                "placement": {
+                  "denominator": 32,
+                  "fail": 2,
+                  "not_applicable": 0,
+                  "pass": 30,
+                  "unassessed": 104
+                },
+                "structure": {
+                  "denominator": 14,
+                  "fail": 8,
+                  "not_applicable": 0,
+                  "pass": 6,
+                  "unassessed": 122
+                }
+              },
+              "obligations": 136
+            }
+          }
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 31,
+          "coverage": 0.41333333333333333,
+          "eligible": 75,
+          "matched": 31,
+          "reference_edges": 120
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 25,
+              "expected": 12,
+              "matched": 11,
+              "precision": 0.44,
+              "recall": 0.9166666666666666
+            },
+            "pairs": {
+              "actual": 25,
+              "expected": 12,
+              "matched": 11,
+              "precision": 0.44,
+              "recall": 0.9166666666666666
+            },
+            "uris": {
+              "actual": 25,
+              "expected": 12,
+              "matched": 11,
+              "precision": 0.44,
+              "recall": 0.9166666666666666
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 9,
+              "matched": 6,
+              "recall": 0.6666666666666666
+            },
+            "labels": {
+              "actual": 10,
+              "expected": 9,
+              "matched": 8,
+              "precision": 0.8,
+              "recall": 0.8888888888888888
+            },
+            "levels": {
+              "actual": 10,
+              "expected": 9,
+              "matched": 6,
+              "precision": 0.6,
+              "recall": 0.6666666666666666
+            },
+            "order": {
+              "eligible": 36,
+              "expected": 28,
+              "matched": 28,
+              "recall": 1.0
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 1,
+            "actual_markers": 1,
+            "body_text": {
+              "expected": 1,
+              "matched": 1,
+              "recall": 1.0
+            },
+            "complete": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "forward": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 1,
+                "unlocated": 1,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "round_trip": {
+              "expected": 1,
+              "matched": 0,
+              "recall": 0.0
+            },
+            "selectable_text": {
+              "expected": 1,
+              "matched": 1,
+              "recall": 1.0
+            },
+            "unanchored_markers": 1
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 9,
+              "matched": 6,
+              "recall": 0.6666666666666666
+            },
+            "labels": {
+              "actual": 10,
+              "expected": 9,
+              "matched": 8,
+              "precision": 0.8,
+              "recall": 0.8888888888888888
+            },
+            "link_evidence": {
+              "resolved_entries": 10,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 36,
+              "expected": 28,
+              "matched": 28,
+              "recall": 1.0
+            },
+            "pairs": {
+              "actual": 10,
+              "expected": 9,
+              "matched": 8,
+              "precision": 0.8,
+              "recall": 0.8888888888888888
+            },
+            "targets": {
+              "actual": 10,
+              "expected": 9,
+              "matched": 8,
+              "precision": 0.8,
+              "recall": 0.8888888888888888
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 7,
+                "fail": 7,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 7
+              },
+              "caption_markup_binding": {
+                "denominator": 7,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 7,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 7,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 7,
+                "unassessed": 0
+              }
+            },
+            "identified": 7,
+            "media_candidates": 30,
+            "obligations": 7
+          },
+          "tables": {
+            "card_candidates": 2,
+            "card_values": {
+              "labeled_values": 36,
+              "positioned_values": 60,
+              "source_values": 60
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 5,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 5,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 5,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 5,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 5,
+                "fail": 5,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "header_associations": {
+                "denominator": 5,
+                "fail": 5,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "denominator": 5,
+                "fail": 5,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 5,
+            "obligations": 5,
+            "table_markup_candidates": 3
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 1,
+            "rules": [
+              {
+                "index": 0,
+                "member_evidence": {
+                  "r011": "partial_text",
+                  "r012": "interrupted_text"
+                },
+                "reason": "unverified_members",
+                "status": "unresolved",
+                "unmatched_members": 2
+              },
+              {
+                "index": 1,
+                "reason": "outside_reviewed_slot",
+                "status": "invalid",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 2,
+            "unresolved": 1
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 1,
+            "rules": [
+              {
+                "index": 0,
+                "status": "unresolved",
+                "unmatched_members": 2
+              },
+              {
+                "index": 1,
+                "status": "invalid",
+                "unmatched_members": 0
+              }
+            ],
+            "unmatched_members": 2,
+            "unresolved": 1
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 23,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 19,
+                "other_review_candidate": 4,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 23,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 1,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 7,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 5,
+                "other_review_candidate": 1,
+                "unique_similarity": 1
+              },
+              "reviewed_crops": 7,
+              "standalone_source_images": 7
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 30,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 1,
+          "passed": 3,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 110,
+          "failed": 9,
+          "furniture_candidates": 0,
+          "passed": 77,
+          "surplus_candidates": 1,
+          "unknown": 24
+        }
+      }
+    },
+    "sbc-0087-ar-en": {
+      "calibre": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 0
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "source_and_label": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            }
+          },
+          "obligations": 0
+        },
+        "epub_sha256": "d785bf7a566012ddcab0072d397525fbc0b0683289952fa467763c576742fc58",
+        "flow": {
+          "expected": 16,
+          "failed": 3,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 3,
+          "unknown": 8
+        },
+        "main_order": {
+          "accuracy": null,
+          "comparable": 0,
+          "coverage": 0.0,
+          "eligible": 1,
+          "matched": 0,
+          "reference_edges": 28
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 6,
+              "expected": 0,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 6,
+              "expected": 0,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "uris": {
+              "actual": 6,
+              "expected": 0,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "labels": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "levels": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "order": {
+              "eligible": 0,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "complete": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "forward": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 0,
+                "unlocated": 0,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "selectable_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unanchored_markers": 0
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 0,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "link_evidence": {
+              "resolved_entries": 1,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 0,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 0,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "targets": {
+              "actual": 1,
+              "expected": 0,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 12
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 12,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 12,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 12,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 17,
+            "obligations": 12
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "obligations": 0,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [],
+            "unmatched_members": 0,
+            "unresolved": 0
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [],
+            "unmatched_members": 0,
+            "unresolved": 0
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 8
+              },
+              "obligations": 12,
+              "raster_match": {
+                "ambiguous": 2,
+                "exact_pixels": 7,
+                "no_plausible_raster": 2,
+                "other_review_candidate": 0,
+                "unique_similarity": 1
+              },
+              "reviewed_crops": 12,
+              "standalone_source_images": 9
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 17,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 0,
+          "passed": 4,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 26,
+          "failed": 0,
+          "furniture_candidates": 8,
+          "passed": 15,
+          "surplus_candidates": 4,
+          "unknown": 11
+        }
+      },
+      "pymupdf": {
+        "callouts": {
+          "diagnostics": {
+            "intact_link_with_unresolved_target_identity": 0,
+            "source_anchor_ambiguous_or_unavailable": 0,
+            "source_and_label_not_matched": 0
+          },
+          "dimensions": {
+            "link_integrity": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "source_and_label": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "target_semantics": {
+              "denominator": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            }
+          },
+          "obligations": 0
+        },
+        "epub_sha256": "72ea0e5b9435bec7792f63908c4c9c3ff62c3071de01360931057f26b316889d",
+        "flow": {
+          "expected": 16,
+          "failed": 3,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 3,
+          "unknown": 8
+        },
+        "main_order": {
+          "accuracy": 1.0,
+          "comparable": 1,
+          "coverage": 1.0,
+          "eligible": 1,
+          "matched": 1,
+          "reference_edges": 28
+        },
+        "navigation": {
+          "external_links": {
+            "labels": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "uris": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            }
+          },
+          "headings": {
+            "hierarchy": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "labels": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "levels": {
+              "actual": 0,
+              "expected": 0,
+              "matched": 0,
+              "precision": null,
+              "recall": null
+            },
+            "order": {
+              "eligible": 0,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unresolved_identities": 0
+          },
+          "notes": {
+            "actual_bodies": 0,
+            "actual_markers": 0,
+            "body_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "complete": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "forward": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "internal_typed_round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "marker": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "navigation": {
+              "source_anchored_targets": {
+                "broken": 0,
+                "correct": 0,
+                "expected": 0,
+                "unlocated": 0,
+                "unverified": 0,
+                "wrong": 0
+              },
+              "typed_forward": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              },
+              "typed_round_trip": {
+                "expected": 0,
+                "matched": 0,
+                "recall": null
+              }
+            },
+            "placement": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "round_trip": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "selectable_text": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "unanchored_markers": 0
+          },
+          "toc": {
+            "hierarchy": {
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "labels": {
+              "actual": 1,
+              "expected": 0,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "link_evidence": {
+              "resolved_entries": 1,
+              "unresolved_entries": 0,
+              "wrong_heading_targets": 0
+            },
+            "order": {
+              "eligible": 0,
+              "expected": 0,
+              "matched": 0,
+              "recall": null
+            },
+            "pairs": {
+              "actual": 1,
+              "expected": 0,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "targets": {
+              "actual": 1,
+              "expected": 0,
+              "matched": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          }
+        },
+        "objects": {
+          "figures": {
+            "dimensions": {
+              "accessible_equivalent": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 12
+              },
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 12,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_markup_binding": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 12,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 12,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "media_candidates": 0,
+            "obligations": 12
+          },
+          "tables": {
+            "card_candidates": 0,
+            "card_values": {
+              "labeled_values": 0,
+              "positioned_values": 0,
+              "source_values": 0
+            },
+            "dimensions": {
+              "association": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "caption_text": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "cell_content": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "header_associations": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              },
+              "relationships": {
+                "denominator": 0,
+                "fail": 0,
+                "not_applicable": 0,
+                "pass": 0,
+                "unassessed": 0
+              }
+            },
+            "identified": 0,
+            "obligations": 0,
+            "table_markup_candidates": 0
+          },
+          "version": 1
+        },
+        "placements": {
+          "after": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [],
+            "unmatched_members": 0,
+            "unresolved": 0
+          },
+          "before": {
+            "alternative": 0,
+            "canonical": 0,
+            "invalid": 0,
+            "rules": [],
+            "unmatched_members": 0,
+            "unresolved": 0
+          }
+        },
+        "rasters": {
+          "categories": {
+            "display-math": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 0,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 0,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 0,
+              "standalone_source_images": 0
+            },
+            "figure": {
+              "labels_on_matched_rasters": {
+                "agree": 0,
+                "conflicting": 0,
+                "disagree": 0,
+                "unresolved": 0
+              },
+              "obligations": 12,
+              "raster_match": {
+                "ambiguous": 0,
+                "exact_pixels": 0,
+                "no_plausible_raster": 12,
+                "other_review_candidate": 0,
+                "unique_similarity": 0
+              },
+              "reviewed_crops": 12,
+              "standalone_source_images": 9
+            }
+          },
+          "image_extraction_issues": 0,
+          "spine_rasters": 0,
+          "version": 1
+        },
+        "screen_fit": {
+          "expected": 4,
+          "failed": 0,
+          "passed": 4,
+          "unknown": 0
+        },
+        "status": "returned",
+        "text": {
+          "expected": 26,
+          "failed": 0,
+          "furniture_candidates": 16,
+          "passed": 16,
+          "surplus_candidates": 0,
+          "unknown": 10
+        }
+      },
+      "vermicell": {
+        "status": "refused"
+      }
+    }
+  },
+  "math_controls": {
+    "plos-one-0337884": {
+      "intact": {
+        "expected": 218,
+        "failed": 0,
+        "passed": 218,
+        "tables": {
+          "card_candidates": 0,
+          "card_values": {
+            "labeled_values": 0,
+            "positioned_values": 0,
+            "source_values": 0
+          },
+          "dimensions": {
+            "association": {
+              "denominator": 5,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 5,
+              "unassessed": 0
+            },
+            "caption_text": {
+              "denominator": 5,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 5,
+              "unassessed": 0
+            },
+            "cell_content": {
+              "denominator": 5,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 5,
+              "unassessed": 0
+            },
+            "header_associations": {
+              "denominator": 5,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 5,
+              "unassessed": 0
+            },
+            "relationships": {
+              "denominator": 5,
+              "fail": 0,
+              "not_applicable": 0,
+              "pass": 5,
+              "unassessed": 0
+            }
+          },
+          "identified": 5,
+          "obligations": 5,
+          "table_markup_candidates": 5
+        },
+        "unassessed": 0
+      },
+      "substituted": {
+        "expected": 218,
+        "failed": 218,
+        "passed": 0,
+        "tables": {
+          "card_candidates": 0,
+          "card_values": {
+            "labeled_values": 0,
+            "positioned_values": 0,
+            "source_values": 0
+          },
+          "dimensions": {
+            "association": {
+              "denominator": 5,
+              "fail": 5,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "caption_text": {
+              "denominator": 5,
+              "fail": 5,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "cell_content": {
+              "denominator": 5,
+              "fail": 5,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "header_associations": {
+              "denominator": 5,
+              "fail": 5,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            },
+            "relationships": {
+              "denominator": 5,
+              "fail": 5,
+              "not_applicable": 0,
+              "pass": 0,
+              "unassessed": 0
+            }
+          },
+          "identified": 5,
+          "obligations": 5,
+          "table_markup_candidates": 5
+        },
+        "unassessed": 0
+      }
+    }
+  },
+  "math_corrections_sha256": "eaab43b78d9250cc7ef09439ff741c627d6afbafc18c50c97f8f3e9494eb3f84",
+  "official": false,
+  "placement_baseline_sha256": "aad5961aa370ebcc29d7fb0d02bdf317be9567dbb446caf1c0c4e7b9cb1b652a",
+  "placement_rules_sha256": "29287fedf03159951e0c30bba8d2c3aa7e32aa11b7c3097ea58e618e37058f0b",
+  "reading_baseline_sha256": "22444ecbd6520411baf95113440cdc5a3c92786fa17ddb50089db2aa239eb979",
+  "version": 1
+}

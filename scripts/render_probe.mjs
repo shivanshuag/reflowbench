@@ -313,5 +313,6 @@ try {
   ws?.close();
   chrome.kill('SIGTERM');
   await Promise.race([exited, new Promise(resolve => setTimeout(resolve, 2000))]);
-  await rm(profile, { recursive: true, force: true });
+  // Chromium helpers may finish writing profile files after the main process exits.
+  await rm(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
 }

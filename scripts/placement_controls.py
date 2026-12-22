@@ -64,7 +64,7 @@ def count_text(path, graph, overlay, members):
     return tuple(sum(tier[key] for tier in counts.values()) for key in ("matched", "missing"))
 
 
-def run(references, rules):
+def run(references, rules, *, enhanced=False):
     """Check real reviewed moves, broken moves, deletions and body reversals."""
     results = {}
     with TemporaryDirectory() as folder:
@@ -82,7 +82,7 @@ def run(references, rules):
                 _write(path, [nodes[key] for key in order])
 
             def placement(index):
-                score = semantic_score.score_epub(path, graph, placement_rules=doc_rules)
+                score = semantic_score.score_epub(path, graph, placement_rules=doc_rules, placement_evidence=enhanced)
                 return score["placement_order"]["rules"][index]
 
             for index, rule in enumerate(doc_rules):
@@ -122,11 +122,11 @@ def run(references, rules):
 
                     if test_stationary and alternative == len(rule["alternatives"]) - 1:
                         write(moved)
-                        original = reading_flow.score_flow(path, graph, placement_rules=doc_rules)
+                        original = reading_flow.score_flow(path, graph, placement_rules=doc_rules, placement_evidence=enhanced)
                         left, right = pair
                         reversed_body = {left: right, right: left}
                         write([reversed_body.get(key, key) for key in moved])
-                        damaged = reading_flow.score_flow(path, graph, placement_rules=doc_rules)
+                        damaged = reading_flow.score_flow(path, graph, placement_rules=doc_rules, placement_evidence=enhanced)
                         _check(damaged["placement_order"]["rules"][index]["status"] == "alternative"
                                and damaged["inversions"] > original["inversions"],
                                doc, "stationary body reversal beside valid move", pair)
@@ -151,7 +151,7 @@ def run(references, rules):
                     combined = [key for _, rule in sharing for key in rule["members"]]
                     write(_insert(["r017", "sec001"], combined, slot))
                     rows = semantic_score.score_epub(
-                        path, graph, placement_rules=doc_rules,
+                        path, graph, placement_rules=doc_rules, placement_evidence=enhanced,
                     )["placement_order"]["rules"]
                     for index, rule in sharing:
                         row = rows[index]
@@ -162,10 +162,10 @@ def run(references, rules):
 
             for pair in BODY_PAIRS[doc]:
                 write(pair)
-                original = reading_flow.score_flow(path, graph, placement_rules=doc_rules)
+                original = reading_flow.score_flow(path, graph, placement_rules=doc_rules, placement_evidence=enhanced)
                 original_text = count_text(path, graph, overlay, pair)
                 write(reversed(pair))
-                damaged = reading_flow.score_flow(path, graph, placement_rules=doc_rules)
+                damaged = reading_flow.score_flow(path, graph, placement_rules=doc_rules, placement_evidence=enhanced)
                 _check(original["inversions"] == 0 and damaged["inversions"] > 0,
                        doc, "body reversal", pair)
                 counts["body_reversals"] += 1

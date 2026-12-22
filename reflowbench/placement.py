@@ -1,5 +1,6 @@
 """Resolve reviewed text-block moves against exact EPUB-spine evidence."""
 
+import re
 from collections import defaultdict
 
 from .epub import _BLOCK, _hidden, _label, _tag
@@ -80,6 +81,105 @@ def _witnesses(nodes, blocks):
     for key, span in spans.items():
         by_span[span].append(key)
     return {keys[0]: span for span, keys in by_span.items() if len(keys) == 1}
+
+
+def _words(text):
+    # A zero-width break next to existing whitespace adds no boundary.
+    text = re.sub(r"(?<=\s)\u200b+|\u200b+(?=\s)", "", text.strip("\u200b"))
+    return tuple(_label(text.replace("\u00ad", "")).split())
+
+
+def _incomplete_text(phrase, tokens, starts):
+    size = len(phrase)
+    fragment_size = max(3, min(8, size // 2))
+    if fragment_size >= size:
+        return "no_exact_text"
+    # Two ordered exact fragments covering the whole phrase can establish an
+    # interruption. They cannot establish a contiguous placement.
+    for split in range(fragment_size, size - fragment_size + 1):
+        left, right = phrase[:split], phrase[split:]
+        left_end = next((i + split for i in starts[left[0]] if tokens[i:i + split] == left), None)
+        if left_end is not None and any(
+            i > left_end and tokens[i:i + len(right)] == right for i in starts[right[0]]
+        ):
+            return "interrupted_text"
+    offsets = range(size - fragment_size + 1) if fragment_size == 8 else (0, size - fragment_size)
+    for offset in offsets:
+        fragment = phrase[offset:offset + fragment_size]
+        if any(tokens[i:i + fragment_size] == fragment for i in starts[fragment[0]]):
+            return "partial_text"
+    return "no_exact_text"
+
+
+def _structural_witnesses(nodes, blocks, members, reach):
+    """Find exact word spans and verify their enclosing text blocks."""
+    tokens, boundaries = [], {0}
+    for block in blocks:
+        words = _words(block) if block is not None else (None,)
+        if len(words) > 1 and words[0] in {"•", "●"}:
+            words = words[1:]
+        tokens.extend(words)
+        boundaries.add(len(tokens))
+    tokens = tuple(tokens)
+
+    starts = defaultdict(list)
+    for position, token in enumerate(tokens):
+        starts[token].append(position)
+    hits, reasons = {}, {}
+    for key, node in nodes.items():
+        phrase = _words(node["text"])
+        if not phrase or node["kind"] in UNSUPPORTED:
+            reasons[key] = "unsupported_text"
+            continue
+        size = len(phrase)
+        matches = [(i, i + size) for i in starts[phrase[0]] if tokens[i:i + size] == phrase]
+        aligned = [(a, b) for a, b in matches if a in boundaries or b in boundaries]
+        # A quotation inside another paragraph is distinct from an independently
+        # bounded anchor. A moved member must be unique even inside other text.
+        candidates = aligned if aligned and key not in members else matches
+        if len(candidates) == 1:
+            hits[key] = candidates[0]
+        elif candidates:
+            reasons[key] = "duplicate_text"
+        else:
+            reasons[key] = _incomplete_text(phrase, tokens, starts)
+
+    by_span = defaultdict(list)
+    for key, span in hits.items():
+        by_span[span].append(key)
+    for keys in by_span.values():
+        if len(keys) > 1:
+            for key in keys:
+                hits.pop(key)
+                reasons[key] = "shared_text"
+
+    # Embedded anchors need complete, ordered stationary text on the other side
+    # of each internal boundary. Unknown prose cannot stand in for a neighbor.
+    before, after = defaultdict(list), defaultdict(list)
+    for key, (first, last) in hits.items():
+        if key not in members:
+            before[last].append(key)
+            after[first].append(key)
+
+    def covered(key, neighbors, endpoint, step):
+        pos = hits[key][endpoint]
+        while pos not in boundaries:
+            adjacent = [other for other in neighbors[pos] if step(key, other)]
+            if len(adjacent) != 1:
+                return False
+            key = adjacent[0]
+            pos = hits[key][endpoint]
+        return True
+
+    accepted = {}
+    for key, span in hits.items():
+        if (key in members
+                or (covered(key, before, 0, lambda k, neighbor: k in reach[neighbor])
+                    and covered(key, after, 1, lambda k, neighbor: neighbor in reach[k]))):
+            accepted[key] = span
+        else:
+            reasons[key] = "embedded_text"
+    return accepted, reasons, boundaries, len(tokens)
 
 
 def _check_slot(slot, nodes, members):
@@ -224,7 +324,7 @@ def _in_canonical_slot(slot, position, spans, count, members):
                         for key, (a, b) in spans.items()))
 
 
-def _fitting_choices(checked, positions, spans, count, reach):
+def _fitting_choices(checked, positions, spans, count, reach, boundaries):
     slots = defaultdict(list)
     for index, (group, canonical, choices) in enumerate(checked):
         if index not in positions:
@@ -238,6 +338,8 @@ def _fitting_choices(checked, positions, spans, count, reach):
         bounds = _bounds(slot, spans, count)
         if (possible[0][0][0], possible[-1][0][1]) != bounds:
             continue
+        if boundaries is not None and not all(bound in boundaries for bound in bounds):
+            continue
         if any(left[0][1] != right[0][0] or right[3][0] not in reach[left[3][-1]]
                for left, right in zip(possible, possible[1:])):
             continue
@@ -248,7 +350,7 @@ def _fitting_choices(checked, positions, spans, count, reach):
         yield slot, possible
 
 
-def resolve(graph, rules, blocks):
+def resolve(graph, rules, blocks, *, enhanced=False):
     """Return the effective edges and aggregate diagnostics for a reviewed EPUB."""
     nodes = {node["id"]: node for node in graph["nodes"]}
     checked = _check_rules(rules, nodes)
@@ -258,7 +360,11 @@ def resolve(graph, rules, blocks):
     base = {tuple(edge) for edge in graph["order"]}
     edges = base
     base_reach = _reach(base, nodes)
-    spans = _witnesses(nodes, blocks)
+    review_members = {key for members, _, _ in checked for key in members}
+    if enhanced:
+        spans, reasons, boundaries, count = _structural_witnesses(nodes, blocks, review_members, base_reach)
+    else:
+        spans, reasons, boundaries, count = _witnesses(nodes, blocks), {}, None, len(blocks)
     rows, positions = [], {}
     for index, (group, canonical, choices) in enumerate(checked):
         unmatched = sum(key not in spans for key in group)
@@ -266,34 +372,55 @@ def resolve(graph, rules, blocks):
         rows.append(row)
         if unmatched:
             row["status"] = "unresolved"
+            if enhanced:
+                row["reason"] = "unverified_members"
+                row["member_evidence"] = {key: reasons[key] for key in group if key not in spans}
             continue
         if any(spans[a][1] != spans[b][0] for a, b in zip(group, group[1:])):
             row["status"] = "invalid"
+            if enhanced:
+                row["reason"] = "member_order_or_gap"
             continue
         positions[index] = spans[group[0]][0], spans[group[-1]][1]
-    for slot, participating in _fitting_choices(checked, positions, spans, len(blocks), base_reach):
+    for slot, participating in _fitting_choices(checked, positions, spans, count, base_reach, boundaries):
         if any("status" in rows[index] for _, index, _, _ in participating):
             continue
         group = tuple(key for _, _, _, members in participating for key in members)
         edges = _move(edges, nodes.keys(), group, slot)
         for _, index, choice, _ in participating:
             rows[index].update(status="alternative", alternative=choice)
-    review_members = {key for members, _, _ in checked for key in members}
     stationary_spans = {key: span for key, span in spans.items() if key not in review_members}
     for index, position in positions.items():
         row = rows[index]
         if "status" in row:
             continue
         group, canonical, choices = checked[index]
+        if boundaries is not None and any(bound not in boundaries for bound in position):
+            row.update(status="unresolved", reason="member_boundary_inside_block")
+            continue
         known = stationary_spans | {key: spans[key] for key in group}
         fit = _canonical(group, base, known, base_reach, review_members)
         if canonical and fit is not False:
-            fit = _in_canonical_slot(canonical, position, known, len(blocks), set(group))
+            fit = _in_canonical_slot(canonical, position, known, count, set(group))
         if fit:
             row["status"] = "canonical"
         else:
-            uncertain = fit is None or any(_could_fit(slot, position, spans, len(blocks)) for slot in choices)
+            possible = [slot for slot in choices if _could_fit(slot, position, spans, count)]
+            uncertain = fit is None or bool(possible)
             row["status"] = "unresolved" if uncertain else "invalid"
+            if enhanced:
+                row["reason"] = "unverified_anchors" if uncertain else "outside_reviewed_slot"
+                if uncertain:
+                    anchors = {key for slot in possible for key in slot if key is not None}
+                    if fit is None:
+                        if canonical:
+                            anchors.update(key for key in canonical if key is not None)
+                        else:
+                            anchors.update(_external_neighbors(group, base, review_members))
+                            anchors.update(_external_neighbors(
+                                group, ((b, a) for a, b in base), review_members,
+                            ))
+                    row["anchor_evidence"] = {key: reasons[key] for key in sorted(anchors) if key not in spans}
     # If both groups independently fit their canonical stationary boundaries,
     # their relative required order still applies.
     canonical_members = [(key, row) for row, (members, _, _) in zip(rows, checked)
@@ -302,6 +429,8 @@ def resolve(graph, rules, blocks):
         if any(other in base_reach[key] and spans[key][1] > spans[other][0]
                for other, _ in canonical_members):
             row["status"] = "invalid"
+            if enhanced:
+                row["reason"] = "canonical_group_order"
     for row in rows:
         counts[row["status"]] += 1
     return (graph["order"] if edges == base else sorted(edges)), {

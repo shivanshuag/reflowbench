@@ -1,0 +1,114 @@
+"""Guard public calibration denominators and the private-input replay contract."""
+
+import json
+from pathlib import Path
+import unittest
+from unittest.mock import patch
+
+from reflowbench.semantic_reference import ReferenceError, digest
+from scripts import calibration_pilot as pilot
+from scripts.calibration_controls import math_control
+
+DOCS = Path(__file__).resolve().parents[1] / "docs"
+
+
+class CalibrationTest(unittest.TestCase):
+    def test_reject_unpinned_sources_before_scoring(self):
+        with patch.object(pilot, "digest", return_value="other"):
+            with self.assertRaisesRegex(ReferenceError, "source PDF"):
+                pilot.evaluate(None, None, {"pdf_sha256": "pinned"}, {}, [], {})
+
+    def test_correction_preserves_original_and_requires_matching_source_span(self):
+        graph = {"pdf_sha256": "pdf", "nodes": [
+            {"id": "p", "text": "Compare f(y)."},
+            {"id": "x", "anchor": "p", "text": "f(y)", "kind": "inline-math",
+             "offset": 8, "end": 12, "page": 3, "mathml": "old"},
+        ]}
+        change = {"id": "x", "page": 3, "reason": "Closing sign is visible.",
+                  "previous_mathml_sha256": pilot.bundle.digest(b"old"), "bbox": [0, 0, 1, 1],
+                  "mathml": '<math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi>'
+                            '<mo>(</mo><mi>y</mi><mo>)</mo></math>'}
+        review = {"pdf_sha256": "pdf", "effective_sha256": "graph", "corrections": [change]}
+        updated = pilot.reviewed_math(graph, review, "graph")
+        self.assertEqual(updated["nodes"][1]["mathml"], change["mathml"])
+        self.assertEqual(graph["nodes"][1]["mathml"], "old")
+        with self.assertRaises(ReferenceError):
+            pilot.reviewed_math(graph, review, "different")
+        change["mathml"] = change["mathml"].replace(">y<", ">z<")
+        with self.assertRaises(ReferenceError):
+            pilot.reviewed_math(graph, review, "graph")
+
+    def test_source_control_distinguishes_inline_replacement(self):
+        graph = {"nodes": [
+            {"id": "a", "kind": "paragraph", "text": "From x we obtain the formula."},
+            {"id": "m", "kind": "inline-math", "anchor": "a", "text": "x",
+             "offset": 5, "end": 6,
+             "mathml": '<math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>'},
+        ]}
+        control = math_control(graph)
+        self.assertEqual(control["intact"]["passed"], 1)
+        self.assertEqual(control["substituted"]["failed"], 1)
+
+    def test_joint_math_confirmation_requires_all_three_axes(self):
+        identifiers = ("intact", "fused", "unknown", "failed_unknown", "missing")
+        graph = {"nodes": [{"id": "prose", "kind": "inline-math"}] + [
+            {"id": key, "kind": "inline-math", "cell": {}} for key in identifiers
+        ]}
+        slots = {
+            "intact": {"placement": True, "coverage": True, "structure": True},
+            "fused": {"placement": False, "coverage": True, "structure": True},
+            "unknown": {"placement": True, "coverage": True, "structure": None},
+            "failed_unknown": {"placement": None, "coverage": False, "structure": None},
+        }
+        with patch.object(pilot, "score_placements", return_value=slots):
+            counts = pilot.math_counts(None, graph, objective=True)
+        self.assertEqual(counts["table_cells"]["dimensions"]["joint"], {
+            "pass": 1, "fail": 2, "unassessed": 2, "not_applicable": 0, "denominator": 3,
+        })
+        self.assertEqual(counts["table_cells"]["dimensions"]["structure"]["pass"], 2)
+        self.assertEqual(counts["running_text"]["dimensions"]["joint"]["unassessed"], 1)
+
+    def test_published_calibration(self):
+        result = json.loads((DOCS / "calibration5.json").read_bytes())
+        self.assertEqual(result["bundle_sha256"], pilot.BUNDLE_PIN)
+        for name, key in (("math-corrections5", "math_corrections"), ("reading5", "reading_baseline"), ("placement5", "placement_baseline"),
+                          ("placement-rules5", "placement_rules")):
+            self.assertEqual(result[key + "_sha256"], digest(DOCS / f"{name}.json"))
+        baseline = json.loads((DOCS / "reading5.json").read_bytes())["documents"]
+        self.assertEqual(result["documents"].keys(), baseline.keys())
+        for doc, tools in baseline.items():
+            self.assertEqual(result["documents"][doc].keys(), tools.keys())
+            for tool, reference in tools.items():
+                row = result["documents"][doc][tool]
+                self.assertEqual(row["status"], reference["artifact"]["status"])
+                if row["status"] == "refused":
+                    self.assertEqual(set(row), {"status"})
+                    continue
+                self.assertEqual(row["epub_sha256"], reference["artifact"]["epub_sha256"])
+                self.assertEqual(row["text"], reference["text"])
+                self.assertEqual(row["screen_fit"], reference["screen_fit"])
+                self.assertEqual(row["flow"]["expected"], reference["flow"]["expected"])
+                for category in row["rasters"]["categories"].values():
+                    self.assertEqual(sum(category["raster_match"].values()), category["reviewed_crops"])
+                    self.assertLessEqual(category["reviewed_crops"], category["obligations"])
+                for kind in ("tables", "figures"):
+                    self.check_counts(row["objects"][kind])
+                for sample in row.get("inline_math", {}).values():
+                    for values in sample.values():
+                        self.check_counts(values)
+                    self.assertEqual(sum(v["obligations"] for v in sample.values()),
+                                     result["math_controls"][doc]["intact"]["expected"])
+        for controls in result["math_controls"].values():
+            self.assertEqual(controls["intact"]["passed"], controls["intact"]["expected"])
+            self.assertEqual(controls["substituted"]["failed"], controls["substituted"]["expected"])
+            self.assertEqual(controls["intact"]["failed"], 0)
+            self.assertEqual(controls["substituted"]["passed"], 0)
+            for case in controls.values():
+                self.assertEqual(case["expected"], case["passed"] + case["failed"] + case["unassessed"])
+                self.check_counts(case["tables"])
+
+    def check_counts(self, values):
+        for axis in values["dimensions"].values():
+            self.assertEqual(axis["denominator"], axis["pass"] + axis["fail"])
+            self.assertEqual(values["obligations"],
+                             axis["denominator"] + axis["unassessed"] + axis["not_applicable"])

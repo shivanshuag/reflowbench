@@ -6,6 +6,9 @@ paired scoring, a corpus registry, a converter runner, and synthetic
 controls. The synthetic cases check that the scorer detects deliberate
 damage. They provide no ranking of converters.
 
+The [calibration report](docs/calibration5.md) checks inline math, tables, figures,
+reading order and navigation on 14 EPUBs, with a command for new conversions.
+
 The [five-document reading pilot](docs/reading5.md) compares selectable text,
 prose flow, screen fit, and task-level checks on the same conversions.
 

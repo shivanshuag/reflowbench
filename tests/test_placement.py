@@ -39,12 +39,12 @@ class PlacementTest(unittest.TestCase):
         tag = "h2" if key == "abstract" else "p"
         return f"<{tag}>{self.values[key]}</{tag}>"
 
-    def score(self, *keys, html=None, rules=None):
+    def score(self, *keys, html=None, rules=None, enhanced=False):
         html = "".join(self.block(key) for key in keys) if html is None else html
         write_epub(self.path, html)
         rules = self.rules if rules is None else rules
-        semantic = score_epub(self.path, self.graph, placement_rules=rules)
-        flow = score_flow(self.path, self.graph, placement_rules=rules)
+        semantic = score_epub(self.path, self.graph, placement_rules=rules, placement_evidence=enhanced)
+        flow = score_flow(self.path, self.graph, placement_rules=rules, placement_evidence=enhanced)
         self.assertEqual(semantic["placement_order"], flow["placement_order"])
         return semantic, flow
 
@@ -153,3 +153,63 @@ class PlacementTest(unittest.TestCase):
         self.rules[0]["alternatives"] = [{"after": "abstract", "before": "body"}]
         semantic, _ = self.score("lead", "middle", "body", "first", "second", "end")
         self.assertEqual(semantic["placement_order"]["invalid"], 1)
+
+    def test_enhanced_move_with_split_and_merged_stationary_witnesses(self):
+        midpoint = "The first sampling run"
+        tail = self.values["middle"].removeprefix(midpoint).strip()
+        html = self.block("lead") + f"<p>Summary {midpoint}</p><p>{tail}</p>"
+        html += f"<p>{self.values['first']} {self.values['second']}</p>"
+        html += f"<p>{self.values['body']} {self.values['end']}</p>"
+        semantic, _ = self.score(html=html)
+        self.assertEqual(semantic["placement_order"]["unresolved"], 1)
+        semantic, flow = self.score(html=html, enhanced=True)
+        self.assertEqual(semantic["placement_order"]["alternative"], 1)
+        self.assertEqual(flow["inversions"], 0)
+
+    def test_enhanced_canonical_with_list_marker_and_contextual_quotation(self):
+        self.rules[0]["canonical"] = {"after": "lead", "before": "abstract"}
+        self.graph["nodes"][0]["text"] = self.values["lead"].replace("meeting", "\u200bmeeting")
+        html = f"<p>● {self.values['lead']}</p>" + self.block("first") + self.block("second")
+        html += "".join(self.block(key) for key in ("abstract", "middle", "body", "end"))
+        html += f"<p>The minutes quote their opening: {self.values['lead']} A note follows.</p>"
+        semantic, _ = self.score(html=html, enhanced=True)
+        self.assertEqual(semantic["placement_order"]["canonical"], 1)
+
+    def test_enhanced_anchors_require_complete_text_and_verified_context(self):
+        middle = self.values["middle"]
+        prefix = self.block("lead") + self.block("abstract")
+        suffix = "".join(self.block(key) for key in ("first", "second", "body", "end"))
+        for witness, reason in (
+            ("", "no_exact_text"),
+            (f"<p>{middle.removesuffix('channel.')}</p>", "partial_text"),
+            (f"<p>{middle.replace('deepest', 'shallowest')}</p>", "partial_text"),
+            (f"<p>Unverified prefix. {middle}</p>", "embedded_text"),
+            (self.block("middle") + f"<p>{middle} Other text follows.</p>", "duplicate_text"),
+        ):
+            with self.subTest(witness=witness):
+                semantic, _ = self.score(html=prefix + witness + suffix, enhanced=True)
+                [row] = semantic["placement_order"]["rules"]
+                self.assertEqual(row["status"], "unresolved")
+                self.assertEqual(row["anchor_evidence"]["middle"], reason)
+
+    def test_enhanced_move_rejects_incomplete_interrupted_and_embedded_members(self):
+        prefix = "".join(self.block(key) for key in ("lead", "abstract", "middle"))
+        suffix = self.block("body") + self.block("end")
+        first, second = self.values["first"], self.values["second"]
+        for group, evidence in (
+            (f"<p>{second}</p>", {"first": "no_exact_text"}),
+            (f"<p>{first} {first} {second}</p>", {"first": "duplicate_text"}),
+            (f"<p>{first.removesuffix('panel.')}</p><p>{second}</p>", {"first": "partial_text"}),
+            (f"<p>Publisher details belong together</p><p>Unrelated prose.</p>"
+             f"<p>in a visibly separate panel.</p><p>{second}</p>", {"first": "interrupted_text"}),
+            (f"<p>{first} <span hidden='hidden'>{second}</span></p>", {"second": "no_exact_text"}),
+            (f"<p>Unverified prefix. {first} {second}</p>", None),
+        ):
+            with self.subTest(group=group):
+                semantic, _ = self.score(html=prefix + group + suffix, enhanced=True)
+                [row] = semantic["placement_order"]["rules"]
+                self.assertEqual(row["status"], "unresolved")
+                if evidence is None:
+                    self.assertEqual(row["reason"], "member_boundary_inside_block")
+                else:
+                    self.assertEqual(row["member_evidence"], evidence)

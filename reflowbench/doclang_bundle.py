@@ -251,6 +251,24 @@ def read_bundle(bundle, manifest_sha256):
     return read_tree(bundle, expected)
 
 
+def verified_archive(bundle, manifest_sha256):
+    """Load a previously trusted export, checking its pins, reviews and XML projection."""
+    actual = read_bundle(bundle, manifest_sha256)
+    archive = {}
+    for path, data in actual.items():
+        target = archive_path(path)
+        if target is not None:
+            require(target not in archive, f"duplicate archive entry {target}")
+            archive[target] = data
+    ids = archive[Path("semantic5/ids")].decode().split()
+    require(ids and len(set(ids)) == len(ids)
+            and all(re.fullmatch(r"[a-z0-9][a-z0-9-]*", doc) for doc in ids),
+            "cohort IDs")
+    check_reviews(archive, ids)
+    require(actual == bundle_files(ids, archive), "bundle projection differs")
+    return ids, archive
+
+
 def run(stage, semantic_root, layers_root, pdf_root, packs_root, bundle, output=None,
         manifest_sha256=None, review_root=None, review_lock_sha256=None,
         reader_root=None, reader_lock_sha256=None):
@@ -261,19 +279,7 @@ def run(stage, semantic_root, layers_root, pdf_root, packs_root, bundle, output=
         expected = bundle_files(ids, archive)
         manifest_sha256 = digest(expected[Path("manifest.json")])
     if stage != "export":
-        actual = read_bundle(bundle, manifest_sha256)
-        archive = {}
-        for path, data in actual.items():
-            target = archive_path(path)
-            if target is not None:
-                require(target not in archive, f"duplicate archive entry {target}")
-                archive[target] = data
-        ids = archive[Path("semantic5/ids")].decode().split()
-        require(ids and len(set(ids)) == len(ids)
-                and all(re.fullmatch(r"[a-z0-9][a-z0-9-]*", doc) for doc in ids),
-                "cohort IDs")
-        check_reviews(archive, ids)
-        require(actual == bundle_files(ids, archive), "bundle projection differs")
+        ids, archive = verified_archive(bundle, manifest_sha256)
     with TemporaryDirectory(prefix="doclang-review-") as temporary:
         roots = Path(temporary)
         write_files(roots, archive)

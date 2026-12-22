@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter, defaultdict
+from copy import copy
 from functools import lru_cache
 from html import escape
 import json
@@ -12,11 +13,12 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
-from . import layer_content, layer_objects, semantic_score
+from . import layer_content, layer_objects, object_calibration, semantic_score
 from .epub import _hidden, _row_cells, _tag, _value
 from .fixtures import _write_epub
-from .inline_math import BARRIER, UnsupportedMath, _Opaque, _epub_bodies, _math, _stream
+from .inline_math import BARRIER, MATHML, UnsupportedMath, _Opaque, _epub_bodies, _math, _stream
 from .math_quality import AXES, _measure, compare
+from .placement_math import compare_slot, notation_key
 from .structure_check import _caption_matches, evaluate
 
 
@@ -57,17 +59,27 @@ def math_axes(tokens, source):
     return axes
 
 
-def align_slots(text, equations, element):
-    """Resolve constrained gaps while preserving source span and DOM positions."""
-    stream = [(char, roles) for char, roles in _stream(element, identify=True) if not char.isspace() and not (isinstance(char, _Opaque) and _tag(char.node) == "br")]
-    observed = "".join(char for char, _ in stream)
+def _prose_pieces(text, equations):
     pieces = []
     cursor = 0
     for equation in equations:
         start, end = interval(equation)
         pieces.append(compact(text[cursor:start]))
         cursor = end
-    pieces.append(compact(text[cursor:]))
+    return (*pieces, compact(text[cursor:]))
+
+
+def align_slots(text, equations, element, *, objective=False, tokens=None):
+    """Resolve constrained gaps while preserving source span and DOM positions."""
+    if tokens is None:
+        tokens = _stream(element, identify=True)
+    stream = [(char, roles) for char, roles in tokens if not char.isspace() and not (isinstance(char, _Opaque) and _tag(char.node) == "br")]
+    observed = "".join(char for char, _ in stream)
+    measure = compare_slot if objective else math_axes
+    native_positions = {position for position, (char, _) in enumerate(stream)
+                        if isinstance(char, _Opaque) and char.node.tag == MATHML + "math"}
+    explicit_slots = objective and len(native_positions) == len(equations)
+    pieces = _prose_pieces(text, equations)
 
     @lru_cache(maxsize=None)
     def match(slot, cursor):
@@ -80,6 +92,8 @@ def align_slots(text, equations, element):
         length = len(compact(equations[slot]["text"]))
         best, paths = -1, []
         for stop in range(cursor, min(len(stream), cursor + max(16, length * 2)) + 1):
+            if explicit_slots and (stop != cursor + 1 or cursor not in native_positions):
+                continue
             if not observed.startswith(pieces[slot + 1], stop):
                 continue
             if any(char == BARRIER and not isinstance(char, _Opaque) for char, _ in stream[cursor:stop]):
@@ -87,13 +101,16 @@ def align_slots(text, equations, element):
             score, tails = match(slot + 1, stop)
             if score < 0:
                 continue
-            axes = math_axes(stream[cursor:stop], equations[slot])
-            score += 2 * int(axes["structure"] is True) + int(axes["coverage"] is True)
+            if not objective:
+                axes = measure(stream[cursor:stop], equations[slot])
+                score += 2 * int(axes["structure"] is True) + int(axes["coverage"] is True)
             if score > best:
                 best, paths = score, []
             if score == best:
                 paths.extend(((cursor, stop), *tail) for tail in tails)
                 paths = paths[:2]
+                if objective and len(paths) == 2:
+                    break
         return best, tuple(paths)
 
     _, paths = match(0, 0)
@@ -101,16 +118,166 @@ def align_slots(text, equations, element):
         return None
     results = []
     for equation, (start, end) in zip(equations, paths[0]):
-        axes = math_axes(stream[start:end], equation)
+        axes = measure(stream[start:end], equation)
         results.append({"placement": bool(end > start), **{key: axes[key] for key in ("coverage", "structure")}})
     return results
+
+
+def _prose_runs(parent):
+    """Yield sibling paragraphs without crossing a non-paragraph element."""
+    run = []
+    for child in parent:
+        if _hidden(child):
+            continue
+        if _tag(child) == "p":
+            run.append(child)
+            continue
+        if run:
+            yield run
+            run = []
+        if _tag(child) not in {"aside", "figure", "figcaption", "table", "caption"}:
+            yield from _prose_runs(child)
+    if run:
+        yield run
+
+
+def _prose_window(run):
+    tokens, breaks = [], []
+    for paragraph in run:
+        if tokens:
+            if tokens[-1][0] != " ":
+                tokens.append((" ", ()))
+            breaks.append(len(tokens) - 1)
+        for char, roles in _stream(paragraph, identify=True):
+            if char == "\N{SOFT HYPHEN}":
+                continue
+            if char.isspace() or isinstance(char, _Opaque) and _tag(char.node) == "br":
+                if tokens and tokens[-1][0] != " ":
+                    tokens.append((" ", ()))
+            else:
+                tokens.append((char, roles))
+    return "".join(char for char, _ in tokens), tokens, breaks
+
+
+def _phrase(text, *, left):
+    text = " ".join(text.split())
+    words = list(re.finditer(r"[^\W\d_]+", text))
+    if len(words) > 6:
+        text = text[words[-6].start():] if left else text[:words[5].end()]
+        words = list(re.finditer(r"[^\W\d_]+", text))
+    if sum(len(word[0]) >= 2 for word in words) >= 2 and len(compact(text)) >= 12:
+        return text
+
+
+def _context_pairs(title, equations):
+    cursor = 0
+    for index, equation in enumerate(equations):
+        start, end = interval(equation)
+        following = interval(equations[index + 1])[0] if index + 1 < len(equations) else len(title)
+        yield _phrase(title[cursor:start], left=True), _phrase(title[end:following], left=False)
+        cursor = end
+
+
+def _phrase_hits(phrase, text, tokens):
+    pattern = re.compile(
+        (r"(?<!\w)" if phrase[0].isalnum() else "") + re.escape(phrase)
+        + (r"(?!\w)" if phrase[-1].isalnum() else "")
+    )
+    return [(hit.start(), hit.end()) for hit in pattern.finditer(text)
+            if all(not roles for _, roles in tokens[hit.start():hit.end()])]
+
+
+def _locate_prose_slot(windows, left, right, length):
+    matches = []
+    for index, (text, tokens, breaks) in enumerate(windows):
+        for left_start, start in _phrase_hits(left, text, tokens):
+            for end, right_end in _phrase_hits(right, text, tokens):
+                if (not 0 <= end - start <= max(24, length * 3)
+                    or sum(left_start < offset < right_end for offset in breaks) > 2):
+                    continue
+                matches.append((index, start, end, tokens[start:end]))
+                if len(matches) > 1:
+                    return None
+    if matches:
+        index, start, end, tokens = matches[0]
+        gap = [(char, roles) for char, roles in tokens if not char.isspace()]
+        opaque = [char for char, _ in gap if char == BARRIER]
+        if not opaque or (len(gap) == 1 and isinstance(opaque[0], _Opaque)
+                          and opaque[0].node.tag == MATHML + "math"):
+            return index, start, end, gap
 
 
 def table_identity_text(text):
     return compact(text).translate(str.maketrans({"–": "−", "—": "−", "-": "−"}))
 
 
-def locate_table(anchor, nodes, roots, parents, unique_cells):
+def _partition_rows(rows, is_section):
+    core, sections = [], defaultdict(list)
+    for index, row in enumerate(rows):
+        if is_section(row):
+            sections[len(core)].append((index, row))
+        else:
+            core.append((index, row))
+    return core, sections
+
+
+def _section_cells(source, output):
+    """Map physical positions when a full-width divider becomes a padded row."""
+    width = max(sum(cell["colspan"] for cell in row) for row in source)
+    before, source_sections = _partition_rows(source, lambda row: len(row) == 1
+                                              and row[0]["colspan"] == width > 1
+                                              and row[0]["rowspan"] == 1)
+    if not source_sections:
+        return {}
+    after, output_sections = _partition_rows(output, lambda row: len(row) == 1
+                                            or bool(row and _value(row[0])
+                                                    and all(not _value(cell) for cell in row[1:])))
+    if len(before) != len(after):
+        return {}
+    result = {}
+    for (index, row), (_, cells) in zip(before, after):
+        if [(str(cell["rowspan"]), str(cell["colspan"])) for cell in row] != [
+            (cell.get("rowspan", "1"), cell.get("colspan", "1")) for cell in cells
+        ]:
+            return {}
+        result.update({(index, col): cell for col, cell in enumerate(cells)})
+    for position, section in source_sections.items():
+        candidates = output_sections[position]
+        if len(section) == len(candidates) == 1:
+            result[section[0][0], 0] = candidates[0][1][0]
+    return result
+
+
+def _merged_cell_scores(anchor, mapped, grouped):
+    """Detect intact math from a divider and the next header fused into one cell."""
+    rows = anchor["rows"]
+    width = max(sum(cell["colspan"] for cell in row) for row in rows)
+    results = {}
+    for r, row in enumerate(rows[:-1]):
+        current, following = (r, 0), (r + 1, 0)
+        if (len(row) != 1 or row[0]["colspan"] != width or width <= 1 or current in mapped
+            or following not in mapped or _tag(mapped[following]) != "th"):
+            continue
+        leading = sorted(grouped.get((anchor["id"], current), ()), key=interval)
+        trailing = sorted(grouped.get((anchor["id"], following), ()), key=interval)
+        if not leading or not trailing:
+            continue
+        tokens = list(_stream(mapped[following], identify=True))
+        splits = []
+        for i in range(1, len(tokens) - 1):
+            if not tokens[i][0].isspace() or tokens[i - 1][0].isspace():
+                continue
+            before = align_slots(row[0]["text"], leading, None, objective=True, tokens=tokens[:i])
+            after = align_slots(rows[r + 1][0]["text"], trailing, None, objective=True, tokens=tokens[i:])
+            if before and after and all(result["structure"] is True for result in before + after):
+                splits.append(before + after)
+        if len(splits) == 1:
+            for equation, verdict in zip(leading + trailing, splits[0]):
+                results[equation["id"]] = {**verdict, "placement": False}
+    return results
+
+
+def locate_table(anchor, nodes, roots, parents, unique_cells, *, objective=False):
     """Match a table with intact row/column spans and grounded identity."""
     source = anchor["rows"]
     shape = [[(str(cell["rowspan"]), str(cell["colspan"])) for cell in row] for row in source]
@@ -118,7 +285,13 @@ def locate_table(anchor, nodes, roots, parents, unique_cells):
     for table in roots["table"]:
         rows = list(_row_cells(table))
         if [[(cell.get("rowspan", "1"), cell.get("colspan", "1")) for cell in row]
-             for row in rows] != shape:
+             for row in rows] == shape:
+            cells = {(r, c): cell for r, row in enumerate(rows) for c, cell in enumerate(row)}
+        elif objective:
+            cells = _section_cells(source, rows)
+        else:
+            cells = {}
+        if not cells:
             continue
         neighbors = [child for child in table if _tag(child) == "caption"]
         parent = parents.get(table)
@@ -130,23 +303,101 @@ def locate_table(anchor, nodes, roots, parents, unique_cells):
         owners = {node["id"] for node in nodes.values() if node["kind"] == "table"
                   and any(_caption_matches({"caption": nodes[key]["text"]}, _value(child))
                           for key in node.get("captions", []) for child in neighbors)}
-        actual = [[table_identity_text(_value(cell)) for cell in row] for row in rows]
-        other_hits = Counter(unique_cells[key] for row in actual for key in set(row) if key in unique_cells)
+        actual = {position: table_identity_text(_value(cell)) for position, cell in cells.items()}
+        other_hits = Counter(unique_cells[key] for row in rows
+                             for key in {table_identity_text(_value(cell)) for cell in row}
+                             if key in unique_cells)
         if owners - {anchor["id"]} or any(key != anchor["id"] and count >= 2
                                          for key, count in other_hits.items()):
             continue
         if table.get("id") == anchor["id"] or anchor["id"] in owners:
-            exact.append(rows)
+            exact.append(cells if objective else rows)
             continue
         hits = {key for r, row in enumerate(source) for c, cell in enumerate(row)
-                if (key := table_identity_text(cell["text"])) in unique_cells and key == actual[r][c]}
+                if (key := table_identity_text(cell["text"])) in unique_cells and key == actual.get((r, c))}
         if len(hits) >= 2:
-            supported.append(rows)
+            supported.append(cells if objective else rows)
     matches = exact or supported
     return matches[0] if len(matches) == 1 else None
 
 
-def score_placements(epub_path, effective_graph):
+def _card_cells(spine, nodes):
+    """Map card values only when both row identity and column labels agree."""
+    oc = object_calibration
+    cards = {}
+    for node in spine.path:
+        provenance = {}
+        rows = oc._card_rows(node, spine, provenance)
+        if rows:
+            cards[node] = rows, provenance
+    if not cards:
+        return {}
+    inventories = {node: [[oc.Cell(value) for value, _, _ in row] for row in rows]
+                   for node, (rows, _) in cards.items()}
+    captions = {node: oc._caption_key(_value(node)) for node in spine.path
+                if _tag(node) in {"caption", "figcaption", "p", "div"}}
+    matches, layouts = {}, {}
+    for source in nodes.values():
+        if source["kind"] != "table":
+            continue
+        rows = oc._source_rows(source)
+        expected = {oc._caption_key(nodes[key]["text"]) for key in source.get("captions", ())}
+        matches[source["id"]] = oc._unique_best({
+            card: oc._table_identity(source, expected, rows, card, oc._owner(card, spine),
+                                     spine, captions, inventory)
+            for card, inventory in inventories.items()
+        })
+        layouts[source["id"]] = rows, oc._layout(rows)
+    claims = Counter(matches.values())
+    results = {}
+    for identifier, card in matches.items():
+        if card is None or claims[card] != 1:
+            continue
+        rows, grid = layouts[identifier]
+        shown, provenance = cards[card]
+        sources = [[(x, cell) for (row, x), cell in grid.items()
+                    if row == y and cell.role in {"", "row-header"}]
+                   for y in range(len(rows))]
+        active = [(y, row) for y, row in enumerate(sources) if row and row[0][0] == 0
+                  and any(not cell.role for _, cell in row[1:])]
+        if len(active) != len(shown):
+            continue
+        physical = {id(cell): (y, x) for y, row in enumerate(rows) for x, cell in enumerate(row)}
+        rendered = [[node for node in row if node in provenance] for row in card if row in spine.path]
+        cells = {}
+        for (y, row), displayed, elements in zip(active, shown, rendered):
+            if (len(row) != len(displayed) or len(elements) + 1 != len(row)
+                or row[0][1].text != displayed[0][0]):
+                continue
+            headers = [{position for position in oc._headers(grid, (y, x))
+                        if position[0] < y} for x, _ in row[1:]]
+            leaf = [{grid[position].text for position in positions
+                     if position[0] == max(h[0] for h in positions)} for positions in headers]
+            leaf_counts = Counter(label for labels in leaf for label in labels)
+            for col, ((x, cell), (_, labels, _), element) in enumerate(zip(row[1:], displayed[1:], elements)):
+                known_labels = {grid[position].text for position in headers[col]}
+                label, _, title = provenance[element]
+                value = copy(element)
+                if label is not None:
+                    value.remove(label)
+                    value.text = (value.text or "") + (label.tail or "")
+                tokens = list(_stream(value, identify=True))
+                if title:
+                    separator = next((i for i, (char, roles) in enumerate(tokens)
+                                      if char == "·" and not roles), None)
+                    if separator is None:
+                        continue
+                    if x == row[1][0]:
+                        cells[physical[id(row[0][1])]] = tokens[:separator]
+                    tokens = tokens[separator + 1:]
+                if (leaf[col] <= set(labels) <= known_labels
+                    and any(leaf_counts[label] == 1 for label in leaf[col])):
+                    cells[physical[id(cell)]] = tokens
+        results[identifier] = cells
+    return results
+
+
+def score_placements(epub_path, effective_graph, *, objective=False):
     """Score effective inline spans against exact prose/caption or table-cell locations."""
     nodes = {row["id"]: row for row in effective_graph["nodes"]}
     grouped = defaultdict(list)
@@ -156,7 +407,8 @@ def score_placements(epub_path, effective_graph):
             grouped[(node["anchor"], None if cell is None else (cell["row"], cell["col"]))].append(node)
     if not grouped:
         return {}
-    bodies = [body for _, body in _epub_bodies(epub_path)]
+    chapters = list(_epub_bodies(epub_path))
+    bodies = [body for _, body in chapters]
     roots, parents = defaultdict(list), {}
 
     def index(element):
@@ -181,9 +433,32 @@ def score_placements(epub_path, effective_graph):
 
     @lru_cache(maxsize=None)
     def table_rows(anchor_id):
-        return locate_table(nodes[anchor_id], nodes, roots, parents, unique_cells)
+        return locate_table(nodes[anchor_id], nodes, roots, parents, unique_cells, objective=objective)
+
+    @lru_cache(maxsize=None)
+    def merged_cells(anchor_id):
+        return _merged_cell_scores(nodes[anchor_id], table_rows(anchor_id), grouped)
+
+    @lru_cache(maxsize=None)
+    def card_cells():
+        roots_by_path = dict(chapters)
+        return (_card_cells(semantic_score.Spine(roots_by_path), nodes)
+                if len(roots_by_path) == len(chapters) else {})
+
+    def profile(anchor, equations):
+        return (anchor["text"], tuple((*interval(eq), notation_key(eq["mathml"])) for eq in equations))
+
+    repetitions, contexts_by_prose = Counter(), Counter()
+    if objective:
+        for (anchor_id, cell), equations in grouped.items():
+            if cell is None and nodes[anchor_id]["kind"] == "paragraph":
+                equations.sort(key=interval)
+                repetitions[profile(nodes[anchor_id], equations)] += 1
+                contexts_by_prose[_prose_pieces(nodes[anchor_id]["text"], equations)] += 1
 
     results = {}
+    pending = set()
+    contexts = {}
     for (anchor_id, cell), equations in grouped.items():
         anchor = nodes[anchor_id]
         equations.sort(key=interval)
@@ -195,13 +470,56 @@ def score_placements(epub_path, effective_graph):
             row, col = cell
             title = anchor["rows"][row][col]["text"]
             rows = table_rows(anchor_id)
-            candidates = [rows[row][col]] if rows is not None else []
-        matches = [matched for element in candidates if (matched := align_slots(title, equations, element)) is not None]
+            if objective:
+                candidates = [rows[cell]] if rows is not None and cell in rows else []
+            else:
+                candidates = [rows[row][col]] if rows is not None else []
+        matches = [matched for element in candidates if (matched := align_slots(title, equations, element, objective=objective)) is not None]
+        if objective and cell is not None and rows is None:
+            tokens = card_cells().get(anchor_id, {}).get(cell)
+            if tokens is not None:
+                candidates = [None]
+                matched = align_slots(title, equations, None, objective=True, tokens=tokens)
+                matches = [matched] if matched is not None else []
         fallback = {"placement": None, "coverage": None, "structure": None}
         if not matches and cell is not None and candidates:
             fallback = dict.fromkeys(fallback, False)
+        unique = len(matches) == 1
+        if objective and cell is None and anchor["kind"] == "paragraph":
+            count = repetitions[profile(anchor, equations)]
+            if contexts_by_prose[_prose_pieces(title, equations)] != count:
+                unique = False
+            elif count > 1:
+                # Indistinguishable obligations may share a verdict only when
+                # every occurrence is independently found and has that verdict.
+                unique = len(matches) == count and all(match == matches[0] for match in matches[1:])
         for index, equation in enumerate(equations):
-            results[equation["id"]] = matches[0][index] if len(matches) == 1 else fallback.copy()
+            results[equation["id"]] = matches[0][index] if unique else fallback.copy()
+        if objective and cell is not None and rows is not None:
+            for equation in equations:
+                if equation["id"] in merged_cells(anchor_id):
+                    results[equation["id"]] = merged_cells(anchor_id)[equation["id"]]
+        if objective and cell is None and anchor["kind"] == "paragraph":
+            for equation, context in zip(equations, _context_pairs(title, equations)):
+                if all(context):
+                    contexts[equation["id"]] = context
+                    if not matches:
+                        pending.add(equation["id"])
+    if pending:
+        context_counts = Counter(contexts.values())
+        windows = [_prose_window(run) for body in bodies for run in _prose_runs(body)]
+        located = {}
+        for key, context in contexts.items():
+            if context_counts[context] == 1:
+                slot = _locate_prose_slot(windows, *context, len(compact(nodes[key]["text"])))
+                if slot is not None:
+                    located[key] = slot
+        for key, (index, start, end, gap) in located.items():
+            if key in pending and not any(other != key and other_index == index
+                       and (max(start, other_start) < min(end, other_end)
+                            or (start, end) == (other_start, other_end))
+                       for other, (other_index, other_start, other_end, _) in located.items()):
+                results[key] = {"placement": bool(gap), **compare_slot(gap, nodes[key])}
     return results
 
 
@@ -242,7 +560,7 @@ def content_counts(path, nodes):
     return [counts[key] for key in ("matched", "missing", "surplus_candidates")]
 
 
-def run_controls(root: Path | None = None):
+def run_controls(root: Path | None = None, *, objective_math=False):
     """Run paired synthetic controls and optional private corrected-graph controls."""
     checks = []
     with TemporaryDirectory() as folder:
@@ -371,9 +689,84 @@ def run_controls(root: Path | None = None):
         pair("JATS math semantics and operator loss", good, good.replace("−1", "1", 1),
              jats_axes, [[True, True, True], [None, None, False]])
 
+        if objective_math:
+            objective_math_controls(pair)
         if root is not None:
             corrected_controls(root, pair)
     return {"version": 1, "passed": all(row["passed"] for row in checks), "checks": checks}
+
+
+
+def objective_math_controls(pair):
+    prefix, suffix = "The evaluated expression is ", " in the experiment."
+    all_pass = [True, True, True]
+    bad_coverage = [True, False, False]
+    bad_structure = [True, True, False]
+
+    def control(name, formula, positive, negative, expected_negative):
+        literal = "equation"
+        anchor = {"id": "anchor", "kind": "paragraph", "text": prefix + literal + suffix}
+        equation = {"id": "equation", "kind": "inline-math", "anchor": anchor["id"],
+                    "text": literal, "offset": len(prefix), "end": len(prefix + literal),
+                    "mathml": MATH.format(formula)}
+        graph = {"nodes": [anchor, equation]}
+
+        def score(path):
+            axes = score_placements(path, graph, objective=True)["equation"]
+            return [axes[axis] for axis in ("placement", "coverage", "structure")]
+
+        pair(name, f"<p>{prefix}{positive}{suffix}</p>", f"<p>{prefix}{negative}{suffix}</p>",
+             score, [all_pass, expected_negative])
+
+    power = "<msup><mrow><mn>1</mn><mn>0</mn></mrow><mrow><mo>−</mo><mn>7</mn></mrow></msup>"
+    control("scientific notation dash and operator substitution", power,
+            "10<sup>–7</sup>", "10<sup>+7</sup>", bad_coverage)
+    control("Unicode superscript and displaced exponent", power,
+            "10⁻⁷", "10−7", bad_structure)
+    control("native multi-token exponent base and shifted base", power,
+            MATH.format("<msup><mn>10</mn><mn>−7</mn></msup>"),
+            MATH.format("<mn>1</mn><msup><mn>0</mn><mn>−7</mn></msup>"), bad_structure)
+    control("superscript and displaced subscript", "<msup><mi>x</mi><mn>2</mn></msup>",
+            "x<sup>2</sup>", "x<sub>2</sub>", bad_structure)
+    control("function call as subscript base",
+            "<msub><mrow><mi>f</mi><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mi>j</mi></msub>",
+            "f(t)<sub>j</sub>", "f(t<sub>j</sub>)", bad_coverage)
+    control("symbolic function and displaced subscript",
+            "<msub><mrow><mo>∅</mo><mo>(</mo><mi>w</mi><mo>)</mo></mrow><mi>j</mi></msub>",
+            "∅(w)<sub>j</sub>", "∅(w<sub>j</sub>)", bad_coverage)
+    fraction = "<mfrac><mi>x</mi><mrow><mi>y</mi><mo>+</mo><mi>z</mi></mrow></mfrac>"
+    control("linear fraction and missing denominator grouping", fraction,
+            "x⁄(y+z)", "x/y+z", bad_structure)
+    control("native fraction and wrong denominator grouping", fraction, MATH.format(fraction),
+            MATH.format("<mfrac><mi>x</mi><mi>y</mi></mfrac><mo>+</mo><mi>z</mi>"), bad_structure)
+    control("math alphabet and wrong identifier variant", '<mi mathvariant="script">B</mi>',
+            "ℬ", "B", bad_coverage)
+    control("en dash range and substituted arithmetic minus", "<mtext>1–3</mtext>",
+            "1–3", "1−3", bad_coverage)
+
+    before = "A separate preliminary note introduces the result of the experiment, "
+    after = ", which establishes a reproducible baseline for later tests."
+    anchor = {"id": "prose", "kind": "paragraph", "text": before + "z" + after}
+    equation = {"id": "cross-block", "kind": "inline-math", "anchor": anchor["id"],
+                "text": "z", "offset": len(before), "end": len(before + "z"),
+                "mathml": MATH.format("<mi>z</mi>")}
+    graph = {"nodes": [anchor, equation]}
+
+    def cross_block_score(path):
+        axes = score_placements(path, graph, objective=True)["cross-block"]
+        return [axes[axis] for axis in ("placement", "coverage", "structure")]
+
+    first = "<p>The result was reported as part of the experiment.</p>"
+    left = "<p>introduces the result of the experiment, </p>"
+    right = "<p>, which establishes a reproducible baseline for later tests.</p>"
+    corrected = first + left + "<p>z" + right[3:]
+    missing = first + left + right
+    pair("paired prose across paragraphs and a missing equation", corrected, missing,
+         cross_block_score, [all_pass, [False, False, False]])
+    pair("paired prose and duplicated candidate windows", corrected, corrected + corrected,
+         cross_block_score, [all_pass, [None, None, None]])
+    pair("paired prose and intervening object", corrected, first + left + "<figure/>" + right,
+         cross_block_score, [all_pass, [None, None, None]])
 
 
 def corrected_controls(root, pair):
@@ -514,9 +907,10 @@ def corrected_bilingual_controls(graph, pair):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path)
+    parser.add_argument("--objective-math", action="store_true")
     parser.add_argument("--out", type=Path)
     args = parser.parse_args(argv)
-    result = run_controls(args.root)
+    result = run_controls(args.root, objective_math=args.objective_math)
     report = json.dumps(result, indent=2, sort_keys=True) + "\n"
     if args.out:
         args.out.write_text(report)
