@@ -70,3 +70,38 @@ abstentions. Record script, publisher and layout coverage of the draw.
 Report empty groups and do not replace hard examples. Do not show tool
 names or scores to reviewers until their labels are recorded. Keep source
 pixels and converter outputs local and report disagreements before tuning.
+
+## Fair comparisons after Round 56
+
+ReflowBench and Vermicell share a maintainer. Apply the same evidence
+requirements to every converter. A change in rank or a higher pass rate
+for any tool is never a reason to adopt a rule.
+
+1. Before conversion, freeze the sources, eligibility rules, converter
+   configurations, checks and sampling method. Keep refusals, errors,
+   timeouts and empty outputs in the record. Disclose which tools use a
+   shared writer and which return their own EPUB.
+2. Report both the full attempt set and the intersection of returned
+   outputs. For each, show how many items passed, failed, remained
+   unknown or were unavailable. Publish both equal-document and pooled
+   rates with their denominators. Do not select a weighting after seeing
+   who leads. Keep text, flow, math, tables and figures separate.
+3. Judge the same bytes identically regardless of tool label. Use the
+   same matching rules, uncertainty thresholds and controls for every
+   tool. A converter's private diagnostics may explain a failure after
+   scoring. They cannot excuse missing content or supply reference text.
+4. Treat a cohort as development material once it informs a proposed
+   change. Save the original scores. Report any supplementary evidence
+   separately, including zero results and cases where automated and
+   independent assessments disagree. A plausible match still needs
+   verification.
+5. Before adopting new scoring behavior, freeze it and test unused
+   editions from other publishers, scripts and layouts. Draw blinded
+   checks across tools, changed and unchanged outcomes, and abstentions.
+   Report false alarms and missed defects by tool and document type.
+   Exercise valid alternatives and deliberate damage, including label
+   swaps. If coverage is insufficient, keep the check experimental.
+6. Record verified converter defects with the version, source locator,
+   observed output and a regression control. Keep unresolved suspicions
+   separate. A detailed [Vermicell issue log](vermicell-findings.md)
+   serves maintenance and has no role in calculating comparative scores.

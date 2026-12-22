@@ -13,7 +13,28 @@ their PDF text mappings. Both attempts are recorded in the strict report.
 The text comparisons below use the 23 PDFs all three converters returned.
 [Strict report](round56-strict.json)
 
-## Prose, paragraph flow and inline math
+## What happened across all 25 attempts?
+
+All 3,258 eligible prose passages count in this view. A refusal leaves
+passages unavailable. It earns no passes and stays separate from an EPUB
+that returned damaged text. For the equal-document column, divide each
+PDF's passes by its eligible passages, then average those 25 fractions.
+The pooled column divides total passes by 3,258.
+
+| Revised prose | Passed | Failed | Unknown | Unavailable | Equal document | Pooled |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Calibre | 2,826 | 36 | 396 | 0 | 70.40% | 86.74% |
+| PyMuPDF | 3,113 | 2 | 143 | 0 | 82.45% | 95.55% |
+| Vermicell | 2,874 | 84 | 266 | 34 | 83.87% | 88.21% |
+
+Including the two refused editions narrows Vermicell's equal-document
+lead over PyMuPDF from 5.89 to 1.42 percentage points. The two editions
+contain no eligible inline formulas. This retrospective breakdown uses
+the [frozen per-document records](round56-paired.json). The
+[fair comparison protocol](reassessment-protocol.md#fair-comparisons-after-round-56)
+sets expectations for subsequent runs.
+
+## Prose, paragraph flow and inline math on the 23 shared PDFs
 
 The equal-document rate averages each eligible PDF's pass rate. The pooled
 rate divides all passes by all eligible passages or formulas. Both include
