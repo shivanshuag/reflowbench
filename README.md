@@ -6,6 +6,10 @@ paired scoring, a corpus registry, a converter runner, and synthetic
 controls. The synthetic cases check that the scorer detects deliberate
 damage. They provide no ranking of converters.
 
+The [reading audit](docs/reading-audit.md) shows why an EPUB can preserve
+the words while splitting almost every paragraph. It also checks formula
+structure, cropped equation images and text that runs off the screen.
+
 The [prospective test](docs/prospective20.md) reports text, paragraph flow,
 inline math and screen fit on 20 new PDFs. A [historical replay](docs/validation20.md)
 checks 20 additional reviewed documents across 18 publishers.

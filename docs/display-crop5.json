@@ -1,0 +1,153 @@
+{
+  "bundle_sha256": "0d267983b81c80d07e0ce35e9dd8e5f754c49d280a0b0dbd226cf60833e8cb83",
+  "documents": {
+    "civic-qld-banana": {
+      "calibre": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      },
+      "pymupdf": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      },
+      "vermicell": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      }
+    },
+    "civic-wmde-cc-guide": {
+      "calibre": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      },
+      "pymupdf": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      },
+      "vermicell": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      }
+    },
+    "hal-licenses-slides-fr": {
+      "calibre": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      },
+      "pymupdf": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      },
+      "vermicell": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      }
+    },
+    "plos-one-0337884": {
+      "calibre": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 23,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 23,
+        "spine_rasters_examined": 9,
+        "status": "compared"
+      },
+      "pymupdf": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 23,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 23,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      },
+      "vermicell": {
+        "extraction_issues": 0,
+        "flagged_equations": {
+          "pone.0337884.e147": {
+            "3:561": {
+              "retained_ink_fraction": 0.160896,
+              "similarity": 0.967421
+            }
+          }
+        },
+        "obligations": 23,
+        "possible_severe_crop": 1,
+        "reviewed_crops": 23,
+        "spine_rasters_examined": 30,
+        "status": "compared"
+      }
+    },
+    "sbc-0087-ar-en": {
+      "calibre": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      },
+      "pymupdf": {
+        "extraction_issues": 0,
+        "flagged_equations": {},
+        "obligations": 0,
+        "possible_severe_crop": 0,
+        "reviewed_crops": 0,
+        "spine_rasters_examined": 0,
+        "status": "compared"
+      },
+      "vermicell": {
+        "status": "refused"
+      }
+    }
+  },
+  "official": false,
+  "version": 1
+}

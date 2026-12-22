@@ -6,6 +6,8 @@ import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 
 const configurations = [[360, 1], [360, 2], [800, 1], [800, 2]];
+const textOverflowCategories = ['math', 'code', 'table', 'heading', 'url', 'link',
+  'caption', 'list_item', 'svg_text', 'ordinary_text'];
 const height = 900;
 const startupSetting = process.env.REFLOWBENCH_CHROME_STARTUP_SECONDS ?? '45';
 const startupSeconds = Number(startupSetting);
@@ -45,7 +47,7 @@ async function startup(signal, deadline) {
   throw new Error(startupTimeoutMessage);
 }
 
-function observe(scale) {
+function observe(scale, textOverflowCategories) {
   const observations = {
     chapters: 1, viewport_overflow_chapters: 0, viewport_width_mismatch_chapters: 0,
     rendered_text_runs: 0, text_runs_under_12_css_px: 0, text_runs_clipped: 0,
@@ -62,6 +64,8 @@ function observe(scale) {
     chapters_with_computed_rtl: 0, invalid_direction_attributes: 0,
   };
   const root = document.documentElement;
+  const textOverflow = textOverflowCategories
+    ? Object.fromEntries(textOverflowCategories.map(category => [category, 0])) : null;
   const body = document.body || root;
   const viewportOverflowX = getComputedStyle(root).overflowX === 'visible'
     ? getComputedStyle(body).overflowX : getComputedStyle(root).overflowX;
@@ -135,6 +139,20 @@ function observe(scale) {
     observations[kind + '_clipped'] += Number(clipped);
     observations[kind + '_local_scroll'] += Number(local);
     observations[kind + '_outside_viewport'] += Number(outside);
+    return outside;
+  }
+
+  function textCategory(el, node) {
+    if (el.closest('math')) return 'math';
+    if (el.closest('pre, code, kbd, samp')) return 'code';
+    if (el.closest('table')) return 'table';
+    if (el.closest('h1, h2, h3, h4, h5, h6')) return 'heading';
+    if (/(?:^|[\s(<])(?:https?:\/\/|ftp:\/\/|mailto:|www\.)[^\s<>]+/i.test(node.data)) return 'url';
+    if (el.closest('a[href], a[xlink\\:href]')) return 'link';
+    if (el.closest('figcaption')) return 'caption';
+    if (el.closest('li, dt, dd')) return 'list_item';
+    if (el.closest('svg')) return 'svg_text';
+    return 'ordinary_text';
   }
 
   let previousHeading;
@@ -198,10 +216,10 @@ function observe(scale) {
         observations.requested_scale_text_runs++;
         observations.applied_scale_text_runs += Number(size + 0.05 >= scale * sizes.get(el));
       }
-      bounds(rects, el, 'text_runs');
+      if (bounds(rects, el, 'text_runs') && textOverflow) textOverflow[textCategory(el, node)]++;
     }
   }
-  return observations;
+  return { observations, textOverflow };
 }
 
 async function connect(signal, deadline) {
@@ -303,6 +321,8 @@ try {
     for (const [width, scale] of configurations) {
       await call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
       const counts = {};
+      const textOverflow = config.attributeTextOverflow
+        ? Object.fromEntries(textOverflowCategories.map(category => [category, 0])) : null;
       let capturedIssue = false;
       for (const [chapterIndex, url] of chapters.entries()) {
         navigation = url + '?probe=' + width + '-' + scale;
@@ -328,7 +348,12 @@ try {
             new Promise(resolve => setTimeout(resolve, 5000)),
           ]);
         })()`);
-        const observations = await evaluate('(' + observe.toString() + ')(' + scale + ')');
+        const { observations, textOverflow: chapterTextOverflow } = await evaluate(
+          '(' + observe.toString() + ')(' + scale + ', ' + JSON.stringify(textOverflow && textOverflowCategories) + ')',
+        );
+        if (textOverflow) {
+          for (const category of textOverflowCategories) textOverflow[category] += chapterTextOverflow[category];
+        }
         const { nodes } = await call('Accessibility.getFullAXTree');
         for (const [key, roles] of Object.entries({
           links: ['link'], controls: ['button', 'checkbox', 'combobox', 'radio', 'searchbox',
@@ -349,7 +374,9 @@ try {
           await writeFile(join(config.proof, `book-${bookIndex + 1}-${width}-${scale}-chapter-${chapterIndex + 1}.png`), Buffer.from(data, 'base64'));
         }
       }
-      states.push({ width_css_px: width, height_css_px: height, font_scale: scale, counts });
+      const state = { width_css_px: width, height_css_px: height, font_scale: scale, counts };
+      if (textOverflow) state.text_overflow_categories = textOverflow;
+      states.push(state);
     }
   }
   console.log(JSON.stringify(result));

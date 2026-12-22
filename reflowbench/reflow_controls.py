@@ -1,6 +1,7 @@
 """Exercise the reflow scorers against paired EPUBs."""
 
 import argparse
+from bisect import bisect_left
 from collections import Counter, defaultdict
 from copy import copy
 from functools import lru_cache
@@ -59,14 +60,14 @@ def math_axes(tokens, source):
     return axes
 
 
-def _prose_pieces(text, equations):
+def _prose_pieces(text, equations, *, normalize=compact):
     pieces = []
     cursor = 0
     for equation in equations:
         start, end = interval(equation)
-        pieces.append(compact(text[cursor:start]))
+        pieces.append(normalize(text[cursor:start]))
         cursor = end
-    return (*pieces, compact(text[cursor:]))
+    return (*pieces, normalize(text[cursor:]))
 
 
 def _caption_texts(text, equations):
@@ -353,20 +354,21 @@ def align_slots(text, equations, element, *, objective=False, tokens=None):
     return results
 
 
-def _prose_runs(parent):
+def _prose_runs(parent, *, strict=False):
     """Yield sibling paragraphs without crossing a non-paragraph element."""
     run = []
     for child in parent:
-        if _hidden(child):
+        if _hidden(child) and not strict:
             continue
-        if _tag(child) == "p":
+        if _tag(child) == "p" and not _hidden(child):
             run.append(child)
-            continue
+            if not strict or not (child.tail or "").strip():
+                continue
         if run:
             yield run
             run = []
-        if _tag(child) not in {"aside", "figure", "figcaption", "table", "caption"}:
-            yield from _prose_runs(child)
+        if _tag(child) not in {"p", "aside", "figure", "figcaption", "table", "caption"} and not _hidden(child):
+            yield from _prose_runs(child, strict=strict)
     if run:
         yield run
 
@@ -435,6 +437,148 @@ def _locate_prose_slot(windows, left, right, length):
         if not opaque or (len(gap) == 1 and isinstance(opaque[0], _Opaque)
                           and opaque[0].node.tag == MATHML + "math"):
             return index, start, end, gap
+
+
+def _exact_prose_windows(bodies, anchors):
+    """Index full sibling paragraph sequences by their exact prose and native math slots."""
+    contexts = defaultdict(list)
+    for anchor, equations in anchors:
+        pieces = _prose_pieces(anchor["text"], equations)
+        if any(pieces):
+            contexts[BARRIER.join(pieces)].append((anchor, equations))
+    if not contexts:
+        return {}
+    keys = sorted(contexts)
+    longest = max(map(len, keys))
+    matches = defaultdict(list)
+    for body in bodies:
+        for run in _prose_runs(body, strict=True):
+            paragraphs = []
+            for paragraph in run:
+                tokens = list(_stream(paragraph, identify=True))
+                significant = [char for char, _ in tokens if not char.isspace()
+                               and not (isinstance(char, _Opaque) and _tag(char.node) == "br")]
+                usable = significant and all(
+                    char != BARRIER or isinstance(char, _Opaque) and char.node.tag == MATHML + "math"
+                    for char in significant
+                )
+                paragraphs.append(("".join(significant) if usable else "", tokens))
+            for start in range(len(run)):
+                key = ""
+                for end in range(start, len(run)):
+                    part = paragraphs[end][0]
+                    if not part or len(key) + len(part) > longest:
+                        break
+                    key += part
+                    candidate = bisect_left(keys, key)
+                    if candidate == len(keys) or not keys[candidate].startswith(key):
+                        break
+                    if keys[candidate] == key and len(matches[key]) < 2:
+                        matches[key].append((run[start:end + 1], paragraphs[start:end + 1]))
+
+    unique = [(*contexts[key][0], *found[0]) for key, found in matches.items()
+              if len(found) == len(contexts[key]) == 1]
+    claims = Counter(paragraph for _, _, run, _ in unique for paragraph in run)
+    results = {}
+    for anchor, equations, run, paragraphs in unique:
+        if len(run) < 2 or any(claims[paragraph] != 1 for paragraph in run):
+            continue
+        tokens = []
+        for _, paragraph_tokens in paragraphs:
+            if tokens:
+                tokens.append((" ", ()))
+            tokens.extend(paragraph_tokens)
+        match = align_slots(anchor["text"], equations, None, objective=True, tokens=tokens)
+        if match is not None:
+            results.update((equation["id"], verdict) for equation, verdict in zip(equations, match))
+    return results
+
+
+def _wrapped_piece(piece):
+    """Match literal prose, recovering a word divided at a physical paragraph edge."""
+    parts = re.findall(r"[^\W\d_]+| +|.", piece)
+    return re.compile("".join(
+        r"[ \n]" if part == " " else
+        r"(?:-?\n)?".join(map(re.escape, part)) if part.isalpha() else
+        re.escape(part) for part in parts
+    ))
+
+
+def _text_window_paths(text, start, pieces, patterns, boundaries):
+    """Enumerate up to two different placements using prose and paragraph edges alone."""
+    @lru_cache(maxsize=None)
+    def paths(index, position):
+        found = patterns[index].match(text, position)
+        if found is None:
+            return ()
+        end = found.end()
+        if index == len(pieces) - 1:
+            return ((end, ()),) if end in boundaries else ()
+        line_end = text.find("\n", end)
+        if line_end == -1:
+            line_end = len(text)
+        left_space = pieces[index].endswith(" ")
+        right_space = pieces[index + 1].startswith(" ")
+        slots = []
+        for stop in range(end, line_end + 1):
+            if (left_space and (stop == end or text[end] != " ")
+                or right_space and (stop == end or text[stop - 1] != " ")):
+                continue
+            for finish, tail in paths(index + 1, stop):
+                slots.append((finish, ((end, stop), *tail)))
+                if len(slots) == 2:
+                    return tuple(slots)
+        return tuple(slots)
+
+    return paths(0, start)
+
+
+def _text_prose_windows(bodies, anchors):
+    """Locate textual formula gaps only within a unique whole prose paragraph."""
+    contexts = defaultdict(list)
+    for anchor, equations in anchors:
+        pieces = _prose_pieces(anchor["text"], equations, normalize=lambda part: re.sub(
+            r"\s+", " ", unicodedata.normalize("NFC", part)))
+        if all(piece.strip() for piece in pieces) and _phrase(pieces[0], left=True) and _phrase(pieces[-1], left=False):
+            contexts[tuple(map(compact, pieces))].append((pieces, equations))
+    templates = [(context, pieces, equations, tuple(_wrapped_piece(piece.strip()) for piece in pieces))
+                 for context, entries in contexts.items() for pieces, equations in entries]
+    matches = defaultdict(list)
+    claims = Counter()
+    for body in bodies:
+        for run in _prose_runs(body, strict=True):
+            # Keep empty and opaque paragraphs as physical boundaries.
+            tokens, starts, boundaries = [], [], set()
+            for paragraph in run:
+                value, part, _ = _prose_window([paragraph])
+                starts.append(len(tokens))
+                tokens.extend(part[:len(value.rstrip())] or [(BARRIER, ())])
+                boundaries.add(len(tokens))
+                tokens.append(("\n", ()))
+            text = "".join(char for char, _ in tokens)
+            for context, pieces, equations, patterns in templates:
+                for index, start in enumerate(starts):
+                    if not patterns[0].match(text, start):
+                        continue
+                    for end, slots in _text_window_paths(text, start, pieces, patterns, boundaries):
+                        paragraphs = run[index:bisect_left(starts, end)]
+                        claims.update(paragraphs)
+                        if len(matches[context]) < 2:
+                            matches[context].append((equations, paragraphs, [
+                                [(char, roles) for char, roles in tokens[low:high] if not char.isspace()]
+                                for low, high in slots
+                            ]))
+    results = {}
+    for context, found in matches.items():
+        if len(found) != 1 or len(contexts[context]) != 1:
+            continue
+        equations, paragraphs, gaps = found[0]
+        if all(claims[paragraph] == 1 for paragraph in paragraphs):
+            for equation, gap in zip(equations, gaps):
+                if (len(gap) <= max(24, len(compact(equation["text"])) * 3)
+                    and all(char != BARRIER for char, _ in gap)):
+                    results[equation["id"]] = {"placement": bool(gap), **compare_slot(gap, equation)}
+    return results
 
 
 def table_identity_text(text):
@@ -627,7 +771,8 @@ def _card_cells(spine, nodes):
     return results
 
 
-def score_placements(epub_path, effective_graph, *, objective=False):
+def score_placements(epub_path, effective_graph, *, objective=False, exact_prose_windows=False,
+                     text_prose_windows=False):
     """Score effective inline spans against exact prose/caption or table-cell locations."""
     nodes = {row["id"]: row for row in effective_graph["nodes"]}
     grouped = defaultdict(list)
@@ -709,6 +854,7 @@ def score_placements(epub_path, effective_graph, *, objective=False):
     results = {}
     pending = set()
     contexts = {}
+    prose_anchors = []
     for (anchor_id, cell), equations in grouped.items():
         anchor = nodes[anchor_id]
         equations.sort(key=interval)
@@ -772,6 +918,8 @@ def score_placements(epub_path, effective_graph, *, objective=False):
                 if equation["id"] in merged_cells(anchor_id):
                     results[equation["id"]] = merged_cells(anchor_id)[equation["id"]]
         if objective and cell is None and anchor["kind"] == "paragraph":
+            if exact_prose_windows or text_prose_windows:
+                prose_anchors.append((anchor, equations))
             for equation, context in zip(equations, _context_pairs(title, equations)):
                 if all(context):
                     contexts[equation["id"]] = context
@@ -792,6 +940,12 @@ def score_placements(epub_path, effective_graph, *, objective=False):
                             or (start, end) == (other_start, other_end))
                        for other, (other_index, other_start, other_end, _) in located.items()):
                 results[key] = {"placement": bool(gap), **compare_slot(gap, nodes[key])}
+    for enabled, locate in ((exact_prose_windows, _exact_prose_windows),
+                            (text_prose_windows, _text_prose_windows)):
+        if enabled and prose_anchors:
+            for key, verdict in locate(bodies, prose_anchors).items():
+                if all(value is None for value in results[key].values()):
+                    results[key] = verdict
     return results
 
 

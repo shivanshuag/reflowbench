@@ -116,3 +116,12 @@ The [new selection](prospective20-selection.json) records source URLs and hashes
 | VM-045 | High | `plos-one-0337893`, e001–002, e004 and e053 | Subscripts flatten in the first two formulas, a subtraction sign joins a subscript in e004, and e053 loses an outer exponent and damages a fraction. | Check script extent, outer exponent and fraction grouping independently. |
 
 Two additional flags in the last paper, e009 and e013, concern valid notation. They are benchmark discrepancies. See the [frozen comparison](prospective20.md).
+
+## Follow-up reading audit
+
+The [audit](reading-audit.md) also detected the stored strip in VM-008. The matching region covers 16.1% of the source equation’s ink.
+
+| ID | Severity | Example | Observation | Follow-up |
+| --- | --- | --- | --- | --- |
+| VM-046 | High | `plos-one-0315512` | Six passages match only after ignoring case. For example, italic `gyrA` in the source becomes `GYRA` in the EPUB markup. | Preserve the original capitalization independently of italic styling and verify against the printed page. |
+| VM-047 | High | Shared prospective titles | Ten titles overflow at 360 px at both text sizes. Seven overflow at 800 px with doubled text. Across all tested Vermicell settings, 565 of 982 outside text runs look like URLs and 130 are classified as table content. | Inspect line breaking for long links and table sizing. Check doubled text at both widths and retain the full selectable content. |

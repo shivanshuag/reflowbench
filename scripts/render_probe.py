@@ -60,7 +60,7 @@ def package(archive):
     return members, spine
 
 
-def render(paths, chrome, proof=None):
+def render(paths, chrome, proof=None, *, attribute_text_overflow=False):
     with ExitStack() as stack:
         books = []
         for path in paths:
@@ -110,6 +110,8 @@ def render(paths, chrome, proof=None):
         }
         if proof:
             proof.mkdir(parents=True, exist_ok=True)
+        if attribute_text_overflow:
+            config["attributeTextOverflow"] = True
         result = subprocess.run(
             ["node", str(Path(__file__).with_suffix(".mjs"))], input=json.dumps(config),
             check=False, capture_output=True, text=True, timeout=1800,
@@ -146,7 +148,7 @@ def run(args):
                 paths.append(epub)
                 pending.append(row)
         rows.append({"id": identifier, "tools": tools})
-    result = render(paths, args.chrome, args.proof)
+    result = render(paths, args.chrome, args.proof, attribute_text_overflow=args.attribute_text_overflow)
     for row, observation in zip(pending, result["books"], strict=True):
         row["observations"] = observation
     for row in rows:
@@ -170,5 +172,7 @@ if __name__ == "__main__":
     parser.add_argument("--runs", type=Path, default=Path("work/pilot50"))
     parser.add_argument("--chrome", default="google-chrome")
     parser.add_argument("--proof", type=Path)
+    parser.add_argument("--attribute-text-overflow", action="store_true",
+                        help="Count out-of-viewport text runs by element category")
     parser.add_argument("--out", type=Path, required=True)
     run(parser.parse_args())

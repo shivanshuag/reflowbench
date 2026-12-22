@@ -178,6 +178,40 @@ class RenderProbeTests(unittest.TestCase):
         self.assertGreater(bad[0]["counts"]["text_runs_under_12_css_px"], 0)
         self.assertEqual(bad[1]["counts"]["text_runs_under_12_css_px"], 0)
 
+    @unittest.skipUnless(os.environ.get("REFLOWBENCH_BROWSER_TESTS"), "opt-in Chromium control")
+    def test_browser_attributes_only_outside_runs_to_fixed_categories(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "categories.epub"
+            fixture(path, """
+                <p>Inside viewport</p>
+                <div class="local"><p class="outside">Local scroll only</p></div>
+                <div class="outside">
+                    <h2><span>https://example.invalid/heading</span></h2>
+                    <p><a href="#hidden-target"><span>Link label</span></a></p>
+                    <p><a href="#hidden-target">https://example.invalid/linked</a></p>
+                    <p>See www.example.invalid/plain for details</p>
+                    <table><tr><td><span>Table cell</span></td></tr></table>
+                    <pre><span>Code listing</span></pre>
+                    <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>
+                    <figure><figcaption>Caption text</figcaption></figure>
+                    <ul><li><span>List entry</span></li></ul>
+                    <p id="hidden-target">Ordinary text</p>
+                </div>""",
+                ".outside { position: relative; left: 850px; }"
+                ".local { overflow-x: auto; width: 100px; }")
+            default, = render([path], "google-chrome")["books"]
+            attributed, = render([path], "google-chrome", attribute_text_overflow=True)["books"]
+
+        for plain, detailed in zip(default, attributed, strict=True):
+            self.assertNotIn("text_overflow_categories", plain)
+            self.assertEqual(plain["counts"], detailed["counts"])
+            categories = detailed["text_overflow_categories"]
+            self.assertEqual(categories, {"heading": 1, "link": 1, "url": 2, "table": 1,
+                                          "code": 1, "math": 1, "caption": 1, "list_item": 1,
+                                          "svg_text": 0, "ordinary_text": 1})
+            self.assertEqual(sum(categories.values()), detailed["counts"]["text_runs_outside_viewport"])
+            self.assertEqual(detailed["counts"]["text_runs_local_scroll"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,10 +1,10 @@
 """Check source prose boundaries and required order in the EPUB spine."""
 
 from bisect import bisect_left, bisect_right
-from collections import Counter, defaultdict
+from collections import defaultdict
 import re
 
-from .content_alignment import align
+from .content_alignment import _occurrences, align
 from .epub import _BLOCK, _hidden, _label, _tag
 from .semantic_score import _note, _noteref, _read, placement_order
 
@@ -55,14 +55,14 @@ def _compact(text):
     return re.sub(r"\s+", "", text)
 
 
-def _boundary_witnesses(blocks, parts):
+def _boundary_witnesses(blocks, boundaries, parts):
     """Find unique exact local context on both sides of a structural break."""
     sources = [(identifier, [_compact(line) for line in lines])
                for identifier, lines in parts.items()]
-    witnesses = Counter()
+    witnesses = defaultdict(set)
     compact_blocks = [_compact(block) for block in blocks]
     output = "".join(compact_blocks)
-    for a, b in zip(compact_blocks, compact_blocks[1:]):
+    for boundary, a, b in zip(boundaries, compact_blocks, compact_blocks[1:]):
         # Some PDF converters retain a visible line-end hyphen inside a word.
         leads = {a[-CONTEXT:]}
         if a.endswith("-") and len(a) > CONTEXT:
@@ -76,7 +76,7 @@ def _boundary_witnesses(blocks, parts):
                 for _ in range(line.count(phrase))]
         observed = {lead + tails for lead in leads if lead + tails in output}
         if len(hits) == 1 and sum(output.count(phrase) for phrase in observed) == 1:
-            witnesses[hits[0]] += 1
+            witnesses[hits[0]].add(boundary)
     return witnesses
 
 
@@ -118,7 +118,7 @@ def _source_parts(units, permitted_breaks):
 
 
 def score_flow(epub_path, graph, permitted_breaks=None, *, placement_rules=None, placement_evidence=False,
-               strict_evidence=False):
+               strict_evidence=False, include_passages=False, observed_passages=None):
     """Count prose units with verified flow, confirmed defects or unknown status."""
     units = [node for node in graph["nodes"] if node["kind"] in PROSE]
     parts = _source_parts(units, permitted_breaks or {})
@@ -132,7 +132,7 @@ def score_flow(epub_path, graph, permitted_breaks=None, *, placement_rules=None,
     # unambiguous, complete match; split failures can also use local witnesses.
     spans = {match["id"]: match for match in matches
              if match["method"] in {"exact", "whitespace"}}
-    witnessed = _boundary_witnesses(blocks, parts)
+    witnessed = _boundary_witnesses(blocks, boundaries, parts)
     splits = set(witnessed)
     locations = defaultdict(list)
     by_id = {unit["id"]: unit for unit in units}
@@ -154,8 +154,12 @@ def score_flow(epub_path, graph, permitted_breaks=None, *, placement_rules=None,
             for portion in portions[:-1]:
                 offset += len(portion)
                 observed_breaks.add(offset)
-            if observed_breaks - expected_breaks:
+            unexpected = observed_breaks - expected_breaks
+            if unexpected:
                 splits.add(identifier)
+                for boundary, offset in zip(boundaries[first:last], sorted(observed_breaks), strict=True):
+                    if offset in unexpected:
+                        witnessed[identifier].add(boundary)
         for block in range(first, last + 1):
             locations[block].append(identifier)
     merges = set()
@@ -175,7 +179,7 @@ def score_flow(epub_path, graph, permitted_breaks=None, *, placement_rules=None,
     inversions = _required_inversions(edges, spans)
     failed = splits | merged | {identifier for pair in inversions for identifier in pair}
     passed = spans.keys() - failed
-    return {
+    result = {
         "expected": len(units),
         "passed": len(passed),
         "failed": len(failed),
@@ -185,3 +189,27 @@ def score_flow(epub_path, graph, permitted_breaks=None, *, placement_rules=None,
         "inversions": len(inversions),
         **placement,
     }
+
+    if include_passages:
+        result["passages"] = {
+            identifier: {
+                "status": "passed" if identifier in passed else "failed" if identifier in failed else "unknown",
+                "split": identifier in splits,
+            }
+            for identifier in by_id
+        }
+        if observed_passages is not None:
+            for identifier, row in result["passages"].items():
+                observed = _label(observed_passages.get(identifier, "").replace("\u00ad", ""))
+                occurrences = list(_occurrences(observed, text)) if observed else []
+                if len(occurrences) != 1:
+                    row.update(status="unknown", split=False)
+                    continue
+                start, end = occurrences[0]
+                match = spans.get(identifier)
+                row["split"] = any(start < boundary < end
+                                   for boundary in witnessed.get(identifier, ()))
+                same_match = match and (start, end) == (match["start"], match["end"])
+                if not row["split"] and not same_match:
+                    row["status"] = "unknown"
+    return result

@@ -1,5 +1,7 @@
 # Blind spot checks on the mathematics paper
 
+The [follow-up audit](reading-audit.md) revisits these results with additional checks. The original findings below are preserved.
+
 The task was to find discrepancies between automated measurements and what a reader could see. The sample was chosen to investigate difficult cases. It cannot estimate accuracy across the corpus.
 
 A fresh model reviewer compared PDF pages 2, 6 and 8 with numbered EPUB screenshots without access to converter names, code or scores. A second reviewer independently checked the derivative and the large display in the second output. The numbered outputs were PyMuPDF, Vermicell and Calibre in that order. Most screenshots used Chromium at 800 CSS pixels and normal text size. The Calibre display used MuPDF because the Chromium text locator could not isolate its label. An item outside the frame remained unknown. These reviews are development evidence. Routine scoring requires no model calls.

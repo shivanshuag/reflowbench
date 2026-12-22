@@ -1,5 +1,7 @@
 # What happened on 20 new PDFs?
 
+The [follow-up audit](reading-audit.md) revisits these results with additional checks. The original findings below are preserved.
+
 **Vermicell kept the most paragraphs together on the 11 books all tools returned. It also declined nine of the ten bilingual books, and its output failed the most screen-fit checks on the shared set.** The experiment measures specific reading tasks. It cannot establish an overall ranking.
 
 The [20 new PDFs](prospective20-selection.json) comprise ten bilingual Storybooks Canada editions and ten PLOS ONE papers. Their PDF hashes are distinct from each other and from the original 252 candidates. The ten stories were reserved before conversion. The articles were chosen from nearby article numbers using publisher availability and source table and formula counts. The sample is deliberately difficult and comes from just two publishers. For a wider range of publishers see the separate [historical replay](validation20.md).
