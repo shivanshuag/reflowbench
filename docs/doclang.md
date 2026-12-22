@@ -78,3 +78,5 @@ The paper contains 218 inline formulas and 23 display formulas. All 241 projecte
 XML follows physical pages, with the graph's order constraints applied within each page. One constraint crosses pages in reverse. In the paper the competing-interest statement on page 2 precedes the abstract heading on page 1 in the editorial graph. The graph preserves this rule for scoring. XML sequence by itself would give a different order.
 
 The [parity script](../scripts/doclang_parity.py) compares both the original and restored inputs with the published [semantic](semantic5.json), [content](layer-content5.json), [object](layer-objects5.json), [effective](effective5.json), and [reading](reading5.json) reports. It reuses the pinned converter artifacts, rendering observations, and reader decisions. It tests preservation of the benchmark results. It does not run converters or conduct another independent review.
+
+The [five-document placement review](placement5.md) adds optional, source-bound alternatives and checks for missing content and incorrect order.

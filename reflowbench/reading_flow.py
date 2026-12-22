@@ -6,7 +6,7 @@ import re
 
 from .content_alignment import align
 from .epub import _BLOCK, _hidden, _label, _tag
-from .semantic_score import _note, _noteref, _read
+from .semantic_score import _note, _noteref, _read, placement_order
 
 
 PROSE = {"paragraph", "lead"}
@@ -35,8 +35,7 @@ def _fragments(node, chunks, current):
         current.clear()
 
 
-def _spine(path):
-    roots, _ = _read(path)
+def _spine(roots):
     blocks = []
     for body in roots.values():
         chunks, current = [], []
@@ -118,11 +117,12 @@ def _source_parts(units, permitted_breaks):
     return parts
 
 
-def score_flow(epub_path, graph, permitted_breaks=None):
+def score_flow(epub_path, graph, permitted_breaks=None, *, placement_rules=None):
     """Count prose units with verified flow, confirmed defects or unknown status."""
     units = [node for node in graph["nodes"] if node["kind"] in PROSE]
     parts = _source_parts(units, permitted_breaks or {})
-    blocks, boundaries = _spine(epub_path)
+    roots, _ = _read(epub_path)
+    blocks, boundaries = _spine(roots)
     text = " ".join(blocks)
     normalized = [{"id": unit["id"], "text": _label(unit["text"].replace("\u00ad", ""))}
                   for unit in units]
@@ -165,7 +165,11 @@ def score_flow(epub_path, graph, permitted_breaks=None):
             if by_id[second].get("continuation_of") != first:
                 merges.add((first, second))
                 merged.update((first, second))
-    inversions = _required_inversions(graph["order"], spans)
+    edges = graph["order"]
+    placement = {}
+    if placement_rules is not None:
+        edges, placement["placement_order"] = placement_order(roots, graph, placement_rules)
+    inversions = _required_inversions(edges, spans)
     failed = splits | merged | {identifier for pair in inversions for identifier in pair}
     passed = spans.keys() - failed
     return {
@@ -176,4 +180,5 @@ def score_flow(epub_path, graph, permitted_breaks=None):
         "splits": len(splits),
         "merges": len(merges),
         "inversions": len(inversions),
+        **placement,
     }

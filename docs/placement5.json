@@ -1,0 +1,988 @@
+{
+  "baseline_sha256": "22444ecbd6520411baf95113440cdc5a3c92786fa17ddb50089db2aa239eb979",
+  "controls": {
+    "civic-qld-banana": {
+      "alternatives": 1,
+      "body_deletions": 1,
+      "body_reversals": 1,
+      "deletions": 1,
+      "dislocations": 1,
+      "reversals": 1,
+      "shared_slots": 0,
+      "stationary_reversals": 1
+    },
+    "civic-wmde-cc-guide": {
+      "alternatives": 2,
+      "body_deletions": 1,
+      "body_reversals": 1,
+      "deletions": 2,
+      "dislocations": 1,
+      "reversals": 1,
+      "shared_slots": 0,
+      "stationary_reversals": 1
+    },
+    "hal-licenses-slides-fr": {
+      "alternatives": 1,
+      "body_deletions": 1,
+      "body_reversals": 1,
+      "deletions": 1,
+      "dislocations": 1,
+      "reversals": 0,
+      "shared_slots": 0,
+      "stationary_reversals": 1
+    },
+    "plos-one-0337884": {
+      "alternatives": 4,
+      "body_deletions": 1,
+      "body_reversals": 1,
+      "deletions": 4,
+      "dislocations": 2,
+      "reversals": 1,
+      "shared_slots": 1,
+      "stationary_reversals": 1
+    },
+    "sbc-0087-ar-en": {
+      "alternatives": 0,
+      "body_deletions": 2,
+      "body_reversals": 2,
+      "deletions": 0,
+      "dislocations": 0,
+      "reversals": 0,
+      "shared_slots": 0,
+      "stationary_reversals": 0
+    }
+  },
+  "documents": {
+    "civic-qld-banana": {
+      "calibre": {
+        "member_text": [
+          {
+            "matched": 1,
+            "missing_selectable": 1
+          }
+        ],
+        "original_flow": {
+          "expected": 9,
+          "failed": 5,
+          "inversions": 0,
+          "merges": 1,
+          "passed": 1,
+          "splits": 3,
+          "unknown": 3
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 3,
+          "coverage": 0.25,
+          "eligible": 12,
+          "matched": 3,
+          "reference_edges": 45
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 1
+            }
+          ],
+          "unmatched_members": 1,
+          "unresolved": 1
+        },
+        "reviewed_flow": {
+          "expected": 9,
+          "failed": 5,
+          "inversions": 0,
+          "merges": 1,
+          "passed": 1,
+          "splits": 3,
+          "unknown": 3
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 3,
+          "coverage": 0.25,
+          "eligible": 12,
+          "matched": 3,
+          "reference_edges": 45
+        },
+        "selectable_text": {
+          "expected": 44,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 23,
+          "surplus_candidates": 5,
+          "unknown": 21
+        },
+        "status": "returned"
+      },
+      "pymupdf": {
+        "member_text": [
+          {
+            "matched": 1,
+            "missing_selectable": 1
+          }
+        ],
+        "original_flow": {
+          "expected": 9,
+          "failed": 7,
+          "inversions": 1,
+          "merges": 0,
+          "passed": 2,
+          "splits": 6,
+          "unknown": 0
+        },
+        "original_order": {
+          "accuracy": null,
+          "comparable": 0,
+          "coverage": 0.0,
+          "eligible": 12,
+          "matched": 0,
+          "reference_edges": 45
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 1
+            }
+          ],
+          "unmatched_members": 1,
+          "unresolved": 1
+        },
+        "reviewed_flow": {
+          "expected": 9,
+          "failed": 7,
+          "inversions": 1,
+          "merges": 0,
+          "passed": 2,
+          "splits": 6,
+          "unknown": 0
+        },
+        "reviewed_order": {
+          "accuracy": null,
+          "comparable": 0,
+          "coverage": 0.0,
+          "eligible": 12,
+          "matched": 0,
+          "reference_edges": 45
+        },
+        "selectable_text": {
+          "expected": 44,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 36,
+          "surplus_candidates": 2,
+          "unknown": 8
+        },
+        "status": "returned"
+      },
+      "vermicell": {
+        "member_text": [
+          {
+            "matched": 1,
+            "missing_selectable": 1
+          }
+        ],
+        "original_flow": {
+          "expected": 9,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 0,
+          "splits": 0,
+          "unknown": 9
+        },
+        "original_order": {
+          "accuracy": null,
+          "comparable": 0,
+          "coverage": 0.0,
+          "eligible": 12,
+          "matched": 0,
+          "reference_edges": 45
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 1
+            }
+          ],
+          "unmatched_members": 1,
+          "unresolved": 1
+        },
+        "reviewed_flow": {
+          "expected": 9,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 0,
+          "splits": 0,
+          "unknown": 9
+        },
+        "reviewed_order": {
+          "accuracy": null,
+          "comparable": 0,
+          "coverage": 0.0,
+          "eligible": 12,
+          "matched": 0,
+          "reference_edges": 45
+        },
+        "selectable_text": {
+          "expected": 44,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 29,
+          "surplus_candidates": 30,
+          "unknown": 15
+        },
+        "status": "returned"
+      }
+    },
+    "civic-wmde-cc-guide": {
+      "calibre": {
+        "member_text": [
+          {
+            "matched": 3,
+            "missing_selectable": 1
+          }
+        ],
+        "original_flow": {
+          "expected": 78,
+          "failed": 2,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 52,
+          "splits": 2,
+          "unknown": 24
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 39,
+          "coverage": 0.4875,
+          "eligible": 80,
+          "matched": 39,
+          "reference_edges": 100
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 0
+            }
+          ],
+          "unmatched_members": 0,
+          "unresolved": 1
+        },
+        "reviewed_flow": {
+          "expected": 78,
+          "failed": 2,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 52,
+          "splits": 2,
+          "unknown": 24
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 39,
+          "coverage": 0.4875,
+          "eligible": 80,
+          "matched": 39,
+          "reference_edges": 100
+        },
+        "selectable_text": {
+          "expected": 110,
+          "failed": 14,
+          "furniture_candidates": 0,
+          "passed": 84,
+          "surplus_candidates": 0,
+          "unknown": 12
+        },
+        "status": "returned"
+      },
+      "pymupdf": {
+        "member_text": [
+          {
+            "matched": 3,
+            "missing_selectable": 1
+          }
+        ],
+        "original_flow": {
+          "expected": 78,
+          "failed": 73,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 73,
+          "unknown": 0
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 78,
+          "coverage": 0.975,
+          "eligible": 80,
+          "matched": 78,
+          "reference_edges": 100
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 1,
+          "invalid": 0,
+          "rules": [
+            {
+              "index": 0,
+              "status": "canonical",
+              "unmatched_members": 0
+            }
+          ],
+          "unmatched_members": 0,
+          "unresolved": 0
+        },
+        "reviewed_flow": {
+          "expected": 78,
+          "failed": 73,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 73,
+          "unknown": 0
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 78,
+          "coverage": 0.975,
+          "eligible": 80,
+          "matched": 78,
+          "reference_edges": 100
+        },
+        "selectable_text": {
+          "expected": 110,
+          "failed": 0,
+          "furniture_candidates": 19,
+          "passed": 109,
+          "surplus_candidates": 0,
+          "unknown": 1
+        },
+        "status": "returned"
+      },
+      "vermicell": {
+        "member_text": [
+          {
+            "matched": 4,
+            "missing_selectable": 0
+          }
+        ],
+        "original_flow": {
+          "expected": 78,
+          "failed": 1,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 58,
+          "splits": 1,
+          "unknown": 19
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 47,
+          "coverage": 0.5875,
+          "eligible": 80,
+          "matched": 47,
+          "reference_edges": 100
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 0
+            }
+          ],
+          "unmatched_members": 0,
+          "unresolved": 1
+        },
+        "reviewed_flow": {
+          "expected": 78,
+          "failed": 1,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 58,
+          "splits": 1,
+          "unknown": 19
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 47,
+          "coverage": 0.5875,
+          "eligible": 80,
+          "matched": 47,
+          "reference_edges": 100
+        },
+        "selectable_text": {
+          "expected": 110,
+          "failed": 9,
+          "furniture_candidates": 0,
+          "passed": 83,
+          "surplus_candidates": 0,
+          "unknown": 18
+        },
+        "status": "returned"
+      }
+    },
+    "hal-licenses-slides-fr": {
+      "calibre": {
+        "member_text": [
+          {
+            "matched": 1,
+            "missing_selectable": 0
+          }
+        ],
+        "original_flow": {
+          "expected": 7,
+          "failed": 5,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 2,
+          "splits": 5,
+          "unknown": 0
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 6,
+          "coverage": 0.6666666666666666,
+          "eligible": 9,
+          "matched": 6,
+          "reference_edges": 27
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 1
+            }
+          ],
+          "unmatched_members": 1,
+          "unresolved": 1
+        },
+        "reviewed_flow": {
+          "expected": 7,
+          "failed": 5,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 2,
+          "splits": 5,
+          "unknown": 0
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 6,
+          "coverage": 0.6666666666666666,
+          "eligible": 9,
+          "matched": 6,
+          "reference_edges": 27
+        },
+        "selectable_text": {
+          "expected": 25,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 20,
+          "surplus_candidates": 0,
+          "unknown": 5
+        },
+        "status": "returned"
+      },
+      "pymupdf": {
+        "member_text": [
+          {
+            "matched": 1,
+            "missing_selectable": 0
+          }
+        ],
+        "original_flow": {
+          "expected": 7,
+          "failed": 6,
+          "inversions": 2,
+          "merges": 0,
+          "passed": 1,
+          "splits": 4,
+          "unknown": 0
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 2,
+          "coverage": 0.2222222222222222,
+          "eligible": 9,
+          "matched": 2,
+          "reference_edges": 27
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 1
+            }
+          ],
+          "unmatched_members": 1,
+          "unresolved": 1
+        },
+        "reviewed_flow": {
+          "expected": 7,
+          "failed": 6,
+          "inversions": 2,
+          "merges": 0,
+          "passed": 1,
+          "splits": 4,
+          "unknown": 0
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 2,
+          "coverage": 0.2222222222222222,
+          "eligible": 9,
+          "matched": 2,
+          "reference_edges": 27
+        },
+        "selectable_text": {
+          "expected": 25,
+          "failed": 1,
+          "furniture_candidates": 0,
+          "passed": 17,
+          "surplus_candidates": 1,
+          "unknown": 7
+        },
+        "status": "returned"
+      },
+      "vermicell": {
+        "member_text": [
+          {
+            "matched": 0,
+            "missing_selectable": 1
+          }
+        ],
+        "original_flow": {
+          "expected": 7,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 6,
+          "splits": 0,
+          "unknown": 1
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 7,
+          "coverage": 0.7777777777777778,
+          "eligible": 9,
+          "matched": 7,
+          "reference_edges": 27
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 1
+            }
+          ],
+          "unmatched_members": 1,
+          "unresolved": 1
+        },
+        "reviewed_flow": {
+          "expected": 7,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 6,
+          "splits": 0,
+          "unknown": 1
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 7,
+          "coverage": 0.7777777777777778,
+          "eligible": 9,
+          "matched": 7,
+          "reference_edges": 27
+        },
+        "selectable_text": {
+          "expected": 25,
+          "failed": 0,
+          "furniture_candidates": 0,
+          "passed": 13,
+          "surplus_candidates": 0,
+          "unknown": 12
+        },
+        "status": "returned"
+      }
+    },
+    "plos-one-0337884": {
+      "calibre": {
+        "member_text": [
+          {
+            "matched": 3,
+            "missing_selectable": 5
+          },
+          {
+            "matched": 0,
+            "missing_selectable": 1
+          }
+        ],
+        "original_flow": {
+          "expected": 55,
+          "failed": 21,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 18,
+          "splits": 21,
+          "unknown": 16
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 15,
+          "coverage": 0.2,
+          "eligible": 75,
+          "matched": 15,
+          "reference_edges": 120
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 5
+            },
+            {
+              "index": 1,
+              "status": "unresolved",
+              "unmatched_members": 1
+            }
+          ],
+          "unmatched_members": 6,
+          "unresolved": 2
+        },
+        "reviewed_flow": {
+          "expected": 55,
+          "failed": 21,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 18,
+          "splits": 21,
+          "unknown": 16
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 15,
+          "coverage": 0.2,
+          "eligible": 75,
+          "matched": 15,
+          "reference_edges": 120
+        },
+        "selectable_text": {
+          "expected": 110,
+          "failed": 4,
+          "furniture_candidates": 0,
+          "passed": 56,
+          "surplus_candidates": 3,
+          "unknown": 50
+        },
+        "status": "returned"
+      },
+      "pymupdf": {
+        "member_text": [
+          {
+            "matched": 4,
+            "missing_selectable": 4
+          },
+          {
+            "matched": 1,
+            "missing_selectable": 0
+          }
+        ],
+        "original_flow": {
+          "expected": 55,
+          "failed": 36,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 11,
+          "splits": 36,
+          "unknown": 8
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 17,
+          "coverage": 0.22666666666666666,
+          "eligible": 75,
+          "matched": 17,
+          "reference_edges": 120
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 1,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 3
+            },
+            {
+              "index": 1,
+              "status": "invalid",
+              "unmatched_members": 0
+            }
+          ],
+          "unmatched_members": 3,
+          "unresolved": 1
+        },
+        "reviewed_flow": {
+          "expected": 55,
+          "failed": 36,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 11,
+          "splits": 36,
+          "unknown": 8
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 17,
+          "coverage": 0.22666666666666666,
+          "eligible": 75,
+          "matched": 17,
+          "reference_edges": 120
+        },
+        "selectable_text": {
+          "expected": 110,
+          "failed": 3,
+          "furniture_candidates": 0,
+          "passed": 71,
+          "surplus_candidates": 2,
+          "unknown": 36
+        },
+        "status": "returned"
+      },
+      "vermicell": {
+        "member_text": [
+          {
+            "matched": 6,
+            "missing_selectable": 2
+          },
+          {
+            "matched": 1,
+            "missing_selectable": 0
+          }
+        ],
+        "original_flow": {
+          "expected": 55,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 43,
+          "splits": 0,
+          "unknown": 12
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 31,
+          "coverage": 0.41333333333333333,
+          "eligible": 75,
+          "matched": 31,
+          "reference_edges": 120
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 1,
+          "rules": [
+            {
+              "index": 0,
+              "status": "unresolved",
+              "unmatched_members": 2
+            },
+            {
+              "index": 1,
+              "status": "invalid",
+              "unmatched_members": 0
+            }
+          ],
+          "unmatched_members": 2,
+          "unresolved": 1
+        },
+        "reviewed_flow": {
+          "expected": 55,
+          "failed": 0,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 43,
+          "splits": 0,
+          "unknown": 12
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 31,
+          "coverage": 0.41333333333333333,
+          "eligible": 75,
+          "matched": 31,
+          "reference_edges": 120
+        },
+        "selectable_text": {
+          "expected": 110,
+          "failed": 9,
+          "furniture_candidates": 0,
+          "passed": 77,
+          "surplus_candidates": 1,
+          "unknown": 24
+        },
+        "status": "returned"
+      }
+    },
+    "sbc-0087-ar-en": {
+      "calibre": {
+        "member_text": [],
+        "original_flow": {
+          "expected": 16,
+          "failed": 3,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 3,
+          "unknown": 8
+        },
+        "original_order": {
+          "accuracy": null,
+          "comparable": 0,
+          "coverage": 0.0,
+          "eligible": 1,
+          "matched": 0,
+          "reference_edges": 28
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [],
+          "unmatched_members": 0,
+          "unresolved": 0
+        },
+        "reviewed_flow": {
+          "expected": 16,
+          "failed": 3,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 3,
+          "unknown": 8
+        },
+        "reviewed_order": {
+          "accuracy": null,
+          "comparable": 0,
+          "coverage": 0.0,
+          "eligible": 1,
+          "matched": 0,
+          "reference_edges": 28
+        },
+        "selectable_text": {
+          "expected": 26,
+          "failed": 0,
+          "furniture_candidates": 8,
+          "passed": 15,
+          "surplus_candidates": 4,
+          "unknown": 11
+        },
+        "status": "returned"
+      },
+      "pymupdf": {
+        "member_text": [],
+        "original_flow": {
+          "expected": 16,
+          "failed": 3,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 3,
+          "unknown": 8
+        },
+        "original_order": {
+          "accuracy": 1.0,
+          "comparable": 1,
+          "coverage": 1.0,
+          "eligible": 1,
+          "matched": 1,
+          "reference_edges": 28
+        },
+        "placement_order": {
+          "alternative": 0,
+          "canonical": 0,
+          "invalid": 0,
+          "rules": [],
+          "unmatched_members": 0,
+          "unresolved": 0
+        },
+        "reviewed_flow": {
+          "expected": 16,
+          "failed": 3,
+          "inversions": 0,
+          "merges": 0,
+          "passed": 5,
+          "splits": 3,
+          "unknown": 8
+        },
+        "reviewed_order": {
+          "accuracy": 1.0,
+          "comparable": 1,
+          "coverage": 1.0,
+          "eligible": 1,
+          "matched": 1,
+          "reference_edges": 28
+        },
+        "selectable_text": {
+          "expected": 26,
+          "failed": 0,
+          "furniture_candidates": 16,
+          "passed": 16,
+          "surplus_candidates": 0,
+          "unknown": 10
+        },
+        "status": "returned"
+      },
+      "vermicell": {
+        "status": "refused"
+      }
+    }
+  },
+  "official": false,
+  "placement_review_sha256": "29287fedf03159951e0c30bba8d2c3aa7e32aa11b7c3097ea58e618e37058f0b",
+  "version": 1
+}

@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "documents": {
+    "civic-qld-banana": {
+      "effective_sha256": "7057a453bffa1e983c4a3029e287a9fcb45877296a940a9d64b23354520848ef",
+      "review": "The footer credits are independent of the case studies. Keep the introduction and case headings in sequence, retain references to graphs below, and preserve the association between each case and its evidence.",
+      "groups": [
+        {
+          "members": [
+            "p001-r040",
+            "p001-r041"
+          ],
+          "alternatives": [
+            {
+              "after": "p001-r001",
+              "before": "p001-r002"
+            }
+          ],
+          "reason": "Page 1 places the Department of Agriculture and Fisheries and Queensland Government credits together in a separate footer band below the references. A narrow layout can present those institutional credits together directly under the poster title as a masthead before the abstract."
+        }
+      ]
+    },
+    "civic-wmde-cc-guide": {
+      "effective_sha256": "18de32a52c592de3f52f24caad9899c3ba251d67063d547eaf239ccf16775935",
+      "review": "Page 1 has a separate publisher block. Preserve the key points, the transition to page 2 and the argument through page 12. All eight linked notes already allow placement after the paragraph, at section end or at book end.",
+      "groups": [
+        {
+          "members": [
+            "p001-r0002-6",
+            "p001-r0003-1",
+            "p001-r0004-1",
+            "p001-r0005-1"
+          ],
+          "canonical": {
+            "after": "p001-r0002-4",
+            "before": "p002-r0007-1"
+          },
+          "alternatives": [
+            {
+              "after": "p001-r0001-1",
+              "before": "p001-r0001-2"
+            },
+            {
+              "after": "p012-r0047-3",
+              "before": null
+            }
+          ],
+          "reason": "PDF page 1 groups the publisher’s standalone mission statement with the organization name, contact and registration details, and donation account in the lower publisher area. The source adjudication separates this ordered group from the key-points-to-introduction prose chain. The intact block can follow the title as publisher front matter or follow the final Mythos 3 paragraph as a back-of-book imprint."
+        }
+      ]
+    },
+    "hal-licenses-slides-fr": {
+      "effective_sha256": "d7ea967455dbd28dc901705c69bbe3e2a6111aba75af2a4edd717a42cfaef9d1",
+      "review": "Title and institution share a header band. Preserve the permission grid, key, numbered explanations and contact context. The graphic and key cannot be independently relocated by a text-only match.",
+      "groups": [
+        {
+          "members": [
+            "p001-r001"
+          ],
+          "alternatives": [
+            {
+              "after": "p001-r002",
+              "before": "p001-r003"
+            }
+          ],
+          "reason": "Page 1 places the AgroParisTech wordmark and the document title in the same header band. A narrow layout can give the title first, then the institutional wordmark and date credit, before the announcement."
+        }
+      ]
+    },
+    "plos-one-0337884": {
+      "effective_sha256": "cd24088c8403d3491796c8d293495a8ae8a3470aa36f96d7cd53c4aab399f5d2",
+      "review": "Pages 1 and 2 separate the publication sidebar from the abstract and body. Retain section, bibliography, equation and table order, including Tables 4 and 5 on page 10. Keep callout targets and caption associations. The correspondence note already has three permitted placements.",
+      "groups": [
+        {
+          "members": [
+            "r007",
+            "r008",
+            "r009",
+            "r010",
+            "r011",
+            "r012",
+            "r013",
+            "r014"
+          ],
+          "alternatives": [
+            {
+              "after": "r017",
+              "before": "sec001"
+            }
+          ],
+          "reason": "PDF pages 1–2 place open-access status, citation, editor, publication dates, peer-review history, copyright, data availability and funding together in the left-hand metadata column, separate from the right-hand Abstract and Introduction. Copyright continues across pages 1 and 2 as a single node. The publisher JATS encodes the abstract and declarations as distinct article metadata fields. The complete ordered sidebar block can follow the abstract before the Introduction without interrupting either prose section."
+        },
+        {
+          "members": [
+            "coi001"
+          ],
+          "alternatives": [
+            {
+              "after": "r153",
+              "before": "r154"
+            },
+            {
+              "after": "r017",
+              "before": "sec001"
+            },
+            {
+              "after": "pone.0337884.ref019",
+              "before": null
+            }
+          ],
+          "reason": "The PDF page 2 left margin contains a standalone competing-interests declaration. The publisher JATS identifies it independently as the conflict statement in author notes. After the Author contributions text and before References is a bounded back-matter location for this complete author declaration. The complete statement may also follow the abstract, alone or after the publication details, or appear as the final disclosure after reference 19. These boundaries leave prose and the bibliography uninterrupted."
+        }
+      ]
+    },
+    "sbc-0087-ar-en": {
+      "effective_sha256": "09288cb15869e60a56516e29cf31151d4129092720f071b923d0ae6ff11aea02",
+      "review": "The cover credit carries the language pair and reading level as well as contributor names. The closing credits lack those edition cues. Retain the cover information and the original Arabic then English pair for each scene on pages 2–9, followed by the colophon on page 10. Figures retain their existing placements.",
+      "groups": []
+    }
+  }
+}

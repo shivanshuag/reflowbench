@@ -35,3 +35,5 @@ python -m scripts.reading_pilot replay \
 ```
 
 The replay validates the lock and its inputs, recomputes the automated text and flow checks, and reads the sealed task observations and pinned screen measurements.
+
+The [five-document placement review](placement5.md) adds optional, source-bound alternatives and checks for missing content and incorrect order.

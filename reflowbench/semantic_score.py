@@ -11,6 +11,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from zipfile import BadZipFile, ZipFile
 
+from . import placement
 from .epub import _BLOCK, _EPUB_TYPE, _hidden, _label, _tag, _target, _value
 from .semantic_reference import read, verify_frozen
 
@@ -561,7 +562,13 @@ def _score_order(spine, nodes, edges, skip):
             "coverage": len(comparable) / len(eligible_edges) if eligible_edges else None}
 
 
-def score_epub(epub_path, graph, *, reference_state=None, status=None, exploratory=False):
+def placement_order(roots, graph, rules):
+    blocks = placement.text_blocks(roots.values(), lambda node: _note(node) or _noteref(node))
+    return placement.resolve(graph, rules, blocks)
+
+
+def score_epub(epub_path, graph, *, reference_state=None, status=None, exploratory=False,
+               placement_rules=None):
     """Return aggregate-only scoring for a validated graph and optional frozen state."""
     result = {"version": 1, "id": graph["id"]}
     pending = reference_state is not None and not reference_state["resolved"]
@@ -586,10 +593,12 @@ def score_epub(epub_path, graph, *, reference_state=None, status=None, explorato
     headings = [node for node in raw_headings if not any(spine.inside(node, item) for item in skip)]
     expected = {key: node for key, node in nodes.items() if node["kind"] == "heading"}
     edges = graph["order"]
-    heading_scores, matched = _score_headings(spine, headings, expected, skip, edges)
+    if placement_rules is not None:
+        edges, result["placement_order"] = placement_order(roots, graph, placement_rules)
+    heading_scores, matched = _score_headings(spine, headings, expected, skip, graph["order"])
     return dict(result, status="exploratory" if pending else "scored",
                 notes=notes, headings=heading_scores,
-                toc=_score_toc(spine, navigation, headings, expected, matched, skip, edges),
+                toc=_score_toc(spine, navigation, headings, expected, matched, skip, graph["order"]),
                 main_order=_score_order(spine, nodes, edges, skip))
 
 
