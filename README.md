@@ -6,6 +6,10 @@ paired scoring, a corpus registry, a converter runner, and synthetic
 controls. The synthetic cases check that the scorer detects deliberate
 damage. They provide no ranking of converters.
 
+The [25-document comparison](docs/fresh25.md) shows how often prose, paragraph
+flow and inline math survived in three converters. It reports refusals and
+unknowns alongside an independent sample of PDF and EPUB checks.
+
 The [cross-publisher check](docs/transfer.md) tests the frozen math scorer
 on two new papers and records both successful detections and false alarms.
 

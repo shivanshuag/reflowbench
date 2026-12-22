@@ -136,3 +136,20 @@ The [page 7 comparison](dense-math.md) confirms the k in VM-049 belongs on the c
 | ID | Severity | Example | Observation | Follow-up |
 | --- | --- | --- | --- | --- |
 | VM-051 | High | [iScience article](https://doi.org/10.1016/j.isci.2025.111826), PDF p. 17, source paragraph 81 | The page shows δ with subscript ABC followed by 0.05 and 0.1. The EPUB retains the subscript but substitutes d for δ and prints 0:05 and 0:1. The same character changes appear in the PDF text extraction. | Compare the visible glyphs and the text mapping. Check the effect on nearby numbers, including genuine times and ratios, before changing punctuation handling. |
+
+## Fresh 25-document comparison
+
+Two independent article pages show an extra space after a hyphen in Vermicell
+1053a24. On both pages the PDF renders the compound on one line. PyMuPDF
+extracts a visible hyphen followed by U+00AD at the affected boundary. Check
+how extraction and joining handle adjacent hyphens and discretionary markers.
+The extraction pattern is a clue and does not establish the cause.
+
+| ID | PDF | Visible PDF text | EPUB text | Prose verdict |
+| --- | --- | --- | --- | --- |
+| VM-052 | [EEG study](https://doi.org/10.7554/elife.108049), p. 13, paragraph 23 | signal-to-noise | `signal-to- noise` | Failed |
+| VM-053 | [Spinal network study](https://doi.org/10.7554/elife.106658), p. 13, paragraph 42 | multi-segment | `multi- segment` | Unknown |
+
+Preserve genuine spaces in suspended compounds and test ordinary hyphens,
+line-end word wrapping and repeated markers separately. The [review](fresh25.md)
+also records a benchmark false alarm on a correctly superscripted calcium ion.

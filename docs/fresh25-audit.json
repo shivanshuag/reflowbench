@@ -1,0 +1,164 @@
+{
+  "cells": [
+    {
+      "axis": "prose",
+      "document_id": "pmc12852775",
+      "obligation_id": "paragraph-17",
+      "population": 1560,
+      "tool": "calibre",
+      "verdict": "passed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12453783",
+      "obligation_id": "paragraph-24",
+      "population": 7,
+      "tool": "calibre",
+      "verdict": "failed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12911784",
+      "obligation_id": "paragraph-63",
+      "population": 271,
+      "tool": "calibre",
+      "verdict": "unknown"
+    },
+    {
+      "axis": "prose",
+      "document_id": "bccampus-self-publishing",
+      "obligation_id": "paragraph-436",
+      "population": 1722,
+      "tool": "vermicell",
+      "verdict": "passed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12755882",
+      "obligation_id": "paragraph-23",
+      "population": 54,
+      "tool": "vermicell",
+      "verdict": "failed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12755881",
+      "obligation_id": "paragraph-42",
+      "population": 24,
+      "tool": "vermicell",
+      "verdict": "unknown"
+    },
+    {
+      "axis": "prose",
+      "document_id": "rebus-philosophy-mind",
+      "obligation_id": "paragraph-81",
+      "population": 1590,
+      "tool": "pymupdf",
+      "verdict": "passed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12669336",
+      "obligation_id": "paragraph-58",
+      "population": 12,
+      "tool": "pymupdf",
+      "verdict": "failed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12530089",
+      "obligation_id": "paragraph-19",
+      "population": 236,
+      "tool": "pymupdf",
+      "verdict": "unknown"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12755881",
+      "obligation_id": "paragraph-35-math-1",
+      "population": 90,
+      "tool": "calibre",
+      "verdict": "passed"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12839711",
+      "obligation_id": "paragraph-30-math-3",
+      "population": 159,
+      "tool": "calibre",
+      "verdict": "failed"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12799183",
+      "obligation_id": "paragraph-49-math-5",
+      "population": 54,
+      "tool": "calibre",
+      "verdict": "unknown"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12839711",
+      "obligation_id": "paragraph-34-math-1",
+      "population": 204,
+      "tool": "vermicell",
+      "verdict": "passed"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12669336",
+      "obligation_id": "paragraph-5-math-1",
+      "population": 99,
+      "tool": "vermicell",
+      "verdict": "failed"
+    },
+    {
+      "axis": "inline_math",
+      "population": 0,
+      "tool": "vermicell",
+      "verdict": "unknown"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12799183",
+      "obligation_id": "paragraph-49-math-6",
+      "population": 89,
+      "tool": "pymupdf",
+      "verdict": "passed"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12799183",
+      "obligation_id": "paragraph-49-math-2",
+      "population": 179,
+      "tool": "pymupdf",
+      "verdict": "failed"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12669336",
+      "obligation_id": "paragraph-17-math-2",
+      "population": 35,
+      "tool": "pymupdf",
+      "verdict": "unknown"
+    }
+  ],
+  "official": false,
+  "protocol": {
+    "axes": {
+      "inline_math": "strict joint after dense matching",
+      "prose": "PDF-attested prose audit"
+    },
+    "per_cell": 1,
+    "seed": "reflowbench-fresh25-audit-v1",
+    "selection": "Lowest SHA-256 rank of seed, axis, tool, verdict, document ID and obligation ID",
+    "stratification": [
+      "axis",
+      "tool",
+      "verdict"
+    ]
+  },
+  "reference_lock_sha256": "88432f42f7783696f98184ce5f2a9349792dacb8efabe39b18fa446a6e7ce9b5",
+  "scores_sha256": "20c9bc30e63c6cfd41f9fc13a2be5d6fe87f2c0f927a85ffb5bd3f39452c2b83",
+  "version": 1
+}

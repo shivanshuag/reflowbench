@@ -47,6 +47,25 @@ A [regression test](../tests/test_dense_math.py) repeats the same formula pair w
 
 An [opt-in extension](script-relocation20.json) checks for a lost script and a matching glyph attached to a prose word with the opposite script role. It requires uniquely anchored prose and checks that the neighboring formula survives intact. For a damaged fenced fraction, it verifies the surrounding formula and accounts for the full inventory of interior glyphs. The archived 20-paper run yielded one candidate in Vermicell, the [known displaced k](dense-math.md). The other two converters yielded no candidates. A candidate links the two observations and leaves the formula scores unchanged. The case informed the extension and cannot measure detection on unseen papers.
 
+**Substituted formula images.** We reserved [eight new expressions](equation-image-holdout.json)
+before testing the diagnostic. The [first replay](equation-images-first.json) contains
+24 replacements, 64 faithful renderings and 40 severe crops from the same generator.
+The [earlier controls](equation-images-development.json) informed development.
+
+| Content warning on the new expressions | Replacements flagged / 24 | Faithful flagged / 64 | Crops mistaken for replacements / 40 |
+| --- | ---: | ---: | ---: |
+| Previous | 5 | 10 | 0 |
+| New, using only the image inventory | 7 | 0 | 0 |
+| New, supplied corresponding locations where available | 23 | 1 | 0 |
+
+The inventory check looks for localized differences between otherwise similar
+images. The location check can also compare an entirely different equation at
+the expected position. The fixture supplies that position independently. Real
+documents may lack such evidence. The location check missed a change from sine
+to cosine in a limit and flagged a valid font change in a nested fraction.
+These remain review leads. The separate crop check found 10 of 40 severe crops,
+or 14 with the padding fallback. Neither diagnostic changes converter scores.
+
 **Cropped formula images.** The [first synthetic validation](crop-transfer-initial.json) exposed a regression. Letting a second search ignore white margins recovered two severely cropped images and lost five earlier matches. Detection fell from 8 to 5 out of 30. This partition became development evidence. The final opt-in check tries the inferred edge only when no physical edge was detected. The original method remains the default.
 
 | Synthetic partition | Severe crops | Original detected | With padding fallback | False crop flags on uncropped images |
@@ -68,6 +87,7 @@ python -m scripts.math_transfer --root "$root" convert --runs "$root/runs" \
   --calibre "$CALIBRE" --vermicell-repo "$VERMICELL"
 python -m scripts.math_transfer --root "$root" score --runs "$root/runs" --out "$root/report.json"
 python -m scripts.math_transfer --root "$root" score --runs "$root/runs" --meaning-diagnostics --out "$root/notation-report.json"
+python -m scripts.crop_transfer --wrong-images --documents docs/equation-image-holdout.json --output "$root/images.json"
 python -m scripts.crop_transfer --output "$root/crop-transfer.json"
 python -m scripts.math_displacement --out "$root/math-displacement20.json"
 python -m scripts.math_displacement --script-relocation --out "$root/script-relocation20.json"

@@ -1,0 +1,486 @@
+{
+  "aggregate": {
+    "false_alarm_among_machine_failures": {
+      "denominator": 6,
+      "numerator": 2,
+      "rate": 0.3333333333333333
+    },
+    "false_negative_rate": {
+      "denominator": 4,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "false_positive_rate": {
+      "denominator": 8,
+      "numerator": 2,
+      "rate": 0.25
+    },
+    "machine_abstentions": {
+      "review_statuses": {
+        "damaged": 4,
+        "preserved": 1,
+        "unclear": 0
+      },
+      "total": 5
+    },
+    "miss_among_machine_passes": {
+      "denominator": 6,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "reviewed": 17,
+    "verdicts_by_review_status": {
+      "failed": {
+        "damaged": 4,
+        "preserved": 2,
+        "unclear": 0
+      },
+      "passed": {
+        "damaged": 0,
+        "preserved": 6,
+        "unclear": 0
+      },
+      "unknown": {
+        "damaged": 4,
+        "preserved": 1,
+        "unclear": 0
+      }
+    }
+  },
+  "by_axis": {
+    "inline_math": {
+      "false_alarm_among_machine_failures": {
+        "denominator": 3,
+        "numerator": 1,
+        "rate": 0.3333333333333333
+      },
+      "false_negative_rate": {
+        "denominator": 2,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "false_positive_rate": {
+        "denominator": 4,
+        "numerator": 1,
+        "rate": 0.25
+      },
+      "machine_abstentions": {
+        "review_statuses": {
+          "damaged": 2,
+          "preserved": 0,
+          "unclear": 0
+        },
+        "total": 2
+      },
+      "miss_among_machine_passes": {
+        "denominator": 3,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "reviewed": 8,
+      "verdicts_by_review_status": {
+        "failed": {
+          "damaged": 2,
+          "preserved": 1,
+          "unclear": 0
+        },
+        "passed": {
+          "damaged": 0,
+          "preserved": 3,
+          "unclear": 0
+        },
+        "unknown": {
+          "damaged": 2,
+          "preserved": 0,
+          "unclear": 0
+        }
+      }
+    },
+    "prose": {
+      "false_alarm_among_machine_failures": {
+        "denominator": 3,
+        "numerator": 1,
+        "rate": 0.3333333333333333
+      },
+      "false_negative_rate": {
+        "denominator": 2,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "false_positive_rate": {
+        "denominator": 4,
+        "numerator": 1,
+        "rate": 0.25
+      },
+      "machine_abstentions": {
+        "review_statuses": {
+          "damaged": 2,
+          "preserved": 1,
+          "unclear": 0
+        },
+        "total": 3
+      },
+      "miss_among_machine_passes": {
+        "denominator": 3,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "reviewed": 9,
+      "verdicts_by_review_status": {
+        "failed": {
+          "damaged": 2,
+          "preserved": 1,
+          "unclear": 0
+        },
+        "passed": {
+          "damaged": 0,
+          "preserved": 3,
+          "unclear": 0
+        },
+        "unknown": {
+          "damaged": 2,
+          "preserved": 1,
+          "unclear": 0
+        }
+      }
+    }
+  },
+  "by_tool": {
+    "calibre": {
+      "false_alarm_among_machine_failures": {
+        "denominator": 2,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "false_negative_rate": {
+        "denominator": 2,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "false_positive_rate": {
+        "denominator": 2,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "machine_abstentions": {
+        "review_statuses": {
+          "damaged": 2,
+          "preserved": 0,
+          "unclear": 0
+        },
+        "total": 2
+      },
+      "miss_among_machine_passes": {
+        "denominator": 2,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "reviewed": 6,
+      "verdicts_by_review_status": {
+        "failed": {
+          "damaged": 2,
+          "preserved": 0,
+          "unclear": 0
+        },
+        "passed": {
+          "damaged": 0,
+          "preserved": 2,
+          "unclear": 0
+        },
+        "unknown": {
+          "damaged": 2,
+          "preserved": 0,
+          "unclear": 0
+        }
+      }
+    },
+    "pymupdf": {
+      "false_alarm_among_machine_failures": {
+        "denominator": 2,
+        "numerator": 1,
+        "rate": 0.5
+      },
+      "false_negative_rate": {
+        "denominator": 1,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "false_positive_rate": {
+        "denominator": 3,
+        "numerator": 1,
+        "rate": 0.3333333333333333
+      },
+      "machine_abstentions": {
+        "review_statuses": {
+          "damaged": 1,
+          "preserved": 1,
+          "unclear": 0
+        },
+        "total": 2
+      },
+      "miss_among_machine_passes": {
+        "denominator": 2,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "reviewed": 6,
+      "verdicts_by_review_status": {
+        "failed": {
+          "damaged": 1,
+          "preserved": 1,
+          "unclear": 0
+        },
+        "passed": {
+          "damaged": 0,
+          "preserved": 2,
+          "unclear": 0
+        },
+        "unknown": {
+          "damaged": 1,
+          "preserved": 1,
+          "unclear": 0
+        }
+      }
+    },
+    "vermicell": {
+      "false_alarm_among_machine_failures": {
+        "denominator": 2,
+        "numerator": 1,
+        "rate": 0.5
+      },
+      "false_negative_rate": {
+        "denominator": 1,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "false_positive_rate": {
+        "denominator": 3,
+        "numerator": 1,
+        "rate": 0.3333333333333333
+      },
+      "machine_abstentions": {
+        "review_statuses": {
+          "damaged": 1,
+          "preserved": 0,
+          "unclear": 0
+        },
+        "total": 1
+      },
+      "miss_among_machine_passes": {
+        "denominator": 2,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "reviewed": 5,
+      "verdicts_by_review_status": {
+        "failed": {
+          "damaged": 1,
+          "preserved": 1,
+          "unclear": 0
+        },
+        "passed": {
+          "damaged": 0,
+          "preserved": 2,
+          "unclear": 0
+        },
+        "unknown": {
+          "damaged": 1,
+          "preserved": 0,
+          "unclear": 0
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12839711",
+      "obligation_id": "paragraph-30-math-3",
+      "page": 8,
+      "paragraph_split": null,
+      "reason": "The formula stays in place, but the EPUB only reduces the size of Acc. The PDF attaches Acc as a lowered subscript to sigma.",
+      "status": "damaged",
+      "tool": "calibre",
+      "verdict": "failed"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12755881",
+      "obligation_id": "paragraph-35-math-1",
+      "page": 12,
+      "paragraph_split": null,
+      "reason": "The lowercase italic p remains inline in the connectivity-fraction sentence.",
+      "status": "preserved",
+      "tool": "calibre",
+      "verdict": "passed"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12799183",
+      "obligation_id": "paragraph-49-math-5",
+      "page": 16,
+      "paragraph_split": null,
+      "reason": "The braces are displaced into preceding prose, leaving the choice index and its values without set delimiters.",
+      "status": "damaged",
+      "tool": "calibre",
+      "verdict": "unknown"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12453783",
+      "obligation_id": "paragraph-24",
+      "page": 14,
+      "paragraph_split": false,
+      "reason": "An inserted space breaks the word verification inside the dataset labeling paragraph.",
+      "status": "damaged",
+      "tool": "calibre",
+      "verdict": "failed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12852775",
+      "obligation_id": "paragraph-17",
+      "page": 4,
+      "paragraph_split": false,
+      "reason": "The sentence about using the MBR module retains the same words, capitalization, and punctuation in one paragraph.",
+      "status": "preserved",
+      "tool": "calibre",
+      "verdict": "passed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12911784",
+      "obligation_id": "paragraph-63",
+      "page": 13,
+      "paragraph_split": true,
+      "reason": "The EPUB mixes successive lines of the right-column limitations paragraph with unrelated text from the left column.",
+      "status": "damaged",
+      "tool": "calibre",
+      "verdict": "unknown"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12799183",
+      "obligation_id": "paragraph-49-math-2",
+      "page": 16,
+      "paragraph_split": null,
+      "reason": "The response probability symbol puts i, j and k on the baseline instead of attaching them as a subscript to p.",
+      "status": "damaged",
+      "tool": "pymupdf",
+      "verdict": "failed"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12799183",
+      "obligation_id": "paragraph-49-math-6",
+      "page": 16,
+      "paragraph_split": null,
+      "reason": "The confidence-response expression keeps k, the equals sign, both braces and the four comma-separated values in place.",
+      "status": "preserved",
+      "tool": "pymupdf",
+      "verdict": "passed"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12669336",
+      "obligation_id": "paragraph-17-math-2",
+      "page": 12,
+      "paragraph_split": null,
+      "reason": "At the pathway mention, the PDF lowers 3 as a subscript to IP. The EPUB puts all three characters on the baseline.",
+      "status": "damaged",
+      "tool": "pymupdf",
+      "verdict": "unknown"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12669336",
+      "obligation_id": "paragraph-58",
+      "page": 40,
+      "paragraph_split": true,
+      "reason": "The passage retains the words, punctuation, and figure references in order across line-derived paragraph breaks, including the PDF wrap in signaling.",
+      "status": "preserved",
+      "tool": "pymupdf",
+      "verdict": "failed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "rebus-philosophy-mind",
+      "obligation_id": "paragraph-81",
+      "page": 27,
+      "paragraph_split": true,
+      "reason": "The bibliography entry retains its words, date and punctuation in order across two EPUB paragraphs.",
+      "status": "preserved",
+      "tool": "pymupdf",
+      "verdict": "passed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12530089",
+      "obligation_id": "paragraph-19",
+      "page": 6,
+      "paragraph_split": true,
+      "reason": "The simulator passage retains its wording, figures and punctuation in order across both columns. The EPUB puts the printed lines in separate paragraphs.",
+      "status": "preserved",
+      "tool": "pymupdf",
+      "verdict": "unknown"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12669336",
+      "obligation_id": "paragraph-5-math-1",
+      "page": 6,
+      "paragraph_split": null,
+      "reason": "The extracellular calcium expression retains Ca with both charge characters raised together as a superscript in the matching sentence.",
+      "status": "preserved",
+      "tool": "vermicell",
+      "verdict": "failed"
+    },
+    {
+      "axis": "inline_math",
+      "document_id": "pmc12839711",
+      "obligation_id": "paragraph-34-math-1",
+      "page": 10,
+      "paragraph_split": null,
+      "reason": "The inline s = 1 remains the lower endpoint of the corruption range and keeps its italic variable, equality sign and numeral.",
+      "status": "preserved",
+      "tool": "vermicell",
+      "verdict": "passed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12755882",
+      "obligation_id": "paragraph-23",
+      "page": 13,
+      "paragraph_split": false,
+      "reason": "A literal space breaks the compound signal-to-noise within the EPUB paragraph. The PDF shows the compound unbroken on one line.",
+      "status": "damaged",
+      "tool": "vermicell",
+      "verdict": "failed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "bccampus-self-publishing",
+      "obligation_id": "paragraph-436",
+      "page": 140,
+      "paragraph_split": false,
+      "reason": "The paragraph about textbook adopters retains its wording, punctuation, guide title, and cross-references in order.",
+      "status": "preserved",
+      "tool": "vermicell",
+      "verdict": "passed"
+    },
+    {
+      "axis": "prose",
+      "document_id": "pmc12755881",
+      "obligation_id": "paragraph-42",
+      "page": 13,
+      "paragraph_split": false,
+      "reason": "An inserted space after the hyphen breaks the compound multi-segment within the opening sentence.",
+      "status": "damaged",
+      "tool": "vermicell",
+      "verdict": "unknown"
+    }
+  ],
+  "official": false,
+  "scope": "Unweighted stratified spot checks on the prospective 25-document cohort",
+  "version": 1
+}
