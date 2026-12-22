@@ -262,6 +262,13 @@ duplicated “(b)” marker. Check that the two panels share their full caption
 and Table 1 retains its own caption. Figure 1 on PDF page 2 retains its
 own image and caption and can serve as a control. [Landslide simulator, Figures 1–2 and Table 1](https://doi.org/10.1038/s41597-025-05948-z)
 
+The same error recurs on PDF page 4. Figure 3 shows a geogrid. In
+`ch005.xhtml`, the geogrid image has no caption. The following image
+of sprinkler equipment (Figure 4) carries the geogrid caption and
+alternative text. The actual Figure 4 caption survives as a separate paragraph.
+Check both the visible caption and alternative text for each image on
+pages containing two consecutive figures.
+
 **VM-063 · Rotated page furniture enters a figure image.** Figure 4 on
 PDF page 9 keeps all six panels, their axes and shared legend in Vermicell
 `1053a24`. The EPUB crop also includes the rotated publisher sidebar and
@@ -269,3 +276,29 @@ page number. The image links to the journal homepage. Check that the
 crop excludes the sidebar and page number while retaining the right-hand
 panel labels and the complete legend. Use a figure with labels close to
 the crop boundary to guard against trimming chart text. [Social learning, Figure 4](https://doi.org/10.1098/rsos.261578)
+
+## Illustrated story prose
+
+**VM-064 · A Plains Cree story refrain is dropped as a running head.**
+The publisher HTML and PDF agree on a refrain on PDF pages 5, 9, 13 and 26.
+On each page, the refrain occupies a separate text block near the top.
+Vermicell `1053a24` records four `W-19` running-head drops for those
+passages. The refrain is absent from selectable spine text. Test that
+all four body occurrences survive in order and that genuine repeating
+headers and standalone page numbers are still removed. [Publisher story](https://indigenousstorybooks.ca/stories/crk/0004/) · [PDF page 5](https://indigenousstorybooks.ca/pdf/crk/crk-0004_seasons.pdf#page=5) · [Round 58](round58-stories.md#direct-inspection)
+
+**VM-065 · Two Dinka word spaces disappear.** The Dinka passage on PDF
+page 2 begins with three words separated by spaces in both the publisher
+HTML and PDF text. In Vermicell `1053a24`, the start of that passage is
+one uninterrupted text run after the empty page-break marker in paragraph
+`p2-b1` of `OEBPS/ch002.xhtml`. Adding two spaces recovers the complete
+passage. Check those spaces with controls for a correctly joined
+formatting run inside a word and for ordinary separators elsewhere in
+the bilingual paragraph sequence. [Publisher story](https://lidastories.net/uk/stories/din/0014/) · [PDF page 2](https://lidastories.net/media/editions/bilingual/din-en/0014_malik-bilingual_din-en.pdf#page=2) · [Round 58](round58-stories.md#direct-inspection)
+
+The converter also refused both the Arabic–English and Bengali–English
+story PDFs. The archived reports record `garbled` (`W-92`) and
+`broken-text` (`W-121`), respectively. Both language halves were
+unavailable in each refusal. The primary-language passages use
+publisher-only evidence, and the English passages have direct PDF-text
+evidence. These are coverage limitations. [Round 58](round58-stories.md)

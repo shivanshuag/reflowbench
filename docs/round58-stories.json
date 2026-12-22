@@ -1,0 +1,788 @@
+{
+  "cohort": "round56",
+  "documents": {
+    "indigenous-0004-crk": {
+      "excluded_other_languages": {
+        "en": 25
+      },
+      "languages": {
+        "crk": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 25,
+          "publisher_only": 0,
+          "role": "primary",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 25,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 25,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 21,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 4
+            }
+          }
+        }
+      }
+    },
+    "lida-0007-hi-en": {
+      "excluded_other_languages": {},
+      "languages": {
+        "en": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 11,
+          "publisher_only": 0,
+          "role": "companion",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 11,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 11,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 11,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "hi": {
+          "excluded_unconfirmed": 5,
+          "pdf_text": 6,
+          "publisher_only": 0,
+          "role": "primary",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 6,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 6,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 6,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        }
+      }
+    },
+    "lida-0014-din-en": {
+      "excluded_other_languages": {},
+      "languages": {
+        "din": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 9,
+          "publisher_only": 0,
+          "role": "primary",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 9,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 9,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 8,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "en": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 9,
+          "publisher_only": 0,
+          "role": "companion",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 9,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 9,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 9,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        }
+      }
+    },
+    "lida-0018-uk-en": {
+      "excluded_other_languages": {},
+      "languages": {
+        "en": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 7,
+          "publisher_only": 0,
+          "role": "companion",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "uk": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 7,
+          "publisher_only": 0,
+          "role": "primary",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        }
+      }
+    },
+    "lida-0019-yue-en": {
+      "excluded_other_languages": {},
+      "languages": {
+        "en": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 7,
+          "publisher_only": 0,
+          "role": "companion",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "yue": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 7,
+          "publisher_only": 0,
+          "role": "primary",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 4,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 3
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 4,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 3
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        }
+      }
+    },
+    "lida-0021-am-en": {
+      "excluded_other_languages": {},
+      "languages": {
+        "am": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 7,
+          "publisher_only": 0,
+          "role": "primary",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "en": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 7,
+          "publisher_only": 0,
+          "role": "companion",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 7,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        }
+      }
+    },
+    "lida-0025-bn-en": {
+      "excluded_other_languages": {},
+      "languages": {
+        "bn": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 0,
+          "publisher_only": 9,
+          "role": "primary",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 0,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 9
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 0,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 9
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 0,
+              "refused": 9,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "en": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 9,
+          "publisher_only": 0,
+          "role": "companion",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 9,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 9,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 0,
+              "refused": 9,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        }
+      }
+    },
+    "lida-0029-ar-en": {
+      "excluded_other_languages": {},
+      "languages": {
+        "ar": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 0,
+          "publisher_only": 8,
+          "role": "primary",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 0,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 8
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 0,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 8
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 0,
+              "refused": 8,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "en": {
+          "excluded_unconfirmed": 0,
+          "pdf_text": 8,
+          "publisher_only": 0,
+          "role": "companion",
+          "tools": {
+            "calibre": {
+              "error": 0,
+              "failed": 0,
+              "passed": 8,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "pymupdf": {
+              "error": 0,
+              "failed": 0,
+              "passed": 8,
+              "refused": 0,
+              "timeout": 0,
+              "unknown": 0
+            },
+            "vermicell": {
+              "error": 0,
+              "failed": 0,
+              "passed": 0,
+              "refused": 8,
+              "timeout": 0,
+              "unknown": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "input_sha256": {
+    "lock": "c8eab0b289c4090235c9934a5bf3f70af573747c4b100f6e401ec54ee404ee3b",
+    "paired": "2d39beb5ccf4c5d9bd8db86ac9248a7d2de2e5c0166efa5a0ff58e4ea18c917c",
+    "selection": "d28cb40f426bb8700fa45aa7e1b04e4f5e745dcb65b8bbf03ae88d4770bd4e03"
+  },
+  "language_totals": {
+    "companion": {
+      "en": {
+        "calibre": {
+          "error": 0,
+          "failed": 0,
+          "passed": 58,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "pymupdf": {
+          "error": 0,
+          "failed": 0,
+          "passed": 58,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "vermicell": {
+          "error": 0,
+          "failed": 0,
+          "passed": 41,
+          "refused": 17,
+          "timeout": 0,
+          "unknown": 0
+        }
+      }
+    },
+    "primary": {
+      "am": {
+        "calibre": {
+          "error": 0,
+          "failed": 0,
+          "passed": 7,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "pymupdf": {
+          "error": 0,
+          "failed": 0,
+          "passed": 7,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "vermicell": {
+          "error": 0,
+          "failed": 0,
+          "passed": 7,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        }
+      },
+      "ar": {
+        "calibre": {
+          "error": 0,
+          "failed": 0,
+          "passed": 0,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 8
+        },
+        "pymupdf": {
+          "error": 0,
+          "failed": 0,
+          "passed": 0,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 8
+        },
+        "vermicell": {
+          "error": 0,
+          "failed": 0,
+          "passed": 0,
+          "refused": 8,
+          "timeout": 0,
+          "unknown": 0
+        }
+      },
+      "bn": {
+        "calibre": {
+          "error": 0,
+          "failed": 0,
+          "passed": 0,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 9
+        },
+        "pymupdf": {
+          "error": 0,
+          "failed": 0,
+          "passed": 0,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 9
+        },
+        "vermicell": {
+          "error": 0,
+          "failed": 0,
+          "passed": 0,
+          "refused": 9,
+          "timeout": 0,
+          "unknown": 0
+        }
+      },
+      "crk": {
+        "calibre": {
+          "error": 0,
+          "failed": 0,
+          "passed": 25,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "pymupdf": {
+          "error": 0,
+          "failed": 0,
+          "passed": 25,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "vermicell": {
+          "error": 0,
+          "failed": 0,
+          "passed": 21,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 4
+        }
+      },
+      "din": {
+        "calibre": {
+          "error": 0,
+          "failed": 0,
+          "passed": 9,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "pymupdf": {
+          "error": 0,
+          "failed": 0,
+          "passed": 9,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "vermicell": {
+          "error": 0,
+          "failed": 0,
+          "passed": 8,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 1
+        }
+      },
+      "hi": {
+        "calibre": {
+          "error": 0,
+          "failed": 0,
+          "passed": 6,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "pymupdf": {
+          "error": 0,
+          "failed": 0,
+          "passed": 6,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "vermicell": {
+          "error": 0,
+          "failed": 0,
+          "passed": 6,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        }
+      },
+      "uk": {
+        "calibre": {
+          "error": 0,
+          "failed": 0,
+          "passed": 7,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "pymupdf": {
+          "error": 0,
+          "failed": 0,
+          "passed": 7,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        },
+        "vermicell": {
+          "error": 0,
+          "failed": 0,
+          "passed": 7,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        }
+      },
+      "yue": {
+        "calibre": {
+          "error": 0,
+          "failed": 0,
+          "passed": 4,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 3
+        },
+        "pymupdf": {
+          "error": 0,
+          "failed": 0,
+          "passed": 4,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 3
+        },
+        "vermicell": {
+          "error": 0,
+          "failed": 0,
+          "passed": 7,
+          "refused": 0,
+          "timeout": 0,
+          "unknown": 0
+        }
+      }
+    }
+  },
+  "official": false,
+  "tools": {
+    "calibre": {
+      "ledger_sha256": "7ff15594f2110aa4c4f048e4c58b9bff9324735be686069df50e3d443372e43e",
+      "version": "9.18.0"
+    },
+    "pymupdf": {
+      "ledger_sha256": "c5ffbbaafdae4cb9944ea0694dda746301a699807a00f6758d76077474eca872",
+      "version": "2.3"
+    },
+    "vermicell": {
+      "ledger_sha256": "99ff31dea3069e3f26ea8538f25ebecef6cb4565ca0038b132360e0a254d30bb",
+      "version": "1053a24"
+    }
+  },
+  "version": 1
+}
