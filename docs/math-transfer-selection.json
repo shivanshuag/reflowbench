@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "scorer_revision": "c98dfa4ea7c92deeebb1ecf9dda5b00fd9a97ccd",
+  "selection_method": "Screen the recorded candidate set from 2025 Europe PMC open-access and PDF-available search results using versioned PMC Open Data PDF and JATS files. Require a Creative Commons licensed version of record with at least one multi-formula body paragraph confirmed by the existing PDF context matcher. For each publisher select the eligible candidate with the greatest number of formula slots in these paragraphs. Break ties by ascending PMC accession. No converter output was used in selection.",
+  "screened_candidates": [
+    {
+      "id": "pmc11848479",
+      "publisher": "Elsevier",
+      "dense_inline_math": 44,
+      "edition": "version of record",
+      "doi": "10.1016/j.isci.2025.111826"
+    },
+    {
+      "id": "pmc12589360",
+      "publisher": "Springer",
+      "dense_inline_math": 0,
+      "edition": "version of record",
+      "doi": "10.1007/s00285-025-02260-7"
+    },
+    {
+      "id": "pmc12653354",
+      "publisher": "Elsevier",
+      "dense_inline_math": 6,
+      "edition": "author manuscript",
+      "doi": "10.1016/j.jtbi.2025.112254"
+    },
+    {
+      "id": "pmc12738652",
+      "publisher": "Springer",
+      "dense_inline_math": 58,
+      "edition": "version of record",
+      "doi": "10.1007/s11538-025-01552-9"
+    },
+    {
+      "id": "pmc12738681",
+      "publisher": "Springer",
+      "dense_inline_math": 95,
+      "edition": "version of record",
+      "doi": "10.1007/s11538-025-01568-1"
+    },
+    {
+      "id": "pmc12809879",
+      "publisher": "Elsevier",
+      "dense_inline_math": 2,
+      "edition": "author manuscript",
+      "doi": "10.1016/j.jtbi.2025.112354"
+    },
+    {
+      "id": "pmc13333136",
+      "publisher": "Elsevier",
+      "dense_inline_math": 31,
+      "edition": "author manuscript",
+      "doi": "10.1016/j.jtbi.2025.112333"
+    }
+  ],
+  "documents": [
+    {
+      "id": "pmc11848479",
+      "doi": "10.1016/j.isci.2025.111826",
+      "publisher": "Elsevier",
+      "journal": "iScience",
+      "edition": "version of record",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "inline_math": 44,
+      "dense_paragraphs": 8,
+      "dense_inline_math": 44,
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11848479.1/PMC11848479.1.pdf",
+      "pdf_sha256": "4137f1bdce69d7cf95d298b56d21014692c4a9ffd5a951ec2e2873da4d32f876",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11848479.1/PMC11848479.1.xml",
+      "source_sha256": "7cf26a1282d729718b7c6502c3af821191c6a73cf4e8f6e2239ceb67c49f4d15"
+    },
+    {
+      "id": "pmc12738681",
+      "doi": "10.1007/s11538-025-01568-1",
+      "publisher": "Springer",
+      "journal": "Bulletin of Mathematical Biology",
+      "edition": "version of record",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "inline_math": 101,
+      "dense_paragraphs": 18,
+      "dense_inline_math": 95,
+      "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12738681.1/PMC12738681.1.pdf",
+      "pdf_sha256": "d4de1937a8f486fde2faf9d83fbc9262fb042bbea904cf38c7e9e046654a990d",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12738681.1/PMC12738681.1.xml",
+      "source_sha256": "b4e6d501985bdfdc34f143effeb63f2220c16aea26fe623ce17b887e0d432d48"
+    }
+  ]
+}

@@ -62,3 +62,29 @@ redistribution. The ReflowBench and Vermicell projects share a maintainer.
 Disclose maintainer involvement and any converter-specific configuration
 when presenting results. Independent reruns and review of references,
 adapters, and findings are encouraged.
+
+## Testing whether a scoring rule generalizes
+
+Separate the **scorer** from the **experiment**. A scorer uses source obligations
+and observed EPUB evidence. A replay script can check specific identifiers,
+hashes, versions and sample sizes to reproduce an experiment. A regression
+fixture may name a document to reproduce a failure. A name, converter,
+publisher, known answer or file path must never select a scoring rule.
+
+Before evaluating a new set, record the scoring revision, source selection
+rule, candidates, exclusions and exact input hashes. Choose from the source
+files before inspecting converter outputs. Verify that the documents do not
+overlap development inputs. Keep all outcomes, including refusals, unknowns
+and zero changes. Report the number of newly assessable cases separately
+from how many pass. A gain in coverage alone cannot establish correctness.
+
+Test harmless variations and intentional damage in pairs. Change identifiers,
+prose and notation independently. Duplicate a candidate location to check
+that the matcher abstains when evidence is ambiguous. Check the original
+scores by occurrence and retain public before-and-after evidence.
+
+If inspecting an evaluation reveals a bug, keep the first result. Label any
+revised run on those files as development evidence. Use another untouched
+sample for a new transfer claim. Record source-specific editorial decisions
+as explicit annotations with provenance and keep their results separate
+from automatic scores.
