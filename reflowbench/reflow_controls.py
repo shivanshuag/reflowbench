@@ -4,7 +4,7 @@ import argparse
 from bisect import bisect_left
 from collections import Counter, defaultdict
 from copy import copy
-from functools import lru_cache
+from functools import lru_cache, partial
 from html import escape
 import json
 from pathlib import Path
@@ -18,6 +18,7 @@ from . import layer_content, layer_objects, linear_tables, object_calibration, s
 from .epub import _hidden, _row_cells, _tag, _value
 from .fixtures import _write_epub
 from .inline_math import BARRIER, MATHML, UnsupportedMath, _Opaque, _epub_bodies, _math, _stream
+from .math_meaning import compare_meaning
 from .math_quality import AXES, _measure, compare
 from .placement_math import compare_slot, notation_key
 from .structure_check import _caption_matches, evaluate
@@ -79,11 +80,11 @@ def _caption_texts(text, equations):
     return (text,)
 
 
-def _caption_slots(titles, equations, element):
-    match = align_slots(titles[0], equations, element, objective=True)
+def _caption_slots(titles, equations, element, *, meaning_diagnostics=False):
+    match = align_slots(titles[0], equations, element, objective=True, meaning_diagnostics=meaning_diagnostics)
     if match is not None or len(titles) == 1:
         return match
-    tokens = list(_stream(element, identify=True))
+    tokens = list(_stream(element, identify=True, styles=frozenset() if meaning_diagnostics else None))
     value = "".join(char for char, _ in tokens)
     link = re.search(r"https?://[^\s<>\ufffc]+\s*\Z", value)
     if link is not None:
@@ -95,7 +96,8 @@ def _caption_slots(titles, equations, element):
              or _tag(tokens[boundary - 1][0].node) != "br")):
             return None
         tokens = tokens[:boundary]
-    return align_slots(titles[-1], equations, None, objective=True, tokens=tokens)
+    return align_slots(titles[-1], equations, None, objective=True, tokens=tokens,
+                       meaning_diagnostics=meaning_diagnostics)
 
 
 def _flat_words(tokens):
@@ -173,7 +175,7 @@ def _flat_rows(source, content):
     return result
 
 
-def _flattened_tables(nodes, grouped, roots, parents):
+def _flattened_tables(nodes, grouped, roots, parents, *, meaning_diagnostics=False):
     """Find paragraph tables between a unique numbered caption and its DOI marker."""
     candidates, markers = defaultdict(list), defaultdict(list)
     numbered = re.compile(r"^((?:Table|Fig(?:ure)?)\s+\d+\.)\s")
@@ -219,7 +221,8 @@ def _flattened_tables(nodes, grouped, roots, parents):
             continue
         if any(_tag(child) in {"img", "svg", "table", "figure"} for node in (start, *region) for child in node.iter()):
             continue
-        tokens = list(_stream(start, identify=True))
+        styles = frozenset() if meaning_diagnostics else None
+        tokens = list(_stream(start, identify=True, styles=styles))
         matches = []
         header_prefixes = set()
         running = ""
@@ -240,13 +243,14 @@ def _flattened_tables(nodes, grouped, roots, parents):
                 if len(suffix) > longest:
                     break
         for cut in cuts:
-            match = align_slots(titles[-1], equations, None, objective=True, tokens=tokens[:cut])
+            match = align_slots(titles[-1], equations, None, objective=True, tokens=tokens[:cut],
+                                meaning_diagnostics=meaning_diagnostics)
             if match is not None:
                 matches.append((match, tokens[cut:]))
         if len(matches) == 1:
             match, trailer = matches[0]
             captions[caption_id] = match
-            content = [trailer, *(list(_stream(node, identify=True)) for node in region)]
+            content = [trailer, *(list(_stream(node, identify=True, styles=styles)) for node in region)]
             cells[source["id"]] = _flat_rows(source, content)
     return cells, captions
 
@@ -269,10 +273,10 @@ def _top_level_commas(tokens):
     return commas if not stack else None
 
 
-def align_slots(text, equations, element, *, objective=False, tokens=None):
+def align_slots(text, equations, element, *, objective=False, tokens=None, meaning_diagnostics=False):
     """Resolve constrained gaps while preserving source span and DOM positions."""
     if tokens is None:
-        tokens = list(_stream(element, identify=True))
+        tokens = list(_stream(element, identify=True, styles=frozenset() if meaning_diagnostics else None))
     stream = []
     word_breaks = {0}
     for char, roles in tokens:
@@ -349,8 +353,12 @@ def align_slots(text, equations, element, *, objective=False, tokens=None):
         return None
     results = []
     for equation, (start, end) in zip(equations, paths[0]):
-        axes = measure(stream[start:end], equation)
-        results.append({"placement": bool(end > start), **{key: axes[key] for key in ("coverage", "structure")}})
+        gap = stream[start:end]
+        axes = measure(gap, equation)
+        verdict = {"placement": bool(gap), **{key: axes[key] for key in ("coverage", "structure")}}
+        if meaning_diagnostics:
+            verdict["meaning"] = compare_meaning(gap, equation, verdict)
+        results.append(verdict)
     return results
 
 
@@ -440,7 +448,7 @@ def _locate_prose_slot(windows, left, right, length):
             return index, start, end, gap
 
 
-def _exact_prose_windows(bodies, anchors):
+def _exact_prose_windows(bodies, anchors, *, meaning_diagnostics=False):
     """Index full sibling paragraph sequences by their exact prose and native math slots."""
     contexts = defaultdict(list)
     for anchor, equations in anchors:
@@ -456,7 +464,7 @@ def _exact_prose_windows(bodies, anchors):
         for run in _prose_runs(body, strict=True):
             paragraphs = []
             for paragraph in run:
-                tokens = list(_stream(paragraph, identify=True))
+                tokens = list(_stream(paragraph, identify=True, styles=frozenset() if meaning_diagnostics else None))
                 significant = [char for char, _ in tokens if not char.isspace()
                                and not (isinstance(char, _Opaque) and _tag(char.node) == "br")]
                 usable = significant and all(
@@ -489,7 +497,8 @@ def _exact_prose_windows(bodies, anchors):
             if tokens:
                 tokens.append((" ", ()))
             tokens.extend(paragraph_tokens)
-        match = align_slots(anchor["text"], equations, None, objective=True, tokens=tokens)
+        match = align_slots(anchor["text"], equations, None, objective=True, tokens=tokens,
+                            meaning_diagnostics=meaning_diagnostics)
         if match is not None:
             results.update((equation["id"], verdict) for equation, verdict in zip(equations, match))
     return results
@@ -534,7 +543,7 @@ def _text_window_paths(text, start, pieces, patterns, boundaries):
     return paths(0, start)
 
 
-def _text_prose_windows(bodies, anchors):
+def _text_prose_windows(bodies, anchors, *, meaning_diagnostics=False):
     """Locate textual formula gaps only within a unique whole prose paragraph."""
     contexts = defaultdict(list)
     for anchor, equations in anchors:
@@ -551,7 +560,7 @@ def _text_prose_windows(bodies, anchors):
             # Keep empty and opaque paragraphs as physical boundaries.
             tokens, starts, boundaries = [], [], set()
             for paragraph in run:
-                value, part, _ = _prose_window([paragraph])
+                value, part, _ = _prose_window([paragraph], styled=meaning_diagnostics)
                 starts.append(len(tokens))
                 tokens.extend(part[:len(value.rstrip())] or [(BARRIER, ())])
                 boundaries.add(len(tokens))
@@ -578,7 +587,10 @@ def _text_prose_windows(bodies, anchors):
             for equation, gap in zip(equations, gaps):
                 if (len(gap) <= max(24, len(compact(equation["text"])) * 3)
                     and all(char != BARRIER for char, _ in gap)):
-                    results[equation["id"]] = {"placement": bool(gap), **compare_slot(gap, equation)}
+                    verdict = {"placement": bool(gap), **compare_slot(gap, equation)}
+                    if meaning_diagnostics:
+                        verdict["meaning"] = compare_meaning(gap, equation, verdict)
+                    results[equation["id"]] = verdict
     return results
 
 
@@ -623,7 +635,7 @@ def _section_cells(source, output):
     return result
 
 
-def _merged_cell_scores(anchor, mapped, grouped):
+def _merged_cell_scores(anchor, mapped, grouped, *, meaning_diagnostics=False):
     """Detect intact math from a divider and the next header fused into one cell."""
     rows = anchor["rows"]
     width = max(sum(cell["colspan"] for cell in row) for row in rows)
@@ -637,13 +649,15 @@ def _merged_cell_scores(anchor, mapped, grouped):
         trailing = sorted(grouped.get((anchor["id"], following), ()), key=interval)
         if not leading or not trailing:
             continue
-        tokens = list(_stream(mapped[following], identify=True))
+        tokens = list(_stream(mapped[following], identify=True, styles=frozenset() if meaning_diagnostics else None))
         splits = []
         for i in range(1, len(tokens) - 1):
             if not tokens[i][0].isspace() or tokens[i - 1][0].isspace():
                 continue
-            before = align_slots(row[0]["text"], leading, None, objective=True, tokens=tokens[:i])
-            after = align_slots(rows[r + 1][0]["text"], trailing, None, objective=True, tokens=tokens[i:])
+            before = align_slots(row[0]["text"], leading, None, objective=True, tokens=tokens[:i],
+                                 meaning_diagnostics=meaning_diagnostics)
+            after = align_slots(rows[r + 1][0]["text"], trailing, None, objective=True, tokens=tokens[i:],
+                                meaning_diagnostics=meaning_diagnostics)
             if before and after and all(result["structure"] is True for result in before + after):
                 splits.append(before + after)
         if len(splits) == 1:
@@ -773,7 +787,7 @@ def _card_cells(spine, nodes):
 
 
 def score_placements(epub_path, effective_graph, *, objective=False, exact_prose_windows=False,
-                     text_prose_windows=False):
+                     text_prose_windows=False, meaning_diagnostics=False):
     """Score effective inline spans against exact prose/caption or table-cell locations."""
     nodes = {row["id"]: row for row in effective_graph["nodes"]}
     grouped = defaultdict(list)
@@ -786,6 +800,7 @@ def score_placements(epub_path, effective_graph, *, objective=False, exact_prose
     chapters = list(_epub_bodies(epub_path))
     bodies = [body for _, body in chapters]
     roots, parents = defaultdict(list), {}
+    align = partial(align_slots, meaning_diagnostics=meaning_diagnostics)
 
     def index(element):
         if not _hidden(element):
@@ -813,7 +828,8 @@ def score_placements(epub_path, effective_graph, *, objective=False, exact_prose
 
     @lru_cache(maxsize=None)
     def merged_cells(anchor_id):
-        return _merged_cell_scores(nodes[anchor_id], table_rows(anchor_id), grouped)
+        return _merged_cell_scores(nodes[anchor_id], table_rows(anchor_id), grouped,
+                                   meaning_diagnostics=meaning_diagnostics)
 
     @lru_cache(maxsize=None)
     def semantic_spine():
@@ -832,7 +848,7 @@ def score_placements(epub_path, effective_graph, *, objective=False, exact_prose
 
     @lru_cache(maxsize=None)
     def flattened():
-        return _flattened_tables(nodes, grouped, roots, parents)
+        return _flattened_tables(nodes, grouped, roots, parents, meaning_diagnostics=meaning_diagnostics)
 
     def profile(anchor, equations):
         return (anchor["text"], tuple((*interval(eq), notation_key(eq["mathml"])) for eq in equations))
@@ -876,29 +892,30 @@ def score_placements(epub_path, effective_graph, *, objective=False, exact_prose
             if caption_contexts[context] > 1:
                 titles = titles[:1]
             matches = [matched for element in candidates
-                       if (matched := _caption_slots(titles, equations, element)) is not None]
+                       if (matched := _caption_slots(titles, equations, element,
+                                                     meaning_diagnostics=meaning_diagnostics)) is not None]
             if not matches and caption_contexts[context] == 1:
                 if (matched := flattened()[1].get(anchor_id)) is not None:
                     matches = [matched]
         else:
             matches = [matched for element in candidates
-                       if (matched := align_slots(title, equations, element, objective=objective)) is not None]
+                       if (matched := align(title, equations, element, objective=objective)) is not None]
         if objective and cell is not None and rows is None:
             tokens = card_cells().get(anchor_id, {}).get(cell)
             if tokens is not None:
                 candidates = [None]
-                matched = align_slots(title, equations, None, objective=True, tokens=tokens)
+                matched = align(title, equations, None, objective=True, tokens=tokens)
                 matches = [matched] if matched is not None else []
             else:
                 segments = linear_cells().get(anchor_id, {}).get(cell, ())
                 if len(segments) == 1:
                     candidates = [segments[0]]
-                    matched = align_slots(title, equations, segments[0], objective=True)
+                    matched = align(title, equations, segments[0], objective=True)
                     matches = [matched] if matched is not None else []
                 elif not segments:
                     tokens = flattened()[0].get(anchor_id, {}).get(cell)
                     if tokens is not None:
-                        matched = align_slots(title, equations, None, objective=True, tokens=tokens)
+                        matched = align(title, equations, None, objective=True, tokens=tokens)
                         matches = [matched] if matched is not None else []
         fallback = {"placement": None, "coverage": None, "structure": None}
         if not matches and cell is not None and candidates:
@@ -911,9 +928,16 @@ def score_placements(epub_path, effective_graph, *, objective=False, exact_prose
             elif count > 1:
                 # Indistinguishable obligations may share a verdict only when
                 # every occurrence is independently found and has that verdict.
-                unique = len(matches) == count and all(match == matches[0] for match in matches[1:])
+                unique = len(matches) == count and all(
+                    all(first[axis] == current[axis] for first, current in zip(matches[0], match)
+                        for axis in fallback) for match in matches[1:]
+                )
         for index, equation in enumerate(equations):
-            results[equation["id"]] = matches[0][index] if unique else fallback.copy()
+            verdict = (matches[0][index] if unique else fallback).copy()
+            if (meaning_diagnostics and unique
+                    and any(match[index].get("meaning") != verdict.get("meaning") for match in matches[1:])):
+                verdict["meaning"] = {"status": "unknown"}
+            results[equation["id"]] = verdict
         if objective and cell is not None and rows is not None:
             for equation in equations:
                 if equation["id"] in merged_cells(anchor_id):
@@ -928,7 +952,7 @@ def score_placements(epub_path, effective_graph, *, objective=False, exact_prose
                         pending.add(equation["id"])
     if pending:
         context_counts = Counter(contexts.values())
-        windows = [_prose_window(run) for body in bodies for run in _prose_runs(body)]
+        windows = [_prose_window(run, styled=meaning_diagnostics) for body in bodies for run in _prose_runs(body)]
         located = {}
         for key, context in contexts.items():
             if context_counts[context] == 1:
@@ -941,11 +965,13 @@ def score_placements(epub_path, effective_graph, *, objective=False, exact_prose
                             or (start, end) == (other_start, other_end))
                        for other, (other_index, other_start, other_end, _) in located.items()):
                 results[key] = {"placement": bool(gap), **compare_slot(gap, nodes[key])}
+                if meaning_diagnostics:
+                    results[key]["meaning"] = compare_meaning(gap, nodes[key], results[key])
     for enabled, locate in ((exact_prose_windows, _exact_prose_windows),
                             (text_prose_windows, _text_prose_windows)):
         if enabled and prose_anchors:
-            for key, verdict in locate(bodies, prose_anchors).items():
-                if all(value is None for value in results[key].values()):
+            for key, verdict in locate(bodies, prose_anchors, meaning_diagnostics=meaning_diagnostics).items():
+                if all(results[key][axis] is None for axis in ("placement", "coverage", "structure")):
                     results[key] = verdict
     return results
 

@@ -207,6 +207,15 @@ def notation_key(markup):
         return ET.tostring(node)
 
 
+def notation_agrees(observed, expected):
+    return bool(expected) and any(
+        variant == expected or variant == _linear_fractions(expected)
+        or variant == _linear_fractions(expected, derivative_slash=True)
+        or expected == _linear_fractions(variant)
+        for variant in (observed, _minus(observed))
+    )
+
+
 def compare_slot(tokens, source):
     """Return coverage and structure for one independently located equation slot."""
     if not tokens:
@@ -234,11 +243,7 @@ def compare_slot(tokens, source):
     except UnsupportedMath:
         return {"coverage": None, "structure": None}
     variants = (observed, _minus(observed))
-    structure = bool(expected) and any(
-        variant == expected or variant == _linear_fractions(expected)
-        or variant == _linear_fractions(expected, derivative_slash=True)
-        or expected == _linear_fractions(variant) for variant in variants
-    )
+    structure = notation_agrees(observed, expected)
     coverage = structure or (bool(expected) and any(
         _glyph_sequence(variant) == _glyph_sequence(expected) for variant in variants
     ))

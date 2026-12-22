@@ -7,6 +7,7 @@ import re
 import unicodedata
 
 from .inline_math import BARRIER, MATHML, SUB, SUP, _Opaque, _epub_bodies
+from .math_meaning import compare_meaning
 from .math_styles import compare_styled_slot
 from .reflow_controls import _phrase, _prose_pieces, _prose_runs, _prose_window, _wrapped_piece, compact, interval
 
@@ -177,7 +178,7 @@ def _components(tokens, count):
     return [gap]
 
 
-def assess_dense_math(epub_path, effective_graph, baseline_scores):
+def assess_dense_math(epub_path, effective_graph, baseline_scores, *, meaning_diagnostics=False):
     """Return new verdicts and location evidence without mutating baseline scores."""
     groups = list(_source_groups(effective_graph["nodes"]))
     eligible = {slot for slot, verdict in baseline_scores.items() if _unknown(verdict)}
@@ -230,5 +231,7 @@ def assess_dense_math(epub_path, effective_graph, baseline_scores):
                 if not _unknown(verdict) and all(baseline[axis] is None or baseline[axis] == verdict[axis]
                                                  for axis in AXES):
                     slots[slot] = verdict
+                    if meaning_diagnostics:
+                        verdict["meaning"] = compare_meaning(gap, equation, verdict)
                     row["resolved_slot_ids"].append(slot)
     return {"slots": slots, "groups": evidence}

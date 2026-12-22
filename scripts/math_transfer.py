@@ -13,6 +13,7 @@ import pymupdf
 from reflowbench.dense_math import assess_dense_math
 from reflowbench.reflow_controls import score_placements
 from scripts.dense_math import compare, merge_verdicts, public_groups, summarize, transitions
+from scripts.calibration_controls import MATH_AXES
 from scripts.fresh_run import VERSIONS, run_engine
 from scripts.matrix_run import artifact, ledger
 from scripts.prospective20 import TOOLS, article_reference, report_references
@@ -97,16 +98,23 @@ def convert(args, rows):
     load_references(args.root, rows)
 
 
-def assess(epub, nodes):
+def assess(epub, nodes, *, meaning_diagnostics=False):
     graph = {"nodes": nodes}
     anchors = {node["id"]: node["anchor"] for node in nodes if node["kind"] == "inline-math"}
     baseline = score_placements(epub, graph, objective=True, exact_prose_windows=True,
-                                text_prose_windows=True)
-    additions = assess_dense_math(epub, graph, {slot: row.copy() for slot, row in baseline.items()})
-    scored = merge_verdicts(baseline, additions["slots"])
-    slots = compare(baseline, scored, set(anchors))
-    return {"expected": len(anchors), "slots": slots, "transitions": transitions(slots),
-            "groups": public_groups(additions["groups"], anchors, slots)}
+                                text_prose_windows=True, meaning_diagnostics=meaning_diagnostics)
+    additions = assess_dense_math(epub, graph, baseline, meaning_diagnostics=meaning_diagnostics)
+    before = {slot: {axis: row[axis] for axis in MATH_AXES} for slot, row in baseline.items()}
+    proposed = {slot: {axis: row[axis] for axis in MATH_AXES} for slot, row in additions["slots"].items()}
+    slots = compare(before, merge_verdicts(before, proposed), set(anchors))
+    result = {"expected": len(anchors), "slots": slots, "transitions": transitions(slots),
+              "groups": public_groups(additions["groups"], anchors, slots)}
+    if meaning_diagnostics:
+        result["meaning"] = {
+            slot: additions["slots"].get(slot, baseline[slot]).get("meaning", {"status": "unknown"})
+            for slot in slots
+        }
+    return result
 
 
 def scoring_code():
@@ -118,7 +126,7 @@ def scoring_code():
     return {name: digest(path.read_bytes()) for name, path in sorted(files.items())}
 
 
-def score(runs, rows, references):
+def score(runs, rows, references, *, meaning_diagnostics=False):
     proof = report_references(rows, references)
     expected = sum(row["inline_math"] for row in rows)
     documents = {identifier: {"reference": proof[identifier], "tools": {}}
@@ -137,13 +145,15 @@ def score(runs, rows, references):
             outcome = {"artifact": binding}
             statuses[binding["status"]] += 1
             if epub is not None:
-                observation = assess(epub, references[identifier]["math"])
+                observation = assess(epub, references[identifier]["math"], meaning_diagnostics=meaning_diagnostics)
                 bind_output(folder, identifier, artifact_pin)
                 outcome.update(observation)
                 observations.append(observation)
             documents[identifier]["tools"][tool] = outcome
         tools[tool] = {**provenance, **summarize(observations),
                        "document_statuses": statuses, "scored_documents": len(observations)}
+        if meaning_diagnostics:
+            tools[tool]["meaning"] = Counter(row["status"] for item in observations for row in item["meaning"].values())
     return {"version": 1, "official": False, "comparison_revision": SCORER_REVISION,
             "scoring_code_sha256": scoring_code(),
             "selection_sha256": SELECTION_PIN, "expected_per_tool": expected,
@@ -163,6 +173,7 @@ def main():
     for name in ("calibre", "vermicell-repo"):
         convert_parser.add_argument(f"--{name}", type=lambda path: Path(path).resolve(), required=True)
     score_parser.add_argument("--out", type=Path, required=True)
+    score_parser.add_argument("--meaning-diagnostics", action="store_true")
     args = parser.parse_args()
     rows = read_selection(args.selection)
     if args.action == "convert":
@@ -170,7 +181,7 @@ def main():
     else:
         references = load_references(args.root, rows, download=args.action == "fetch")
         if args.action == "score":
-            report = score(args.runs, rows, references)
+            report = score(args.runs, rows, references, meaning_diagnostics=args.meaning_diagnostics)
             load_references(args.root, rows)
             write_new(args.out, report)
 
