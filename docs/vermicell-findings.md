@@ -77,7 +77,7 @@ The five-document render pilot used the same pinned Vermicell artifacts as the 5
 | VM-037 | Medium | `civic-wmde-cc-guide`, `OEBPS/ch002.xhtml`–`ch007.xhtml` | At 360 CSS px and 200% text size, six chapters require sideways scrolling. In `ch002.xhtml` (spine item 3), the title, body and a list item extend beyond the 345 CSS px content viewport. The scrollable width is 449 px. In `ch003.xhtml`, a heading extends to 573 px. | Render at 360 CSS px with both text sizes. Check headings, prose, lists and links across all six chapters for wrapping within the viewport while preserving their text and targets. |
 | VM-038 | Medium | `civic-qld-banana`, `OEBPS/ch004.xhtml` | At 360 CSS px and 200% text size, the displayed URL in a paragraph extends the scrollable width from 345 to 659 px. A heading also extends beyond the viewport. | Check that the URL and heading wrap within the viewport at enlarged text size while preserving the URL characters. |
 | VM-039 | Medium | `plos-one-0337884`, `OEBPS/ch001.xhtml`–`ch005.xhtml` | At 360 CSS px and 200% text size, five chapters require sideways scrolling. The browser found out-of-viewport text in links, headings and a paragraph. A fitted table also extends past the viewport in `ch002.xhtml`. In `ch005.xhtml`, visible text in a link extends the scrollable width from 345 to 657 px. | Check links and prose wrap at 200% and the fitted table retains its cells and headers without widening the entire chapter. If the table needs two-dimensional scrolling, keep scrolling local to the table. |
-| VM-040 | Medium | `plos-one-0337884`, pp. 2–3, e006 and e013 | The stacked derivative becomes `dᴮ/dtᴮ`. A reader familiar with this convention may infer the denominator, but the markup loses its explicit grouping. | Preserve the fraction with MathML or group the full denominator in linear notation. Check the superscripts separately. |
+| VM-040 | Closed, benchmark false alarm | `plos-one-0337884`, pp. 2–3, e006 and e013 | Two blind readers accepted the standard derivative form `dᴮ/dtᴮ` with matching orders. | Accept that notation while rejecting changed orders or missing scripts. See [reader challenge](reader-challenge.md). |
 | VM-041 | Medium | `plos-one-0337884`, p. 10, Table 5, e228 and e229 | The group label ℬ=1.9 and the first column label t share a single cell. The source places them on separate header rows. Both expressions survive. Their distinct header positions are lost. | Preserve both header levels and associate each with the proper cells. Check location separately from notation. |
 
 ## Deferred eight-paper findings
@@ -102,3 +102,17 @@ The eight-paper standard-edition report records 166 anchored exact matches, 150 
 | `plos-one-0354246` | 39 |
 
 Use the formula ID and surrounding prose to locate each difference in JATS and the EPUB. Compare with the exact PDF at that location before assigning severity. VM-012, the e011 reference discrepancy, and the seven VM-015 residuals already have PDF evidence.
+
+## Prospective 20-document audit
+
+The [new selection](prospective20-selection.json) records source URLs and hashes. These observations use converter revision `1053a24`. Formula numbers refer to publisher inline formula identifiers.
+
+| ID | Severity | Where | Observed problem | Regression check |
+| --- | --- | --- | --- | --- |
+| VM-001 recurrence | Critical | Nine of ten bilingual stories | W-93 classified French, Arabic, Bengali, Japanese, Swahili, Chinese, Urdu, German and Spanish bilingual editions as slides. Only Ukrainian–English returned an EPUB. | Distinguish illustrated narratives from slides, verify text and scene order in both languages and check genuine slides separately. |
+| VM-042 | High | `plos-one-0315507`, p. 8, e043 | The visible random-choice equation becomes a sequence with a quarter sign and incorrect parentheses. The bad characters already appear in extracted PDF text. | Compare glyph mapping with the page. Preserve formula imagery when the text cannot be recovered reliably. |
+| VM-043 | High | `plos-one-0315508`, p. 17, e030–031 | Both exponents lose the minus in −1. The PDF extraction gives a null character before the digit. | Check the sign and exponent attachment against the visible formula. |
+| VM-044 | High | `plos-one-0337887`, e006, e031, e032, e035, e068 and e076 | Subscripts become ordinary baseline characters. On p. 4 the w in the subscript of h sits on the same baseline as h. | Preserve the baseline relationship and check analogous superscripts and neighboring text. |
+| VM-045 | High | `plos-one-0337893`, e001–002, e004 and e053 | Subscripts flatten in the first two formulas, a subtraction sign joins a subscript in e004, and e053 loses an outer exponent and damages a fraction. | Check script extent, outer exponent and fraction grouping independently. |
+
+Two additional flags in the last paper, e009 and e013, concern valid notation. They are benchmark discrepancies. See the [frozen comparison](prospective20.md).

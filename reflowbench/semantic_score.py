@@ -163,11 +163,15 @@ def _ncx_navigation(path, root):
 
 
 class Spine:
-    def __init__(self, roots):
+    def __init__(self, roots, *, unique_targets=False):
         self.path, self.start, self.end, self.parent = {}, {}, {}, {}
         self.ids = defaultdict(list)
+        self.duplicate_ids = set()
         self.events = []
         for path, body in roots.items():
+            if unique_targets:
+                counts = Counter(node.get("id") for node in body.iter() if node.get("id"))
+                self.duplicate_ids.update((path, key) for key, count in counts.items() if count > 1)
             self.visit(path, body, None)
 
     def visit(self, path, node, parent):
@@ -192,7 +196,7 @@ class Spine:
 
     def target(self, address):
         matches = self.ids.get(address, ())
-        return matches[0] if len(matches) == 1 else None
+        return matches[0] if len(matches) == 1 and address not in self.duplicate_ids else None
 
     def inside(self, node, container):
         return self.start[container] <= self.start[node] < self.end[container]
@@ -691,13 +695,15 @@ def _score_order(spine, nodes, edges, skip):
             "coverage": len(comparable) / len(eligible_edges) if eligible_edges else None}
 
 
-def placement_order(roots, graph, rules, *, enhanced=False):
+def placement_order(roots, graph, rules, *, enhanced=False, confirm_interruptions=False):
     blocks = placement.text_blocks(roots.values(), lambda node: _note(node) or _noteref(node))
-    return placement.resolve(graph, rules, blocks, enhanced=enhanced)
+    return placement.resolve(graph, rules, blocks, enhanced=enhanced,
+                             confirm_interruptions=confirm_interruptions)
 
 
 def score_epub(epub_path, graph, *, reference_state=None, status=None, exploratory=False,
-               placement_rules=None, placement_evidence=False, navigation_evidence=False):
+               placement_rules=None, placement_evidence=False, navigation_evidence=False,
+               strict_evidence=False):
     """Return aggregate-only scoring for a validated graph and optional frozen state."""
     result = {"version": 1, "id": graph["id"]}
     pending = reference_state is not None and not reference_state["resolved"]
@@ -715,7 +721,7 @@ def score_epub(epub_path, graph, *, reference_state=None, status=None, explorato
         return dict(result, status="missing")
     except (BadZipFile, ET.ParseError, ValueError, TypeError, KeyError, OSError):
         return dict(result, status="unreadable_epub")
-    spine = Spine(roots)
+    spine = Spine(roots, unique_targets=strict_evidence)
     nodes = {node["id"]: node for node in graph["nodes"]}
     raw_headings = [node for node in spine.start if re.fullmatch(r"h[1-6]", _tag(node))]
     notes, skip = _score_notes(spine, nodes, raw_headings, navigation_evidence=navigation_evidence)
@@ -724,7 +730,8 @@ def score_epub(epub_path, graph, *, reference_state=None, status=None, explorato
     edges = graph["order"]
     if placement_rules is not None:
         edges, result["placement_order"] = placement_order(
-            roots, graph, placement_rules, enhanced=placement_evidence)
+            roots, graph, placement_rules, enhanced=placement_evidence,
+            confirm_interruptions=strict_evidence)
     if navigation_evidence:
         result["external_links"] = _external_links(spine, nodes)
     heading_scores, matched = _score_headings(spine, headings, expected, skip, graph["order"])

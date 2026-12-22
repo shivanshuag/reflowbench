@@ -55,3 +55,28 @@ formulas with supported MathML and usable, nonduplicated anchors. Coverage
 counts how many eligible formulas could be compared. An unresolved eligible
 formula contributes to coverage accounting. This diagnostic and its pilot
 remain outside official benchmark scores and rankings.
+
+## Experimental equivalence check
+
+For a slot already located in the EPUB, this opt-in Python helper accepts
+the usual sequence of `(character, script_roles)` tokens and the source
+formula's MathML.
+
+```python
+from reflowbench.placement_math import matches_experimental_notation, notation_key
+
+source = {"mathml": source_mathml}
+items = notation_key(source_mathml)
+recognized = matches_experimental_notation(
+    tokens, source, named_numerator=(3, "Deviance")
+)
+```
+
+The annotation identifies a zero-based index in `items`. For this example,
+the caller has verified that the numerator of the fraction at index 3 in
+`MI=(Deviance)/(2N)` names a single quantity. The helper can then recognize
+`MI=Deviance/(2N)`. For the source call `H(CEP|SEP)`, pass
+`conditional_bar_at=5` after verifying that the vertical bar is a
+conditional operator. This recognizes `H(CEP∣SEP)`. A false result means
+the experimental equivalence did not apply. Benchmark scorers do not call
+this helper.

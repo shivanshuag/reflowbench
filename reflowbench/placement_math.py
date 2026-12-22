@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass
 from itertools import groupby
+import re
 from xml.etree import ElementTree as ET
 
 from .epub import _tag
@@ -153,7 +154,7 @@ def _differential_quotient(numerator, denominator):
             return False
 
 
-def _linear_fractions(parts, *, derivative_slash=False):
+def _linear_fractions(parts, *, derivative_slash=False, named_numerator_at=None):
     """Spell a fraction with slash and explicit fences around compound operands."""
     converted = []
     for i, part in enumerate(parts):
@@ -163,7 +164,8 @@ def _linear_fractions(parts, *, derivative_slash=False):
             neighbors = parts[max(0, i - 1):i] + parts[i + 1:i + 2]
             differential = (derivative_slash and "/" not in neighbors
                             and _differential_quotient(part.numerator, part.denominator))
-            left = numerator if differential or _atomic(part.numerator) else ("(", *numerator, ")")
+            bare_numerator = differential or i == named_numerator_at or _atomic(part.numerator)
+            left = numerator if bare_numerator else ("(", *numerator, ")")
             right = denominator if differential or _atomic(part.denominator) else ("(", *denominator, ")")
             if any(not isinstance(neighbor, str) or neighbor.isalnum() or neighbor in ".("
                    or neighbor in FENCES for neighbor in neighbors):
@@ -241,3 +243,38 @@ def compare_slot(tokens, source):
         _glyph_sequence(variant) == _glyph_sequence(expected) for variant in variants
     ))
     return {"coverage": coverage, "structure": structure}
+
+
+def matches_experimental_notation(tokens, source, *, named_numerator=None, conditional_bar_at=None):
+    """Check an alternate spelling using a manually reviewed source annotation.
+
+    The annotation names a top-level item in notation_key(source["mathml"]).
+    named_numerator is a pair of the fraction's index and its numerator name.
+    conditional_bar_at is the index of a conditional bar in a simple call.
+    """
+    if named_numerator is None and conditional_bar_at is None:
+        return False
+    try:
+        expected = _native(ET.fromstring(source["mathml"]))
+        observed = _linear(glyph for char, roles in tokens for glyph in _characters(char, roles))
+    except UnsupportedMath:
+        return False
+
+    if conditional_bar_at is not None:
+        if (not 0 <= conditional_bar_at < len(expected) or expected[conditional_bar_at] != "|"
+            or not all(isinstance(part, str) and len(part) == 1 for part in expected)
+            or not re.fullmatch(r"[^\W\d_]+\([^\W\d_]+\|[^\W\d_]+\)", "".join(expected))
+            or named_numerator is not None):
+            return False
+        alternative = (*expected[:conditional_bar_at], "∣", *expected[conditional_bar_at + 1:])
+        return observed == alternative
+
+    index, name = named_numerator
+    if not 0 <= index < len(expected) or not name.isalpha() or len(name) < 2:
+        return False
+    fraction = expected[index]
+    neighbors = expected[max(0, index - 1):index] + expected[index + 1:index + 2]
+    if (not isinstance(fraction, Fraction) or fraction.thickness is not None
+        or fraction.numerator != tuple(name) or "/" in neighbors):
+        return False
+    return observed == _linear_fractions(expected, named_numerator_at=index)

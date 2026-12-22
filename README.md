@@ -6,6 +6,10 @@ paired scoring, a corpus registry, a converter runner, and synthetic
 controls. The synthetic cases check that the scorer detects deliberate
 damage. They provide no ranking of converters.
 
+The [prospective test](docs/prospective20.md) reports text, paragraph flow,
+inline math and screen fit on 20 new PDFs. A [historical replay](docs/validation20.md)
+checks 20 additional reviewed documents across 18 publishers.
+
 The [calibration report](docs/calibration5.md) checks inline math, tables, figures,
 reading order and navigation on 14 EPUBs, with a command for new conversions.
 

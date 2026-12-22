@@ -11,7 +11,7 @@ The same five PDFs produced 14 EPUBs. Vermicell declined the Arabic–English st
 | Can I find and use things? | Heading hierarchy, contents targets, notes, external links, callouts and labels | A working link can lead to the wrong object or an incomplete note. |
 | Does it fit my screen? | Pinned Chromium observations at two widths and two font scales | A page can fit even when its equations are illegible. |
 
-The [reading pilot](reading5.md) reports complete passages and screen fit. Its 18 targeted reader checks are useful examples, with no new model judgments in this run. The [calibration data](calibration5.json) keeps measurements separate. A high conditional percentage on a small matched subset cannot establish a winning converter.
+The [reading pilot](reading5.md) reports complete passages and screen fit. Its 18 targeted reader checks are useful examples, with a separate [blind challenge](reader-challenge.md) used during development. The [calibration data](calibration5.json) keeps measurements separate. A high conditional percentage on a small matched subset cannot establish a winning converter.
 
 ## Inline math in the PLOS article
 
@@ -19,15 +19,15 @@ Each calibrated cell shows **confirmed / failed a check / unassessed**. Confirma
 
 | Converter | Earlier joint passes out of 218 | Running text | Table cells |
 | --- | ---: | ---: | ---: |
-| Calibre | 5 | 25 / 17 / 40 | 0 / 0 / 136 |
-| PyMuPDF | 1 | 26 / 17 / 39 | 56 / 76 / 4 |
-| Vermicell | 47 | 69 / 2 / 11 | 121 / 4 / 11 |
+| Calibre | 5 | 30 / 25 / 27 | 40 / 10 / 86 |
+| PyMuPDF | 1 | 29 / 23 / 30 | 56 / 76 / 4 |
+| Vermicell | 47 | 80 / 0 / 2 | 121 / 4 / 11 |
 
-Vermicell preserves the structure of 192 formulas. Two share a merged header in Table 5, so only **190 of 218** pass all three checks. The six failed checks cover two missing Table 4 labels, the two merged Table 5 labels and two derivatives written with a slash and no explicit denominator grouping. See [VM-024, VM-040 and VM-041](vermicell-findings.md). The remaining 22 comprise 11 caption and 11 table formulas with uncertain boundaries or locations.
+Vermicell preserves the structure of 203 formulas. Two share a merged header in Table 5, so **201 of 218** pass all three checks. The four failed checks cover two missing Table 4 labels and the two merged Table 5 labels. See [VM-024 and VM-041](vermicell-findings.md). The remaining 13 comprise two caption and 11 table formulas with uncertain boundaries or locations.
 
 PyMuPDF preserves all 168 table cell values as a sequence of paragraphs under the value normalization rules. The math check still fails 76 of the 136 table formulas. For example, e097 has the right digits, but the exponent in `−7.72881801 × 10⁻⁹` appears on the baseline as `–7.72881801 × 10–9`. Four formulas in split corner cells stay unassessed. The sequence alone earns no credit for accessible headers or native table structure.
 
-Calibre sometimes groups numbers together and separates them from their exponents. There is no reliable cell mapping for this paper. Its 136 table formulas remain unassessed. A matching expression elsewhere in the text cannot prove it belongs to a particular cell. The [notation controls](reflow-controls.md) exercise repeated occurrences and local context across broken lines.
+Calibre sometimes groups numbers together and separates them from their exponents. A unique caption and closing URL, ordered row labels, a matched column header and complete rows now locate 50 formulas in the first two tables. Ten labels have lost their subscript roles. Another 86 formulas lack reliable cell positions. A matching expression elsewhere in the text cannot prove it belongs to a particular cell. The [notation controls](reflow-controls.md) exercise repeated occurrences and local context across broken lines.
 
 ### Checkpoint 1 — Can the scorer recognize a faithful reference?
 
@@ -39,7 +39,7 @@ One [reviewed correction](math-corrections5.json) extends the PDF box and MathML
 
 ### Checkpoint 2 — Are equivalent layouts treated fairly?
 
-The [placement rules](placement5.md) still require complete moved content. The new checks resolve two additional German imprints by distinguishing list bullets and discretionary breaks from prose and quoted text from an independent anchor. Across 15 checks, three original placements are confirmed, two disclosures interrupt the required sequence, and ten remain unresolved. The ten comprise the three Queensland credit groups, three French wordmarks, three incomplete or fragmented publication sidebars and one declaration. A partial match explains uncertainty without authorizing a move.
+The [placement rules](placement5.md) still require complete moved content. The new checks resolve two additional German imprints by distinguishing list bullets and discretionary breaks from prose and quoted text from an independent anchor. Across 15 checks, three original placements are confirmed, three declarations are misplaced or interrupted, and nine remain unresolved. The nine comprise three Queensland credit groups, three French wordmarks and three incomplete or fragmented publication sidebars. In the Calibre declaration, a line from the Introduction interrupts two unique fragments of the same statement. The French contact line contains the institution name in two EPUBs but cannot establish where the wordmark appears. None of the three Queensland outputs provides a complete selectable second credit. A partial match explains uncertainty without authorizing a move.
 
 Vermicell's two card-style tables retain all 60 values in position, including row labels. Only 36 also retain the expected label relationships. Measuring just the values would hide a real lookup problem. Every PLOS table has a nearby caption in that output, yet none passes all relationship checks.
 
@@ -56,14 +56,18 @@ The [first calibration](https://github.com/shivanshuag/reflowbench/blob/ad0f593/
 
 The linear table check requires a unique caption and closing URL, one paragraph per value in source order and the expected length. A separately transcribed corner can occupy two blocks. The scorer never moves a number to where it would match. Native tables and cards have their own checks. A zero count in the linear probe is meaningful only alongside those other results.
 
+### Checkpoint 5 — Did the additional evidence change earlier decisions?
+
+Against the [previous calibration](https://github.com/shivanshuag/reflowbench/blob/310fdbf/docs/calibration5.md), the new alignment identified 63 more formulas for Calibre and nine each for PyMuPDF and Vermicell. The [blind audit](reader-challenge.md) also found two false alarms in Vermicell’s slash-form derivatives. The strict placement check confirms a previously uncertain interruption. Navigation now rejects duplicate destination IDs even when a duplicate is hidden. This did not alter any verdict on the 14 saved EPUBs.
+
 ## Reproduce or check a new conversion
 
 Install the review extra and use the pinned [DocLang bundle](doclang.md), source PDFs and saved EPUBs. The calibration reads the verified bundle directly and regenerates its XML projection to check consistency. No restored review tree is required. The original graph and its reviewed JSON extensions supply relationships and MathML that XML alone cannot express.
 
 ```sh
-python -m scripts.calibration_pilot --output work/calibration5.json
+python -m scripts.calibration_pilot --strict-evidence --output work/calibration5.json
 cmp docs/calibration5.json work/calibration5.json
-python -m scripts.calibration_pilot --id plos-one-0337884 \
+python -m scripts.calibration_pilot --strict-evidence --id plos-one-0337884 \
   --epub "$CANDIDATE_EPUB" --output work/candidate.json
 python -m scripts.placement_pilot --enhanced --output work/placements-enhanced.json
 python -m unittest discover -s tests

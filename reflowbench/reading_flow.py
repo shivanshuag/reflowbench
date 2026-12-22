@@ -117,7 +117,8 @@ def _source_parts(units, permitted_breaks):
     return parts
 
 
-def score_flow(epub_path, graph, permitted_breaks=None, *, placement_rules=None, placement_evidence=False):
+def score_flow(epub_path, graph, permitted_breaks=None, *, placement_rules=None, placement_evidence=False,
+               strict_evidence=False):
     """Count prose units with verified flow, confirmed defects or unknown status."""
     units = [node for node in graph["nodes"] if node["kind"] in PROSE]
     parts = _source_parts(units, permitted_breaks or {})
@@ -169,7 +170,8 @@ def score_flow(epub_path, graph, permitted_breaks=None, *, placement_rules=None,
     placement = {}
     if placement_rules is not None:
         edges, placement["placement_order"] = placement_order(
-            roots, graph, placement_rules, enhanced=placement_evidence)
+            roots, graph, placement_rules, enhanced=placement_evidence,
+            confirm_interruptions=strict_evidence)
     inversions = _required_inversions(edges, spans)
     failed = splits | merged | {identifier for pair in inversions for identifier in pair}
     passed = spans.keys() - failed

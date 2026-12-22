@@ -89,20 +89,37 @@ def _words(text):
     return tuple(_label(text.replace("\u00ad", "")).split())
 
 
-def _incomplete_text(phrase, tokens, starts):
+def _incomplete_text(phrase, tokens, starts, boundaries, confirm_interruptions):
     size = len(phrase)
     fragment_size = max(3, min(8, size // 2))
     if fragment_size >= size:
         return "no_exact_text"
     # Two ordered exact fragments covering the whole phrase can establish an
     # interruption. They cannot establish a contiguous placement.
+    interrupted = False
     for split in range(fragment_size, size - fragment_size + 1):
         left, right = phrase[:split], phrase[split:]
-        left_end = next((i + split for i in starts[left[0]] if tokens[i:i + split] == left), None)
-        if left_end is not None and any(
-            i > left_end and tokens[i:i + len(right)] == right for i in starts[right[0]]
-        ):
+        left_hits = [i for i in starts[left[0]] if tokens[i:i + split] == left]
+        right_hits = [i for i in starts[right[0]] if tokens[i:i + len(right)] == right]
+        if not left_hits or not right_hits or right_hits[-1] <= left_hits[0] + split:
+            continue
+        if not confirm_interruptions:
             return "interrupted_text"
+        interrupted = True
+        if len(left_hits) == len(right_hits) == 1:
+            first, right_start = left_hits[0], right_hits[0]
+            left_end, last = first + split, right_start + len(right)
+            gap = tokens[left_end:right_start]
+            # The whole passage has unique outer bounds, and foreign words
+            # intrude into at least one of its enclosing text blocks.
+            if (first in boundaries and last in boundaries
+                    and (left_end not in boundaries or right_start not in boundaries)
+                    and boundaries.isdisjoint(range(left_end + 1, right_start))
+                    and None not in gap
+                    and sum(any(char.isalnum() for char in word) for word in gap) >= 3):
+                return "interleaved_text"
+    if interrupted:
+        return "interrupted_text"
     offsets = range(size - fragment_size + 1) if fragment_size == 8 else (0, size - fragment_size)
     for offset in offsets:
         fragment = phrase[offset:offset + fragment_size]
@@ -111,7 +128,7 @@ def _incomplete_text(phrase, tokens, starts):
     return "no_exact_text"
 
 
-def _structural_witnesses(nodes, blocks, members, reach):
+def _structural_witnesses(nodes, blocks, members, reach, confirm_interruptions):
     """Find exact word spans and verify their enclosing text blocks."""
     tokens, boundaries = [], {0}
     for block in blocks:
@@ -142,7 +159,8 @@ def _structural_witnesses(nodes, blocks, members, reach):
         elif candidates:
             reasons[key] = "duplicate_text"
         else:
-            reasons[key] = _incomplete_text(phrase, tokens, starts)
+            reasons[key] = _incomplete_text(phrase, tokens, starts, boundaries,
+                                            confirm_interruptions and key in members)
 
     by_span = defaultdict(list)
     for key, span in hits.items():
@@ -350,7 +368,7 @@ def _fitting_choices(checked, positions, spans, count, reach, boundaries):
         yield slot, possible
 
 
-def resolve(graph, rules, blocks, *, enhanced=False):
+def resolve(graph, rules, blocks, *, enhanced=False, confirm_interruptions=False):
     """Return the effective edges and aggregate diagnostics for a reviewed EPUB."""
     nodes = {node["id"]: node for node in graph["nodes"]}
     checked = _check_rules(rules, nodes)
@@ -361,8 +379,10 @@ def resolve(graph, rules, blocks, *, enhanced=False):
     edges = base
     base_reach = _reach(base, nodes)
     review_members = {key for members, _, _ in checked for key in members}
+    enhanced = enhanced or confirm_interruptions
     if enhanced:
-        spans, reasons, boundaries, count = _structural_witnesses(nodes, blocks, review_members, base_reach)
+        spans, reasons, boundaries, count = _structural_witnesses(
+            nodes, blocks, review_members, base_reach, confirm_interruptions)
     else:
         spans, reasons, boundaries, count = _witnesses(nodes, blocks), {}, None, len(blocks)
     rows, positions = [], {}
@@ -375,6 +395,8 @@ def resolve(graph, rules, blocks, *, enhanced=False):
             if enhanced:
                 row["reason"] = "unverified_members"
                 row["member_evidence"] = {key: reasons[key] for key in group if key not in spans}
+                if "interleaved_text" in row["member_evidence"].values():
+                    row.update(status="invalid", reason="interrupted_member")
             continue
         if any(spans[a][1] != spans[b][0] for a, b in zip(group, group[1:])):
             row["status"] = "invalid"

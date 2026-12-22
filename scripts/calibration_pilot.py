@@ -101,13 +101,15 @@ def math_counts(epub, graph, objective):
     return result
 
 
-def evaluate(epub, pdf, graph, overlay, rules, breaks, original=None):
+def evaluate(epub, pdf, graph, overlay, rules, breaks, original=None, *, strict_evidence=False):
     require(digest(pdf) == graph["pdf_sha256"], "Unexpected source PDF bytes")
     artifact_hash = digest(epub)
     text = counts(score_text(epub, graph, overlay), "surplus_candidates", "furniture_candidates")
     semantic = semantic_score.score_epub(epub, graph, placement_rules=rules,
-                                         placement_evidence=True, navigation_evidence=True)
-    flow = score_flow(epub, graph, breaks, placement_rules=rules, placement_evidence=True)
+                                         placement_evidence=True, navigation_evidence=True,
+                                         strict_evidence=strict_evidence)
+    flow = score_flow(epub, graph, breaks, placement_rules=rules, placement_evidence=True,
+                      strict_evidence=strict_evidence)
     placement = flow.pop("placement_order")
     require(placement == semantic["placement_order"], "Inconsistent order decisions")
     result = {
@@ -126,17 +128,21 @@ def evaluate(epub, pdf, graph, overlay, rules, breaks, original=None):
     return result
 
 
-def candidate(root, identifier, epub):
+def candidate(root, identifier, epub, *, strict_evidence=False):
     for doc, _, graph, overlay, rules, breaks, _, _, original in inputs(root):
         if doc == identifier:
             pdf = root / "work/review-02/candidates/pdfs" / f"{doc}.pdf"
-            return {"version": 1, "official": False, "bundle_sha256": BUNDLE_PIN, "math_corrections_sha256": CORRECTION_PIN,
+            report = {"version": 1, "official": False, "bundle_sha256": BUNDLE_PIN, "math_corrections_sha256": CORRECTION_PIN,
                     "placement_rules_sha256": RULES_PIN, "id": doc,
-                    "candidate": evaluate(epub, pdf, graph, overlay, rules, breaks, original)}
+                    "candidate": evaluate(epub, pdf, graph, overlay, rules, breaks, original,
+                                          strict_evidence=strict_evidence)}
+            if strict_evidence:
+                report["strict_evidence"] = True
+            return report
     raise ValueError("Unknown document ID")
 
 
-def run(root):
+def run(root, *, strict_evidence=False):
     documents, controls, mutations = {}, {}, {}
     for doc, tool, graph, overlay, rules, breaks, baseline, old, original in inputs(root):
         if doc not in controls and any(node["kind"] == "inline-math" for node in graph["nodes"]):
@@ -148,17 +154,21 @@ def run(root):
             epub = root / "work/rerun5" / tool / f"{doc}.epub"
             pdf = root / "work/review-02/candidates/pdfs" / f"{doc}.pdf"
             require(digest(epub) == baseline["artifact"]["epub_sha256"], "Unexpected EPUB bytes")
-            row.update(evaluate(epub, pdf, graph, overlay, rules, breaks, original))
+            row.update(evaluate(epub, pdf, graph, overlay, rules, breaks, original,
+                                strict_evidence=strict_evidence))
             require(row["epub_sha256"] == baseline["artifact"]["epub_sha256"], "EPUB changed")
             require(row["text"] == baseline["text"], "Selectable text baseline changed")
             for key in ("expected", "splits", "merges"):
                 require(row["flow"][key] == baseline["flow"][key], f"Flow changed in {key}")
             row["placements"]["before"] = old["placement_order"]
             row["screen_fit"] = baseline["screen_fit"]
-    return {"version": 1, "official": False, "bundle_sha256": BUNDLE_PIN, "math_corrections_sha256": CORRECTION_PIN,
+    report = {"version": 1, "official": False, "bundle_sha256": BUNDLE_PIN, "math_corrections_sha256": CORRECTION_PIN,
             "placement_rules_sha256": RULES_PIN, "placement_baseline_sha256": PLACEMENT_PIN,
             "reading_baseline_sha256": BASELINE_PIN, "math_controls": controls,
             "math_mutations": mutations, "documents": documents}
+    if strict_evidence:
+        report["strict_evidence"] = True
+    return report
 
 
 if __name__ == "__main__":
@@ -167,8 +177,11 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--id")
     parser.add_argument("--epub", type=Path)
+    parser.add_argument("--strict-evidence", action="store_true",
+                        help="Confirm text interleaving and reject ambiguous fragment IDs")
     args = parser.parse_args()
     if (args.id is None) != (args.epub is None):
         parser.error("supply --id and --epub together")
-    report = run(args.root) if args.id is None else candidate(args.root, args.id, args.epub)
+    report = (run(args.root, strict_evidence=args.strict_evidence) if args.id is None
+              else candidate(args.root, args.id, args.epub, strict_evidence=args.strict_evidence))
     args.output.write_bytes(encoded(report))
