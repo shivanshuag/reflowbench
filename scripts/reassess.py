@@ -9,6 +9,7 @@ import pymupdf
 from reflowbench.math_reassessment import reassess_inline_math
 from reflowbench.passage_audit import audit_passages
 from reflowbench.prose_reassessment import reassess_passages
+from reflowbench import math_reassessment, prose_reassessment
 from scripts import fresh25_sources, math_transfer, prospective20
 from scripts.calibration_controls import joint_math_verdict
 from scripts.dense_math import AXES
@@ -195,14 +196,14 @@ def replay(name, root, runs, artifacts, reviewed):
                 for key, (old, new) in pairs.items():
                     case = {"cohort": name, "axis": axis, "tool": tool, "document_id": identifier,
                             "obligation_id": key, "before": old, "after": new}
-                    if identity(case) in reviewed:
-                        reviewed_case = reviewed[identity(case)]
-                        require(reviewed_case["verdict"] == old, "Reviewed case baseline differs")
-                        examined[identity(case)] = {**case, "review": reviewed_case["status"]}
                     if old != new:
                         reason = evidence[key]["evidence"]
                         case["evidence"] = reason["status"] if isinstance(reason, dict) else reason
                         changes.append(case)
+                    if identity(case) in reviewed:
+                        reviewed_case = reviewed[identity(case)]
+                        require(reviewed_case["verdict"] == old, "Reviewed case baseline differs")
+                        examined[identity(case)] = {**case, "review": reviewed_case["status"]}
     common = [key for key, item in records.items() if all(item[tool]["status"] != "refused" for tool in TOOLS)]
     require(common == frozen["common_scored"]["ids"], f"Common EPUB set differs for {name}")
     return {
@@ -228,6 +229,11 @@ def run(sources, runs, previous):
                        for row in review_cases)
     return {
         "version": 1, "official": False, "pinned_reports_sha256": PINS,
+        "reassessment_code_sha256": {
+            name: digest(Path(path).read_bytes()) for name, path in
+            (("scripts.reassess", __file__), ("reflowbench.math_reassessment", math_reassessment.__file__),
+             ("reflowbench.prose_reassessment", prose_reassessment.__file__))
+        },
         "cohorts": {"fresh25": fresh, "prospective20": earlier},
         "prior_review": {"cases": review_cases, "counts": {key: outcomes[key]
                          for key in ("agrees", "disagrees", "unresolved")}},
