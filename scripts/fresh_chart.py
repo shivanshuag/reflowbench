@@ -13,8 +13,8 @@ METRICS = (
 )
 OUTCOMES = (
     ("passed", "Passed", "#176765"),
-    ("failed", "Failed", "url(#failed)"),
-    ("unknown", "Unknown", "url(#unknown)"),
+    ("failed", "Failed", "#a83f23"),
+    ("unknown", "Unknown", "#8692a2"),
 )
 TOOL_LABELS = {"calibre": "Calibre", "pymupdf": "PyMuPDF", "vermicell": "Vermicell"}
 BAR_X, BAR_WIDTH = 175, 415
@@ -36,6 +36,18 @@ def label(x, y, content, attributes=""):
     return f'<text x="{x:g}" y="{y:g}" {attributes}>{escape(content)}</text>'
 
 
+def segment(x, y, width, height, outcome, fill):
+    elements = [rect(x, y, width, height, fill)]
+    if outcome == "failed":
+        for step in range(2, int(width) - 2, 6):
+            elements.append(f'<path d="M{x + step:g} {y + height:g}l3 {-height:g}"'
+                            ' stroke="#ffe1cb" stroke-opacity=".65"/>')
+    elif outcome == "unknown":
+        for step in range(3, int(width) - 2, 5):
+            elements.append(f'<circle cx="{x + step:g}" cy="{y + height / 2:g}" r="1" fill="#263548"/>')
+    return elements
+
+
 def render(report):
     common = report["common_scored"]
     tools = common["tools"]
@@ -52,8 +64,8 @@ def render(report):
         label(34, 78, subtitle, 'font-size="15" fill="#475467"'),
         label(BAR_X, 120, "Share of obligations", 'font-weight="600"'),
     ]
-    for x, (_, title, fill) in zip(COUNT_X, OUTCOMES, strict=True):
-        body.append(rect(x - 29, 105, 13, 13, fill))
+    for x, (outcome, title, fill) in zip(COUNT_X, OUTCOMES, strict=True):
+        body.extend(segment(x - 29, 105, 13, 13, outcome, fill))
         body.append(label(x - 10, 117, title, 'font-size="14" font-weight="600"'))
     for percent in (0, 25, 50, 75, 100):
         x = BAR_X + BAR_WIDTH * percent / 100
@@ -72,11 +84,11 @@ def render(report):
             body.append(rect(BAR_X, y, BAR_WIDTH, 16, "#e1e5ea"))
             cumulative = 0
             terms = []
-            for x, count, (_, outcome, fill) in zip(COUNT_X, counts, OUTCOMES, strict=True):
+            for x, count, (status, outcome, fill) in zip(COUNT_X, counts, OUTCOMES, strict=True):
                 if total and count:
                     start = BAR_X + BAR_WIDTH * cumulative / total
                     width = BAR_WIDTH * count / total
-                    body.append(rect(start, y, width, 16, fill))
+                    body.extend(segment(start, y, width, 16, status, fill))
                 cumulative += count
                 share = f"{count / total:.1%}" if total else "—"
                 body.append(label(x, y + 14, f"{count:,} · {share}", 'font-size="14" text-anchor="middle"'))
@@ -92,14 +104,6 @@ def render(report):
         ' role="img" aria-labelledby="title description">',
         '<title id="title">Reflow outcomes on shared documents</title>',
         '<desc id="description">' + escape(" ".join(description)) + '</desc>',
-        '<defs>',
-        '<pattern id="failed" patternUnits="userSpaceOnUse" width="6" height="6">',
-        '<rect width="6" height="6" fill="#a83f23"/><path d="M0 6L6 0" stroke="#ffe1cb" stroke-opacity=".65"/>',
-        '</pattern>',
-        '<pattern id="unknown" patternUnits="userSpaceOnUse" width="5" height="5">',
-        '<rect width="5" height="5" fill="#8692a2"/><circle cx="2.5" cy="2.5" r="1" fill="#263548"/>',
-        '</pattern>',
-        '</defs>',
         '<g font-family="system-ui, sans-serif" fill="#162232" aria-hidden="true">',
         *body,
         '</g>',
