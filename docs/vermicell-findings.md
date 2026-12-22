@@ -153,3 +153,17 @@ The extraction pattern is a clue and does not establish the cause.
 Preserve genuine spaces in suspended compounds and test ordinary hyphens,
 line-end word wrapping and repeated markers separately. The [review](fresh25.md)
 also records a benchmark false alarm on a correctly superscripted calcium ion.
+
+## Multi-level table headers
+
+**VM-054 · Loss of second-level header semantics.** In the
+[KomoTrip paper](https://doi.org/10.7717/peerj-cs.3350), PDF page 35,
+Table 11, the p-value heading spans two columns. The publisher XML groups
+both header rows in the table head. Vermicell 1053a24 preserves the column
+span and visually bold labels, but puts “Fitness value” and “Running time”
+in ordinary data cells in the body. They lose the header roles needed for
+programmatic navigation. The cell values survive this comparison.
+
+Check grouped headings with several levels, blank corner cells and numeric
+data immediately below the header. Include tables with bold first data rows
+so that emphasis alone cannot classify a row as a heading.
