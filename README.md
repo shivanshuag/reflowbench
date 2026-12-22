@@ -6,6 +6,14 @@ paired scoring, a corpus registry, a converter runner, and synthetic
 controls. The synthetic cases check that the scorer detects deliberate
 damage. They provide no ranking of converters.
 
+The [comparison protocol](docs/reassessment-protocol.md#fair-comparisons-after-round-56)
+explains how we account for refusals, weight documents and validate new checks.
+The [latest comparison](docs/round56-results.md) covers [25 PDFs in ten languages](docs/round56.md)
+and three converters. The [language breakdown](docs/round58-stories.md) separates each
+story's primary language from its English companion. Follow-up checks for
+[Unicode variants](docs/round57.md) and [figure margins](docs/round59-figures.md)
+leave the published scores unchanged.
+
 The [revised checks](docs/reassessment.md) revisit two false alarms and
 unknowns across 45 PDFs. The [table and figure audit](docs/structure-transfer.md)
 separates surviving text, native table structure and verified image copies.
@@ -13,11 +21,6 @@ separates surviving text, native table structure and verified image copies.
 The [25-document comparison](docs/fresh25.md) shows how often prose, paragraph
 flow and inline math survived in three converters. It reports refusals and
 unknowns alongside an independent sample of PDF and EPUB checks.
-
-The [round 56 transfer check](docs/round56.md) catalogs 25 unused editions
-with sources in ten languages. The [results](docs/round56-results.md) show how
-document and passage weights change the prose comparison and report the
-blinded review of text, tables and figures.
 
 The [cross-publisher check](docs/transfer.md) tests the frozen math scorer
 on two new papers and records both successful detections and false alarms.
