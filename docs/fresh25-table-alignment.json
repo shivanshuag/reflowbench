@@ -1,0 +1,1202 @@
+{
+  "aggregate": {
+    "calibre": {
+      "outcomes": {
+        "no_native_table": 53
+      },
+      "prior": {
+        "no_native_table": 53
+      },
+      "unresolved_reasons": {}
+    },
+    "pymupdf": {
+      "outcomes": {
+        "no_native_table": 53
+      },
+      "prior": {
+        "no_native_table": 53
+      },
+      "unresolved_reasons": {}
+    },
+    "vermicell": {
+      "outcomes": {
+        "native_structure_match": 10,
+        "native_structure_mismatch": 1,
+        "no_native_table": 3,
+        "paired_by_ordered_rows": 4,
+        "unresolved_native_mapping": 35
+      },
+      "prior": {
+        "native_structure_match": 10,
+        "native_structure_mismatch": 1,
+        "no_native_table": 3,
+        "unresolved_native_mapping": 39
+      },
+      "unresolved_reasons": {
+        "competing_table": 3,
+        "insufficient_exact_row_overlap": 27,
+        "insufficient_ordered_unique_rows": 2,
+        "numeric_cell_profile_differs": 3
+      }
+    }
+  },
+  "archive_sha256": "20c9bc30e63c6cfd41f9fc13a2be5d6fe87f2c0f927a85ffb5bd3f39452c2b83",
+  "baseline_sha256": "9b426a0dea49158ff441a71ca8fc9666d71699f6780af08e1c955d4bbc7d73c0",
+  "diagnostic_sha256": "5808622c80752f013605271bbc5c864467a5935f2425c9642df66ee42931240c",
+  "documents": [
+    {
+      "id": "nara-constitution-page1",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "sbc-0052-bn-en",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "sbc-0072-ar-en",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "sbc-0291-uk-en",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "sbc-0315-de-en",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "sbc-0337-ja-en",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "pmc12122011",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "pmc12646748",
+      "tools": {
+        "calibre": {
+          "1213": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "442": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "pymupdf": {
+          "1213": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "442": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "vermicell": {
+          "1213": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_ordered_unique_rows",
+            "status": "unresolved_native_mapping"
+          },
+          "442": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc12669336",
+      "tools": {
+        "calibre": {
+          "2093": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "271": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "pymupdf": {
+          "2093": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "271": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "vermicell": {
+          "2093": {
+            "previous": "unresolved_native_mapping",
+            "reason": "numeric_cell_profile_differs",
+            "status": "unresolved_native_mapping"
+          },
+          "271": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc12755881",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "pmc12755882",
+      "tools": {
+        "calibre": {
+          "412": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "pymupdf": {
+          "412": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "vermicell": {
+          "412": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc12799183",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "pmc12839711",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "pmc12840505",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "bccampus-self-publishing",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "conestoga-introduccion-espanol",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "ecampus-au-dela-horizon",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "rebus-philosophy-mind",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "pmc12453783",
+      "tools": {
+        "calibre": {
+          "1033": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "1286": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "2250": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "2618": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "262": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "2782": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "2951": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "3156": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "pymupdf": {
+          "1033": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "1286": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "2250": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "2618": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "262": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "2782": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "2951": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "3156": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "vermicell": {
+          "1033": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "1286": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "2250": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "2618": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "262": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "2782": {
+            "anchor_rows": [
+              [
+                2,
+                1
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                9,
+                8
+              ],
+              [
+                10,
+                9
+              ],
+              [
+                12,
+                11
+              ],
+              [
+                13,
+                12
+              ],
+              [
+                14,
+                13
+              ]
+            ],
+            "caption_row": null,
+            "changes": {
+              "anchor_structure_differences": {},
+              "native_cells": 130,
+              "native_rows": 13,
+              "nested": {
+                "native": false,
+                "source": false
+              },
+              "source_cells": 133,
+              "source_rows": 14
+            },
+            "content_intervals": [
+              {
+                "native_rows": [],
+                "source_rows": [
+                  1
+                ]
+              }
+            ],
+            "native_spine_node": 1058,
+            "previous": "unresolved_native_mapping",
+            "status": "paired_by_ordered_rows"
+          },
+          "2951": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "3156": {
+            "previous": "unresolved_native_mapping",
+            "reason": "numeric_cell_profile_differs",
+            "status": "unresolved_native_mapping"
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc12530089",
+      "tools": {
+        "calibre": {
+          "267": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "311": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "513": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "575": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "752": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "776": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "pymupdf": {
+          "267": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "311": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "513": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "575": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "752": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "776": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "vermicell": {
+          "267": {
+            "previous": "unresolved_native_mapping",
+            "reason": "numeric_cell_profile_differs",
+            "status": "unresolved_native_mapping"
+          },
+          "311": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "513": {
+            "previous": "native_structure_match",
+            "status": "native_structure_match"
+          },
+          "575": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "752": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_ordered_unique_rows",
+            "status": "unresolved_native_mapping"
+          },
+          "776": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc12704617",
+      "tools": {
+        "calibre": {
+          "5068": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5116": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5196": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5294": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5374": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5469": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5549": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5647": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5727": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5825": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5921": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6017": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6113": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6210": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6288": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6507": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6766": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6985": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "7247": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "7509": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "7814": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "8215": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "8575": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "8934": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "9365": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "pymupdf": {
+          "5068": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5116": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5196": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5294": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5374": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5469": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5549": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5647": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5727": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5825": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "5921": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6017": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6113": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6210": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6288": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6507": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6766": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "6985": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "7247": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "7509": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "7814": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "8215": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "8575": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "8934": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "9365": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "vermicell": {
+          "5068": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "5116": {
+            "previous": "native_structure_match",
+            "status": "native_structure_match"
+          },
+          "5196": {
+            "previous": "native_structure_match",
+            "status": "native_structure_match"
+          },
+          "5294": {
+            "previous": "native_structure_match",
+            "status": "native_structure_match"
+          },
+          "5374": {
+            "previous": "native_structure_match",
+            "status": "native_structure_match"
+          },
+          "5469": {
+            "previous": "native_structure_match",
+            "status": "native_structure_match"
+          },
+          "5549": {
+            "previous": "unresolved_native_mapping",
+            "reason": "competing_table",
+            "status": "unresolved_native_mapping"
+          },
+          "5647": {
+            "previous": "native_structure_match",
+            "status": "native_structure_match"
+          },
+          "5727": {
+            "previous": "native_structure_match",
+            "status": "native_structure_match"
+          },
+          "5825": {
+            "previous": "native_structure_match",
+            "status": "native_structure_match"
+          },
+          "5921": {
+            "previous": "native_structure_mismatch",
+            "status": "native_structure_mismatch"
+          },
+          "6017": {
+            "previous": "unresolved_native_mapping",
+            "reason": "competing_table",
+            "status": "unresolved_native_mapping"
+          },
+          "6113": {
+            "previous": "unresolved_native_mapping",
+            "reason": "competing_table",
+            "status": "unresolved_native_mapping"
+          },
+          "6210": {
+            "anchor_rows": [
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                10,
+                11
+              ],
+              [
+                11,
+                12
+              ],
+              [
+                12,
+                13
+              ]
+            ],
+            "caption_row": 1,
+            "changes": {
+              "anchor_structure_differences": {
+                "table_row_group_fail": 1,
+                "tag": 4
+              },
+              "native_cells": 51,
+              "native_rows": 13,
+              "nested": {
+                "native": false,
+                "source": false
+              },
+              "source_cells": 46,
+              "source_rows": 12
+            },
+            "content_intervals": [
+              {
+                "native_rows": [
+                  2
+                ],
+                "source_rows": [
+                  1
+                ]
+              }
+            ],
+            "native_spine_node": 2474,
+            "previous": "unresolved_native_mapping",
+            "status": "paired_by_ordered_rows"
+          },
+          "6288": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "6507": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "6766": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "6985": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "7247": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "7509": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "7814": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "8215": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "8575": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "8934": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "9365": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc12805227",
+      "tools": {
+        "calibre": {
+          "381": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "471": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "684": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "pymupdf": {
+          "381": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "471": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "684": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "vermicell": {
+          "381": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "471": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "684": {
+            "previous": "native_structure_match",
+            "status": "native_structure_match"
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc12852775",
+      "tools": {
+        "calibre": {},
+        "pymupdf": {},
+        "vermicell": {}
+      }
+    },
+    {
+      "id": "pmc12866578",
+      "tools": {
+        "calibre": {
+          "280": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "405": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "557": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "pymupdf": {
+          "280": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "405": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "557": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "vermicell": {
+          "280": {
+            "anchor_rows": [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                7
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                9,
+                9
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                11
+              ],
+              [
+                12,
+                12
+              ],
+              [
+                13,
+                13
+              ]
+            ],
+            "caption_row": null,
+            "changes": {
+              "anchor_structure_differences": {},
+              "native_cells": 76,
+              "native_rows": 13,
+              "nested": {
+                "native": false,
+                "source": false
+              },
+              "source_cells": 78,
+              "source_rows": 13
+            },
+            "content_intervals": [
+              {
+                "native_rows": [
+                  1
+                ],
+                "source_rows": [
+                  1
+                ]
+              }
+            ],
+            "native_spine_node": 127,
+            "previous": "unresolved_native_mapping",
+            "status": "paired_by_ordered_rows"
+          },
+          "405": {
+            "previous": "unresolved_native_mapping",
+            "reason": "insufficient_exact_row_overlap",
+            "status": "unresolved_native_mapping"
+          },
+          "557": {
+            "anchor_rows": [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "caption_row": null,
+            "changes": {
+              "anchor_structure_differences": {},
+              "native_cells": 23,
+              "native_rows": 4,
+              "nested": {
+                "native": false,
+                "source": false
+              },
+              "source_cells": 24,
+              "source_rows": 4
+            },
+            "content_intervals": [
+              {
+                "native_rows": [
+                  1
+                ],
+                "source_rows": [
+                  1
+                ]
+              }
+            ],
+            "native_spine_node": 415,
+            "previous": "unresolved_native_mapping",
+            "status": "paired_by_ordered_rows"
+          }
+        }
+      }
+    },
+    {
+      "id": "pmc12911784",
+      "tools": {
+        "calibre": {
+          "548": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "645": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "715": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "pymupdf": {
+          "548": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "645": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "715": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        },
+        "vermicell": {
+          "548": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "645": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          },
+          "715": {
+            "previous": "no_native_table",
+            "status": "no_native_table"
+          }
+        }
+      }
+    }
+  ],
+  "limitations": {
+    "anchors": "At least two informative exact cell-text rows in order with unchanged original spans. Each row occurs once in each document inventory and anchors cover a strict majority of rows on both sides.",
+    "competition": "Any other table in either direction sharing two informative exact cell-text rows blocks pairing, even when spans or numbers elsewhere differ. The original exact matcher has precedence.",
+    "differences": "Unanchored rows are compared as ordered intervals. The original structure checker runs on anchor rows for row group, tag and scope. Header reference presence is counted on anchors. Header resolution and unanchored markup are outside this comparison.",
+    "numbers": "Exact numeric-bearing cell texts, positions and spans must agree within each interval between anchors. An exact standalone caption at the start is accounted for separately.",
+    "scope": "PDF-attested JATS tables left unresolved by the prior diagnostic. Its other decisions are retained."
+  },
+  "official": false,
+  "reference_lock_sha256": "88432f42f7783696f98184ce5f2a9349792dacb8efabe39b18fa446a6e7ce9b5",
+  "selection_sha256": "26598c76feebec35971c65d4891ec31a99b3c56dc52239e65cde366fc530715a",
+  "version": 1
+}
