@@ -205,3 +205,18 @@ first page of the file.
 
 Check the continuation of text within the same cell before creating a new
 row. Include genuine sparse rows and list-bearing cells in the controls.
+
+## Boxed examples become table images
+
+**VM-058 · Selectable prose becomes pixels.** On PDF page 145 (printed
+page 113), Vermicell `1053a24` puts the boxed example about machined parts
+and its data table into a single image. The alternative text and caption
+give only the table label, “Tableau 2.2.4.1”. On PDF page 308 (printed
+page 276), the boxed grinding example becomes a table image with empty
+alternative text. In both locations the publisher PDF has selectable
+paragraphs, and the EPUB images visibly contain those paragraphs while
+the surrounding XHTML omits them. [Machined parts example](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2185/2/Introductionauxmethodesstatistiqueseningenierie-PDF.pdf#page=145) · [Grinding example](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2185/2/Introductionauxmethodesstatistiqueseningenierie-PDF.pdf#page=308)
+
+Check that the example heading and paragraphs remain selectable and in
+reading order. Preserve the data table or equation separately, and include
+both a boxed example with a table and one with equations in the check.
