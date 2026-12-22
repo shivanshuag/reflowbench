@@ -4,10 +4,12 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
 from pathlib import Path
+from shutil import which
 import subprocess
 import tempfile
 from threading import Thread
 import unittest
+from urllib.parse import quote
 from zipfile import ZipFile
 
 from scripts.render_probe import package, render
@@ -34,6 +36,44 @@ class RenderProbeTests(unittest.TestCase):
                 archive.writestr("../escape", "unused")
             with ZipFile(path) as archive, self.assertRaisesRegex(ValueError, "Unsafe"):
                 package(archive)
+
+    @unittest.skipUnless(which("node"), "Node is required to test the startup setting")
+    def test_chromium_startup_timeout_override_without_browser(self):
+        probe = Path(__file__).resolve().parents[1] / "scripts" / "render_probe.mjs"
+        setting = "REFLOWBENCH_CHROME_STARTUP_SECONDS"
+        config = json.dumps({"origin": "http://127.0.0.1:12345", "books": [], "chrome": "unused"})
+        # Simulate a child that never publishes a DevTools port.
+        stub = "data:text/javascript," + quote("""
+            import childProcess from 'node:child_process';
+            import { EventEmitter } from 'node:events';
+            import { syncBuiltinESMExports } from 'node:module';
+            childProcess.spawn = () => new EventEmitter();
+            syncBuiltinESMExports();
+        """)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for value in ("", "0", "301", "+3", "1.5", "1e2", "1\n"):
+                with self.subTest(value=value):
+                    result = subprocess.run(
+                        ["node", str(probe)], input=config, capture_output=True, text=True, timeout=5,
+                        env={**os.environ, setting: value, "TMPDIR": str(root / "missing")},
+                    )
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertIn(f"{setting} must be a whole decimal number from 1 to 300", result.stderr)
+            result = subprocess.run(
+                ["node", "--import", stub, str(probe)], input=config, capture_output=True, text=True,
+                timeout=5, env={**os.environ, setting: "1", "TMPDIR": str(root)},
+            )
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("sandboxed startup timed out after 1 second", result.stderr)
+            self.assertEqual(list(root.glob("rb-render-*")), [])
+            result = subprocess.run(
+                ["node", str(probe)], input=config, capture_output=True, text=True, timeout=5,
+                env={**os.environ, setting: "300", "TMPDIR": str(root / "missing")},
+            )
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("mkdtemp", result.stderr)
+            self.assertNotIn(f"{setting} must be", result.stderr)
 
     @unittest.skipUnless(os.environ.get("REFLOWBENCH_BROWSER_TESTS"), "opt-in Chromium control")
     def test_browser_reports_launch_errors_and_cleans_the_profile(self):

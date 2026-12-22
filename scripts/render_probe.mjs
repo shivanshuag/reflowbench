@@ -7,12 +7,17 @@ import { setTimeout as delay } from 'node:timers/promises';
 
 const configurations = [[360, 1], [360, 2], [800, 1], [800, 2]];
 const height = 900;
+const startupSetting = process.env.REFLOWBENCH_CHROME_STARTUP_SECONDS ?? '45';
+const startupSeconds = Number(startupSetting);
+if (/[^0-9]/.test(startupSetting) || startupSeconds < 1 || startupSeconds > 300) {
+  throw new Error('REFLOWBENCH_CHROME_STARTUP_SECONDS must be a whole decimal number from 1 to 300');
+}
+const startupTimeout = startupSeconds * 1000;
+const startupTimeoutMessage = `Chromium sandboxed startup timed out after ${startupSeconds} second${startupSeconds === 1 ? '' : 's'}`;
 const chunks = [];
 for await (const chunk of process.stdin) chunks.push(chunk);
 const config = JSON.parse(Buffer.concat(chunks));
 const profile = await mkdtemp(join(tmpdir(), 'rb-render-'));
-const startupTimeout = 45000;
-const startupTimeoutMessage = 'Chromium sandboxed startup timed out after 45 seconds';
 let chrome, closed, ws;
 
 async function startup(signal, deadline) {

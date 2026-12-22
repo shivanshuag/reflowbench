@@ -56,6 +56,7 @@ python -m scripts.prospective_convert --selection docs/prospective20-selection.j
 python -m scripts.prospective20 --reference-lock docs/prospective20-lock.json \
   --out work/prospective20-results.json
 pin=$(sha256sum work/prospective20-results.json | cut -d' ' -f1)
+export REFLOWBENCH_CHROME_STARTUP_SECONDS=300
 for tool in calibre pymupdf vermicell; do
   python -m scripts.prospective_render --results-sha256 "$pin" render --tool "$tool"
 done

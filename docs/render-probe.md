@@ -10,6 +10,10 @@ documents render independently in spine order.
 Run with a sandbox-capable Chrome installation, Node with native WebSocket
 support, and the Python environment for this checkout.
 
+Chromium has 45 seconds to start by default. For batches running under heavy
+I/O, set `REFLOWBENCH_CHROME_STARTUP_SECONDS` to a whole decimal number from
+1 to 300, such as `REFLOWBENCH_CHROME_STARTUP_SECONDS=300`.
+
     TMPDIR=/dev/shm python -m scripts.render_probe \
       --matrix docs/matrix50.json --ids work/layers5/ids --runs work/pilot50 \
       --freeze work/layers5/freeze.json \
