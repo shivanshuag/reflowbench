@@ -6,6 +6,9 @@ paired scoring, a corpus registry, a converter runner, and synthetic
 controls. The synthetic cases check that the scorer detects deliberate
 damage. They provide no ranking of converters.
 
+The [dense math comparison](docs/dense-math.md) follows adjacent formulas
+through all three converters and shows where scripts and operators moved.
+
 The [reading audit](docs/reading-audit.md) shows why an EPUB can preserve
 the words while splitting almost every paragraph. It also checks formula
 structure, cropped equation images and text that runs off the screen.

@@ -373,14 +373,15 @@ def _prose_runs(parent, *, strict=False):
         yield run
 
 
-def _prose_window(run):
+def _prose_window(run, *, styled=False):
     tokens, breaks = [], []
+    styles = frozenset() if styled else None
     for paragraph in run:
         if tokens:
             if tokens[-1][0] != " ":
                 tokens.append((" ", ()))
             breaks.append(len(tokens) - 1)
-        for char, roles in _stream(paragraph, identify=True):
+        for char, roles in _stream(paragraph, identify=True, styles=styles):
             if char == "\N{SOFT HYPHEN}":
                 continue
             if char.isspace() or isinstance(char, _Opaque) and _tag(char.node) == "br":

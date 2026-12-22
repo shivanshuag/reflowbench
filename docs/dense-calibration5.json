@@ -1,0 +1,681 @@
+{
+  "bundle_sha256": "0d267983b81c80d07e0ce35e9dd8e5f754c49d280a0b0dbd226cf60833e8cb83",
+  "calibration_sha256": "a91651a6ddf045f4dfb93e74455feb625925ec6c54daadb5cb3b0fca655daf21",
+  "document_id": "plos-one-0337884",
+  "math_corrections_sha256": "eaab43b78d9250cc7ef09439ff741c627d6afbafc18c50c97f8f3e9494eb3f84",
+  "official": false,
+  "tools": {
+    "calibre": {
+      "dense_vs_windows": {
+        "changed_slots": {
+          "pone.0337884.e012": {
+            "after": {
+              "coverage": false,
+              "joint": false,
+              "placement": true,
+              "structure": false
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e013": {
+            "after": {
+              "coverage": false,
+              "joint": false,
+              "placement": true,
+              "structure": false
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e019": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e020": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e189": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e190": {
+            "after": {
+              "coverage": false,
+              "joint": false,
+              "placement": true,
+              "structure": false
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          }
+        },
+        "expected": 218,
+        "group_evidence": [
+          {
+            "anchor_id": "r034",
+            "resolved_slot_ids": [
+              "pone.0337884.e012",
+              "pone.0337884.e013"
+            ],
+            "slot_ids": [
+              "pone.0337884.e012",
+              "pone.0337884.e013"
+            ],
+            "status": "unique_split"
+          },
+          {
+            "anchor_id": "r038",
+            "resolved_slot_ids": [
+              "pone.0337884.e019",
+              "pone.0337884.e020"
+            ],
+            "slot_ids": [
+              "pone.0337884.e019",
+              "pone.0337884.e020"
+            ],
+            "status": "unique_split"
+          },
+          {
+            "anchor_id": "r082",
+            "resolved_slot_ids": [],
+            "slot_ids": [
+              "pone.0337884.e137",
+              "pone.0337884.e138"
+            ],
+            "status": "unresolved_split"
+          },
+          {
+            "anchor_id": "r130",
+            "resolved_slot_ids": [
+              "pone.0337884.e189",
+              "pone.0337884.e190"
+            ],
+            "slot_ids": [
+              "pone.0337884.e189",
+              "pone.0337884.e190"
+            ],
+            "status": "unique_split"
+          }
+        ],
+        "groups": {
+          "unique_split": 3,
+          "unresolved_split": 1
+        },
+        "remaining_unknown": {
+          "coverage": 106,
+          "joint": 106,
+          "placement": 106,
+          "structure": 106
+        },
+        "transitions": {
+          "coverage": {
+            "failed_to_failed": 24,
+            "passed_to_passed": 82,
+            "unknown_to_failed": 3,
+            "unknown_to_passed": 3,
+            "unknown_to_unknown": 106
+          },
+          "joint": {
+            "failed_to_failed": 35,
+            "passed_to_passed": 71,
+            "unknown_to_failed": 3,
+            "unknown_to_passed": 3,
+            "unknown_to_unknown": 106
+          },
+          "placement": {
+            "passed_to_passed": 106,
+            "unknown_to_passed": 6,
+            "unknown_to_unknown": 106
+          },
+          "structure": {
+            "failed_to_failed": 35,
+            "passed_to_passed": 71,
+            "unknown_to_failed": 3,
+            "unknown_to_passed": 3,
+            "unknown_to_unknown": 106
+          }
+        }
+      },
+      "epub_sha256": "b78641334c1a94da30381fba3ffe45040a5be9e04af2d75b324ee46a394c9ec3",
+      "windows_vs_calibration": {
+        "changed_slots": {
+          "pone.0337884.e063": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          }
+        },
+        "expected": 218,
+        "groups": {},
+        "remaining_unknown": {
+          "coverage": 112,
+          "joint": 112,
+          "placement": 112,
+          "structure": 112
+        },
+        "transitions": {
+          "coverage": {
+            "failed_to_failed": 24,
+            "passed_to_passed": 81,
+            "unknown_to_passed": 1,
+            "unknown_to_unknown": 112
+          },
+          "joint": {
+            "failed_to_failed": 35,
+            "passed_to_passed": 70,
+            "unknown_to_passed": 1,
+            "unknown_to_unknown": 112
+          },
+          "placement": {
+            "passed_to_passed": 105,
+            "unknown_to_passed": 1,
+            "unknown_to_unknown": 112
+          },
+          "structure": {
+            "failed_to_failed": 35,
+            "passed_to_passed": 70,
+            "unknown_to_passed": 1,
+            "unknown_to_unknown": 112
+          }
+        }
+      }
+    },
+    "pymupdf": {
+      "dense_vs_windows": {
+        "changed_slots": {
+          "pone.0337884.e012": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e013": {
+            "after": {
+              "coverage": false,
+              "joint": false,
+              "placement": true,
+              "structure": false
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e019": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e020": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e022": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e023": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e040": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e041": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          }
+        },
+        "expected": 218,
+        "group_evidence": [
+          {
+            "anchor_id": "r034",
+            "resolved_slot_ids": [
+              "pone.0337884.e012",
+              "pone.0337884.e013"
+            ],
+            "slot_ids": [
+              "pone.0337884.e012",
+              "pone.0337884.e013"
+            ],
+            "status": "unique_split"
+          },
+          {
+            "anchor_id": "r038",
+            "resolved_slot_ids": [
+              "pone.0337884.e019",
+              "pone.0337884.e020"
+            ],
+            "slot_ids": [
+              "pone.0337884.e019",
+              "pone.0337884.e020"
+            ],
+            "status": "unique_split"
+          },
+          {
+            "anchor_id": "r038",
+            "resolved_slot_ids": [
+              "pone.0337884.e022",
+              "pone.0337884.e023"
+            ],
+            "slot_ids": [
+              "pone.0337884.e022",
+              "pone.0337884.e023"
+            ],
+            "status": "unique_split"
+          },
+          {
+            "anchor_id": "r051",
+            "resolved_slot_ids": [
+              "pone.0337884.e040",
+              "pone.0337884.e041"
+            ],
+            "slot_ids": [
+              "pone.0337884.e040",
+              "pone.0337884.e041"
+            ],
+            "status": "unique_split"
+          }
+        ],
+        "groups": {
+          "unique_split": 4
+        },
+        "remaining_unknown": {
+          "coverage": 17,
+          "joint": 17,
+          "placement": 17,
+          "structure": 17
+        },
+        "transitions": {
+          "coverage": {
+            "failed_to_failed": 22,
+            "passed_to_passed": 171,
+            "unknown_to_failed": 1,
+            "unknown_to_passed": 7,
+            "unknown_to_unknown": 17
+          },
+          "joint": {
+            "failed_to_failed": 100,
+            "passed_to_passed": 93,
+            "unknown_to_failed": 1,
+            "unknown_to_passed": 7,
+            "unknown_to_unknown": 17
+          },
+          "placement": {
+            "passed_to_passed": 193,
+            "unknown_to_passed": 8,
+            "unknown_to_unknown": 17
+          },
+          "structure": {
+            "failed_to_failed": 100,
+            "passed_to_passed": 93,
+            "unknown_to_failed": 1,
+            "unknown_to_passed": 7,
+            "unknown_to_unknown": 17
+          }
+        }
+      },
+      "epub_sha256": "457be7862fdc73720de89db9255e01cecf0d2005f0915de5f2297af125e3562a",
+      "windows_vs_calibration": {
+        "changed_slots": {
+          "pone.0337884.e063": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e064": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e065": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e066": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e137": {
+            "after": {
+              "coverage": false,
+              "joint": false,
+              "placement": true,
+              "structure": false
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e138": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e189": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e190": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          },
+          "pone.0337884.e191": {
+            "after": {
+              "coverage": true,
+              "joint": true,
+              "placement": true,
+              "structure": true
+            },
+            "before": {
+              "coverage": null,
+              "joint": null,
+              "placement": null,
+              "structure": null
+            }
+          }
+        },
+        "expected": 218,
+        "groups": {},
+        "remaining_unknown": {
+          "coverage": 25,
+          "joint": 25,
+          "placement": 25,
+          "structure": 25
+        },
+        "transitions": {
+          "coverage": {
+            "failed_to_failed": 21,
+            "passed_to_passed": 163,
+            "unknown_to_failed": 1,
+            "unknown_to_passed": 8,
+            "unknown_to_unknown": 25
+          },
+          "joint": {
+            "failed_to_failed": 99,
+            "passed_to_passed": 85,
+            "unknown_to_failed": 1,
+            "unknown_to_passed": 8,
+            "unknown_to_unknown": 25
+          },
+          "placement": {
+            "passed_to_passed": 184,
+            "unknown_to_passed": 9,
+            "unknown_to_unknown": 25
+          },
+          "structure": {
+            "failed_to_failed": 99,
+            "passed_to_passed": 85,
+            "unknown_to_failed": 1,
+            "unknown_to_passed": 8,
+            "unknown_to_unknown": 25
+          }
+        }
+      }
+    },
+    "vermicell": {
+      "dense_vs_windows": {
+        "changed_slots": {},
+        "expected": 218,
+        "group_evidence": [],
+        "groups": {},
+        "remaining_unknown": {
+          "coverage": 13,
+          "joint": 13,
+          "placement": 13,
+          "structure": 13
+        },
+        "transitions": {
+          "coverage": {
+            "failed_to_failed": 2,
+            "passed_to_passed": 203,
+            "unknown_to_unknown": 13
+          },
+          "joint": {
+            "failed_to_failed": 4,
+            "passed_to_passed": 201,
+            "unknown_to_unknown": 13
+          },
+          "placement": {
+            "failed_to_failed": 4,
+            "passed_to_passed": 201,
+            "unknown_to_unknown": 13
+          },
+          "structure": {
+            "failed_to_failed": 2,
+            "passed_to_passed": 203,
+            "unknown_to_unknown": 13
+          }
+        }
+      },
+      "epub_sha256": "21dfec754ffe60f484456622a9a1c6c02573305858718554dc206d97bba5e278",
+      "windows_vs_calibration": {
+        "changed_slots": {},
+        "expected": 218,
+        "groups": {},
+        "remaining_unknown": {
+          "coverage": 13,
+          "joint": 13,
+          "placement": 13,
+          "structure": 13
+        },
+        "transitions": {
+          "coverage": {
+            "failed_to_failed": 2,
+            "passed_to_passed": 203,
+            "unknown_to_unknown": 13
+          },
+          "joint": {
+            "failed_to_failed": 4,
+            "passed_to_passed": 201,
+            "unknown_to_unknown": 13
+          },
+          "placement": {
+            "failed_to_failed": 4,
+            "passed_to_passed": 201,
+            "unknown_to_unknown": 13
+          },
+          "structure": {
+            "failed_to_failed": 2,
+            "passed_to_passed": 203,
+            "unknown_to_unknown": 13
+          }
+        }
+      }
+    }
+  },
+  "version": 1
+}

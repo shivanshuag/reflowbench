@@ -36,7 +36,7 @@ All 17 newly assessed cases were previously unknown. No previously scored case c
 
 One paper accounts for **79 of the 93 unknowns**. Article 0337893 contains 40 of the 78 formulas. Across the three tools the check resolved 41 of its 120 outcomes, compared with 100 of 114 for the other papers. The missing evidence is concentrated enough that comparing only the assessed formulas can give a misleading impression.
 
-In that article, 67 of the 79 [unresolved cases](math-unknown-0337893.json) lack enough neighboring prose on both sides for local matching. Paragraph 31 contains 21 inline formulas and accounts for 53 unresolved outcomes across the three tools. Two neighboring formulas have only whitespace between them. The check cannot use that whitespace to identify where one ends and the next begins. A useful next test would treat adjacent formulas as a group and require a unique division before awarding credit to individual formulas.
+In that article, 67 of the 79 [unresolved cases](math-unknown-0337893.json) lack enough neighboring prose on both sides for local matching. Paragraph 31 contains 21 inline formulas and accounts for 53 unresolved outcomes across the three tools. Two neighboring formulas have only whitespace between them. The check cannot use that whitespace to identify where one ends and the next begins. The [dense math follow-up](dense-math.md) uses the surrounding sentence to locate groups and checks which individual formula boundaries are unambiguous.
 
 ### When different notation is valid
 

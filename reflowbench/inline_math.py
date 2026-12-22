@@ -10,6 +10,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 from .epub import _BLOCK, _hidden, _tag, _target
+from .math_styles import STYLE_TAGS, styled_text
 
 
 MATHML = "{http://www.w3.org/1998/Math/MathML}"
@@ -107,7 +108,7 @@ class _Opaque(str):
         return gap
 
 
-def _stream(node, *, source=False, root=True, roles=(), identify=False):
+def _stream(node, *, source=False, root=True, roles=(), identify=False, styles=None):
     """Yield characters with script roles, opaque gaps or JATS formula nodes."""
     tag = _tag(node)
     if source and tag == "inline-formula":
@@ -121,11 +122,15 @@ def _stream(node, *, source=False, root=True, roles=(), identify=False):
         return
     if tag in SCRIPT_TAGS:
         roles = (*roles, tag)
-    for char in ud.normalize("NFC", node.text or ""):
+    if styles is not None and tag in STYLE_TAGS:
+        styles = styles | {STYLE_TAGS[tag]}
+    text = ud.normalize("NFC", node.text or "")
+    for char in styled_text(text, styles):
         yield char, roles
     for child in node:
-        yield from _stream(child, source=source, root=False, roles=roles, identify=identify)
-        for char in ud.normalize("NFC", child.tail or ""):
+        yield from _stream(child, source=source, root=False, roles=roles, identify=identify, styles=styles)
+        tail = ud.normalize("NFC", child.tail or "")
+        for char in styled_text(tail, styles):
             yield char, roles
 
 
