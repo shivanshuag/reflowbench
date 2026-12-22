@@ -1,4 +1,4 @@
-"""Compare equal-document and pooled passage weights on common scored EPUBs."""
+"""Compare equal-document and pooled passage weights on common and all attempts."""
 
 import argparse
 from fractions import Fraction
@@ -9,6 +9,9 @@ from scripts.matrix_run import STATUSES
 from scripts.reassess import METRICS
 from scripts.reviewed_comparison import digest, read_json, require, strings, write_new
 from scripts.transfer56 import SCORED
+
+
+UNAVAILABLE_STATUSES = tuple(status for status in STATUSES if status not in SCORED)
 
 
 def checked_counts(counts, expected, label):
@@ -23,12 +26,20 @@ def checked_counts(counts, expected, label):
     return values
 
 
-def summarize(tool_rows, eligible):
+def summarize(tool_rows, eligible, *, include_unavailable=False):
     n = len(eligible)
     expected = sum(eligible)
     tools = {}
     for tool, rows in tool_rows.items():
         totals = {state: sum(row[state] for row in rows) for state in STATES}
+        details = {}
+        if include_unavailable:
+            by_status = {status: 0 for status in UNAVAILABLE_STATUSES}
+            for row in rows:
+                if "unavailable_status" in row:
+                    by_status[row["unavailable_status"]] += row["expected"]
+            totals["unavailable"] = sum(by_status.values())
+            details["unavailable_by_status"] = by_status
         tools[tool] = {
             "counts": totals,
             "equal_document_pass_rate": (
@@ -36,8 +47,30 @@ def summarize(tool_rows, eligible):
                 if n else None
             ),
             "pooled_pass_rate": totals["passed"] / expected if expected else None,
+            **details,
         }
     return {"n": n, "eligible_passages": expected, "tools": tools}
+
+
+def metric_scores(metric, expected, record, archived, label):
+    status = record["status"]
+    scored = status in SCORED
+    if metric != "flow":
+        evaluated = expected if scored else 0
+        before = checked_counts(record["before"][metric], evaluated, f"{label}/before")
+        after = checked_counts(record["after"][metric], evaluated, f"{label}/after")
+        unavailable = record["unavailable"][metric]
+        require(type(unavailable) is int and unavailable == expected - evaluated,
+                f"Unexpected unavailable passages for {label}")
+    if not scored:
+        require(not archived.get("scores"), f"Unexpected strict scores for {label}")
+        counts = {"expected": expected, **dict.fromkeys(STATES, 0), "unavailable_status": status}
+        return {"strict": counts} if metric == "flow" else {"before": counts, "after": counts}
+    strict = checked_counts(archived["scores"][metric], expected, label)
+    if metric == "flow":
+        return {"strict": strict}
+    require(before == strict, f"Paired baseline differs from strict archive for {label}")
+    return {"before": before, "after": after}
 
 
 def compare(paired, archive, pins):
@@ -73,40 +106,39 @@ def compare(paired, archive, pins):
         require(strings(ids) and len(ids) == len(common) and set(ids) == set(common),
                 "Common scored document inventories differ")
 
-    axes = {}
+    axes, all_axes = {}, {}
+    common_ids = set(common)
     for metric in (*METRICS, "flow"):
         stages = ("strict",) if metric == "flow" else ("before", "after")
-        metric_rows = {stage: {tool: [] for tool in tools} for stage in stages}
-        eligible = []
-        for identifier in common:
-            document = archived[identifier]
+        common_rows = {stage: {tool: [] for tool in tools} for stage in stages}
+        all_rows = {stage: {tool: [] for tool in tools} for stage in stages}
+        common_eligible, all_eligible = [], []
+        for identifier, document in archived.items():
             reference_axis = "inline_math" if metric.startswith("inline_math_") else "prose"
             expected = document["reference"][reference_axis]
             require(type(expected) is int and expected >= 0,
                     f"Invalid reference denominator for {identifier}/{metric}")
+            shared = identifier in common_ids
             if expected:
-                eligible.append(expected)
+                all_eligible.append(expected)
+                if shared:
+                    common_eligible.append(expected)
             for tool in tools:
                 label = f"{identifier}/{tool}/{metric}"
-                strict = checked_counts(document["tools"][tool]["scores"][metric], expected, label)
-                if metric == "flow":
-                    if expected:
-                        metric_rows["strict"][tool].append(strict)
-                    continue
-                record = rows[identifier][tool]
-                before = checked_counts(record["before"][metric], expected, f"{label}/before")
-                after = checked_counts(record["after"][metric], expected, f"{label}/after")
-                require(before == strict, f"Paired baseline differs from strict archive for {label}")
-                unavailable = record["unavailable"][metric]
-                require(type(unavailable) is int and unavailable == 0,
-                        f"Unexpected unavailable passages for {label}")
+                scores = metric_scores(metric, expected, rows[identifier][tool], document["tools"][tool], label)
                 if expected:
-                    metric_rows["before"][tool].append(before)
-                    metric_rows["after"][tool].append(after)
-        axes[metric] = {stage: summarize(metric_rows[stage], eligible) for stage in stages}
+                    for stage, counts in scores.items():
+                        all_rows[stage][tool].append(counts)
+                        if shared:
+                            common_rows[stage][tool].append(counts)
+        axes[metric] = {stage: summarize(common_rows[stage], common_eligible) for stage in stages}
+        all_axes[metric] = {
+            stage: summarize(all_rows[stage], all_eligible, include_unavailable=True) for stage in stages
+        }
     return {
         "version": 1, "cohort": paired["cohort"], "official": False, "input_sha256": pins,
         "common": {"ids": common, "n": len(common)}, "axes": axes,
+        "all_attempts": {"ids": list(archived), "n": len(archived), "axes": all_axes},
     }
 
 

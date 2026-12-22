@@ -45,6 +45,32 @@ def reports():
     return paired, archive, pins
 
 
+def reports_with_unavailable(status="refused"):
+    paired, archive, pins = reports()
+    paired["common"]["ids"] = archive["common_scored"]["ids"] = ["short", "empty"]
+    _, long, empty = archive["documents"]
+    long["reference"]["inline_math"] = 4
+    empty["reference"] = {"prose": 2, "inline_math": 1}
+    for tool, row in empty["tools"].items():
+        scores = {metric: counts(0, 0, 1 if metric != "prose" else 2) for metric in METRICS}
+        row["scores"] = {**scores, "flow": counts(0, 0, 2)}
+        paired["documents"]["empty"][tool].update(before=scores, after=scores)
+
+    calibre = paired["documents"]["long"]["calibre"]
+    for metric in METRICS:
+        if metric != "prose":
+            strict = counts(1, 1, 2)
+            long["tools"]["calibre"]["scores"][metric] = calibre["before"][metric] = strict
+            calibre["after"][metric] = counts(2, 1, 1)
+    artifact = {"status": status}
+    long["tools"]["vermicell"] = {"artifact": artifact}
+    vermicell = paired["documents"]["long"]["vermicell"]
+    zeros = dict.fromkeys(METRICS, counts(0, 0, 0))
+    vermicell.update(status=status, artifact=artifact, before=zeros, after=zeros,
+                     unavailable={metric: 10 if metric == "prose" else 4 for metric in METRICS})
+    return paired, archive, pins
+
+
 class ScoreWeightsTests(TestCase):
     def test_unknown_counts_and_zero_eligible_documents(self):
         result = compare(*reports())
@@ -87,4 +113,53 @@ class ScoreWeightsTests(TestCase):
         paired, archive, pins = reports()
         paired["documents"]["short"]["calibre"]["before"]["prose"] = counts(0, 0, 1)
         with self.assertRaisesRegex(ValueError, "Paired baseline differs"):
+            compare(paired, archive, pins)
+
+    def test_all_attempts_count_unavailable_separately_from_empty_output(self):
+        for status in ("refused", "error", "timeout"):
+            with self.subTest(status=status):
+                result = compare(*reports_with_unavailable(status))
+                self.assertEqual(result["common"]["n"], 2)
+                self.assertEqual(result["all_attempts"]["n"], 3)
+                for axis, stages in result["all_attempts"]["axes"].items():
+                    is_math = axis.startswith("inline_math_")
+                    withheld = 4 if is_math else 10
+                    for stage in stages.values():
+                        self.assertEqual((stage["n"], stage["eligible_passages"]), (2, 5) if is_math else (3, 13))
+                        tool = stage["tools"]["vermicell"]
+                        self.assertEqual(tool["counts"]["unavailable"], withheld)
+                        expected_reasons = dict.fromkeys(("refused", "error", "timeout"), 0)
+                        expected_reasons[status] = withheld
+                        self.assertEqual(tool["unavailable_by_status"], expected_reasons)
+                        self.assertEqual(tool["counts"]["unknown"], {"prose": 3, "flow": 2}.get(axis, 1))
+                        self.assertEqual(tool["equal_document_pass_rate"], 0)
+                        self.assertEqual(tool["pooled_pass_rate"], 0)
+                prose = result["all_attempts"]["axes"]["prose"]["after"]["tools"]["calibre"]
+                self.assertEqual(prose["counts"], {"passed": 2, "failed": 0, "unknown": 11, "unavailable": 0})
+                self.assertAlmostEqual(prose["equal_document_pass_rate"], 1.1 / 3)
+                self.assertEqual(prose["pooled_pass_rate"], 2 / 13)
+
+    def test_converter_label_swap_only_swaps_results(self):
+        paired, archive, pins = reports_with_unavailable()
+        original = compare(paired, archive, pins)
+        swap = {"calibre": "vermicell", "vermicell": "calibre"}
+
+        def relabel(mapping):
+            return {swap[key]: value for key, value in mapping.items()}
+
+        archive["tools"] = relabel(archive["tools"])
+        for document in archive["documents"]:
+            document["tools"] = relabel(document["tools"])
+        paired["documents"] = {key: relabel(value) for key, value in paired["documents"].items()}
+        expected = deepcopy(original)
+        for axes in (expected["axes"], expected["all_attempts"]["axes"]):
+            for axis in axes.values():
+                for stage in axis.values():
+                    stage["tools"] = relabel(stage["tools"])
+        self.assertEqual(compare(paired, archive, pins), expected)
+
+    def test_rejects_inconsistent_unavailable_counts(self):
+        paired, archive, pins = reports_with_unavailable()
+        paired["documents"]["long"]["vermicell"]["unavailable"]["inline_math_joint"] = 0
+        with self.assertRaisesRegex(ValueError, "Unexpected unavailable passages"):
             compare(paired, archive, pins)
